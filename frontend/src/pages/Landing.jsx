@@ -72,8 +72,8 @@ export default function Landing() {
   useEffect(() => { document.title = "JNEET+ AI — NEET & JEE study mentor, mock tests and revision"; }, []);
 
   const STAT = [
-    [stats ? fmtCount(stats.questions) : "13,000+", "practice questions"],
-    [stats ? String(stats.oneshots) : "20+", "OneShot chapter notes"],
+    [stats?.questions ? fmtCount(stats.questions) : "14,900+", "practice questions"],
+    [stats?.oneshots ? String(stats.oneshots) : "100", "OneShot chapter notes"],
     [stats?.pyqs ? fmtCount(stats.pyqs) : "11,000+", "official PYQs with NTA's answer key"],
     ["₹0", "to start — no card"],
   ];
