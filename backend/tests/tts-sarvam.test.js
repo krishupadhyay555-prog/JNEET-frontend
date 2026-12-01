@@ -10,7 +10,7 @@ import { connectTestDb, disconnectTestDb, signedInClient } from './helpers.js'
 import User from '../models/User.js'
 import AiUsage from '../models/AiUsage.js'
 import {
-  speakable, detectStyle, splitForTts, languageCodeFor, sarvamCostInr, speak, ttsConfigured,
+  speakable, detectStyle, detectLanguage, voiceFor, ttsHash, splitForTts, languageCodeFor, sarvamCostInr, speak, ttsConfigured,
   SARVAM_URL, SARVAM_MODEL, SARVAM_SPEAKER_DEFAULT, SARVAM_MAX_CHARS, OPENAI_TTS_SHUTDOWN,
 } from '../services/ai/tts.js'
 import { _resetCapCache } from '../services/ai/monthlyCap.js'
@@ -223,5 +223,83 @@ describe('POST /api/ai/tts on Sarvam', () => {
     const r = await c.post('/api/ai/tts').send({ text: 'Hello there' })
     expect(r.status).toBe(403)
     expect(calls.sarvam).toHaveLength(0)
+  })
+})
+
+// ── Every chat language Sarvam v4 Flash reads ──────────────────
+const SAMPLES = {
+  hi: ['न्यूटन का दूसरा नियम कहता है कि बल द्रव्यमान और त्वरण का गुणनफल है। यह बहुत ज़रूरी है।', 'hi-IN', SARVAM_SPEAKER_DEFAULT],
+  mr: ['न्यूटनचा दुसरा नियम म्हणजे बल हे वस्तुमान आणि त्वरण यांचा गुणाकार आहे. हे सूत्र महत्त्वाचे आहे आणि ते लक्षात ठेवा.', 'mr-IN', 'ishita_mr_conversational'],
+  bn: ['নিউটনের দ্বিতীয় সূত্র অনুযায়ী বল হল ভর এবং ত্বরণের গুণফল।', 'bn-IN', 'roopa_bn_conversational'],
+  gu: ['ન્યૂટનનો બીજો નિયમ કહે છે કે બળ દળ અને પ્રવેગનો ગુણાકાર છે.', 'gu-IN', 'pooja_gu_conversational'],
+  pa: ['ਨਿਊਟਨ ਦਾ ਦੂਜਾ ਨਿਯਮ ਕਹਿੰਦਾ ਹੈ ਕਿ ਬਲ ਪੁੰਜ ਅਤੇ ਪ੍ਰਵੇਗ ਦਾ ਗੁਣਨਫਲ ਹੈ।', 'pa-IN', 'harpreet_pa_narration'],
+  od: ['ନିଉଟନଙ୍କ ଦ୍ୱିତୀୟ ନିୟମ ଅନୁସାରେ ବଳ ବସ୍ତୁତ୍ୱ ଓ ତ୍ୱରଣର ଗୁଣଫଳ।', 'od-IN', SARVAM_SPEAKER_DEFAULT],
+  ta: ['நியூட்டனின் இரண்டாம் விதிப்படி விசை நிறை மற்றும் முடுக்கத்தின் பெருக்கல் ஆகும். F = ma.', 'ta-IN', 'gokul_ta_narration'],
+  te: ['న్యూటన్ రెండవ నియమం ప్రకారం బలం ద్రవ్యరాశి మరియు త్వరణం యొక్క లబ్ధం.', 'te-IN', 'kavitha_te_conversation'],
+  kn: ['ನ್ಯೂಟನ್‌ನ ಎರಡನೇ ನಿಯಮದ ಪ್ರಕಾರ ಬಲವು ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ವೇಗೋತ್ಕರ್ಷದ ಗುಣಲಬ್ಧ.', 'kn-IN', 'chaitra_kn_conversation'],
+  ml: ['ന്യൂട്ടന്റെ രണ്ടാം നിയമപ്രകാരം ബലം പിണ്ഡത്തിന്റെയും ത്വരണത്തിന്റെയും ഗുണനഫലമാണ്.', 'ml-IN', SARVAM_SPEAKER_DEFAULT],
+  en: ['The net force equals mass times acceleration, so F = ma.', 'en-IN', SARVAM_SPEAKER_DEFAULT],
+  hinglish: ['Newton ka second law kehta hai ki force mass aur acceleration ka product hai.', 'en-IN', SARVAM_SPEAKER_DEFAULT],
+}
+
+describe('voice for every chat language', () => {
+  it.each(Object.entries(SAMPLES))('%s → right language_code + voice', (lang, [text, code, speaker]) => {
+    expect(detectLanguage(text)).toBe(lang)
+    expect(voiceFor(speakable(text))).toEqual({ lang, code, speaker })
+  })
+  it('Hindi sentences with a few Marathi-looking words stay Hindi', () => {
+    expect(detectLanguage('यह नियम है और बल का मान 10 N है, ते देखो।')).toBe('hi')
+  })
+  it('Urdu (and other scripts Sarvam cannot read) → unsupported', () => {
+    expect(detectLanguage('نیوٹن کا دوسرا قانون کہتا ہے کہ قوت کمیت اور اسراع کا حاصل ضرب ہے۔')).toBe('unsupported')
+    expect(voiceFor('牛顿第二定律')).toBeNull()
+    expect(detectLanguage('Newton second law says F = ma. (نیوٹن)')).toBe('en')   // mostly English → still read
+  })
+  it('SARVAM_TTS_SPEAKER overrides en/hi only, never a language with its own voice', () => {
+    process.env.SARVAM_TTS_SPEAKER = 'shubh_enhi_companion'
+    try {
+      expect(voiceFor(SAMPLES.hi[0]).speaker).toBe('shubh_enhi_companion')
+      expect(voiceFor(SAMPLES.en[0]).speaker).toBe('shubh_enhi_companion')
+      expect(voiceFor(SAMPLES.bn[0]).speaker).toBe('roopa_bn_conversational')
+    } finally { delete process.env.SARVAM_TTS_SPEAKER }
+  })
+  it('cache key includes language and speaker', () => {
+    const t = 'same text'
+    expect(ttsHash(t, { code: 'en-IN', speaker: 'a' })).not.toBe(ttsHash(t, { code: 'hi-IN', speaker: 'a' }))
+    expect(ttsHash(t, { code: 'en-IN', speaker: 'a' })).not.toBe(ttsHash(t, { code: 'en-IN', speaker: 'b' }))
+  })
+
+  it('API: each language reaches the fake Sarvam with its code + voice', async () => {
+    mockFetch(() => ok())
+    const { c } = await eliteClient()
+    for (const [lang, [text, code, speaker]] of Object.entries(SAMPLES)) {
+      const r = await c.post('/api/ai/tts').send({ text })
+      expect(r.status, lang).toBe(200)
+      expect(calls.sarvam.at(-1).body, lang).toMatchObject({ language_code: code, speaker, model: SARVAM_MODEL })
+    }
+    expect(calls.sarvam).toHaveLength(Object.keys(SAMPLES).length)
+  })
+
+  it('API: Urdu → friendly message, no paid call, nothing logged', async () => {
+    mockFetch(() => ok())
+    const { c } = await eliteClient()
+    const r = await c.post('/api/ai/tts').send({ text: 'نیوٹن کا دوسرا قانون کہتا ہے کہ قوت کمیت اور اسراع کا حاصل ضرب ہے۔' })
+    expect(r.status).toBe(422)
+    expect(r.body).toEqual({ success: false, code: 'VOICE_LANG', error: "Voice isn't available for this language yet." })
+    expect(calls.sarvam).toHaveLength(0)
+    expect(calls.openai).toBe(0)
+    expect(await AiUsage.countDocuments()).toBe(0)
+  })
+
+  it('API: changing the voice does not replay the old cached audio', async () => {
+    mockFetch(() => ok())
+    const { c } = await eliteClient()
+    await c.post('/api/ai/tts').send({ text: SAMPLES.en[0] })
+    process.env.SARVAM_TTS_SPEAKER = 'shubh_enhi_companion'
+    try {
+      const r = await c.post('/api/ai/tts').send({ text: SAMPLES.en[0] })
+      expect(r.headers['x-tts-cached']).toBe('0')
+      expect(calls.sarvam).toHaveLength(2)
+    } finally { delete process.env.SARVAM_TTS_SPEAKER }
   })
 })

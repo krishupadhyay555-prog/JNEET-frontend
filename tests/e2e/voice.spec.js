@@ -11,8 +11,13 @@ test.beforeEach(async ({ page }) => {
 
 test('Listen reads the AI answer through Sarvam, formulas spoken as words', async ({ page }, info) => {
   await page.goto('/ask')
-  await page.getByRole('button', { name: 'Open sidebar' }).first().click()
-  await page.getByRole('complementary', { name: 'Chats' }).getByText("Newton's laws").first().click()
+  const chats = page.getByRole('complementary', { name: 'Chats' })
+  const session = chats.getByText("Newton's laws").first()
+  // laptop: collapsed rail → "Chat history" expands it; phone: menu button opens the drawer
+  await page.waitForLoadState('networkidle')
+  if ((page.viewportSize()?.width ?? 0) >= 768) await chats.getByRole('button', { name: 'Chat history' }).click()
+  else await page.getByRole('button', { name: 'Open sidebar' }).first().click()
+  await session.click()
   await expect(page.getByText(/second law/).first()).toBeVisible()
   const [res] = await Promise.all([
     page.waitForResponse((x) => x.url().endsWith('/api/ai/tts')),
@@ -36,4 +41,16 @@ test('Sarvam rate-limited → friendly "Voice is busy" message, no raw error', a
   const r = await page.request.post('/api/ai/tts', { data: { text: `A brand new answer ${Date.now()} about torque.` } })
   expect(r.status()).toBe(503)
   expect(await r.json()).toMatchObject({ code: 'AI_BUSY', error: expect.stringMatching(/^Voice is busy/) })
+})
+
+test('Bengali answer → bn-IN voice; Urdu → "Voice isn\'t available for this language yet."', async ({ page }) => {
+  const bn = await page.request.post('/api/ai/tts', { data: { text: `নিউটনের দ্বিতীয় সূত্র অনুযায়ী বল হল ভর এবং ত্বরণের গুণফল। ${Date.now()}` } })
+  expect(bn.status()).toBe(200)
+  const sent = (await (await fetch(`${FAKE}/_calls`)).json()).at(-1)
+  expect(sent).toMatchObject({ language_code: 'bn-IN', speaker: 'roopa_bn_conversational' })
+  const before = (await (await fetch(`${FAKE}/_calls`)).json()).length
+  const ur = await page.request.post('/api/ai/tts', { data: { text: 'نیوٹن کا دوسرا قانون کہتا ہے کہ قوت کمیت اور اسراع کا حاصل ضرب ہے۔' } })
+  expect(ur.status()).toBe(422)
+  expect((await ur.json()).error).toBe("Voice isn't available for this language yet.")
+  expect((await (await fetch(`${FAKE}/_calls`)).json()).length).toBe(before)
 })
