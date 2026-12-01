@@ -29,3 +29,9 @@ export function estimateCost(model, usage) {
 
   return { usd, inr: usd * env.AI_USD_INR };
 }
+
+// Text-to-speech (ledger only). Sarvam Bulbul V4 Flash: ₹20 per 10,000
+// characters (sarvam.ai/apis/text-to-speech, checked 1 Dec 2026).
+export const SARVAM_TTS_INR_PER_10K_CHARS = 20;
+// OpenAI gpt-4o-mini-tts (fallback only until its 6 Jan 2027 shutdown), approx.
+export const OPENAI_TTS_USD_PER_MIN = 0.015;

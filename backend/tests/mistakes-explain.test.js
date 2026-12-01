@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeAll, afterAll, beforeEach, vi } from 'vitest'
 
-vi.hoisted(() => { process.env.OPENAI_API_KEY = 'sk-test-not-real' })
+vi.hoisted(() => { process.env.OPENAI_API_KEY = 'sk-test-not-real'; process.env.SARVAM_API_KEY = 'sarvam-test-not-real' })
 const ai = vi.hoisted(() => ({ replies: [], calls: 0 }))
 vi.mock('../services/ai/openaiClient.js', async (orig) => ({
   ...(await orig()),
@@ -160,7 +160,7 @@ describe('Voice (Elite) and monthly fair-use cap', () => {
     const realFetch = global.fetch
     let calls = 0
     global.fetch = vi.fn(async (url, opts) => {
-      if (String(url).includes('/audio/speech')) { calls += 1; return new Response(new Uint8Array([1, 2, 3, 4]), { status: 200 }) }
+      if (String(url).includes('api.sarvam.ai/text-to-speech')) { calls += 1; return new Response(JSON.stringify({ audios: ['AQIDBA=='] }), { status: 200 }) }
       return realFetch(url, opts)
     })
     try {

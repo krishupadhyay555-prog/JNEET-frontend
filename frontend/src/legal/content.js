@@ -27,7 +27,7 @@ export const BUSINESS = {
 };
 
 export const LEGAL_VERSION = "2026-11-14";
-export const LEGAL_UPDATED = "24 November 2026";
+export const LEGAL_UPDATED = "1 December 2026";
 
 const B = BUSINESS;
 
@@ -73,7 +73,7 @@ export const LEGAL = {
         h: "4. How the AI mentor handles your data",
         p: [
           "When you ask the AI mentor a question, we send that question, a few earlier messages from the same chat (so it can follow the conversation) and your exam type to our AI provider, OpenAI, through its API, to generate the reply. We identify you to the provider only with an anonymous, one-way hashed ID — not your name or email.",
-          "Listen (Elite): when you tap Listen, the text of that AI answer is sent to OpenAI to turn it into speech. The audio is stored on our side so the same answer can be played again without another request; it is not linked to your name.",
+          "Listen (Elite): when you tap Listen, only the text of that AI answer is sent to Sarvam AI (an Indian speech provider) to turn it into speech — never your name, email or any account details. Until 6 January 2027, if Sarvam is unavailable, the same text may be sent to OpenAI instead. The audio is stored on our side for 3 days so the same answer can be played again without another request; it is not linked to your name.",
           "We ask the provider not to store these requests for its own product use. Under the provider's API terms, API data is not used to train its models by default, and the provider may keep requests for a limited period for safety and abuse monitoring as set out in its terms.",
           "The AI can make mistakes. Please do not type sensitive personal information (phone numbers, addresses, ID numbers, health details) into the chat.",
         ],
@@ -83,6 +83,7 @@ export const LEGAL = {
         p: ["We use a small number of service providers who process data on our behalf, only to provide the service:"],
         ul: [
           "OpenAI — generates AI mentor replies.",
+          "Sarvam AI — turns the text of an AI answer into speech when an Elite student taps Listen (it receives only that answer text).",
           "MongoDB Atlas — database where account, chat and study data are stored.",
           "Brevo — delivers our emails (it receives your email address and the message, such as a code).",
           "Vercel and Render — host the website and the server.",
