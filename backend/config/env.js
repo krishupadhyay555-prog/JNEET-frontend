@@ -70,6 +70,10 @@ const envSchema = z.object({
   // ── AI provider (OpenAI Responses API) ────────────────────────
   OPENAI_API_KEY:  z.string().optional(),
   OPENAI_BASE_URL: z.string().default("https://api.openai.com/v1"),
+  // Voice ("Listen", Elite): Sarvam Bulbul V4 Flash. Unset = OpenAI voice
+  // fallback until 6 Jan 2027, then voice says "busy". Optional voice:
+  // SARVAM_TTS_SPEAKER (read straight from process.env).
+  SARVAM_API_KEY:  z.string().optional(),
 
   // Model + reasoning effort per plan. Swap models with env vars only.
   AI_MODEL_FREE:      z.string().default("gpt-6-luna"),
@@ -164,6 +168,9 @@ if (env.NODE_ENV !== "test") {
   if (!env.OPENAI_API_KEY) {
     const level = env.NODE_ENV === "production" ? "error" : "warn";
     console[level]("[env] OPENAI_API_KEY not set — the AI mentor will answer 'not configured' until it is set.");
+  }
+  if (!env.SARVAM_API_KEY) {
+    console.warn("[env] SARVAM_API_KEY not set — Listen (voice) uses the OpenAI fallback until 6 Jan 2027, then stops.");
   }
   if (env.NODE_ENV === "production" && String(env.RAZORPAY_KEY_ID || "").startsWith("rzp_test_")) {
     console.warn("[env] Razorpay TEST keys in production — the Plans page shows a 'Test mode' banner and no real money moves.");

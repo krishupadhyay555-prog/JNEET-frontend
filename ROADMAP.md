@@ -2,7 +2,7 @@
 
 > **Permanent memory file.** Every session (human or AI) reads this first.
 > Update the boxes the moment something is done (`[ ]` → `[x]`), add the date, and never delete an item — strike it (`~~like this~~`) with a reason if it is dropped.
-> Last updated: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
+> Last updated: **1 Dec 2026** (founder "go" for Voice → Sarvam, Study profile, AI memory, Analysis coach, Verified answers — §1 FEAT-DEC). Before that: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
 > Founder gave Claude project-lead permission (12 Nov): Claude runs commands, tests, local seeds and opens PRs; the founder merges PRs, runs live-database commands from the laptop and handles every password/key — Claude never sees or asks for them.
 
 **Motto:** *Roz thoda, sahi tareeke se, bina pressure — samjho, yaad rakho, khud karo.*
@@ -86,7 +86,8 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #66 | Learning: no PYQ/Explain during open All-India, WMS hides open All-India, revision answer lock, free-mock PYQ order + exam on signup + claim rollback, TTS consent | ⏳ Open |
 | #67 | Auth: pre-signup takeover fix, IP+email login limits (shared mobile IPs), no-DOB AI lock, no localhost in prod | ⏳ Open |
 | #68 | Data & scale: Mongo pool 50, leaderboard cache, light chat list, indexes (1,000-user load test) | ⏳ Open |
-| #69 | UI: one Spinner/PageLoader style, boot screen for Slow 3G, Mistake Notebook error state, About page rewrite | ⏳ Open |
+| #69 | UI: one Spinner/PageLoader style, boot screen for Slow 3G, Mistake Notebook error state, About page rewrite | ✅ Merged (0 open PRs on 1 Dec 2026) |
+| next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
 - Backend `api.jneetai.com/health` → ok; `/api/oneshot` → 401 without login (new code is deployed on Render). Vercel production = `9303da6`.
@@ -229,7 +230,16 @@ Founder: L3 OpenAI key, L7 Render Starter + Atlas, L9 hosting, L10 Razorpay (≈
 - [x] **RANK-2** done 24 Nov 2026 (PR #46): NEET "I know my percentile" mode (rank from NEET 2025's 22,09,318 candidates); both exams show Marks / Percentile / "No marks yet? Take the free mock".
 - [x] **FREE-MOCK** done 24 Nov 2026 (PRs #60 backend, #61 page): no-signup **Free Quick Mock** at `/free-mock`. JEE 30 Qs / 60 min (10 M/P/C, 6 numericals), NEET 45 Qs / 45 min (11/11/23). Pool per exam = list of ~500 servable PYQs + up to 500 hardest bank Qs (no copy). Server-side guest attempt (httpOnly `jneet_guest` cookie), +4/−1 scored on the server, guests never get answers/solutions. Result: score, accuracy, subject-wise, time, top 3 weak chapters, est. rank. Signup (same exam) moves it into the account → answers + Mistake Notebook. Anti-bot only: Turnstile, 60 starts/IP/hour, `FREE_MOCK_STARTS_PER_MIN` (300). utm/src kept through signup (PR #59). Next: link it from the home page, nav and Instagram bio.
 - [x] **RANK-3** done 24 Nov 2026 (PR #48): Rank Predictor card on the Dashboard (opens the JEE or NEET predictor by exam); public pages show "Back to dashboard" instead of Log in / Start free when logged in.
-- [x] **VOICE** done 24 Nov 2026 (PR #47): Elite "Listen" on AI answers — gpt-4o-mini-tts on tap, mp3 cached 14 days, ≈ ₹1–2 per long answer, counted in the monthly cap.
+- [x] **VOICE** done 24 Nov 2026 (PR #47): Elite "Listen" on AI answers — gpt-4o-mini-tts on tap, mp3 cached 3 days, counted in the monthly cap.
+
+### Founder "go" 1 Dec 2026 — 5 features, small PRs in this order (FEAT-DEC)
+- [x] **1 VOICE-SARVAM** — done 1 Dec 2026: `services/ai/tts.js` → Sarvam **Bulbul V4 Flash** (`bulbul:v4-flash`, ₹20 / 10k chars, REST max 2,500 chars → split at sentence ends, 2 requests at a time, mp3 joined). One voice `ishita_enhi_companion` (code-mixed English+Hindi persona; change with Render `SARVAM_TTS_SPEAKER`, no deploy). Devanagari → `hi-IN`, English/Roman Hinglish → `en-IN` (English numbers/units). `enable_preprocessing` on; our own formula/unit reader ("9.8 metre per second squared", "1.6 into ten to the power minus 19 coulomb", "v naught"). 1 retry on 429/5xx/timeout, then OpenAI fallback (only before 6 Jan 2027, not cached), else "Voice is busy". AiUsage: ₹ per character (failed chunks still counted); clip refused if it would pass the monthly ₹ cap; >2.5 MB refused. Elite only + parent-consent lock unchanged. Privacy: Sarvam AI listed. Tests: `tests/tts-sarvam.test.js` + Playwright `tests/e2e/voice.spec.js` (phone + laptop, fake Sarvam via `backend/scripts/e2e/voice-server.mjs`).
+  - [ ] **Founder:** Render → Environment → add `SARVAM_API_KEY` (dashboard.sarvam.ai → API keys) → Save. Then Claude checks Listen live on an Elite account (English, Hindi, Hinglish answer) — real voice not heard yet, only the fake server.
+  - [ ] **VOICE-2 (on/after 6 Jan 2027):** delete the OpenAI TTS fallback code (`openAiSpeak`, `OPENAI_TTS_*`) — it already switches itself off that day.
+- [ ] **2 STUDY-PROFILE** — compact study-only profile (≤ ~400 tokens), Settings toggle, Privacy line. Lawyer: review DPDP s.9 (children's data) for this.
+- [ ] **3 AI-MEMORY** — profile after the static system prompt (cache prefix byte-identical), no answers during an open All-India Mock.
+- [ ] **4 ANALYSIS-COACH** — one Luna call per attempt, cached, validated against our numbers, `requireAnalysisAccess` gating.
+- [ ] **5 VERIFIED-ANSWERS** — bank/PYQ/OneShot lookup before each answer, official key wins, PYQ blocked during open All-India, cost per step in AiUsage.
 - [x] **L-seed-4** done 23 Nov 2026 by the founder (live stats: 14,079 questions, 11,354 PYQs).
 
 - [x] Brevo domain authenticated, sender verified, OTP arriving (Oct 2026).
@@ -472,7 +482,7 @@ Estimated total: **~10–12 weeks**. Most items cost ₹0/month; only the handwr
 | AI-generated verified question | ~₹3–5 (kept in bank after) |
 | 3D simulations / no-API games / bank serving | ₹0 |
 | AI director | ~₹0.01/use · API game session ~₹0.2 |
-| Sarvam TTS | ₹30 per 10k chars · OpenAI transcribe ~₹0.29/min |
+| Sarvam TTS | Bulbul V4 Flash ₹20 per 10k chars (1 Dec 2026; ≈ ₹1 per 500-char answer, ₹7.6 max per 3,800-char clip) · OpenAI transcribe ~₹0.29/min |
 | Razorpay | 2% + 18% GST on fee (2.36%) |
 | ₹10k Instagram ad (est., payments live) | ~25k–60k reach, ~100–250 signups, ~10–30 still active at D30, ~3–8 paid; run a ₹2–3k test first |
 
