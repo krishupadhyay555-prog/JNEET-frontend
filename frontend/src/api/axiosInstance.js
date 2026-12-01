@@ -29,9 +29,16 @@ const api = axios.create({
 // ── Request interceptor ──────────────────────────────────────
 // Inside the Play Store app (TWA) every request says so, and the server
 // refuses to start a payment from it (ROADMAP §0: no payment UI in the app).
+// A request still running after 7 s → ConnectionStatus shows one
+// "taking longer than usual" notice (at most once a minute).
+const SLOW_MS = 7000;
+const clearSlow = (config) => { if (config?._slowTimer) { clearTimeout(config._slowTimer); config._slowTimer = null; } };
+
 api.interceptors.request.use(
   (config) => {
     if (isAppShell()) config.headers["X-App-Shell"] = "twa";
+    clearSlow(config);
+    config._slowTimer = setTimeout(() => window.dispatchEvent(new Event("jneet:slow")), SLOW_MS);
     return config;
   },
   (error) => Promise.reject(error)
@@ -39,9 +46,10 @@ api.interceptors.request.use(
 
 // ── Response interceptor ─────────────────────────────────────
 api.interceptors.response.use(
-  (response) => response,
+  (response) => { clearSlow(response.config); return response; },
 
   (error) => {
+    clearSlow(error.config);
     // Tag network/timeout errors for consumer components
     if (!error.response) {
       error.isTimeout      = error.code === "ECONNABORTED";
