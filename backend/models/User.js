@@ -153,6 +153,9 @@ const userSchema = new mongoose.Schema(
       enum:    ["auto", "english", "hinglish"],
       default: "auto",
     },
+    // Settings → "AI remembers my study progress": the AI mentor gets a
+    // compact study-only profile (services/studyProfile.js). Default on.
+    aiMemory: { type: Boolean, default: true },
     plan: {
       type:    String,
       enum:    ["free", "pro", "elite"],

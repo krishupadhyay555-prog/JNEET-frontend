@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import { markStudyProfileStale } from "../services/studyProfile.js";
 import MistakeEntry from "../models/MistakeEntry.js";
 import { hasTier } from "../middleware/requireTier.js";
 import { mistakeSummary, publicMistake, isRight, nextState } from "../services/mistakes.js";
@@ -44,6 +45,7 @@ export const answer = async (req, res, next) => {
     const right = isRight(m.q, req.body);
     Object.assign(m, nextState(m, right));
     await m.save();
+    markStudyProfileStale(req.user.id);
     res.json({
       success: true, correct: right,
       correctIndex: m.q.correctIndex, answers: m.q.answers ?? [], explanation: m.q.explanation ?? "",
@@ -58,6 +60,7 @@ export const master = async (req, res, next) => {
     if (!m) return;
     m.resolvedAt = new Date();
     await m.save();
+    markStudyProfileStale(req.user.id);
     res.json({ success: true, mistake: publicMistake(m.toObject()) });
   } catch (err) { next(err); }
 };

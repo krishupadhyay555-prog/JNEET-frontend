@@ -8,6 +8,7 @@
 //  Runs once at boot and then every 6 hours; safe to run repeatedly.
 // ============================================================
 
+import StudyProfile from "../models/StudyProfile.js";
 import User      from "../models/User.js";
 import Chat      from "../models/Chat.js";
 import Note      from "../models/Note.js";
@@ -29,6 +30,7 @@ export async function purgeDeletedAccounts(now = new Date()) {
       Chat.deleteMany({ userId: _id }),
       Note.deleteMany({ userId: _id }),
       TestAttempt.deleteMany({ userId: _id }),
+      StudyProfile.deleteMany({ userId: _id }),
       AiUsage.deleteMany({ userId: _id }),
       AiDaily.deleteMany({ userId: _id }),
       QuestionReport.deleteMany({ userId: _id }),

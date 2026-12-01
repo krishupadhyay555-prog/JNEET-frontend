@@ -41,6 +41,7 @@ export function toStudent(user) {
     planPass:   effectivePlan(user) !== "free" && Boolean(user.planPassUntil && new Date(user.planPassUntil) > new Date()),
     persona:    user.persona ?? "mentor",
     studyLanguage: user.studyLanguage ?? "auto",
+    aiMemory: user.aiMemory !== false,
     ...(isAdminEmail(user.email) ? { isAdmin: true } : {}),
     hasDateOfBirth: !!user.dateOfBirth,
     consent: {

@@ -15,6 +15,7 @@
 //  persona).
 // ============================================================
 
+import { deleteStudyProfile, getStudyProfile } from "../services/studyProfile.js";
 import User from "../models/User.js";
 import { effectivePlan } from "../utils/plan.js";
 import { toStudent } from "../utils/studentPayload.js";
@@ -229,7 +230,10 @@ export const updatePreferences = async (req, res, next) => {
     const set = {};
     if (req.body.persona) set.persona = req.body.persona;
     if (req.body.studyLanguage) set.studyLanguage = req.body.studyLanguage;
+    if (typeof req.body.aiMemory === "boolean") set.aiMemory = req.body.aiMemory;
     await User.updateOne({ _id: req.user.id }, { $set: set });
+    // Off → forget the cached study profile straight away.
+    if (req.body.aiMemory === false) await deleteStudyProfile(req.user.id);
     const user = await User.findById(req.user.id).lean();
 
     if (!user || !user.isActive) {
@@ -238,6 +242,17 @@ export const updatePreferences = async (req, res, next) => {
 
     return res.json({ success: true, student: toStudent(user) });
 
+  } catch (err) {
+    next(err);
+  }
+};
+
+// GET /api/user/study-profile — what the AI mentor remembers (study numbers only).
+export const getMyStudyProfile = async (req, res, next) => {
+  try {
+    if (!req.user.aiMemory) return res.json({ success: true, enabled: false, profile: null });
+    const p = await getStudyProfile(req.user);
+    return res.json({ success: true, enabled: true, profile: { text: p.text, tokens: p.tokens, builtAt: p.builtAt, data: p.data } });
   } catch (err) {
     next(err);
   }

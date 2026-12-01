@@ -82,6 +82,8 @@ export const protect = async (req, res, next) => {
       planPass: effectivePlan(user) !== "free" && Boolean(user.planPassUntil && new Date(user.planPassUntil) > new Date()),
       persona:  user.persona ?? "mentor",
       studyLanguage: user.studyLanguage ?? "auto",
+      aiMemory: user.aiMemory !== false,
+      targetExam: user.targetExam ?? null,
       aiLocked: isAiLocked(user),
       chatPausedUntil: user.policy?.pausedUntil ?? null,
       chatLocked: Boolean(user.policy?.locked),

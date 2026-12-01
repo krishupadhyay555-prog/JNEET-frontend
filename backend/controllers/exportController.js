@@ -10,6 +10,7 @@ import User from "../models/User.js";
 import Chat from "../models/Chat.js";
 import Note from "../models/Note.js";
 import TestAttempt from "../models/TestAttempt.js";
+import StudyProfile from "../models/StudyProfile.js";
 import AiUsage from "../models/AiUsage.js";
 import Payment from "../models/Payment.js";
 import QuestionReport from "../models/QuestionReport.js";
@@ -32,7 +33,7 @@ function clean(obj) {
 export const exportMyData = async (req, res, next) => {
   try {
     const userId = req.user.id;
-    const [user, chats, notes, attempts, usage, payments, reports, support] = await Promise.all([
+    const [user, chats, notes, attempts, usage, payments, reports, support, studyProfile] = await Promise.all([
       User.findById(userId).lean(),
       Chat.find({ userId }).lean(),
       Note.find({ userId }).lean(),
@@ -41,12 +42,13 @@ export const exportMyData = async (req, res, next) => {
       Payment.find({ userId }).select("tier duration amount currency status orderId paymentId paidAt validTill createdAt").lean(),
       QuestionReport.find({ userId }).select("reason note status snapshot.questionText createdAt").lean(),
       SupportMessage.find({ userId }).select("ref topic message status createdAt").lean(),
+      StudyProfile.findOne({ userId }).select("text builtAt").lean(),
     ]);
     if (!user) return res.status(404).json({ success: false, error: "User not found." });
     const data = clean({
       exportedAt: new Date().toISOString(),
       about: "Everything JNEET+ AI holds about your account. Payment card/UPI details are never stored by us (Razorpay handles them).",
-      account: user, chats, notes, testAttempts: attempts, aiUsage: usage, payments, questionReports: reports, supportMessages: support,
+      account: user, chats, notes, testAttempts: attempts, aiUsage: usage, payments, questionReports: reports, supportMessages: support, aiStudyProfile: studyProfile,
     });
     const day = new Date().toISOString().slice(0, 10);
     res.setHeader("Content-Type", "application/json; charset=utf-8");

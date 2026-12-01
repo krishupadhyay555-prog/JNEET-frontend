@@ -27,7 +27,7 @@ export const BUSINESS = {
 };
 
 export const LEGAL_VERSION = "2026-11-14";
-export const LEGAL_UPDATED = "24 November 2026";
+export const LEGAL_UPDATED = "1 December 2026";
 
 const B = BUSINESS;
 
@@ -74,6 +74,7 @@ export const LEGAL = {
         p: [
           "When you ask the AI mentor a question, we send that question, a few earlier messages from the same chat (so it can follow the conversation) and your exam type to our AI provider, OpenAI, through its API, to generate the reply. We identify you to the provider only with an anonymous, one-way hashed ID — not your name or email.",
           "Listen (Elite): when you tap Listen, the text of that AI answer is sent to OpenAI to turn it into speech. The audio is stored on our side so the same answer can be played again without another request; it is not linked to your name.",
+          "AI memory (Settings → \"AI remembers my study progress\", on by default): to give advice that fits you, we add a short summary of your own study numbers to your AI requests — scores and accuracy in tests, mocks, revision and the Mistake Notebook, weak and strong chapters, time per question, chapters not yet attempted and days left to your exam. It never includes your name, email, date of birth, location, device or payment details. All-India Mock results are added only after that mock has closed. You can see the summary and turn it off any time in Settings; turning it off deletes the saved summary. For students under 18, AI features, including this, work only after a parent or guardian has approved.",
           "We ask the provider not to store these requests for its own product use. Under the provider's API terms, API data is not used to train its models by default, and the provider may keep requests for a limited period for safety and abuse monitoring as set out in its terms.",
           "The AI can make mistakes. Please do not type sensitive personal information (phone numbers, addresses, ID numbers, health details) into the chat.",
         ],

@@ -14,4 +14,5 @@ export const userApi = {
   acceptTerms:       ()     => api.post("/user/accept-terms"),
   updateExamMode: (examMode) => api.patch("/user/exam-mode", { examMode }),
   updatePreferences: (data) => api.patch("/user/preferences", data),
+  getStudyProfile:   ()     => api.get("/user/study-profile"),
 };

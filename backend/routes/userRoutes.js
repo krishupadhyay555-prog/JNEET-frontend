@@ -21,7 +21,7 @@ import {
   preferencesSchema,
   examModeSchema,
 } from "../schemas/userSchemas.js";
-import {
+import { getMyStudyProfile,
   updateProfile,
   changePassword,
   deleteAccount,
@@ -41,6 +41,7 @@ router.patch( "/password",      authLimiter, validate(changePasswordSchema), cha
 router.delete("/account",       authLimiter, validate(deleteAccountSchema),  deleteAccount);
 router.patch( "/date-of-birth", otpIpLimiter, validate(dateOfBirthSchema),   setDateOfBirth);
 router.post(  "/accept-terms",  authLimiter, acceptTerms);
+router.get(   "/study-profile", getMyStudyProfile);
 router.patch( "/preferences",   validate(preferencesSchema),    updatePreferences);
 router.patch( "/exam-mode",     validate(examModeSchema),       updateExamMode);
 

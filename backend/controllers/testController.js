@@ -17,6 +17,7 @@
 //  Everything else in this file — UNCHANGED from v2.
 // ============================================================
 
+import { markStudyProfileStale, refreshStudyProfileSoon } from "../services/studyProfile.js";
 import { env } from "../config/env.js";
 import Question    from "../models/Question.js";
 import TestAttempt from "../models/TestAttempt.js";
@@ -407,6 +408,7 @@ export const answerQuestion = async (req, res, next) => {
       question.textAnswer = typed || null;
       question.selectedIndex = typed ? (isCorrect ? 0 : 1) : null;
       await attempt.save();
+      markStudyProfileStale(req.user.id);
       return res.json({
         success: true,
         type: "fill_blank",
@@ -426,6 +428,7 @@ export const answerQuestion = async (req, res, next) => {
       question.textAnswer = typed || null;
       question.selectedIndex = typed ? (isCorrect ? 0 : 1) : null;
       await attempt.save();
+      markStudyProfileStale(req.user.id);
       return res.json({
         success: true,
         type: "numeric",
@@ -440,6 +443,7 @@ export const answerQuestion = async (req, res, next) => {
 
     question.selectedIndex = selectedIndex;
     await attempt.save();
+      markStudyProfileStale(req.user.id);
 
     return res.json({
       success: true,
@@ -517,6 +521,7 @@ export const submitTest = async (req, res, next) => {
     attempt.submittedAt = new Date();
 
     await attempt.save();
+    refreshStudyProfileSoon(req.user);
 
     // Mistake Notebook (All-India: only after the mock closes — see getAttempt).
     if (!attempt.allIndiaMockId) await recordMistakes(attempt).catch((e) => console.error("[mistakes]", e.message));
