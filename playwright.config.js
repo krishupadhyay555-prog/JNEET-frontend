@@ -14,6 +14,8 @@ import { defineConfig, devices } from '@playwright/test';
  */
 export default defineConfig({
   testDir: './tests',
+  /* tests/e2e/* need local harness servers (fake Sarvam etc.) — run them only via their own config, e.g. tests/e2e/voice.config.js */
+  testIgnore: ['**/e2e/**'],
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
