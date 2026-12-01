@@ -24,6 +24,7 @@ export const tts = async (req, res, next) => {
     return res.send(out.audio);
   } catch (err) {
     if (err?.name === "TtsOverCap") return res.status(429).json({ success: false, code: "MONTHLY_CAP", error: CAP_MSG });
+    if (err?.name === "TtsUnsupportedLanguage") return res.status(422).json({ success: false, code: "VOICE_LANG", error: "Voice isn't available for this language yet." });
     if (err?.name === "TtsTooLarge") return res.status(413).json({ success: false, code: "TOO_LONG", error: "This answer is too long to read aloud. Try a shorter answer." });
     if (err?.name === "AiProviderError" || err?.name === "TimeoutError") return BUSY(res);
     next(err);

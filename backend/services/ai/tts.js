@@ -209,14 +209,82 @@ export function detectStyle(text) {
   return hits >= 3 && hits / words.length >= 0.08 ? "hinglish" : "en";
 }
 
-// Devanagari → hi-IN (Hindi numbers/dates). English and Roman-script
-// Hinglish → en-IN, so numbers and units are read the way JEE/NEET
-// teachers say them ("nine point eight metre per second squared");
-// the _enhi_ persona handles the Hindi words in the same sentence.
-export const languageCodeFor = (style) => (style === "hi" ? "hi-IN" : "en-IN");
+// ── Which language, which voice ────────────────────────────────
+// Script of the answer → Sarvam language_code (bulbul:v4-flash accepts
+// hi, bn, ta, te, gu, kn, ml, mr, pa, od, en — all "-IN"; docs 1 Dec 2026).
+// One voice per language from Sarvam's v4 Flash voice list. Malayalam and
+// Odia have no v4 Flash persona yet (codes accepted) → our default voice;
+// audition before relying on them (ROADMAP VOICE-LANG).
+const SCRIPTS = [
+  // [regex for the script's letters, language key]
+  [/[\u0900-\u097F]/g, "deva"],          // Hindi / Marathi
+  [/[\u0980-\u09FF]/g, "bn"],            // Bengali (Assamese shares it)
+  [/[\u0A00-\u0A7F]/g, "pa"],            // Gurmukhi
+  [/[\u0A80-\u0AFF]/g, "gu"],
+  [/[\u0B00-\u0B7F]/g, "od"],            // Odia
+  [/[\u0B80-\u0BFF]/g, "ta"],
+  [/[\u0C00-\u0C7F]/g, "te"],
+  [/[\u0C80-\u0CFF]/g, "kn"],
+  [/[\u0D00-\u0D7F]/g, "ml"],
+  [/[A-Za-z]/g, "latin"],
+  // scripts Sarvam can't read yet (Urdu/Arabic, CJK, Cyrillic, Thai, …)
+  [/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF\u4E00-\u9FFF\u3040-\u30FF\uAC00-\uD7AF\u0400-\u04FF\u0E00-\u0E7F\u0590-\u05FF]/g, "other"],
+];
 
-export const ttsHash = (text) =>
-  crypto.createHash("sha256").update(`sarvam|${SARVAM_MODEL}|${sarvamSpeaker()}|${text}`).digest("hex");
+// Words that are clearly Marathi, not Hindi (Devanagari).
+const MARATHI = new Set("आहे आहेत आणि नाही आहोत म्हणजे मध्ये त्याचा त्याची त्याचे याचा याची याचे होते होता होती करा करतो करते आपण तुम्ही आम्ही कसे काय किंवा पण जर तर म्हणून हे ते ही ची चा चे ला ने वर".split(" "));
+const HINDI = new Set("है हैं और नहीं में का की के को यह वह से पर भी तो कि जो अगर लेकिन इसलिए हम आप होता होती होते करो करें क्या कैसे".split(" "));
+
+export const LANGS = {
+  en:       { code: "en-IN" },
+  hinglish: { code: "en-IN" },               // Roman Hinglish: English numbers/units, enhi voice
+  hi:       { code: "hi-IN" },
+  mr: { code: "mr-IN", speaker: "ishita_mr_conversational" },
+  bn: { code: "bn-IN", speaker: "roopa_bn_conversational" },
+  gu: { code: "gu-IN", speaker: "pooja_gu_conversational" },
+  pa: { code: "pa-IN", speaker: "harpreet_pa_narration" },
+  ta: { code: "ta-IN", speaker: "gokul_ta_narration" },
+  te: { code: "te-IN", speaker: "kavitha_te_conversation" },
+  kn: { code: "kn-IN", speaker: "chaitra_kn_conversation" },
+  ml: { code: "ml-IN" },                     // no v4 Flash persona listed → default voice
+  od: { code: "od-IN" },                     // no v4 Flash persona listed → default voice
+};
+
+/** "en" | "hinglish" | "hi" | "mr" | "bn" | "gu" | "pa" | "od" | "ta" | "te" | "kn" | "ml" | "unsupported" */
+export function detectLanguage(text) {
+  const s = String(text);
+  const counts = SCRIPTS.map(([re, key]) => [key, (s.match(re) || []).length]);
+  const letters = counts.reduce((n, [, c]) => n + c, 0);
+  if (!letters) return "en";
+  const indic = counts.filter(([k]) => k !== "latin" && k !== "other").sort((a, b) => b[1] - a[1])[0];
+  const latin = counts.find(([k]) => k === "latin")[1];
+  const other = counts.find(([k]) => k === "other")[1];
+  // the answer's own script wins over English formula/unit words around it
+  if (indic[1] > 0 && indic[1] >= latin * 0.4 && indic[1] >= other) {
+    if (indic[0] !== "deva") return indic[0];
+    const words = s.match(/[\u0900-\u097F]+/g) || [];
+    const mr = words.filter((w) => MARATHI.has(w)).length;
+    const hi = words.filter((w) => HINDI.has(w)).length;
+    return mr >= 3 && mr > hi * 2 ? "mr" : "hi";
+  }
+  if (other > latin) return "unsupported";
+  return detectStyle(s) === "hinglish" ? "hinglish" : "en";
+}
+
+/** { lang, code, speaker } for this text, or null when Sarvam can't read its language. */
+export function voiceFor(text) {
+  const lang = detectLanguage(text);
+  if (lang === "unsupported") return null;
+  const l = LANGS[lang];
+  return { lang, code: l.code, speaker: l.speaker || sarvamSpeaker() };   // SARVAM_TTS_SPEAKER: en / Hinglish / hi (+ ml, od)
+}
+
+// kept for callers/tests: hi → hi-IN, everything else → en-IN
+export const languageCodeFor = (style) => (LANGS[style]?.code ?? "en-IN");
+
+// Cache key includes language + speaker, so changing either never replays old audio.
+export const ttsHash = (text, voice = voiceFor(text)) =>
+  crypto.createHash("sha256").update(`sarvam|${SARVAM_MODEL}|${voice?.code}|${voice?.speaker}|${text}`).digest("hex");
 
 export const sarvamCostInr = (chars) => (chars * SARVAM_TTS_INR_PER_10K_CHARS) / 10_000;
 /** What reading this text with Sarvam would cost, in ₹ (for the monthly cap check). */
@@ -232,12 +300,12 @@ function providerError(status, code) {
   return err;
 }
 
-async function sarvamOnce(text, languageCode) {
+async function sarvamOnce(text, voice) {
   const r = await fetch(SARVAM_URL, {
     method: "POST",
     headers: { "api-subscription-key": sarvamKey(), "Content-Type": "application/json" },
     body: JSON.stringify({
-      text, language_code: languageCode, model: SARVAM_MODEL, speaker: sarvamSpeaker(),
+      text, language_code: voice.code, model: SARVAM_MODEL, speaker: voice.speaker,
       pace: 1.0, speech_sample_rate: 24000, output_audio_codec: "mp3", enable_preprocessing: true,
     }),
     signal: AbortSignal.timeout(SARVAM_TIMEOUT_MS),
@@ -256,18 +324,18 @@ async function sarvamOnce(text, languageCode) {
 const retryable = (err) => err?.name === "TimeoutError" || err?.status === 429 || (err?.status >= 500);
 
 /** One chunk, with ONE retry on 429 / 5xx / timeout (backoff + jitter). */
-async function sarvamChunk(text, languageCode) {
+async function sarvamChunk(text, voice) {
   try {
-    return await sarvamOnce(text, languageCode);
+    return await sarvamOnce(text, voice);
   } catch (err) {
     if (!retryable(err)) throw err;
     await sleep(500 + Math.floor(Math.random() * 700));
-    return sarvamOnce(text, languageCode);
+    return sarvamOnce(text, voice);
   }
 }
 
 /** All chunks (2 at a time), MP3 frames joined in order. Reports chars actually billed. */
-async function sarvamSpeak(clean, languageCode) {
+async function sarvamSpeak(clean, voice) {
   const chunks = splitForTts(clean);
   const audios = new Array(chunks.length);
   let billedChars = 0;
@@ -277,7 +345,7 @@ async function sarvamSpeak(clean, languageCode) {
     while (next < chunks.length && !failure) {
       const i = next++;
       try {
-        audios[i] = await sarvamChunk(chunks[i], languageCode);
+        audios[i] = await sarvamChunk(chunks[i], voice);
         billedChars += chunks[i].length;
       } catch (err) { failure = failure || err; }
     }
@@ -312,12 +380,20 @@ function logUsage({ userId, plan, model, status, costInr, latencyMs, errorCode =
  * Read `text` aloud. Returns { audio, cached, provider } or null (nothing to
  * read / AI paused). Throws { name: "AiProviderError" | "TimeoutError" } on
  * provider failure, { name: "TtsTooLarge" } if the mp3 would be > 2.5 MB and
- * { name: "TtsOverCap" } if it would cost more than `remainingInr`.
+ * { name: "TtsOverCap" } if it would cost more than `remainingInr`, and
+ * { name: "TtsUnsupportedLanguage" } (before any paid call) for a script
+ * Sarvam can't read, e.g. Urdu.
  */
 export async function speak(text, { userId, plan, remainingInr = Infinity, now = new Date() }) {
   const clean = speakable(text);
   if (clean.length < 2) return null;
-  const hash = ttsHash(clean);
+  const voice = voiceFor(clean);
+  if (!voice) {
+    const err = new Error("tts language not supported");
+    err.name = "TtsUnsupportedLanguage";
+    throw err;
+  }
+  const hash = ttsHash(clean, voice);
   const hit = await TtsAudio.findOne({ hash }).lean();
   if (hit) return { audio: Buffer.from(hit.audio.buffer ?? hit.audio), cached: true, provider: "cache" };
 
@@ -335,7 +411,7 @@ export async function speak(text, { userId, plan, remainingInr = Infinity, now =
 
   if (sarvamConfigured()) {
     try {
-      const out = await sarvamSpeak(clean, languageCodeFor(detectStyle(clean)));
+      const out = await sarvamSpeak(clean, voice);
       audio = out.audio;
       provider = "sarvam";
       logUsage({ userId, plan, model: SARVAM_MODEL, status: "ok", costInr: sarvamCostInr(out.billedChars), latencyMs: Date.now() - started });
