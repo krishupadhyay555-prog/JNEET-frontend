@@ -11,6 +11,8 @@
 import User      from "../models/User.js";
 import Chat      from "../models/Chat.js";
 import Note      from "../models/Note.js";
+import AttemptCoach from "../models/AttemptCoach.js";
+import MistakeEntry from "../models/MistakeEntry.js";
 import TestAttempt from "../models/TestAttempt.js";
 import AiUsage   from "../models/AiUsage.js";
 import AiDaily   from "../models/AiDaily.js";
@@ -29,6 +31,8 @@ export async function purgeDeletedAccounts(now = new Date()) {
       Chat.deleteMany({ userId: _id }),
       Note.deleteMany({ userId: _id }),
       TestAttempt.deleteMany({ userId: _id }),
+      AttemptCoach.deleteMany({ userId: _id }),
+      MistakeEntry.deleteMany({ userId: _id }),
       AiUsage.deleteMany({ userId: _id }),
       AiDaily.deleteMany({ userId: _id }),
       QuestionReport.deleteMany({ userId: _id }),

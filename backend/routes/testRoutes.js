@@ -3,6 +3,7 @@
 // ============================================================
 import { Router } from "express";
 import { requireAnalysisAccess } from "../middleware/requireTier.js";
+import { getAttemptCoach } from "../controllers/coachController.js";
 import { protect } from "../middleware/authMiddleware.js";
 import { validate } from "../middleware/validate.js";
 import { startTestSchema, submitTestSchema, answerQuestionSchema, reportQuestionSchema } from "../schemas/testSchemas.js";
@@ -29,6 +30,7 @@ router.post("/:attemptId/answer", validate(answerQuestionSchema), answerQuestion
 router.post("/:attemptId/submit", validate(submitTestSchema), submitTest);
 router.get( "/history",           getHistory); // must come before /:attemptId
 router.get( "/:attemptId/analysis", requireAnalysisAccess, getAnalysis);
+router.get( "/:attemptId/coach",    requireAnalysisAccess, getAttemptCoach);
 router.get( "/:attemptId",        getAttempt);
 
 export default router;
