@@ -229,6 +229,7 @@ export const updatePreferences = async (req, res, next) => {
     const set = {};
     if (req.body.persona) set.persona = req.body.persona;
     if (req.body.studyLanguage) set.studyLanguage = req.body.studyLanguage;
+    if (typeof req.body.aiMemory === "boolean") set.aiMemory = req.body.aiMemory;
     await User.updateOne({ _id: req.user.id }, { $set: set });
     const user = await User.findById(req.user.id).lean();
 

@@ -47,7 +47,8 @@ export const preferencesSchema = z.object({
   studyLanguage: z.enum(["auto", "english", "hinglish"], {
     invalid_type_error: "Invalid study language",
   }).optional(),
-}).strict().refine((v) => v.persona || v.studyLanguage, { message: "Nothing to update" });
+  aiMemory: z.boolean().optional(),
+}).strict().refine((v) => v.persona || v.studyLanguage || typeof v.aiMemory === "boolean", { message: "Nothing to update" });
 
 export const examModeSchema = z.object({
   examMode: z.enum(["NEET", "JEE"], {

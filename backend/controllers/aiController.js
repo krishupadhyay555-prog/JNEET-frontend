@@ -35,6 +35,7 @@ import {
 } from "../services/ai/index.js";
 import { loadHistory } from "../services/ai/history.js";
 import { checkMonthlyCap } from "../services/ai/monthlyCap.js";
+import { studyProfileBlock } from "../services/studyProfile.js";
 import { reserveDoubt, getUsageSnapshot, istDayKey, isNewAccount } from "../services/ai/quota.js";
 import { isOverBudget, aiPaused } from "../services/ai/budget.js";
 import { estimateCost as estimateCostFor } from "../services/ai/prices.js";
@@ -236,6 +237,10 @@ export const askAI = async (req, res, next) => {
     };
 
     try {
+      let studyProfile = "";
+      if (!distress) {
+        try { studyProfile = await studyProfileBlock(user); } catch (err) { console.warn("[AI] study profile skipped:", err.message); }
+      }
       const result = await streamAnswer({
         userId: user.id,
         plan: user.plan,
@@ -245,6 +250,7 @@ export const askAI = async (req, res, next) => {
         prompt,
         history,
         distress,
+        studyProfile,
         signal: abort.signal,
         onToken: (text) => {
           emittedAny = true;
