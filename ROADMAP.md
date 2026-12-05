@@ -2,7 +2,7 @@
 
 > **Permanent memory file.** Every session (human or AI) reads this first.
 > Update the boxes the moment something is done (`[ ]` → `[x]`), add the date, and never delete an item — strike it (`~~like this~~`) with a reason if it is dropped.
-> Last updated: **1 Dec 2026** (founder "go" for Voice → Sarvam, Study profile, AI memory, Analysis coach, Verified answers — §1 FEAT-DEC). Before that: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
+> Last updated: **6 Dec 2026** (overnight run: PRs #75–#82, FEAT-DEC 2–5 built). Before that: **1 Dec 2026** (founder "go" for Voice → Sarvam, Study profile, AI memory, Analysis coach, Verified answers — §1 FEAT-DEC). Before that: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
 > Founder gave Claude project-lead permission (12 Nov): Claude runs commands, tests, local seeds and opens PRs; the founder merges PRs, runs live-database commands from the laptop and handles every password/key — Claude never sees or asks for them.
 
 **Motto:** *Roz thoda, sahi tareeke se, bina pressure — samjho, yaad rakho, khud karo.*
@@ -87,6 +87,14 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #67 | Auth: pre-signup takeover fix, IP+email login limits (shared mobile IPs), no-DOB AI lock, no localhost in prod | ⏳ Open |
 | #68 | Data & scale: Mongo pool 50, leaderboard cache, light chat list, indexes (1,000-user load test) | ⏳ Open |
 | #69 | UI: one Spinner/PageLoader style, boot screen for Slow 3G, Mistake Notebook error state, About page rewrite | ✅ Merged (0 open PRs on 1 Dec 2026) |
+| #75 | AI study profile + AI memory in chat (FEAT-DEC 2+3), Settings → AI memory, Privacy line | ⏳ Open (6 Dec) — merge 1st of the chain |
+| #76 | AI test coach, checked against our numbers (FEAT-DEC 4) + account purge deletes Mistake Notebook | ⏳ Open — stacked on #75 |
+| #79 | Verified answers in chat: bank/NTA PYQ key wins; paused during open All-India (FEAT-DEC 5) | ⏳ Open — stacked on #76 |
+| #80 | Fix: under-18 account becomes adult on the 18th birthday (AI unlocks) + this §0.5 update | ⏳ Open — stacked on #79 |
+| #77 | Bug sweep 1: revision peek lock + parallel answers, no key in data export, parent-email cooldown, IST birthdays, per-account chat draft | ⏳ Open — independent |
+| #78 | "Report this answer" on AI replies → /admin reports | ⏳ Open — independent |
+| #81 | Admin audit log (`GET /api/admin/audit`) | ⏳ Open — independent |
+| #82 | 44 px touch areas on phone (Send/Stop, sidebar, WMS, target exam) | ⏳ Open — independent |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
