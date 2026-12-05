@@ -23,6 +23,7 @@ import { ResultSummary } from "../components/tests/ResultSummary.jsx";
 import { ReviewAnswer } from "../components/tests/ReviewAnswer.jsx";
 import { PredictedRank } from "../components/tests/PredictedRank.jsx";
 import { DeepAnalysis } from "../components/tests/DeepAnalysis.jsx";
+import { AiCoach } from "../components/tests/AiCoach.jsx";
 import { Spinner } from "../components/ui/Spinner.jsx";
 import toast from "react-hot-toast";
 
@@ -99,6 +100,7 @@ export default function TestResult() {
       <div className="max-w-2xl mx-auto px-5 py-8 space-y-4">
         <ResultSummary attempt={attempt} />
         <PredictedRank attempt={attempt} />
+        {attempt.mode === "test" && !reviewLocked && <AiCoach attemptId={attemptId} />}
         {attempt.mode === "test" && !reviewLocked && <DeepAnalysis attemptId={attemptId} />}
 
         {attempt.allIndiaMockId && (
@@ -122,7 +124,9 @@ export default function TestResult() {
               Review
             </p>
             {attempt.questions.map((q, i) => (
-              <ReviewAnswer key={q.questionId} question={q} index={i} mode={attempt.mode} attemptId={attemptId} />
+              <div key={q.questionId} id={`q-${i + 1}`} className="scroll-mt-20">
+                <ReviewAnswer question={q} index={i} mode={attempt.mode} attemptId={attemptId} />
+              </div>
             ))}
           </>
         )}

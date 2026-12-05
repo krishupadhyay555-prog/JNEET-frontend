@@ -41,4 +41,5 @@ export const mistakesApi = {
 export const learnApi = {
   explainPyq: (questionId)   => api.post("/pyq-explain", { questionId: String(questionId) }),
   analysis:   (attemptId)    => api.get(`/test/${attemptId}/analysis`),
+  coach:      (attemptId)    => api.get(`/test/${attemptId}/coach`, { timeout: 60000 }),
 };
