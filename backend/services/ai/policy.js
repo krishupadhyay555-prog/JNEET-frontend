@@ -23,6 +23,7 @@
 //  Distress messages are never touched by this (see safety.js).
 // ============================================================
 
+import { ageGroupNow } from "../../utils/studentPayload.js";
 import crypto from "crypto";
 import User from "../../models/User.js";
 import { env } from "../../config/env.js";
@@ -83,7 +84,7 @@ export function hashToken(raw) {
 export function parentUnlockUrl(raw) {
   return `${env.APP_URL}/parent-unlock/${raw}`;
 }
-const isMinor = (u) => u?.consent?.ageGroup === "minor";
+const isMinor = (u) => ageGroupNow(u) === "minor";
 const parentOf = (u) => (isMinor(u) && u?.consent?.parentStatus === "granted" ? u.consent.parentEmail : null);
 
 // Creates a fresh single-use link and emails the parent. Never throws.
