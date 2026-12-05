@@ -37,7 +37,7 @@ import { ProfileMenu }       from "../components/ProfileMenu.jsx";
 import { Menu, ChevronDown, Sun, Moon } from "lucide-react";
 
 export default function AskAI() {
-  const { examMode }    = useAuth();
+  const { examMode, user } = useAuth();
   const { mode, toggleMode } = useTheme();
   const {
     messages,
@@ -59,12 +59,20 @@ export default function AskAI() {
     setFeedback,
   } = useChat();
 
-  // Draft survives a back swipe / closing the app (per exam), like Claude.
-  const draftKey = `jneet:draft:${examMode ?? "x"}`;
+  // Draft survives a back swipe / closing the app (per account + exam), like Claude.
+  const draftKey = `jneet:draft:${user?._id ?? user?.id ?? "x"}:${examMode ?? "x"}`;
   const [prompt,        setPrompt]        = useState(() => { try { return localStorage.getItem(draftKey) ?? ""; } catch { return ""; } });
+  // Exam switched (or another account): load THAT draft instead of carrying this one over.
+  const loadedKey = useRef(draftKey);
   useEffect(() => {
-    try { if (prompt) localStorage.setItem(draftKey, prompt.slice(0, 4000)); else localStorage.removeItem(draftKey); } catch { /* storage off */ }
-  }, [prompt, draftKey]);
+    if (loadedKey.current === draftKey) return;
+    loadedKey.current = draftKey;
+    try { setPrompt(localStorage.getItem(draftKey) ?? ""); } catch { setPrompt(""); }
+  }, [draftKey]);
+  useEffect(() => {
+    const k = loadedKey.current;
+    try { if (prompt) localStorage.setItem(k, prompt.slice(0, 4000)); else localStorage.removeItem(k); } catch { /* storage off */ }
+  }, [prompt]);
   // Desktop starts open (old default), mobile starts closed (old
   // default) — checked once on mount, matches previous visual
   // behavior exactly while adding the new toggle capability.

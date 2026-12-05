@@ -396,55 +396,50 @@ export const answerQuestion = async (req, res, next) => {
     if (!question) {
       return res.status(404).json({ success: false, error: "Question not found in this attempt." });
     }
-    // One answer per question: once the key has been shown, it can't be re-answered.
-    if (question.selectedIndex !== null && question.selectedIndex !== undefined) {
+    // One answer per question: once the key has been shown (answered OR
+    // skipped with "show answer"), it can't be answered again.
+    if ((question.selectedIndex !== null && question.selectedIndex !== undefined) || question.revealedAt) {
       return res.status(409).json({ success: false, code: "ALREADY_ANSWERED", error: "You've already answered this question." });
     }
 
-    if (question.type === "fill_blank") {
-      const typed = typeof textAnswer === "string" ? textAnswer.trim() : "";
-      const isCorrect = typed ? isBlankCorrect(typed, question.answers) : false;
-      question.textAnswer = typed || null;
-      question.selectedIndex = typed ? (isCorrect ? 0 : 1) : null;
-      await attempt.save();
+    let typed = null;
+    let chosen;
+    let isCorrect;
+    if (question.type === "fill_blank" || question.type === "numeric") {
+      const t = typeof textAnswer === "string" ? textAnswer.trim().slice(0, question.type === "numeric" ? 20 : 500) : "";
+      isCorrect = t ? (question.type === "numeric" ? (question.answers ?? []).some((a) => sameNumber(t, a)) : isBlankCorrect(t, question.answers)) : false;
+      typed = t || null;
+      chosen = t ? (isCorrect ? 0 : 1) : null;
+    } else {
+      chosen = selectedIndex ?? null;
+      isCorrect = chosen !== null && chosen === question.correctIndex;
+    }
+
+    // Atomic claim: two taps / two tabs can't both get through.
+    const claim = await TestAttempt.updateOne(
+      { _id: attempt._id, status: "in-progress", questions: { $elemMatch: { questionId: question.questionId, selectedIndex: null, revealedAt: null } } },
+      { $set: { "questions.$.selectedIndex": chosen, "questions.$.textAnswer": typed, "questions.$.revealedAt": new Date() } }
+    );
+    if (!claim.modifiedCount) {
+      return res.status(409).json({ success: false, code: "ALREADY_ANSWERED", error: "You've already answered this question." });
+    }
+
+    if (question.type !== "mcq") {
       return res.json({
         success: true,
-        type: "fill_blank",
+        type: question.type,
         isCorrect,
-        selectedIndex: question.selectedIndex,
+        selectedIndex: chosen,
         correctIndex: 0,
         correctAnswer: question.answers?.[0] ?? "",
         acceptedAnswers: question.answers ?? [],
         explanation: question.explanation || "",
       });
     }
-
-    if (question.type === "numeric") {
-      // A PYQ numerical: the typed number against NTA's value(s).
-      const typed = typeof textAnswer === "string" ? textAnswer.trim().slice(0, 20) : "";
-      const isCorrect = typed ? (question.answers ?? []).some((a) => sameNumber(typed, a)) : false;
-      question.textAnswer = typed || null;
-      question.selectedIndex = typed ? (isCorrect ? 0 : 1) : null;
-      await attempt.save();
-      return res.json({
-        success: true,
-        type: "numeric",
-        isCorrect,
-        selectedIndex: question.selectedIndex,
-        correctIndex: 0,
-        correctAnswer: question.answers?.[0] ?? "",
-        acceptedAnswers: question.answers ?? [],
-        explanation: question.explanation || "",
-      });
-    }
-
-    question.selectedIndex = selectedIndex;
-    await attempt.save();
-
     return res.json({
       success: true,
       type: "mcq",
-      isCorrect: selectedIndex !== null && selectedIndex === question.correctIndex,
+      isCorrect,
       correctIndex: question.correctIndex,
       explanation: question.explanation || "",
     });
@@ -488,7 +483,7 @@ export const submitTest = async (req, res, next) => {
       if (q.type === "fill_blank") selected = q.selectedIndex;
       else if (q.type === "numeric" && attempt.mode === "revision") selected = q.selectedIndex;   // checked in /answer
       // Revision MCQ already answered in /answer (key shown): keep THAT answer.
-      else if (attempt.mode === "revision" && q.selectedIndex !== null && q.selectedIndex !== undefined) selected = q.selectedIndex;
+      else if (attempt.mode === "revision" && ((q.selectedIndex !== null && q.selectedIndex !== undefined) || q.revealedAt)) selected = q.selectedIndex ?? null;
       else if (q.type === "numeric") {
         // A typed number: kept as typed, marked 0 (right) / 1 (wrong) / null (left blank).
         const typed = typeof textMap.get(key) === "string" ? textMap.get(key).trim().slice(0, 20) : "";
