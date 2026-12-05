@@ -9,6 +9,7 @@
 import User from "../models/User.js";
 import Chat from "../models/Chat.js";
 import Note from "../models/Note.js";
+import AllIndiaMock from "../models/AllIndiaMock.js";
 import TestAttempt from "../models/TestAttempt.js";
 import AiUsage from "../models/AiUsage.js";
 import Payment from "../models/Payment.js";
@@ -43,6 +44,15 @@ export const exportMyData = async (req, res, next) => {
       SupportMessage.find({ userId }).select("ref topic message status createdAt").lean(),
     ]);
     if (!user) return res.status(404).json({ success: false, error: "User not found." });
+    // No answer key in the export for a test still being taken, or for an
+    // All-India Mock that hasn't closed (it would leak the key to others).
+    const openMocks = new Set((await AllIndiaMock.find({
+      _id: { $in: attempts.filter((a) => a.allIndiaMockId).map((a) => a.allIndiaMockId) }, closesAt: { $gt: new Date() },
+    }).select("_id").lean()).map((m) => String(m._id)));
+    for (const a of attempts) {
+      if (a.status === "submitted" && !(a.allIndiaMockId && openMocks.has(String(a.allIndiaMockId)))) continue;
+      a.questions = (a.questions ?? []).map(({ correctIndex: _c, answers: _a, explanation: _e, ...q }) => q);
+    }
     const data = clean({
       exportedAt: new Date().toISOString(),
       about: "Everything JNEET+ AI holds about your account. Payment card/UPI details are never stored by us (Razorpay handles them).",

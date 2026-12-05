@@ -48,6 +48,7 @@ const attemptQuestionSchema = new mongoose.Schema(
     optionsInImage:{ type: Boolean, default: undefined },    // NEET: options printed inside the question image
     explanation:   { type: String, default: "" },
     timeSpentSec:  { type: Number, default: undefined },   // test mode: seconds the student spent on it
+    revealedAt:    { type: Date, default: undefined },     // revision: key shown (answered or skipped) — locked
   },
   { _id: false }
 );
