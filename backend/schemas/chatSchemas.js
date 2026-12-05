@@ -19,6 +19,13 @@ export const truncateSchema = z.object({
   fromMessageId: objectId,
 });
 
+export const reportAnswerSchema = z.object({
+  sessionId: objectId,
+  messageId: objectId,
+  reason: z.enum(["ai_wrong", "ai_unsafe", "ai_off_topic", "ai_other"]),
+  note: z.string().trim().max(500).optional(),
+}).strict();
+
 export const feedbackSchema = z.object({
   sessionId: objectId,
   messageId: objectId,

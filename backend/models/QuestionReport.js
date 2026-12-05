@@ -10,13 +10,15 @@
 import mongoose from "mongoose";
 
 export const REPORT_REASONS = ["wrong_answer", "wrong_question", "typo", "out_of_syllabus", "other"];
+// Reports on an AI mentor answer (questionId = chat message id, attemptId = chat session id).
+export const AI_REPORT_REASONS = ["ai_wrong", "ai_unsafe", "ai_off_topic", "ai_other"];
 
 const questionReportSchema = new mongoose.Schema(
   {
     userId:     { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
     questionId: { type: mongoose.Schema.Types.ObjectId, required: true, index: true },
     attemptId:  { type: mongoose.Schema.Types.ObjectId, required: true },
-    reason:     { type: String, enum: REPORT_REASONS, required: true },
+    reason:     { type: String, enum: [...REPORT_REASONS, ...AI_REPORT_REASONS], required: true },
     note:       { type: String, default: "", maxlength: 500 },
     status:     { type: String, enum: ["open", "fixed", "dismissed"], default: "open", index: true },
     snapshot: {

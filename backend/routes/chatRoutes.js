@@ -7,7 +7,7 @@ import { Router }  from "express";
 import { protect }       from "../middleware/authMiddleware.js";
 import { validate }      from "../middleware/validate.js";
 import { saveMessageSchema, toggleSavedSchema } from "../schemas/aiSchemas.js";
-import { renameSessionSchema, truncateSchema, feedbackSchema } from "../schemas/chatSchemas.js";
+import { renameSessionSchema, truncateSchema, feedbackSchema, reportAnswerSchema } from "../schemas/chatSchemas.js";
 import {
   getSessions,
   getSession,
@@ -19,7 +19,7 @@ import {
   saveMessage,
   toggleSaved,
   truncateSession,
-  setFeedback,
+  setFeedback, reportAnswer,
   getSaved,
   searchChats,
 } from "../controllers/chatController.js";
@@ -42,6 +42,7 @@ router.post("/message/save",       validate(saveMessageSchema), saveMessage);
 
 router.patch("/message/save-toggle", validate(toggleSavedSchema), toggleSaved);
 router.patch("/message/feedback",    validate(feedbackSchema), setFeedback);
+router.post( "/message/report",      validate(reportAnswerSchema), reportAnswer);
 router.get(  "/saved",               getSaved);
 
 export default router;
