@@ -36,6 +36,10 @@ import {
 import { loadHistory } from "../services/ai/history.js";
 import { checkMonthlyCap } from "../services/ai/monthlyCap.js";
 import { studyProfileBlock } from "../services/studyProfile.js";
+import { findVerified, verifiedBlock } from "../services/verifiedAnswers.js";
+import { inOpenAllIndia } from "../middleware/allIndiaLock.js";
+
+const ALL_INDIA_PAUSE_MESSAGE = "This looks like a question from our question bank or a PYQ. While your All-India Mock is open, I can't solve those — it keeps the rank fair for everyone. Ask me again right after the mock closes, or ask about the concept in general.";
 import { reserveDoubt, getUsageSnapshot, istDayKey, isNewAccount } from "../services/ai/quota.js";
 import { isOverBudget, aiPaused } from "../services/ai/budget.js";
 import { estimateCost as estimateCostFor } from "../services/ai/prices.js";
@@ -155,6 +159,16 @@ export const askAI = async (req, res, next) => {
       return replyOnce(res, REFUSE_MESSAGE, { refused: true });
     }
 
+    // Verified answers: is this one of our checked bank / NTA questions?
+    // While the student's All-India Mock is open, we don't solve those.
+    let verified = null;
+    if (!distress) {
+      try { verified = await findVerified(prompt, user.examMode); } catch (err) { console.warn("[AI] verified lookup skipped:", err.message); }
+      if (verified && (await inOpenAllIndia(user.id))) {
+        return replyOnce(res, ALL_INDIA_PAUSE_MESSAGE, { paused: "all_india" });
+      }
+    }
+
     if (!distress && (await isOverBudget())) {
       console.error("[AI] daily budget reached — refusing new questions");
       return res.status(503).json({
@@ -250,7 +264,7 @@ export const askAI = async (req, res, next) => {
         prompt,
         history,
         distress,
-        studyProfile,
+        studyProfile: studyProfile + verifiedBlock(verified),
         signal: abort.signal,
         onToken: (text) => {
           emittedAny = true;
