@@ -98,7 +98,7 @@ export function TargetExamModal({ user, open, onClose, onSave, allowLater = true
             onClick={handleLater}
             disabled={saving}
             aria-label="Close"
-            className="text-gray-600 hover:text-fg-primary p-1 rounded-lg hover:bg-bg-hover transition"
+            className="tap-target text-gray-600 hover:text-fg-primary p-1 rounded-lg hover:bg-bg-hover transition"
           >
             <X size={16} />
           </button>

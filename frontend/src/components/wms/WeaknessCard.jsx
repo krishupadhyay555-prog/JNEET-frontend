@@ -54,7 +54,7 @@ export function WeaknessCard({ entry, rank = null }) {
           state={{ subject, chapter }}
           aria-label={`Revise ${chapter}`}
           title="Revise this chapter"
-          className="p-1.5 rounded-lg text-gray-600 hover:text-fg-primary hover:bg-bg-hover transition"
+          className="tap-target p-1.5 rounded-lg text-gray-600 hover:text-fg-primary hover:bg-bg-hover transition"
         >
           <RotateCcw size={14} />
         </Link>

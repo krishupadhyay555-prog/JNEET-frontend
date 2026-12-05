@@ -321,7 +321,7 @@ export default function Dashboard() {
             <button
               type="button"
               onClick={() => setTargetModalOpen(true)}
-              className="text-[11px] link-accent font-medium transition"
+              className="tap-target text-[11px] link-accent font-medium transition"
             >
               Change Target Exam
             </button>
