@@ -473,3 +473,6 @@ html.light {
 .animate-wave-green {
   animation: waveGreen 1.1s ease-in-out infinite;
 }
+/* Bigger touch area (44×44) for small icon buttons, without changing how they look. */
+.tap-target { position: relative; }
+.tap-target::after { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }

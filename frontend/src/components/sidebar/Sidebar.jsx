@@ -199,7 +199,7 @@ export function Sidebar({ pinned, onTogglePin, mobileOpen, onMobileClose }) {
         ) : (
           <button
             onClick={onMobileClose}
-            className="text-gray-600 hover:text-fg-primary transition p-1.5 rounded-lg hover:bg-bg-hover"
+            className="tap-target text-gray-600 hover:text-fg-primary transition p-1.5 rounded-lg hover:bg-bg-hover"
             title="Close sidebar"
             aria-label="Close sidebar"
           >

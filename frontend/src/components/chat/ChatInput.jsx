@@ -73,7 +73,7 @@ export function ChatInput({ value, onChange, onSend, onAbort, isStreaming, examM
             <button
               onClick={onAbort}
               aria-label="Stop generating"
-              className="bg-red-500/10 hover:bg-red-500/20
+              className="tap-target bg-red-500/10 hover:bg-red-500/20
                 border border-red-500/30 text-red-400
                 p-2 rounded-xl transition-all duration-150 shrink-0 active:scale-95"
             >
@@ -84,7 +84,7 @@ export function ChatInput({ value, onChange, onSend, onAbort, isStreaming, examM
               onClick={onSend}
               aria-label="Send message"
               disabled={!value.trim() || blocked}
-              className="bg-violet-600 hover:bg-violet-500 active:scale-95
+              className="tap-target bg-violet-600 hover:bg-violet-500 active:scale-95
                 disabled:bg-bg-hover disabled:text-gray-400 disabled:cursor-not-allowed
                 text-white p-2 rounded-xl transition-all duration-150 shrink-0
                 hover:shadow-[0_0_14px_var(--violet-glow)]"

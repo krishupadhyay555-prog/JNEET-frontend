@@ -137,7 +137,7 @@ export function ExamCountdown({ targetExam, examMode = "NEET", onChangeTarget })
               <button
                 type="button"
                 onClick={onChangeTarget}
-                className="link-accent font-medium transition"
+                className="tap-target link-accent font-medium transition"
               >
                 Set target
               </button>
