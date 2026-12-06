@@ -153,6 +153,10 @@ const userSchema = new mongoose.Schema(
       enum:    ["auto", "english", "hinglish"],
       default: "auto",
     },
+    // AI memory (Dec 2026): the AI mentor may read a short summary of the
+    // student's own test / revision / Mistake Notebook numbers. Study data
+    // only (never name, email or DOB). Settings → AI memory turns it off.
+    aiMemory: { type: Boolean, default: true },
     plan: {
       type:    String,
       enum:    ["free", "pro", "elite"],

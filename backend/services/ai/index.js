@@ -60,7 +60,7 @@ export function classifyAiError(err) {
 // Rejects with the provider error (already logged) if nothing could be produced.
 export async function streamAnswer({
   userId, plan, persona, studyLanguage, examMode, prompt, history = [], signal, onToken, deep = false,
-  distress: distressFlag,
+  distress: distressFlag, studyProfile = "",
 }) {
   const route = resolveRoute(plan, { deep });
   // The safety screen may already know (any language); patterns as a backup.
@@ -69,7 +69,7 @@ export async function streamAnswer({
   const diagram = !distress && wantsDiagram(prompt) ? findDiagram(prompt, examMode) : null;
   const instructions = buildSystemPrompt({ examMode, persona, distress, studyLanguage }) + (diagram
     ? `\n\nThe app will show the student a labelled diagram titled "${diagram.t}" right below your answer. Refer to it ("see the diagram below") and explain its key parts in words. Do not draw ASCII art and do not say you cannot show images.`
-    : "");
+    : "") + (distress ? "" : studyProfile);   // study record last: the fixed prompt stays a cacheable prefix
   const input = [...history, { role: "user", content: prompt }];
 
   const attempts = [{ ...route, kind: "primary" }, { ...route, kind: "retry" }];
