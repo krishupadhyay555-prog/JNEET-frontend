@@ -13,6 +13,12 @@ import {
   speakable, detectStyle, detectLanguage, voiceFor, ttsHash, splitForTts, languageCodeFor, sarvamCostInr, speak, ttsConfigured,
   SARVAM_URL, SARVAM_MODEL, SARVAM_SPEAKER_DEFAULT, SARVAM_MAX_CHARS, OPENAI_TTS_SHUTDOWN,
 } from '../services/ai/tts.js'
+
+// The usage ledger is written without blocking the reply: wait for it (CI is slower).
+async function eventually(read, tries = 40) {
+  for (let i = 0; i < tries; i++) { const v = await read(); if (v) return v; await new Promise((r) => setTimeout(r, 25)) }
+  return read()
+}
 import { _resetCapCache } from '../services/ai/monthlyCap.js'
 
 const mp3 = (n = 4) => Buffer.alloc(n, 7).toString('base64')
@@ -127,7 +133,7 @@ describe('POST /api/ai/tts on Sarvam', () => {
     const { c } = await eliteClient()
     const text = 'The work done is force times displacement.'
     await c.post('/api/ai/tts').send({ text })
-    const row = await AiUsage.findOne({ kind: 'voice' }).lean()
+    const row = await eventually(() => AiUsage.findOne({ kind: 'voice' }).lean())
     expect(row).toMatchObject({ model: SARVAM_MODEL, status: 'ok', usedFallback: false })
     expect(row.costInr).toBeCloseTo(speakable(text).length * 0.002, 6)
   })
@@ -159,8 +165,8 @@ describe('POST /api/ai/tts on Sarvam', () => {
     if (Date.now() < OPENAI_TTS_SHUTDOWN.getTime()) {
       expect(r.status).toBe(200)
       expect(calls.openai).toBe(1)
-      expect(await AiUsage.countDocuments({ usedFallback: true })).toBe(1)
-      expect(await AiUsage.countDocuments({ status: 'error', model: SARVAM_MODEL })).toBe(1)
+      expect(await eventually(() => AiUsage.countDocuments({ usedFallback: true }))).toBe(1)
+      expect(await eventually(() => AiUsage.countDocuments({ status: 'error', model: SARVAM_MODEL }))).toBe(1)
       const again = await c.post('/api/ai/tts').send({ text: 'Hello there, student.' })
       expect(again.headers['x-tts-cached']).toBe('0')
     } else {
@@ -219,7 +225,7 @@ describe('POST /api/ai/tts on Sarvam', () => {
     mockFetch(() => ok())
     const { c, body } = await signedInClient()
     expect((await c.post('/api/ai/tts').send({ text: 'Hello' })).body.code).toBe('PLAN_REQUIRED')
-    await User.updateOne({ email: body.email }, { $set: { plan: 'elite', planExpiresAt: new Date(Date.now() + 864e5), 'consent.ageGroup': 'minor', 'consent.parentStatus': 'pending' } })
+    await User.updateOne({ email: body.email }, { $set: { plan: 'elite', planExpiresAt: new Date(Date.now() + 864e5), dateOfBirth: new Date(Date.now() - 15 * 365.25 * 864e5), 'consent.ageGroup': 'minor', 'consent.parentStatus': 'pending' } })
     const r = await c.post('/api/ai/tts').send({ text: 'Hello there' })
     expect(r.status).toBe(403)
     expect(calls.sarvam).toHaveLength(0)

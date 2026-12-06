@@ -105,7 +105,7 @@ describe("Free mock", () => {
 describe("Voice (TTS) respects the parent-consent lock", () => {
   it("an AI-locked student gets 403 before any provider call", async () => {
     const { c, body } = await signedInClient();
-    await User.updateOne({ email: body.email }, { $set: { plan: "elite", planExpiresAt: new Date(Date.now() + 864e5), "consent.ageGroup": "minor", "consent.parentStatus": "pending" } });
+    await User.updateOne({ email: body.email }, { $set: { plan: "elite", planExpiresAt: new Date(Date.now() + 864e5), dateOfBirth: new Date(Date.now() - 15 * 365.25 * 864e5), "consent.ageGroup": "minor", "consent.parentStatus": "pending" } });
     const r = await c.post("/api/ai/tts").send({ text: "Hello there" });
     expect(r.status).toBe(403);
     expect(r.body.code).toBe("AI_LOCKED");

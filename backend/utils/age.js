@@ -38,9 +38,11 @@ export function calcAge(dob, now = new Date()) {
   const birth = parseDob(dob, now);
   if (!birth) return null;
 
-  let age = now.getUTCFullYear() - birth.getUTCFullYear();
-  const monthDiff = now.getUTCMonth() - birth.getUTCMonth();
-  if (monthDiff < 0 || (monthDiff === 0 && now.getUTCDate() < birth.getUTCDate())) {
+  // Birthdays turn over at midnight in India (IST, UTC+5:30), not UTC.
+  const ist = new Date(now.getTime() + 330 * 60_000);
+  let age = ist.getUTCFullYear() - birth.getUTCFullYear();
+  const monthDiff = ist.getUTCMonth() - birth.getUTCMonth();
+  if (monthDiff < 0 || (monthDiff === 0 && ist.getUTCDate() < birth.getUTCDate())) {
     age -= 1;
   }
   return age;

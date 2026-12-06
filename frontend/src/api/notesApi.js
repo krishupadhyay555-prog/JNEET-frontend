@@ -55,6 +55,10 @@ export async function bindOfflineUser(userId) {
 }
 export async function clearOfflineData() {
   currentUser = null;
+  // Typed Ask-AI drafts must not be seen by the next person on this device.
+  try {
+    for (const k of Object.keys(localStorage)) if (k.startsWith("jneet:draft:")) localStorage.removeItem(k);
+  } catch { /* storage off */ }
   await idb.clearAll();
 }
 

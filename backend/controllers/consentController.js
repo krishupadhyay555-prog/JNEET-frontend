@@ -122,9 +122,23 @@ export const updateParentEmail = async (req, res, next) => {
       });
     }
 
-    // Changing the address resets any earlier decision.
+    // An approval already given stays: a student can't swap in another
+    // address to undo it, and the 5-minute send cooldown still applies
+    // (stops one account emailing many addresses).
+    if (user.consent.parentStatus === "granted") {
+      return res.status(400).json({ success: false, error: "Your parent has already approved." });
+    }
+    const waitMs = PARENT_RESEND_COOLDOWN_MS - (Date.now() - (user.consent.parentRequestedAt?.getTime() ?? 0));
+    if (waitMs > 0) {
+      const wait = Math.ceil(waitMs / 1000);
+      return res.status(429).json({
+        success: false,
+        error: `Please wait ${Math.ceil(wait / 60)} minute${wait > 60 ? "s" : ""} before sending another request.`,
+        retryAfter: wait,
+      });
+    }
     user.consent.parentStatus = "pending";
-    user.consent.parentRequestedAt = null; // allow an immediate send
+    user.consent.parentRequestedAt = null; // cooldown checked above
     await user.save({ validateBeforeSave: false });
 
     const result = await requestParentConsent(user, { parentEmail });

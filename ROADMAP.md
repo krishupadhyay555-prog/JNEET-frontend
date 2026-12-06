@@ -2,7 +2,7 @@
 
 > **Permanent memory file.** Every session (human or AI) reads this first.
 > Update the boxes the moment something is done (`[ ]` → `[x]`), add the date, and never delete an item — strike it (`~~like this~~`) with a reason if it is dropped.
-> Last updated: **1 Dec 2026** (founder "go" for Voice → Sarvam, Study profile, AI memory, Analysis coach, Verified answers — §1 FEAT-DEC). Before that: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
+> Last updated: **6 Dec 2026** (overnight run: PRs #75–#82, FEAT-DEC 2–5 built). Before that: **1 Dec 2026** (founder "go" for Voice → Sarvam, Study profile, AI memory, Analysis coach, Verified answers — §1 FEAT-DEC). Before that: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
 > Founder gave Claude project-lead permission (12 Nov): Claude runs commands, tests, local seeds and opens PRs; the founder merges PRs, runs live-database commands from the laptop and handles every password/key — Claude never sees or asks for them.
 
 **Motto:** *Roz thoda, sahi tareeke se, bina pressure — samjho, yaad rakho, khud karo.*
@@ -87,6 +87,15 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #67 | Auth: pre-signup takeover fix, IP+email login limits (shared mobile IPs), no-DOB AI lock, no localhost in prod | ⏳ Open |
 | #68 | Data & scale: Mongo pool 50, leaderboard cache, light chat list, indexes (1,000-user load test) | ⏳ Open |
 | #69 | UI: one Spinner/PageLoader style, boot screen for Slow 3G, Mistake Notebook error state, About page rewrite | ✅ Merged (0 open PRs on 1 Dec 2026) |
+| #75 | AI study profile + AI memory in chat (FEAT-DEC 2+3), Settings → AI memory, Privacy line | ⏳ Open (6 Dec) — merge 1st of the chain |
+| #76 | AI test coach, checked against our numbers (FEAT-DEC 4) + account purge deletes Mistake Notebook | ⏳ Open — stacked on #75 |
+| #79 | Verified answers in chat: bank/NTA PYQ key wins; paused during open All-India (FEAT-DEC 5) | ⏳ Open — stacked on #76 |
+| #80 | Fix: under-18 account becomes adult on the 18th birthday (AI unlocks) + this §0.5 update | ⏳ Open — stacked on #79 |
+| #77 | Bug sweep 1: revision peek lock + parallel answers, no key in data export, parent-email cooldown, IST birthdays, per-account chat draft | ⏳ Open — independent |
+| #78 | "Report this answer" on AI replies → /admin reports | ⏳ Open — independent |
+| #81 | Admin audit log (`GET /api/admin/audit`) | ⏳ Open — independent |
+| #82 | 44 px touch areas on phone (Send/Stop, sidebar, WMS, target exam) | ⏳ Open — independent |
+| #83 | Server-side test deadline: All-India = start + duration + 2 min, after that only autosaved answers count; late practice mocks marked "late", out of trends | ⏳ Open (6 Dec) — merge after #77 and #80 |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
@@ -240,8 +249,8 @@ Founder: L3 OpenAI key, L7 Render Starter + Atlas, L9 hosting, L10 Razorpay (≈
  delete the OpenAI TTS fallback code (`openAiSpeak`, `OPENAI_TTS_*`) — it already switches itself off that day.
 - [x] **2 STUDY-PROFILE** — done 6 Dec 2026: `services/studyHistory.js` (numbers from mocks, chapter tests, revision, All-India after close, Mistake Notebook; strict +4/−1 incl. numericals) + `services/studyProfile.js` (≤1,600 chars, no name/email/DOB), Settings → **AI memory** switch (default on), Privacy line. Lawyer: review DPDP s.9 (children's data) for this.
 - [x] **3 AI-MEMORY** — done 6 Dec 2026: profile appended after the static system prompt (prefix unchanged → cache hits), 5-min cache, skipped for distress replies and while the student's All-India Mock is open. Tests: `tests/study-profile.test.js`.
-- [ ] **4 ANALYSIS-COACH** — one Luna call per attempt, cached, validated against our numbers, `requireAnalysisAccess` gating.
-- [ ] **5 VERIFIED-ANSWERS** — bank/PYQ/OneShot lookup before each answer, official key wins, PYQ blocked during open All-India, cost per step in AiUsage.
+- [x] **4 ANALYSIS-COACH** — done 6 Dec 2026: "Your test coach" card on every test result (Elite/pass). `services/analysisCoach.js`: facts from our scoring (+4/−1 incl. numericals) — weak chapters with accuracy/time/negatives/repeat mistakes/past accuracy, redo candidates, past mocks; one Luna call (effort low) per attempt + language, cached in `AttemptCoach`, cost in AiUsage (`kind: coach`). Validation drops any sentence with a number not in our data, any unknown chapter or question number. Over monthly cap / budget / AI off / bad reply → rule-based coach (no AI). Locked while All-India is open. Account purge now also deletes the coach cache **and the Mistake Notebook** (was missed). Tests: `analysis-coach.test.js`, Playwright `tests/e2e/coach.spec.js` (phone 390 + laptop, harness `backend/scripts/e2e/coach-server.mjs`).
+- [x] **5 VERIFIED-ANSWERS** — done 6 Dec 2026 (bank + typed NTA PYQs; OneShot lookup not yet): `services/verifiedAnswers.js` in-memory word index (rebuilt every 6 h, no AI cost so no AiUsage row). A chat question matches only if ≥80% of the stored question's words AND every number in it are in the message; then the AI gets "Official answer … the official key wins" after the fixed prompt. While the student's All-India Mock is open, a matching question gets a polite pause (no AI call, no doubt used). Image-only PYQs can't be matched (no text). Tests: `verified-answers.test.js`.
 - [x] **L-seed-4** done 23 Nov 2026 by the founder (live stats: 14,079 questions, 11,354 PYQs).
 
 - [x] Brevo domain authenticated, sender verified, OTP arriving (Oct 2026).
@@ -503,3 +512,5 @@ Estimated total: **~10–12 weeks**. Most items cost ₹0/month; only the handwr
 - [ ] Vercel Pro vs Cloudflare Pages (L9).
 - [ ] Rename the OpenAI org currently named like a password.
 - [ ] Share the YouTube short's title/screenshots (link couldn't be opened) to match its exact 3D style.
+
+- [x] **TEST-DEADLINE** — done 6 Dec 2026 (founder decision 1): server deadline = `startedAt + durationMinutes + 2 min`. All-India: autosave `POST /api/test/:id/save` (every 4 s after a change + when the tab hides) until the deadline; a submit after it is scored only from the autosaved answers (`scoredFromAutosave`), still on the leaderboard with time capped at the full duration. Practice full mocks: late submit kept, `late: true`, left out of deep-analysis trend, AI coach past mocks and AI memory. Chapter tests have no timer. Result page shows a note. Tests: `test-deadline.test.js`.

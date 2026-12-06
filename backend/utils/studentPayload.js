@@ -10,6 +10,15 @@ import { getTargetExamOption } from "../config/targetExams.js";
 import { effectivePlan } from "./plan.js";
 import { isAdminEmail } from "../middleware/admin.js";
 import { TERMS_VERSION, PRIVACY_VERSION } from "../config/legal.js";
+import { isMinor } from "./age.js";
+
+// "minor" is stored at sign-up; a student who has since turned 18 counts
+// as an adult from their birthday on (no parent approval needed any more).
+export function ageGroupNow(user, now = new Date()) {
+  const g = user?.consent?.ageGroup ?? null;
+  if (g === "minor" && user?.dateOfBirth && isMinor(user.dateOfBirth, now) === false) return "adult";
+  return g;
+}
 
 // True when the AI mentor must stay locked for this user: an under-18
 // whose parent hasn't approved yet (or has withdrawn approval).
@@ -19,7 +28,7 @@ export function isAiLocked(user) {
   // student gives it in the date-of-birth step (age decides consent).
   if (!user?.dateOfBirth) return true;
   const c = user?.consent;
-  if (!c || c.ageGroup !== "minor") return false;
+  if (!c || ageGroupNow(user) !== "minor") return false;
   return c.parentStatus !== "granted";
 }
 
@@ -45,7 +54,7 @@ export function toStudent(user) {
     ...(isAdminEmail(user.email) ? { isAdmin: true } : {}),
     hasDateOfBirth: !!user.dateOfBirth,
     consent: {
-      ageGroup:     c.ageGroup ?? null,
+      ageGroup:     ageGroupNow(user),
       parentStatus: c.parentStatus ?? "not_required",
       parentEmailMasked: c.parentEmail ? maskParent(c.parentEmail) : null,
     },

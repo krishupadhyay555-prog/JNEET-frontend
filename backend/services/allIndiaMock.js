@@ -121,14 +121,16 @@ async function countedSittings(mock, now = new Date()) {
 }
 async function loadSittings(mock) {
   const rows = await TestAttempt.find({ allIndiaMockId: mock._id, status: "submitted" })
-    .select("userId marksObtained startedAt submittedAt").lean();
+    .select("userId marksObtained startedAt submittedAt scoredFromAutosave").lean();
   const limit = mock.durationMinutes * 60 * 1000 + GRACE_MS;
   return rows
-    .filter((r) => r.submittedAt && r.submittedAt - r.startedAt <= limit && r.submittedAt <= mock.closesAt.getTime() + GRACE_MS)
+    // Late submits were scored from autosave (answers saved before the
+    // deadline) — they count, with time capped at the full duration.
+    .filter((r) => r.submittedAt && (r.scoredFromAutosave || (r.submittedAt - r.startedAt <= limit && r.submittedAt <= mock.closesAt.getTime() + GRACE_MS)))
     .map((r) => ({
       userId: String(r.userId),
       marks: r.marksObtained ?? 0,
-      ms: Math.max(0, r.submittedAt - r.startedAt),
+      ms: Math.min(Math.max(0, r.submittedAt - r.startedAt), mock.durationMinutes * 60 * 1000),
     }))
     .sort((a, b) => b.marks - a.marks || a.ms - b.ms);
 }

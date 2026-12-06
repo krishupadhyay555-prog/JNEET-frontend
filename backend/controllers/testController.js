@@ -396,59 +396,87 @@ export const answerQuestion = async (req, res, next) => {
     if (!question) {
       return res.status(404).json({ success: false, error: "Question not found in this attempt." });
     }
-    // One answer per question: once the key has been shown, it can't be re-answered.
-    if (question.selectedIndex !== null && question.selectedIndex !== undefined) {
+    // One answer per question: once the key has been shown (answered OR
+    // skipped with "show answer"), it can't be answered again.
+    if ((question.selectedIndex !== null && question.selectedIndex !== undefined) || question.revealedAt) {
       return res.status(409).json({ success: false, code: "ALREADY_ANSWERED", error: "You've already answered this question." });
     }
 
-    if (question.type === "fill_blank") {
-      const typed = typeof textAnswer === "string" ? textAnswer.trim() : "";
-      const isCorrect = typed ? isBlankCorrect(typed, question.answers) : false;
-      question.textAnswer = typed || null;
-      question.selectedIndex = typed ? (isCorrect ? 0 : 1) : null;
-      await attempt.save();
+    let typed = null;
+    let chosen;
+    let isCorrect;
+    if (question.type === "fill_blank" || question.type === "numeric") {
+      const t = typeof textAnswer === "string" ? textAnswer.trim().slice(0, question.type === "numeric" ? 20 : 500) : "";
+      isCorrect = t ? (question.type === "numeric" ? (question.answers ?? []).some((a) => sameNumber(t, a)) : isBlankCorrect(t, question.answers)) : false;
+      typed = t || null;
+      chosen = t ? (isCorrect ? 0 : 1) : null;
+    } else {
+      chosen = selectedIndex ?? null;
+      isCorrect = chosen !== null && chosen === question.correctIndex;
+    }
+
+    // Atomic claim: two taps / two tabs can't both get through.
+    const claim = await TestAttempt.updateOne(
+      { _id: attempt._id, status: "in-progress", questions: { $elemMatch: { questionId: question.questionId, selectedIndex: null, revealedAt: null } } },
+      { $set: { "questions.$.selectedIndex": chosen, "questions.$.textAnswer": typed, "questions.$.revealedAt": new Date() } }
+    );
+    if (!claim.modifiedCount) {
+      return res.status(409).json({ success: false, code: "ALREADY_ANSWERED", error: "You've already answered this question." });
+    }
+
+    if (question.type !== "mcq") {
       return res.json({
         success: true,
-        type: "fill_blank",
+        type: question.type,
         isCorrect,
-        selectedIndex: question.selectedIndex,
+        selectedIndex: chosen,
         correctIndex: 0,
         correctAnswer: question.answers?.[0] ?? "",
         acceptedAnswers: question.answers ?? [],
         explanation: question.explanation || "",
       });
     }
-
-    if (question.type === "numeric") {
-      // A PYQ numerical: the typed number against NTA's value(s).
-      const typed = typeof textAnswer === "string" ? textAnswer.trim().slice(0, 20) : "";
-      const isCorrect = typed ? (question.answers ?? []).some((a) => sameNumber(typed, a)) : false;
-      question.textAnswer = typed || null;
-      question.selectedIndex = typed ? (isCorrect ? 0 : 1) : null;
-      await attempt.save();
-      return res.json({
-        success: true,
-        type: "numeric",
-        isCorrect,
-        selectedIndex: question.selectedIndex,
-        correctIndex: 0,
-        correctAnswer: question.answers?.[0] ?? "",
-        acceptedAnswers: question.answers ?? [],
-        explanation: question.explanation || "",
-      });
-    }
-
-    question.selectedIndex = selectedIndex;
-    await attempt.save();
-
     return res.json({
       success: true,
       type: "mcq",
-      isCorrect: selectedIndex !== null && selectedIndex === question.correctIndex,
+      isCorrect,
       correctIndex: question.correctIndex,
       explanation: question.explanation || "",
     });
 
+  } catch (err) {
+    next(err);
+  }
+};
+
+// Grace after the timer for network delay (founder decision, 6 Dec 2026).
+export const DEADLINE_GRACE_MS = 2 * 60 * 1000;
+export function deadlineOf(attempt) {
+  if (attempt.mode !== "test" || !attempt.durationMinutes || !attempt.startedAt) return null;
+  return new Date(new Date(attempt.startedAt).getTime() + attempt.durationMinutes * 60_000 + DEADLINE_GRACE_MS);
+}
+
+// POST /api/test/:attemptId/save  { answers: [{ questionId, selectedIndex?, textAnswer? }] }
+// All-India autosave: keeps the server's copy of the answers until the
+// deadline. After the deadline nothing more is accepted.
+export const saveProgress = async (req, res, next) => {
+  try {
+    const attempt = await TestAttempt.findOne({ _id: req.params.attemptId, userId: req.user.id, mode: "test", status: "in-progress" });
+    if (!attempt) return res.status(404).json({ success: false, error: "Test attempt not found." });
+    const deadline = deadlineOf(attempt);
+    if (deadline && Date.now() > deadline.getTime()) {
+      return res.status(409).json({ success: false, code: "TIME_OVER", error: "Time is over for this test." });
+    }
+    const byId = new Map(req.body.answers.map((a) => [a.questionId, a]));
+    for (const q of attempt.questions) {
+      const a = byId.get(q.questionId.toString());
+      if (!a) continue;
+      if (q.type === "numeric") q.savedText = typeof a.textAnswer === "string" ? a.textAnswer.trim().slice(0, 20) || undefined : undefined;
+      else if (q.type !== "fill_blank") q.savedIndex = a.selectedIndex ?? undefined;
+    }
+    attempt.lastSavedAt = new Date();
+    await attempt.save();
+    return res.json({ success: true, savedAt: attempt.lastSavedAt });
   } catch (err) {
     next(err);
   }
@@ -473,11 +501,22 @@ export const submitTest = async (req, res, next) => {
       return res.status(409).json({ success: false, error: "This test was already submitted." });
     }
 
-    const answerMap = new Map(
-      answers.map((a) => [a.questionId, a.selectedIndex])
-    );
-    const textMap = new Map(answers.map((a) => [a.questionId, a.textAnswer]));
-    const timeMap = new Map(answers.filter((a) => Number.isInteger(a.timeSec)).map((a) => [a.questionId, a.timeSec]));
+    // Server-side deadline. All-India after it: only what was autosaved in
+    // time counts. Practice mock after it: kept, marked late.
+    const deadline = deadlineOf(attempt);
+    const overDeadline = Boolean(deadline && now > deadline);
+    const fromAutosave = overDeadline && Boolean(attempt.allIndiaMockId);
+    attempt.late = overDeadline && !attempt.allIndiaMockId;
+    attempt.scoredFromAutosave = fromAutosave;
+
+    const answerMap = fromAutosave
+      ? new Map(attempt.questions.map((q) => [q.questionId.toString(), q.savedIndex ?? null]))
+      : new Map(answers.map((a) => [a.questionId, a.selectedIndex]));
+    const textMap = fromAutosave
+      ? new Map(attempt.questions.map((q) => [q.questionId.toString(), q.savedText ?? null]))
+      : new Map(answers.map((a) => [a.questionId, a.textAnswer]));
+    const timeMap = fromAutosave ? new Map()
+      : new Map(answers.filter((a) => Number.isInteger(a.timeSec)).map((a) => [a.questionId, a.timeSec]));
 
     let correctCount = 0, wrongCount = 0, unattemptedCount = 0;
 
@@ -488,7 +527,7 @@ export const submitTest = async (req, res, next) => {
       if (q.type === "fill_blank") selected = q.selectedIndex;
       else if (q.type === "numeric" && attempt.mode === "revision") selected = q.selectedIndex;   // checked in /answer
       // Revision MCQ already answered in /answer (key shown): keep THAT answer.
-      else if (attempt.mode === "revision" && q.selectedIndex !== null && q.selectedIndex !== undefined) selected = q.selectedIndex;
+      else if (attempt.mode === "revision" && ((q.selectedIndex !== null && q.selectedIndex !== undefined) || q.revealedAt)) selected = q.selectedIndex ?? null;
       else if (q.type === "numeric") {
         // A typed number: kept as typed, marked 0 (right) / 1 (wrong) / null (left blank).
         const typed = typeof textMap.get(key) === "string" ? textMap.get(key).trim().slice(0, 20) : "";
