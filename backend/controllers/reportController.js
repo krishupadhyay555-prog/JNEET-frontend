@@ -19,6 +19,7 @@ const ALERT_AT = 3;
 const REASON_LABEL = {
   wrong_answer: "Answer key is wrong", wrong_question: "Question is wrong or unclear", typo: "Typo / formatting",
   out_of_syllabus: "Out of syllabus", other: "Other",
+  ai_wrong: "AI answer is wrong", ai_unsafe: "AI answer is unsafe / not for students", ai_off_topic: "AI answer is off-topic", ai_other: "AI answer: other",
 };
 
 export const reportQuestion = async (req, res, next) => {

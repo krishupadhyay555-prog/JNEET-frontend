@@ -96,7 +96,7 @@ export function ReportedQuestions() {
                     ))}
                   </ol>
                 )}
-                {sn.explanation && <p className="text-[11.5px] text-gray-600 mt-1.5">Explanation: {sn.explanation}</p>}
+                {sn.explanation && <p className="text-[11.5px] text-gray-600 mt-1.5 whitespace-pre-wrap">{sn.type === "ai_answer" ? "AI answer: " : "Explanation: "}{sn.explanation}</p>}
                 <div className="flex flex-wrap gap-1.5 mt-2">
                   {it.reasons.map((r) => (
                     <span key={r.reason} className="text-[10.5px] px-2 py-0.5 rounded-full bg-bg-panel border border-bg-border text-fg-primary">{r.label} × {r.n}</span>

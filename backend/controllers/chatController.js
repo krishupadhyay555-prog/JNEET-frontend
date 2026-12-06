@@ -16,6 +16,7 @@
 //  saved-list — UNCHANGED from v2.2.
 // ============================================================
 
+import QuestionReport from "../models/QuestionReport.js";
 import Chat from "../models/Chat.js";
 import { env } from "../config/env.js";
 import { generateChatTitle } from "../services/ai/index.js";
@@ -493,6 +494,36 @@ export const setFeedback = async (req, res, next) => {
     await chat.save();
 
     return res.json({ success: true, feedback: msg.feedback });
+  } catch (err) {
+    next(err);
+  }
+};
+
+// POST /api/chat/message/report  { sessionId, messageId, reason, note? }
+// "Report this answer": a copy of that one AI answer (and the question
+// before it) goes to the founder's /admin report panel. 10 a day.
+export const reportAnswer = async (req, res, next) => {
+  try {
+    const { sessionId, messageId, reason, note } = req.body;
+    const chat = await Chat.findOne({ userId: req.user.id, examMode: req.user.examMode }).lean();
+    const session = chat?.sessions.find((s) => s._id.toString() === sessionId);
+    const idx = session ? session.messages.findIndex((m) => m._id.toString() === messageId) : -1;
+    const msg = idx >= 0 ? session.messages[idx] : null;
+    if (!msg || msg.role !== "ai") return res.status(404).json({ success: false, error: "Message not found." });
+
+    const today = await QuestionReport.countDocuments({ userId: req.user.id, createdAt: { $gte: new Date(Date.now() - 86_400_000) } });
+    if (today >= 10) return res.status(429).json({ success: false, error: "You've sent a lot of reports today. Thank you — please try again tomorrow." });
+
+    const asked = [...session.messages.slice(0, idx)].reverse().find((m) => m.role === "user");
+    await QuestionReport.updateOne(
+      { userId: req.user.id, questionId: msg._id },
+      { $set: { attemptId: session._id, reason, note: note || "", status: "open",
+        snapshot: { examMode: req.user.examMode, subject: "AI Mentor", chapter: "Chat answer", type: "ai_answer",
+          questionText: String(asked?.content ?? "").slice(0, 1000), explanation: String(msg.content ?? "").slice(0, 4000) } },
+        $unset: { resolvedAt: 1 } },
+      { upsert: true }
+    );
+    return res.json({ success: true });
   } catch (err) {
     next(err);
   }

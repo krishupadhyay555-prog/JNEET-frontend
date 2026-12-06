@@ -16,4 +16,5 @@ export const chatApi = {
   getSaved:        ()     => api.get("/chat/saved"),
   truncate:        (sessionId, fromMessageId) => api.post(`/chat/session/${sessionId}/truncate`, { fromMessageId }),
   setFeedback:     (data) => api.patch("/chat/message/feedback", data),
+  reportAnswer:    (data) => api.post("/chat/message/report", data),
 };

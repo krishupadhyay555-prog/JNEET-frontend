@@ -12,12 +12,14 @@
 import { memo, useState, useRef, useEffect, useCallback } from "react";
 import {
   User, Bookmark, BookmarkCheck, Copy, Check, RefreshCw,
-  ThumbsUp, ThumbsDown, Pencil, X, ArrowUp,
-} from "lucide-react";
+  ThumbsUp, ThumbsDown, Pencil, X, ArrowUp, Flag } from "lucide-react";
 import { Markdown } from "./Markdown.jsx";
 import { ListenButton } from "./ListenButton.jsx";
 import { ContextMenu } from "../ui/ContextMenu.jsx";
 import { useCopy } from "../../hooks/useCopy.js";
+import toast from "react-hot-toast";
+import { useChat } from "../../context/ChatContext.jsx";
+import { ReportAnswerDialog } from "./ReportAnswerDialog.jsx";
 
 const LONG_PRESS_MS = 450;
 const MOVE_TOLERANCE = 8;
@@ -43,6 +45,12 @@ export const MessageBubble = memo(function MessageBubble({
   msg, isLastAi = false, busy = false,
   onToggleSaved, onRegenerate, onEdit, onFeedback,
 }) {
+  const { activeSessionId } = useChat();
+  const [reporting, setReporting] = useState(false);
+  const onReport = msg.role === "user" ? null : () => {
+    if (!/^[a-f\d]{24}$/i.test(String(msg._id)) || !activeSessionId) { toast("Hold on — still saving this reply."); return; }
+    setReporting(true);
+  };
   const isUser = msg.role === "user";
   const [copied, copy] = useCopy();
   const [showBar, setShowBar] = useState(false);   // tapped open (touch)
@@ -117,6 +125,7 @@ export const MessageBubble = memo(function MessageBubble({
         ...(canRegenerate ? [{ label: "Regenerate", icon: RefreshCw, onClick: () => onRegenerate(msg._id) }] : []),
         { label: msg.feedback === "up" ? "Remove good response" : "Good response", icon: ThumbsUp, onClick: () => onFeedback?.(msg, "up") },
         { label: msg.feedback === "down" ? "Remove bad response" : "Bad response", icon: ThumbsDown, onClick: () => onFeedback?.(msg, "down") },
+        ...(onReport ? [{ label: "Report answer", icon: Flag, onClick: onReport }] : []),
         { label: msg.saved ? "Remove from saved" : "Save", icon: msg.saved ? BookmarkCheck : Bookmark, onClick: () => onToggleSaved?.(msg) },
       ];
 
@@ -228,6 +237,9 @@ export const MessageBubble = memo(function MessageBubble({
                 {canRegenerate && (
                   <ActionButton label="Regenerate" onClick={() => onRegenerate(msg._id)}><RefreshCw size={14} /></ActionButton>
                 )}
+                {onReport && (
+                  <ActionButton label="Report answer" onClick={onReport}><Flag size={14} /></ActionButton>
+                )}
                 <ActionButton label={msg.saved ? "Remove from saved" : "Save"} active={msg.saved} activeClass="text-amber-400" onClick={() => onToggleSaved?.(msg)}>
                   {msg.saved ? <BookmarkCheck size={14} /> : <Bookmark size={14} />}
                 </ActionButton>
@@ -238,6 +250,7 @@ export const MessageBubble = memo(function MessageBubble({
       </div>
 
       {menu && <ContextMenu x={menu.x} y={menu.y} items={menuItems} onClose={() => setMenu(null)} />}
+      {reporting && <ReportAnswerDialog sessionId={activeSessionId} messageId={msg._id} onClose={() => setReporting(false)} />}
     </div>
   );
 });
