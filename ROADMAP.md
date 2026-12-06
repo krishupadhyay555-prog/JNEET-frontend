@@ -95,6 +95,7 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #78 | "Report this answer" on AI replies → /admin reports | ⏳ Open — independent |
 | #81 | Admin audit log (`GET /api/admin/audit`) | ⏳ Open — independent |
 | #82 | 44 px touch areas on phone (Send/Stop, sidebar, WMS, target exam) | ⏳ Open — independent |
+| #83 | Server-side test deadline: All-India = start + duration + 2 min, after that only autosaved answers count; late practice mocks marked "late", out of trends | ⏳ Open (6 Dec) — merge after #77 and #80 |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
@@ -511,3 +512,5 @@ Estimated total: **~10–12 weeks**. Most items cost ₹0/month; only the handwr
 - [ ] Vercel Pro vs Cloudflare Pages (L9).
 - [ ] Rename the OpenAI org currently named like a password.
 - [ ] Share the YouTube short's title/screenshots (link couldn't be opened) to match its exact 3D style.
+
+- [x] **TEST-DEADLINE** — done 6 Dec 2026 (founder decision 1): server deadline = `startedAt + durationMinutes + 2 min`. All-India: autosave `POST /api/test/:id/save` (every 4 s after a change + when the tab hides) until the deadline; a submit after it is scored only from the autosaved answers (`scoredFromAutosave`), still on the leaderboard with time capped at the full duration. Practice full mocks: late submit kept, `late: true`, left out of deep-analysis trend, AI coach past mocks and AI memory. Chapter tests have no timer. Result page shows a note. Tests: `test-deadline.test.js`.

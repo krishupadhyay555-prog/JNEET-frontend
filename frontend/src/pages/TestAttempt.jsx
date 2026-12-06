@@ -73,6 +73,8 @@ export default function TestAttempt() {
         a.questions.forEach((q) => {
           if (q.type === "numeric" ? hasValue(q.textAnswer) : hasValue(q.selectedIndex)) {
             initialAnswers[q.questionId] = q.type === "numeric" ? q.textAnswer : q.selectedIndex;
+          } else if (q.type === "numeric" ? hasValue(q.savedText) : hasValue(q.savedIndex)) {
+            initialAnswers[q.questionId] = q.type === "numeric" ? q.savedText : q.savedIndex;   // All-India autosave (other device)
           }
         });
         try {
@@ -137,6 +139,32 @@ export default function TestAttempt() {
     return () => window.removeEventListener("beforeunload", warn);
   }, [attempt]);
 
+  const answerPayload = useCallback(() => attempt.questions.map((q) => (q.type === "numeric"
+    ? { questionId: q.questionId, selectedIndex: null, textAnswer: hasValue(answers[q.questionId]) ? String(answers[q.questionId]) : null }
+    : { questionId: q.questionId, selectedIndex: answers[q.questionId] ?? null })), [attempt, answers]);
+
+  // All-India: the server keeps a copy (every few seconds + when the tab is
+  // hidden). After the deadline only this copy counts, so a late submit
+  // still scores what you answered in time.
+  const saveTimerRef = useRef(null);
+  const saveNow = useCallback(() => {
+    clearTimeout(saveTimerRef.current);
+    if (!attempt?.allIndiaMockId || submittedRef.current) return;
+    testApi.save(attemptId, { answers: answerPayload() }).catch(() => { /* retried on the next change */ });
+  }, [attempt, attemptId, answerPayload]);
+  useEffect(() => {
+    if (!attempt?.allIndiaMockId) return undefined;
+    clearTimeout(saveTimerRef.current);
+    saveTimerRef.current = setTimeout(saveNow, 4000);
+    return () => clearTimeout(saveTimerRef.current);
+  }, [answers, attempt, saveNow]);
+  useEffect(() => {
+    if (!attempt?.allIndiaMockId) return undefined;
+    const onHide = () => { if (document.visibilityState === "hidden") saveNow(); };
+    document.addEventListener("visibilitychange", onHide);
+    return () => document.removeEventListener("visibilitychange", onHide);
+  }, [attempt, saveNow]);
+
   const inFlightRef = useRef(false);
   const handleSubmit = useCallback(async ({ timeUp = false } = {}) => {
     if (!attempt || inFlightRef.current || submittedRef.current) return;
@@ -145,10 +173,9 @@ export default function TestAttempt() {
     try {
       flushTime();
       const timeOf = (q) => (Number.isFinite(timesRef.current[q.questionId]) ? { timeSec: Math.round(timesRef.current[q.questionId]) } : {});
+      clearTimeout(saveTimerRef.current);
       await testApi.submit(attemptId, {
-        answers: attempt.questions.map((q) => (q.type === "numeric"
-          ? { questionId: q.questionId, selectedIndex: null, textAnswer: hasValue(answers[q.questionId]) ? String(answers[q.questionId]) : null, ...timeOf(q) }
-          : { questionId: q.questionId, selectedIndex: answers[q.questionId] ?? null, ...timeOf(q) })),
+        answers: answerPayload().map((a) => ({ ...a, ...timeOf(a) })),
       });
       submittedRef.current = true;
       try { localStorage.removeItem(storeKey); } catch { /* ignore */ }
@@ -168,7 +195,7 @@ export default function TestAttempt() {
       inFlightRef.current = false;
       setSubmitting(false);
     }
-  }, [attempt, answers, attemptId, navigate, storeKey, flushTime]);
+  }, [attempt, attemptId, navigate, storeKey, flushTime, answerPayload]);
 
   // sections in paper order: [{ subject, start, items: [{ q, index }] }]
   const sections = useMemo(() => {

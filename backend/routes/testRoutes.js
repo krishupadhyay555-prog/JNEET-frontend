@@ -12,7 +12,7 @@ import {
   startTest,
   startFullTest,
   answerQuestion,
-  submitTest,
+  submitTest, saveProgress,
   getAttempt, getAnalysis,
   getHistory,
   getAvailableChapters,
@@ -27,6 +27,7 @@ router.post("/start",             validate(startTestSchema), startTest);
 router.post("/start-full",        startFullTest);
 router.post("/report",            validate(reportQuestionSchema), reportQuestion); // flag a question
 router.post("/:attemptId/answer", validate(answerQuestionSchema), answerQuestion);
+router.post("/:attemptId/save",   validate(submitTestSchema), saveProgress);   // All-India autosave
 router.post("/:attemptId/submit", validate(submitTestSchema), submitTest);
 router.get( "/history",           getHistory); // must come before /:attemptId
 router.get( "/:attemptId/analysis", requireAnalysisAccess, getAnalysis);

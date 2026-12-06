@@ -98,6 +98,13 @@ export default function TestResult() {
       </nav>
 
       <div className="max-w-2xl mx-auto px-5 py-8 space-y-4">
+        {(attempt.late || attempt.scoredFromAutosave) && (
+          <p role="status" className="text-xs leading-relaxed rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2.5">
+            {attempt.scoredFromAutosave
+              ? "Submitted after the time limit. Only the answers saved before time ran out were counted."
+              : "Submitted after the time limit. Your score is kept, but this test is left out of your progress trends and coach comparisons."}
+          </p>
+        )}
         <ResultSummary attempt={attempt} />
         <PredictedRank attempt={attempt} />
         {attempt.mode === "test" && !reviewLocked && <AiCoach attemptId={attemptId} />}

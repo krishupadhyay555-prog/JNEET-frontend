@@ -60,7 +60,7 @@ export async function analyseAttempt(attempt) {
     onWrongSec: qs.filter((q) => q.selectedIndex !== null && q.selectedIndex !== undefined && q.selectedIndex !== q.correctIndex && Number.isFinite(q.timeSpentSec)).reduce((s, q) => s + q.timeSpentSec, 0),
   } : null;
 
-  const history = await TestAttempt.find({ userId: attempt.userId, examMode: attempt.examMode, mode: "test", status: "submitted", submittedAt: { $lte: attempt.submittedAt } })
+  const history = await TestAttempt.find({ userId: attempt.userId, examMode: attempt.examMode, mode: "test", status: "submitted", late: { $ne: true }, submittedAt: { $lte: attempt.submittedAt } })
     .sort({ submittedAt: -1 }).limit(6).select("submittedAt marksObtained maxMarks allIndiaMockId").lean();
   const trend = history.reverse().map((h) => ({ at: h.submittedAt, marks: h.marksObtained, max: h.maxMarks, allIndia: Boolean(h.allIndiaMockId) }));
 

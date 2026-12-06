@@ -449,6 +449,39 @@ export const answerQuestion = async (req, res, next) => {
   }
 };
 
+// Grace after the timer for network delay (founder decision, 6 Dec 2026).
+export const DEADLINE_GRACE_MS = 2 * 60 * 1000;
+export function deadlineOf(attempt) {
+  if (attempt.mode !== "test" || !attempt.durationMinutes || !attempt.startedAt) return null;
+  return new Date(new Date(attempt.startedAt).getTime() + attempt.durationMinutes * 60_000 + DEADLINE_GRACE_MS);
+}
+
+// POST /api/test/:attemptId/save  { answers: [{ questionId, selectedIndex?, textAnswer? }] }
+// All-India autosave: keeps the server's copy of the answers until the
+// deadline. After the deadline nothing more is accepted.
+export const saveProgress = async (req, res, next) => {
+  try {
+    const attempt = await TestAttempt.findOne({ _id: req.params.attemptId, userId: req.user.id, mode: "test", status: "in-progress" });
+    if (!attempt) return res.status(404).json({ success: false, error: "Test attempt not found." });
+    const deadline = deadlineOf(attempt);
+    if (deadline && Date.now() > deadline.getTime()) {
+      return res.status(409).json({ success: false, code: "TIME_OVER", error: "Time is over for this test." });
+    }
+    const byId = new Map(req.body.answers.map((a) => [a.questionId, a]));
+    for (const q of attempt.questions) {
+      const a = byId.get(q.questionId.toString());
+      if (!a) continue;
+      if (q.type === "numeric") q.savedText = typeof a.textAnswer === "string" ? a.textAnswer.trim().slice(0, 20) || undefined : undefined;
+      else if (q.type !== "fill_blank") q.savedIndex = a.selectedIndex ?? undefined;
+    }
+    attempt.lastSavedAt = new Date();
+    await attempt.save();
+    return res.json({ success: true, savedAt: attempt.lastSavedAt });
+  } catch (err) {
+    next(err);
+  }
+};
+
 export const submitTest = async (req, res, next) => {
   try {
     const { attemptId } = req.params;
@@ -468,11 +501,22 @@ export const submitTest = async (req, res, next) => {
       return res.status(409).json({ success: false, error: "This test was already submitted." });
     }
 
-    const answerMap = new Map(
-      answers.map((a) => [a.questionId, a.selectedIndex])
-    );
-    const textMap = new Map(answers.map((a) => [a.questionId, a.textAnswer]));
-    const timeMap = new Map(answers.filter((a) => Number.isInteger(a.timeSec)).map((a) => [a.questionId, a.timeSec]));
+    // Server-side deadline. All-India after it: only what was autosaved in
+    // time counts. Practice mock after it: kept, marked late.
+    const deadline = deadlineOf(attempt);
+    const overDeadline = Boolean(deadline && now > deadline);
+    const fromAutosave = overDeadline && Boolean(attempt.allIndiaMockId);
+    attempt.late = overDeadline && !attempt.allIndiaMockId;
+    attempt.scoredFromAutosave = fromAutosave;
+
+    const answerMap = fromAutosave
+      ? new Map(attempt.questions.map((q) => [q.questionId.toString(), q.savedIndex ?? null]))
+      : new Map(answers.map((a) => [a.questionId, a.selectedIndex]));
+    const textMap = fromAutosave
+      ? new Map(attempt.questions.map((q) => [q.questionId.toString(), q.savedText ?? null]))
+      : new Map(answers.map((a) => [a.questionId, a.textAnswer]));
+    const timeMap = fromAutosave ? new Map()
+      : new Map(answers.filter((a) => Number.isInteger(a.timeSec)).map((a) => [a.questionId, a.timeSec]));
 
     let correctCount = 0, wrongCount = 0, unattemptedCount = 0;
 

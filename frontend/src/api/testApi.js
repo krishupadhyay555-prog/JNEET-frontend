@@ -10,6 +10,7 @@ export const testApi = {
   startFull:      ()        => api.post("/test/start-full"),
   answerQuestion: (attemptId, data) => api.post(`/test/${attemptId}/answer`, data),
   submit:         (attemptId, data) => api.post(`/test/${attemptId}/submit`, data),
+  save:           (attemptId, data) => api.post(`/test/${attemptId}/save`, data),   // All-India autosave
   getAttempt:     (attemptId) => api.get(`/test/${attemptId}`),
   getHistory:     () => api.get("/test/history"),
 };

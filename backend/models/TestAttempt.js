@@ -49,6 +49,9 @@ const attemptQuestionSchema = new mongoose.Schema(
     explanation:   { type: String, default: "" },
     timeSpentSec:  { type: Number, default: undefined },   // test mode: seconds the student spent on it
     revealedAt:    { type: Date, default: undefined },     // revision: key shown (answered or skipped) — locked
+    // All-India autosave (server copy of the answer before the deadline)
+    savedIndex:    { type: Number, default: undefined },
+    savedText:     { type: String, default: undefined },
   },
   { _id: false }
 );
@@ -107,6 +110,15 @@ const testAttemptSchema = new mongoose.Schema(
     // Short lock while a submit is being scored, so a double-tap / second
     // tab can't score the same attempt twice (or overwrite the marks).
     submittingAt: { type: Date, default: null },
+
+    // Server-side deadline (startedAt + duration + 2 min grace).
+    // late: a practice mock submitted after it — result kept, but left out
+    //       of trends (deep analysis, AI coach, AI memory).
+    // scoredFromAutosave: an All-India Mock submitted after it — scored
+    //       ONLY from answers the server autosaved before the deadline.
+    lastSavedAt:        { type: Date, default: null },
+    late:               { type: Boolean, default: false },
+    scoredFromAutosave: { type: Boolean, default: false },
   },
   { timestamps: true }
 );

@@ -55,13 +55,14 @@ export async function collectStudyHistory(userId, examMode, { now = new Date(), 
     submittedAt: { $gte: new Date(now.getTime() - HISTORY_DAYS * DAY), $lte: until },
   })
     .sort({ submittedAt: -1 }).limit(MAX_ATTEMPTS)
-    .select("mode subject chapter allIndiaMockId submittedAt marksObtained maxMarks questions.subject questions.chapter questions.selectedIndex questions.correctIndex questions.timeSpentSec questions.type")
+    .select("mode late subject chapter allIndiaMockId submittedAt marksObtained maxMarks questions.subject questions.chapter questions.selectedIndex questions.correctIndex questions.timeSpentSec questions.type")
     .lean();
   const hidden = await openMockIds(raw, now);
   const attempts = raw.filter((a) => !a.allIndiaMockId || !hidden.has(String(a.allIndiaMockId)));
 
   const isFull = (a) => a.mode === "test" && (a.allIndiaMockId || a.subject === "All Subjects" || new Set(a.questions.map((q) => q.subject)).size > 1);
-  const mocks = attempts.filter(isFull).map((a) => {
+  // Late practice mocks (submitted after the deadline) stay out of trends.
+  const mocks = attempts.filter((a) => isFull(a) && !a.late).map((a) => {
     const t = countRows(a.questions);
     return { at: a.submittedAt, allIndia: Boolean(a.allIndiaMockId), marks: t.marks, max: a.maxMarks ?? t.total * 4, accuracy: t.accuracy, wrong: t.wrong, skipped: t.skipped, total: t.total };
   });
