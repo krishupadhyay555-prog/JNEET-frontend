@@ -65,6 +65,7 @@ export const LEGAL = {
           "To send service emails: verification codes, login codes, password-reset codes, parental-approval emails and, for students under 18, a notice to the approving parent or guardian if the AI chat is locked under our chat rules (see section 6). We do not send marketing email unless you separately agree to it.",
           "To keep the AI chat safe: messages are checked automatically for 18+ content and abusive language (and for signs of distress, which always get a caring reply). When a rule is broken we store only the kind of rule and the time — never the message itself.",
           "To apply daily AI limits fairly and to control our costs.",
+          "Invite friends: if you sign up with a friend's invite link, we record which code you used and, to stop misuse, compare a one-way hash of your device and network with the inviter's. Your inviter sees only your first name and whether your invite counted — never your email, phone or test results.",
           "To meet legal obligations.",
         ],
         p2: ["We do not sell your personal data. We do not show advertising and we do not build advertising profiles of students."],
@@ -182,6 +183,7 @@ export const LEGAL = {
           "Paid plans (Pro and Elite) are sold only on our website, as prepaid passes: 1 month (30 days) or an exam pass valid till a fixed date shown before you pay (JEE Main pass: 30 April 2027; NEET UG pass: 31 May 2027, extended to the exam day if NTA holds NEET later). A paid plan or pass is for the exam chosen at purchase; the exam can't be switched while it is active. The price (in Indian rupees, including taxes), the benefits and the end date are shown before you pay. Passes do not renew automatically. Buying again adds days to your current pass; moving from Pro to Elite converts your unused Pro days into Elite days by value.",
           "Users under 18 cannot buy a plan themselves: a parent or legal guardian pays using a link the student shares. By paying, the payer confirms they are 18 or older and agree to these Terms and our Refund Policy.",
           "Paid plans are non-refundable, as explained in our Refund Policy.",
+          "Invite friends: a friend counts only after they verify their email and finish one test. The friend gets 7 days of Pro; the inviter gets 1 month of Pro for every 3 counted friends (at most 6 months in any 12 months, and at most 20 counted friends a month). Free days are added after any paid plan or pass ends. Inviting yourself, using throwaway emails or several accounts is not allowed: such invites don't count, and we may remove free days given for them.",
         ],
       },
       {

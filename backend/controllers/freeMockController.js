@@ -8,6 +8,7 @@
 //  The guest is identified by a signed httpOnly cookie (jneet_guest).
 //  There is NO endpoint that returns answers or lists the pool.
 // ============================================================
+import { countReferralSoon } from "../services/referrals.js";
 import crypto from "crypto";
 import jwt from "jsonwebtoken";
 import mongoose from "mongoose";
@@ -158,6 +159,7 @@ export async function claimGuestAttempts(userId, examMode, gid) {
 export const claimFreeMock = async (req, res, next) => {
   try {
     const moved = await claimGuestAttempts(req.user.id, req.user.examMode, readGuest(req));
+    if (moved.length) await countReferralSoon(req.user.id);   // a claimed Free Mock is a finished test
     return res.json({ success: true, moved, latest: moved[moved.length - 1] ?? null });
   } catch (err) { next(err); }
 };

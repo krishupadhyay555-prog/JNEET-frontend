@@ -26,6 +26,7 @@
 //  disposable-email block, passwordChangedAt session invalidation.
 // ============================================================
 
+import { attachCodeAtSignup, onEmailVerified } from "../services/referrals.js";
 import bcrypt   from "bcryptjs";
 import crypto   from "crypto";
 import User     from "../models/User.js";
@@ -213,6 +214,9 @@ export const register = async (req, res, next) => {
         parentStatus:   minor ? "pending" : "not_required",
       },
     });
+
+    // Friend invite / creator code from a /r/CODE link (never blocks sign-up).
+    if (req.body.source?.ref) await attachCodeAtSignup(newUser, req.body.source.ref).catch((e) => console.error("[referral] attach:", e.message));
 
     const otp = await issueOtp(newUser, "verify", OTP_FIELDS.verify);
     issueSignupTicket(res, newUser);
@@ -546,6 +550,8 @@ export const verifyEmail = async (req, res, next) => {
       const result = await requestParentConsent(user);
       parentRequestSent = result.sent;
     }
+
+    await onEmailVerified(user).catch((e) => console.error("[referral] verify:", e.message));
 
     console.log(`[Auth] Email verified: ${user._id}`);
     sendAuthResponse(user, 200, res, "Email verified! Welcome to JNEET+ AI.", { parentRequestSent });

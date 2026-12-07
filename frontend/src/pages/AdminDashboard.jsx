@@ -14,6 +14,7 @@ import api from "../api/axiosInstance.js";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useGoBack } from "../hooks/useGoBack.js";
 import { Spinner } from "../components/ui/Spinner.jsx";
+import { ReferralsPanel } from "../components/admin/ReferralsPanel.jsx";
 import { ReportedQuestions } from "../components/admin/ReportedQuestions.jsx";
 import { SupportInbox } from "../components/admin/SupportInbox.jsx";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
@@ -270,6 +271,8 @@ export default function AdminDashboard() {
             <SupportInbox />
 
             <ReportedQuestions />
+
+            <ReferralsPanel />
 
             <Section title="Recent signups">
               <div className="overflow-x-auto">

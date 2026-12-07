@@ -7,6 +7,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
+import { InviteFriends } from "../components/dashboard/InviteFriends.jsx";
 import { ExamCountdown } from "../components/dashboard/ExamCountdown.jsx";
 import { TargetExamModal } from "../components/dashboard/TargetExamModal.jsx";
 import { QuoteOfDay } from "../components/dashboard/QuoteOfDay.jsx";
@@ -376,6 +377,10 @@ export default function Dashboard() {
             : "Pick a chapter — MCQs + fill in the blanks"}
           onOpenRevision={() => navigate("/revision")}
         />
+
+        <div className="mb-6">
+          <InviteFriends examMode={examMode} />
+        </div>
 
         <p className="text-[10px] text-gray-700 uppercase tracking-widest mb-3 font-medium">
           Features

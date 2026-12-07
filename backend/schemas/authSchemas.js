@@ -19,7 +19,7 @@ import { emailSchema, passwordSchema, otpSchema, dobSchema } from "./common.js";
 // Where a student came from (utm / src such as "free-mock"); bad values are dropped.
 const sourceTag = z.string().trim().max(60).regex(/^[\w.\-+ ]*$/).optional().catch(undefined);
 export const sourceSchema = z.object({
-  src: sourceTag, utm_source: sourceTag, utm_medium: sourceTag, utm_campaign: sourceTag, utm_content: sourceTag, utm_term: sourceTag,
+  src: sourceTag, ref: z.string().trim().max(16).regex(/^[A-Za-z0-9]*$/).optional().catch(undefined), utm_source: sourceTag, utm_medium: sourceTag, utm_campaign: sourceTag, utm_content: sourceTag, utm_term: sourceTag,
 }).optional().catch(undefined);
 
 export const registerSchema = z.object({

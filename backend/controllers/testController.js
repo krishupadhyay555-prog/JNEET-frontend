@@ -17,6 +17,7 @@
 //  Everything else in this file — UNCHANGED from v2.
 // ============================================================
 
+import { countReferralSoon } from "../services/referrals.js";
 import { env } from "../config/env.js";
 import Question    from "../models/Question.js";
 import TestAttempt from "../models/TestAttempt.js";
@@ -556,6 +557,9 @@ export const submitTest = async (req, res, next) => {
     attempt.submittedAt = new Date();
 
     await attempt.save();
+
+    // Invite programme: a friend counts after their first finished test.
+    if (attempt.mode === "test") await countReferralSoon(attempt.userId);
 
     // Mistake Notebook (All-India: only after the mock closes — see getAttempt).
     if (!attempt.allIndiaMockId) await recordMistakes(attempt).catch((e) => console.error("[mistakes]", e.message));

@@ -346,7 +346,7 @@ Founder: L3 OpenAI key, L7 Render Starter + Atlas, L9 hosting, L10 Razorpay (≈
 ### D-d. Motivation and social (safe for minors)
 - [ ] **D19 Weekly leagues** — groups of 30, nicknames only, no chat.
 - [ ] **D20 Shareable weekly report card** (Instagram-story size).
-- [ ] **D21 Referral** — bring 2 friends → 1 week Pro.
+- [x] **D21 Referral** — done 7 Dec 2026 (founder spec changed it): every student gets a short code (e.g. KRISH7Q) + link `/r/CODE` (kept 30 days, cookie + localStorage, also `?ref=` on any page). A friend **counts only after email OTP + 1 finished test** (chapter test / mock / All-India / claimed Free Mock — not revision, not sign-up). Friend: 7 days Pro. Inviter: 1 month Pro per 3 counted friends, max 6 months in 12 months, max 20 counted a month. Days added server-side (`RewardGrant` remembers exactly what was added; paid pass keeps its end, days go after it; Elite converted by value; manual no-end plans untouched). Abuse: self-invite ignored, same device = blocked, throwaway email = blocked, look-alike email / same private domain / network cluster = flagged for founder. `/admin` → Invites: approve / revoke (revoke takes back friend + inviter days). Dashboard **Invite friends** card (code, copy link, WhatsApp/Telegram, 2/3 progress, first-name history). Privacy + Terms lines added. Tests: `referrals.test.js`.
 - [ ] **D22 Friend challenge** — same 10 questions via invite code.
 
 ### D-e. What makes them pay
