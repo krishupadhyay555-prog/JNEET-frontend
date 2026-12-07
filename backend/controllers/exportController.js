@@ -9,6 +9,8 @@
 import User from "../models/User.js";
 import Chat from "../models/Chat.js";
 import Note from "../models/Note.js";
+import Referral from "../models/Referral.js";
+import RewardGrant from "../models/RewardGrant.js";
 import AllIndiaMock from "../models/AllIndiaMock.js";
 import TestAttempt from "../models/TestAttempt.js";
 import AiUsage from "../models/AiUsage.js";
@@ -44,6 +46,10 @@ export const exportMyData = async (req, res, next) => {
       SupportMessage.find({ userId }).select("ref topic message status createdAt").lean(),
     ]);
     if (!user) return res.status(404).json({ success: false, error: "User not found." });
+    const [invites, rewards] = await Promise.all([
+      Referral.find({ referrerId: userId }).select("friendFirstName status countedAt createdAt").lean(),
+      RewardGrant.find({ userId }).select("kind days endAfter revokedAt createdAt").lean(),
+    ]);
     // No answer key in the export for a test still being taken, or for an
     // All-India Mock that hasn't closed (it would leak the key to others).
     const openMocks = new Set((await AllIndiaMock.find({
@@ -57,6 +63,7 @@ export const exportMyData = async (req, res, next) => {
       exportedAt: new Date().toISOString(),
       about: "Everything JNEET+ AI holds about your account. Payment card/UPI details are never stored by us (Razorpay handles them).",
       account: user, chats, notes, testAttempts: attempts, aiUsage: usage, payments, questionReports: reports, supportMessages: support,
+      friendsInvited: invites, freeDayRewards: rewards,
     });
     const day = new Date().toISOString().slice(0, 10);
     res.setHeader("Content-Type", "application/json; charset=utf-8");

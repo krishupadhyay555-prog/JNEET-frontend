@@ -7,7 +7,7 @@
 // ============================================================
 
 import { useEffect, useState } from "react";
-import { useParams, Link } from "react-router-dom";
+import { useParams, Link, useSearchParams } from "react-router-dom";
 import { CheckCircle2, XCircle } from "lucide-react";
 import { AuthShell, SubmitButton, Notice } from "../components/auth/AuthShell.jsx";
 import { Spinner } from "../components/ui/Spinner.jsx";
@@ -15,6 +15,7 @@ import { paymentApi } from "../api/paymentApi.js";
 import { isAppShell } from "../utils/appShell.js";
 import { loadCheckout, openCheckout, rupees, istDate } from "../utils/razorpay.js";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
+import { CreatorCodeField } from "../components/payments/CreatorCodeField.jsx";
 
 const NAMES = { pro: "Pro", elite: "Elite" };
 
@@ -28,6 +29,8 @@ export default function ParentPay() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [done, setDone] = useState(null);
+  const [params] = useSearchParams();
+  const [creator, setCreator] = useState(null);   // ₹50 off Exam Passes (server re-checks)
 
   useEffect(() => {
     let cancelled = false;
@@ -48,9 +51,10 @@ export default function ParentPay() {
     setBusy(true); setError("");
     try {
       if (!(await loadCheckout())) { setError("The payment page couldn't load. Please check your connection and try again."); return; }
-      const { data: order } = await paymentApi.parentOrder(token, planId);
       const shown = info.catalog.plans.find((p) => p.id === planId);
-      if (shown && order.amount !== (shown.current ?? shown.amount)) {
+      const code = shown?.duration === "pass" && creator ? creator.code : null;
+      const { data: order } = await paymentApi.parentOrder(token, planId, code);
+      if (shown && order.amount !== (shown.current ?? shown.amount) - (code ? creator.discount : 0)) {
         paymentApi.parentInfo(token).then((r) => setInfo(r.data)).catch(() => {});
         setError(`The price just changed to ${rupees(order.amount)} (early-bird seats are full). Press Pay again to continue at ${rupees(order.amount)}.`);
         return;
@@ -117,11 +121,13 @@ export default function ParentPay() {
                 onClick={() => setPlanId(p.id)}
                 className={`text-left rounded-xl border p-3 transition disabled:opacity-40 ${planId === p.id ? "border-[#0D9488] bg-[#F0FDFA]" : "border-[#EDE6F3] hover:border-[#0D9488]/50"}`}>
                 <span className="block text-sm font-semibold text-[#2D2A32]">{p.duration === "pass" ? p.label : `${NAMES[p.tier]} · 1 month`}</span>
-                <span className="block text-xs text-[#6B6572]">{rupees(p.current ?? p.amount)}{p.duration === "pass" ? ` · till ${istDate(p.endsAt)}` : ""}{p.early?.seatsLeft > 0 ? " · early-bird" : ""}</span>
+                <span className="block text-xs text-[#6B6572]">{rupees((p.current ?? p.amount) - (p.duration === "pass" && creator ? creator.discount : 0))}{p.duration === "pass" ? ` · till ${istDate(p.endsAt)}` : ""}{p.early?.seatsLeft > 0 ? " · early-bird" : ""}</span>
               </button>
             );
           })}
         </div>
+
+        {chosen?.duration === "pass" && <CreatorCodeField light initial={params.get("code")} onChange={setCreator} />}
 
         <ul className="text-xs text-[#6B6572] space-y-1">
           {(info.catalog.features[chosen?.tier] ?? []).map((f) => <li key={f}>• {f}</li>)}
@@ -135,7 +141,7 @@ export default function ParentPay() {
         </label>
 
         {error && <Notice tone="error">{error}</Notice>}
-        <SubmitButton loading={busy} loadingText="Opening payment…">Pay {chosen ? rupees(chosen.current ?? chosen.amount) : ""}</SubmitButton>
+        <SubmitButton loading={busy} loadingText="Opening payment…">Pay {chosen ? rupees((chosen.current ?? chosen.amount) - (chosen.duration === "pass" && creator ? creator.discount : 0)) : ""}</SubmitButton>
         <p className="text-[11px] text-center text-[#8B8594]">Secure payment by Razorpay (UPI, cards, netbanking). We never see your card or UPI details.</p>
       </form>
     );

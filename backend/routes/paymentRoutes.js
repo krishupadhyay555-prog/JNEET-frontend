@@ -20,9 +20,12 @@ const router = Router();
 const planIdSchema = z.enum(["pro_1m", "pro_4m", "elite_1m", "elite_4m", "jee_pass", "neet_pass"], {
   errorMap: () => ({ message: "Please choose a plan" }),
 });
-const orderSchema = z.object({ planId: planIdSchema }).strict();
+// Optional creator code (Exam Passes only) — the server decides the discount.
+const codeSchema = z.string().trim().max(16).regex(/^[A-Za-z0-9]*$/, "That code isn't valid.").optional();
+const orderSchema = z.object({ planId: planIdSchema, code: codeSchema }).strict();
 const parentOrderSchema = z.object({
   planId: planIdSchema,
+  code: codeSchema,
   isParent: z.literal(true, { errorMap: () => ({ message: "Please confirm you are the parent or guardian (18+)" }) }),
 }).strict();
 const verifySchema = z.object({

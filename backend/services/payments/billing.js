@@ -29,6 +29,7 @@
 //      mismatch) sets Payment.flag and emails the founder.
 // ============================================================
 
+import { resolveCreatorCode, startCommission, cancelCommission } from "../affiliates.js";
 import jwt from "jsonwebtoken";
 import Payment from "../../models/Payment.js";
 import WebhookEvent from "../../models/WebhookEvent.js";
@@ -70,6 +71,9 @@ function orderResponse(doc, plan, preview) {
     months: plan.months,
     newEnd: preview.end,
     newTier: preview.tier,
+    listAmount: doc.listAmount ?? doc.amount,
+    discount: doc.discount ?? 0,
+    code: doc.affiliateCode ?? null,
   };
 }
 
@@ -111,7 +115,7 @@ function daysAhead(date, now = new Date()) {
 // the order isn't paid within 30 min or the student opens another order.
 async function ensureCounter(plan) {
   if (await SeatCounter.exists({ _id: plan.id })) return;
-  const used = await Payment.countDocuments({ planId: plan.id, amount: plan.early.amount, appliedAt: { $ne: null }, status: { $ne: "refunded" } });
+  const used = await Payment.countDocuments({ planId: plan.id, $or: [{ amount: plan.early.amount, listAmount: null }, { listAmount: plan.early.amount }], appliedAt: { $ne: null }, status: { $ne: "refunded" } });
   await SeatCounter.updateOne({ _id: plan.id }, { $setOnInsert: { reserved: used } }, { upsert: true })
     .catch((err) => { if (err?.code !== 11000) throw err; });
 }
@@ -152,7 +156,7 @@ export async function currentPrice(plan) {
 }
 
 // ── Orders ───────────────────────────────────────────────────────
-export async function startOrder(user, planId, { payer }) {
+export async function startOrder(user, planId, { payer, code = null }) {
   if (!paymentsEnabled()) {
     throw new BillingError(503, "PAYMENTS_OFF", "Paid plans are not open yet. Please check back soon.");
   }
@@ -171,6 +175,13 @@ export async function startOrder(user, planId, { payer }) {
     throw new BillingError(409, "HIGHER_PLAN_ACTIVE",
       `${cap(current)} is already active${till}. You can buy ${cap(plan.tier)} after it ends.`);
   }
+  // Creator code (Exam Passes only): discount fixed here, never from the browser.
+  const { creator, error: codeError } = await resolveCreatorCode(code, base);
+  if (codeError) throw new BillingError(codeError.status, codeError.code, codeError.message);
+  const off = creator?.discount ?? 0;
+  const sameOrder = (o) => (o.affiliateCode ?? null) === (creator?.code ?? null)
+    && (o.amount === base.amount - off || (base.early && o.seatHeld && o.amount === base.early.amount - off));
+
   const preview = computeNewPeriod(user, plan.tier, plan.days, now);
   if (daysAhead(preview.end, now) > MAX_AHEAD_DAYS) {
     throw new BillingError(409, "TOO_FAR_AHEAD",
@@ -185,7 +196,7 @@ export async function startOrder(user, planId, { payer }) {
     userId: user._id, planId: plan.id, payer, status: "created", appliedAt: null,
     supersededAt: null, createdAt: { $gt: new Date(now.getTime() - REUSE_ORDER_MS) },
   }).sort({ createdAt: -1 }).lean();
-  if (open && (open.amount === base.amount || (base.early && open.seatHeld && open.amount === base.early.amount))) {
+  if (open && sameOrder(open)) {
     return { ...orderResponse(open, plan, preview), reused: true };
   }
 
@@ -203,7 +214,7 @@ export async function startOrder(user, planId, { payer }) {
     userId: user._id, planId: plan.id, payer, status: "created", appliedAt: null,
     supersededAt: null, createdAt: { $gt: new Date(now.getTime() - REUSE_ORDER_MS) },
   }).sort({ createdAt: -1 }).lean();
-  if (openNow && (openNow.amount === base.amount || (base.early && openNow.seatHeld && openNow.amount === base.early.amount))) {
+  if (openNow && sameOrder(openNow)) {
     await User.updateOne({ _id: user._id }, { $set: { payLockUntil: null } });
     return { ...orderResponse(openNow, plan, preview), reused: true };
   }
@@ -212,6 +223,8 @@ export async function startOrder(user, planId, { payer }) {
   let seatHeld = false;
   plan.amount = base.amount;
   if (base.early && (await takeSeat(base))) { seatHeld = true; plan.amount = base.early.amount; }
+  const listAmount = plan.amount;
+  plan.amount = Math.max(100, listAmount - off);
   const abort = async () => {
     await User.updateOne({ _id: user._id }, { $set: { payLockUntil: null } });
     if (seatHeld) await giveBackSeat(base.id);
@@ -222,7 +235,7 @@ export async function startOrder(user, planId, { payer }) {
     order = await rzp.createOrder({
       amount: plan.amount,
       receipt: `jn_${userId.slice(-10)}_${Date.now().toString(36)}`,
-      notes: { userId, planId: plan.id, payer },
+      notes: { userId, planId: plan.id, payer, ...(creator ? { code: creator.code } : {}) },
     });
   } catch (err) {
     await abort();
@@ -240,7 +253,9 @@ export async function startOrder(user, planId, { payer }) {
     userId: user._id, payer, planId: plan.id, tier: plan.tier, days: plan.days,
     exam, pass: plan.duration === "pass", passEndsAt: plan.duration === "pass" ? new Date(plan.endsAt) : null,
     amount: plan.amount, currency: "INR", orderId: order.id, seatHeld,
-    events: [ev("order_created", payer, seatHeld ? "early-bird seat held" : "")],
+    listAmount, discount: listAmount - plan.amount,
+    ...(creator ? { affiliateId: creator.id, affiliateCode: creator.code, commission: { percent: creator.percent } } : {}),
+    events: [ev("order_created", payer, [seatHeld ? "early-bird seat held" : "", creator ? `creator code ${creator.code}` : ""].filter(Boolean).join("; "))],
   });
   } catch (err) {
     // No Payment doc → the sweeper could never free this seat: free it now.
@@ -397,6 +412,7 @@ export async function applyPaid(paymentDocId, { paymentId, method, email, source
   );
   console.log(`[pay] applied ${done.orderId} (${done.planId}) via ${source}`);
   sendReceipt(done).catch(() => {});
+  await startCommission(done).catch((e) => console.error("[affiliate] commission:", e.message));
   await checkForDuplicate(done);
   return done;
 }
@@ -406,7 +422,7 @@ export async function applyPaid(paymentDocId, { paymentId, method, email, source
 // the money is still honoured and the founder is told.
 async function keepEarlySeat(doc) {
   const plan = getPlan(doc.planId);
-  if (!plan?.early || doc.amount !== plan.early.amount || doc.seatHeld) return;
+  if (!plan?.early || (doc.listAmount ?? doc.amount) !== plan.early.amount || doc.seatHeld) return;
   await ensureCounter(plan);
   const c = await SeatCounter.findOneAndUpdate({ _id: plan.id }, { $inc: { reserved: 1 } }, { returnDocument: "after" });
   const over = (c?.reserved ?? 0) > plan.early.seats;
@@ -453,6 +469,7 @@ async function handleRefund(evt) {
   if (doc.status === "refunded") return 200;
   const full = Number(refund.amount) >= doc.amount;
 
+  await cancelCommission(doc._id, full ? "refunded" : "partly refunded");
   if (!full || !doc.appliedAt) {
     await Payment.updateOne({ _id: doc._id }, { $set: { flag: "refund" }, $push: { events: ev("refund", "webhook", `${refund.id} ₹${refund.amount / 100}${full ? "" : " (partial)"}`) } });
     alertFounder("Refund recorded", [`Order ${doc.orderId}: refund ${refund.id} of ₹${refund.amount / 100}.`, full ? "Plan had not been activated." : "Partial refund — the plan was left as it is."]);
@@ -476,6 +493,7 @@ async function markRefunded(doc, flag, note) {
     { projection: { _id: 1 } }
   );
   if (!won) return false;
+  await cancelCommission(doc._id, flag === "dispute" ? "chargeback lost" : "refunded");
   const freed = await Payment.updateOne({ _id: doc._id, seatHeld: true }, { $set: { seatHeld: false } });
   if (freed.modifiedCount === 1) await giveBackSeat(doc.planId);
   return true;

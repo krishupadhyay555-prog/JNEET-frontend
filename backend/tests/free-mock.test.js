@@ -209,3 +209,14 @@ describe("moving the sitting into a new account", () => {
     expect((await client().post("/api/free-mock/claim")).status).toBe(401);
   });
 });
+
+describe("share card data (strongest chapter)", () => {
+  it("is the chapter with most right answers (≥ 2); null when none", () => {
+    const mk = (chapter) => ({ subject: "Physics", chapter, type: "mcq", options: ["a", "b", "c", "d"], correctIndex: 1 });
+    const qs = [mk("Optics"), mk("Optics"), mk("Waves"), mk("Waves"), mk("Waves")];
+    const ans = [{ i: 0, selectedIndex: 1 }, { i: 1, selectedIndex: 1 }, { i: 2, selectedIndex: 1 }, { i: 3, selectedIndex: 1 }, { i: 4, selectedIndex: 0 }];
+    const t = { exam: "JEE", startedAt: new Date(), submittedAt: new Date(), durationMinutes: 30 };
+    expect(scoreQuick(qs, ans, t).result.topChapter).toBe("Optics");          // 2 right, 0 wrong beats 2 right, 1 wrong
+    expect(scoreQuick(qs, [{ i: 0, selectedIndex: 1 }], t).result.topChapter).toBeNull();
+  });
+});

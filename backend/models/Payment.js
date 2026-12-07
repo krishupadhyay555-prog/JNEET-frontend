@@ -39,6 +39,25 @@ const paymentSchema = new mongoose.Schema(
     supersededAt: { type: Date, default: null },       // student opened a different plan afterwards
     flag:      { type: String, enum: ["possible_duplicate", "superseded_paid", "refund", "mismatch", "dispute", "early_seat_over", null], default: null },
     seatHeld:  { type: Boolean, default: false },      // holds one early-bird seat (SeatCounter)
+    // Creator (affiliate) code — Exam Passes only. Discount decided on the
+    // server when the order is created; commission = % of what was paid.
+    listAmount:    { type: Number, default: null },    // price before the creator discount (paise)
+    discount:      { type: Number, default: 0 },       // paise
+    affiliateId:   { type: mongoose.Schema.Types.ObjectId, ref: "Affiliate", default: null },
+    affiliateCode: { type: String, default: null },
+    commission: {
+      type: new mongoose.Schema({
+        percent:   Number,
+        amount:    Number,                             // paise
+        status:    { type: String, enum: ["pending", "paid", "cancelled"] },
+        payableAt: Date,                               // after the refund window
+        paidAt:    Date,
+        cancelledAt: Date,
+        cancelReason: String,
+        paidAfterCancel: Boolean,                      // refund came after the founder paid it out
+      }, { _id: false }),
+      default: null,
+    },
     events: {
       type: [{ _id: false, at: Date, type: { type: String }, source: String, note: String }],
       default: [],
@@ -59,6 +78,7 @@ const paymentSchema = new mongoose.Schema(
 
 paymentSchema.index({ paymentId: 1 }, { unique: true, partialFilterExpression: { paymentId: { $type: "string" } } });
 paymentSchema.index({ userId: 1, createdAt: -1 });
+paymentSchema.index({ affiliateId: 1, createdAt: -1 }, { partialFilterExpression: { affiliateId: { $type: "objectId" } } });
 paymentSchema.index({ status: 1, appliedAt: 1, createdAt: 1 }); // reconciliation sweep
 paymentSchema.index({ seatHeld: 1, appliedAt: 1, createdAt: 1 }, { partialFilterExpression: { seatHeld: true } });
 

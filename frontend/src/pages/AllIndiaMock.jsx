@@ -6,7 +6,7 @@
 //  code (#K7Q2). Answers and review open for everyone when it closes.
 // ============================================================
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft, Trophy, Clock, Users, Medal, CalendarDays, CheckCircle2, Lock, BarChart3 } from "lucide-react";
 import { useGoBack } from "../hooks/useGoBack.js";
@@ -14,6 +14,7 @@ import { allIndiaApi } from "../api/testApi.js";
 import { Spinner } from "../components/ui/Spinner.jsx";
 import toast from "react-hot-toast";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
+import { ShareScoreButton } from "../components/share/ShareScoreButton.jsx";
 
 const IST = { timeZone: "Asia/Kolkata" };
 const fmtDay = (d) => new Date(d).toLocaleDateString("en-IN", { ...IST, weekday: "long", day: "numeric", month: "short" });
@@ -48,7 +49,7 @@ function Stat({ icon, label, value }) {
   );
 }
 
-function Leaderboard({ mockId, title }) {
+function Leaderboard({ mockId, title, exam }) {
   const [lb, setLb] = useState(null);
   useEffect(() => {
     let cancelled = false;
@@ -74,6 +75,7 @@ function Leaderboard({ mockId, title }) {
             <div><p className="text-2xl font-bold tabular-nums">{lb.me.percentile}</p><p className="text-[10px] text-gray-600">percentile</p></div>
           </div>
           <p className="text-[10px] text-gray-600 mt-2 text-center">Your code on the list: <span className="font-semibold text-fg-primary">{lb.me.code}</span></p>
+          {lb.final && <AllIndiaShare lb={lb} exam={exam} />}
         </div>
       )}
       <div className="grid grid-cols-3 gap-2">
@@ -218,13 +220,13 @@ export default function AllIndiaMock() {
             {(mine?.status === "submitted" || status === "closed") && (
               <section className="glass-panel rounded-2xl p-5">
                 <p className="text-sm font-semibold mb-3">All-India rank list</p>
-                <Leaderboard mockId={cur.id} />
+                <Leaderboard mockId={cur.id} exam={cur.examMode} />
               </section>
             )}
 
             {data.last?.mine?.status === "submitted" && (
               <section className="glass-panel rounded-2xl p-5">
-                <Leaderboard mockId={data.last.id} title={`Last week: ${data.last.title}`} />
+                <Leaderboard mockId={data.last.id} exam={data.last.examMode} title={`Last week: ${data.last.title}`} />
               </section>
             )}
 
@@ -243,4 +245,13 @@ export default function AllIndiaMock() {
       </div>
     </div>
   );
+}
+
+// Share card for the final All-India result (rank + percentile are real).
+function AllIndiaShare({ lb, exam }) {
+  const card = useMemo(() => ({
+    exam, label: "All-India Mock", marks: lb.me.marks, maxMarks: lb.maxMarks,
+    rank: lb.me.rank, participants: lb.participants, percentile: lb.me.percentile, date: new Date(),
+  }), [lb, exam]);
+  return <ShareScoreButton card={card} className="w-full mt-3" />;
 }

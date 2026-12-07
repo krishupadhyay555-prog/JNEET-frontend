@@ -35,6 +35,7 @@ import pyqRoutes     from "./routes/pyqRoutes.js";
 import allIndiaRoutes from "./routes/allIndiaRoutes.js";
 import recapRoutes   from "./routes/recapRoutes.js";
 import consentRoutes from "./routes/consentRoutes.js";
+import referralRoutes from "./routes/referralRoutes.js";
 import paymentRoutes from "./routes/paymentRoutes.js";
 import adminRoutes   from "./routes/adminRoutes.js";
 import supportRoutes from "./routes/supportRoutes.js";
@@ -113,6 +114,7 @@ app.use("/api/recap",   protect, userLimiter, recapRoutes);
 app.use("/api/mistakes", protect, userLimiter, mistakeRoutes);
 app.use("/api/pyq-explain", protect, heavyLimiter, pyqExplainRoutes);
 app.use("/api/admin",   protect, userLimiter, requireAdmin, adminRoutes); // founder only (ADMIN_EMAILS)
+app.use("/api/referral", referralRoutes);  // invite friends (own limiters inside)
 app.use("/api/payments", paymentRoutes);  // web-only checkout; own auth/limiters inside
 app.use("/api/free-mock", freeMockRoutes);  // public Free Quick Mock (guest cookie, captcha, own limiters)
 app.use("/api/support", supportRoutes);     // public Contact form (captcha + own limiter)

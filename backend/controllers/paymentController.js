@@ -65,7 +65,7 @@ export const createOrder = async (req, res, next) => {
         error: "Students under 18 can't pay by themselves. Send the payment link to your parent or guardian instead.",
       });
     }
-    const order = await startOrder(user, req.body.planId, { payer: "student" });
+    const order = await startOrder(user, req.body.planId, { payer: "student", code: req.body.code });
     return res.status(201).json({
       success: true, ...order,
       prefill: { name: user.name, email: user.email },
@@ -96,7 +96,7 @@ export const describeParent = async (req, res, next) => {
 export const parentOrder = async (req, res, next) => {
   try {
     const user = await userFromParentToken(req.params.token);
-    const order = await startOrder(user, req.body.planId, { payer: "parent" });
+    const order = await startOrder(user, req.body.planId, { payer: "parent", code: req.body.code });
     return res.status(201).json({ success: true, ...order, prefill: {}, description: describe(order) });
   } catch (err) { return fail(res, err, next); }
 };

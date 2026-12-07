@@ -4,9 +4,11 @@ import "./index.css";
 import App from "./App.jsx";
 import { detectAppShell } from "./utils/appShell.js";
 import { captureSource } from "./utils/signupSource.js";
+import { captureRef } from "./utils/referralRef.js";
 
 detectAppShell(); // before the first render: hides every payment UI inside the Play Store app
 captureSource(); // remember ?utm_* / ?src= for the sign-up
+captureRef();    // and ?ref=CODE (invite / creator code)
 
 // After a new deploy, an open tab may ask for an old page chunk that no
 // longer exists ("Failed to fetch dynamically imported module"). Reload

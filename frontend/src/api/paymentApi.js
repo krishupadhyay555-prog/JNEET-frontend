@@ -9,11 +9,11 @@ const t = (token) => encodeURIComponent(token);
 export const paymentApi = {
   plans:      ()              => api.get("/payments/plans"),
   mine:       ()              => api.get("/payments/me"),
-  order:      (planId)        => api.post("/payments/order", { planId }),
+  order:      (planId, code)  => api.post("/payments/order", { planId, ...(code ? { code } : {}) }),
   verify:     (data)          => api.post("/payments/verify", data),
   parentLink: ()              => api.post("/payments/parent-link"),
   // parent side (public, token in the shared link)
   parentInfo:   (token)         => api.get(`/payments/parent/${t(token)}`),
-  parentOrder:  (token, planId) => api.post(`/payments/parent/${t(token)}/order`, { planId, isParent: true }),
+  parentOrder:  (token, planId, code) => api.post(`/payments/parent/${t(token)}/order`, { planId, isParent: true, ...(code ? { code } : {}) }),
   parentVerify: (token, data)   => api.post(`/payments/parent/${t(token)}/verify`, data),
 };

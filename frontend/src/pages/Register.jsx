@@ -7,7 +7,7 @@
 //          driven by the server's `resendAfter`.
 // ============================================================
 
-import { useRef, useState, useMemo }      from "react";
+import { useRef, useState, useMemo, useEffect } from "react";
 import { useNavigate, useLocation, Link } from "react-router-dom";
 import toast                              from "react-hot-toast";
 import { useAuth }        from "../context/AuthContext.jsx";
@@ -23,6 +23,8 @@ import { useCountdown }   from "../hooks/useCountdown.js";
 import { Eye, EyeOff, ArrowLeft } from "lucide-react";
 import { deviceId } from "../utils/deviceId.js";
 import { signupSource } from "../utils/signupSource.js";
+import { readRef } from "../utils/referralRef.js";
+import { referralApi } from "../api/referralApi.js";
 import { store, FM_PENDING } from "../api/freeMockApi.js";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -96,6 +98,16 @@ export default function Register() {
   );
   const [resending, setResending] = useState(false);
   const captchaRef = useRef(null);
+
+  // Came through a friend's / creator's link: show who invited them.
+  const [invite, setInvite] = useState(null);
+  useEffect(() => {
+    const code = readRef();
+    if (!code) return undefined;
+    let off = false;
+    referralApi.lookup(code).then(({ data }) => { if (!off) setInvite(data); }).catch(() => {});
+    return () => { off = true; };
+  }, []);
   const [cooldown,  startCooldown] = useCountdown(arrived ? 0 : 0);
 
   const age     = useMemo(() => ageFromDob(form.dateOfBirth), [form.dateOfBirth]);
@@ -123,7 +135,7 @@ export default function Register() {
         dateOfBirth: form.dateOfBirth,
         acceptTerms: true,
         ...(deviceId() ? { deviceId: deviceId() } : {}),
-        ...(signupSource() ? { source: signupSource() } : {}),
+        ...((signupSource() || readRef()) ? { source: { ...(signupSource() ?? {}), ...(readRef() ? { ref: readRef() } : {}) } } : {}),
         ...(isMinor ? { parentEmail: form.parentEmail.trim().toLowerCase() } : {}),
       }));
 
@@ -263,6 +275,13 @@ export default function Register() {
       footer={<>Already have an account? <Link to="/login" className="text-[#0F766E] hover:text-[#115E59] font-medium">Log in</Link></>}
     >
       {formErr ? <Notice tone="error">{formErr}</Notice> : null}
+      {invite?.kind === "referral" ? (
+        <Notice tone="info">
+          {invite.inviter} invited you. Verify your email and finish one test (answer 5+ questions) — you get {invite.friendDays} days of Pro free.
+        </Notice>
+      ) : invite?.kind === "affiliate" ? (
+        <Notice tone="info">Creator code {invite.code} saved — ₹50 off an Exam Pass at checkout.</Notice>
+      ) : null}
 
       <form onSubmit={submitDetails} noValidate className="space-y-4">
         <Captcha ref={captchaRef} />

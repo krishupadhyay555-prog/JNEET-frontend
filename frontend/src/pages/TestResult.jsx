@@ -15,7 +15,7 @@
 //  list — UNCHANGED from v3.
 // ============================================================
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, Trophy, Lock } from "lucide-react";
 import { testApi } from "../api/testApi.js";
@@ -26,6 +26,8 @@ import { DeepAnalysis } from "../components/tests/DeepAnalysis.jsx";
 import { AiCoach } from "../components/tests/AiCoach.jsx";
 import { Spinner } from "../components/ui/Spinner.jsx";
 import toast from "react-hot-toast";
+import { ShareScoreButton } from "../components/share/ShareScoreButton.jsx";
+import { cardFromAttempt } from "../utils/scoreCard.js";
 
 export default function TestResult() {
   const { attemptId } = useParams();
@@ -33,6 +35,7 @@ export default function TestResult() {
 
   const [attempt, setAttempt] = useState(null);
   const [loading, setLoading] = useState(true);
+  const shareCard = useMemo(() => cardFromAttempt(attempt), [attempt]);
 
   useEffect(() => {
     let cancelled = false;
@@ -106,6 +109,7 @@ export default function TestResult() {
           </p>
         )}
         <ResultSummary attempt={attempt} />
+        {shareCard && <ShareScoreButton card={shareCard} className="w-full" />}
         <PredictedRank attempt={attempt} />
         {attempt.mode === "test" && !reviewLocked && <AiCoach attemptId={attemptId} />}
         {attempt.mode === "test" && !reviewLocked && <DeepAnalysis attemptId={attemptId} />}

@@ -104,6 +104,11 @@ const userSchema = new mongoose.Schema(
     signupDevice: { type: String, default: null, select: false },
     // Where the student came from (utm / src, e.g. "free-mock"), for marketing reports.
     signupSource: { type: Object, default: null },
+    // Invite programme: this student's own code (made on first use), the
+    // friend code they signed up with, and a creator code from their link.
+    referralCode: { type: String, default: undefined },
+    referredBy:   { type: new mongoose.Schema({ code: String, userId: mongoose.Schema.Types.ObjectId }, { _id: false }), default: null },
+    affiliateRef: { type: String, default: null },
     signupTicketHash: { type: String, default: null, select: false }, // code works only in the signup browser
     consent:     { type: consentSchema, default: () => ({}) },
 
@@ -220,6 +225,7 @@ userSchema.index(
 // Parent-consent link lookups
 userSchema.index({ "consent.parentTokenHash": 1 }, { sparse: true });
 // New-account caps per network / device (anti free-AI farming).
+userSchema.index({ referralCode: 1 }, { unique: true, sparse: true });
 userSchema.index({ signupNet: 1, createdAt: -1 }, { sparse: true });
 userSchema.index({ signupDevice: 1, createdAt: -1 }, { sparse: true });
 userSchema.index({ "consent.parentRevokeTokenHash": 1 }, { sparse: true });
