@@ -62,7 +62,7 @@ export async function lookupCode(raw) {
   const u = await User.findOne({ referralCode: code, isActive: { $ne: false } }).select("name").lean();
   if (u) return { kind: "referral", code, inviter: firstName(u.name), friendDays: FRIEND_DAYS };
   const a = await Affiliate.findOne({ code, active: true }).select("code").lean();
-  if (a) return { kind: "affiliate", code };
+  if (a) return { kind: "affiliate", code, discount: 5000, passesOnly: true };
   return null;
 }
 

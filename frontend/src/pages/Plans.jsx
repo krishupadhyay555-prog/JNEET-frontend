@@ -18,6 +18,7 @@ import { Spinner } from "../components/ui/Spinner.jsx";
 import { isAppShell } from "../utils/appShell.js";
 import { loadCheckout, openCheckout, rupees, istDate } from "../utils/razorpay.js";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
+import { CreatorCodeField } from "../components/payments/CreatorCodeField.jsx";
 
 const TIER_META = {
   free:  { name: "Free",  icon: Leaf,  tone: "text-emerald-600 bg-emerald-500/10" },
@@ -66,6 +67,7 @@ export default function Plans() {
   const [success, setSuccess] = useState(null);
   const [link, setLink] = useState(null);
   const [linkBusy, setLinkBusy] = useState(false);
+  const [creator, setCreator] = useState(null);   // { code, discount } — Exam Passes only
 
   const loadMe = useCallback(async () => {
     const r = await paymentApi.mine();
@@ -98,10 +100,11 @@ export default function Plans() {
     try {
       const ok = await loadCheckout();
       if (!ok) { toast.error("The payment window didn't open. Check your internet and try again."); return; }
-      const { data: order } = await paymentApi.order(plan.id);
+      const code = plan.duration === "pass" && creator ? creator.code : null;
+      const { data: order } = await paymentApi.order(plan.id, code);
       // Early-bird seats can run out between page load and tap: never open
       // the payment window at a price the student wasn't shown.
-      if (order.amount !== (plan.current ?? plan.amount)) {
+      if (order.amount !== (plan.current ?? plan.amount) - (code ? creator.discount : 0)) {
         paymentApi.plans().then((p) => setCatalog(p.data)).catch(() => {});
         toast(`The price just changed to ${rupees(order.amount)} (early-bird seats are full). Tap again to pay ${rupees(order.amount)}.`, { duration: 9000 });
         return;
@@ -140,12 +143,14 @@ export default function Plans() {
     }
   };
 
+  const parentUrl = link ? (creator ? `${link.url}${link.url.includes("?") ? "&" : "?"}code=${creator.code}` : link.url) : "";
+
   const shareLink = async () => {
     const text = "JNEET+ AI plan payment link (valid for 7 days):";
     if (navigator.share) {
-      try { await navigator.share({ title: "JNEET+ AI plan", text, url: link.url }); return; } catch { /* cancelled */ }
+      try { await navigator.share({ title: "JNEET+ AI plan", text, url: parentUrl }); return; } catch { /* cancelled */ }
     }
-    try { await navigator.clipboard.writeText(link.url); toast.success("Link copied"); } catch { toast.error("Couldn't copy — please select the link and copy it."); }
+    try { await navigator.clipboard.writeText(parentUrl); toast.success("Link copied"); } catch { toast.error("Couldn't copy — please select the link and copy it."); }
   };
 
   const plansFor = (tier) => catalog?.plans.find((p) => p.tier === tier && p.duration === "1m");
@@ -258,17 +263,19 @@ export default function Plans() {
                   <h2 className="text-sm font-bold">Exam passes — pay once, till your exam</h2>
                   <p className="text-[11px] text-gray-600">Everything in Pro + deep test analysis. No renewal.</p>
                 </div>
+                <CreatorCodeField onChange={setCreator} />
                 <div className="grid sm:grid-cols-2 gap-3">
                   {passes.map((p) => {
                     const mine = p.exam === examMode;
-                    const price = p.current ?? p.amount;
+                    const listPrice = p.current ?? p.amount;
+                    const price = listPrice - (creator?.discount ?? 0);
                     const early = p.early && p.early.seatsLeft > 0;
                     return (
                       <div key={p.id} className={`glass-panel rounded-2xl p-4 flex flex-col ${mine ? "ring-1 ring-teal-600/50" : "opacity-70"}`}>
                         <p className="font-semibold text-sm">{p.label}</p>
                         <p className="text-2xl font-bold mt-1">
                           {rupees(price)}
-                          {early && <span className="ml-2 text-sm font-medium text-gray-500 line-through">{rupees(p.amount)}</span>}
+                          {(early || creator) && <span className="ml-2 text-sm font-medium text-gray-500 line-through">{rupees(creator ? listPrice : p.amount)}</span>}
                         </p>
                         <p className="text-[11px] text-gray-600">Valid till {istDate(p.endsAt)} · ≈ {rupees(Math.round(price / Math.max(1, p.months)))}/month</p>
                         {early && <p className="text-[11px] font-semibold text-teal-700 mt-1">Early-bird price · {p.early.seatsLeft} of {p.early.seats} seats left</p>}
@@ -278,7 +285,7 @@ export default function Plans() {
                               className="mt-3 w-full text-xs font-semibold py-2.5 rounded-xl bg-teal-600 text-white hover:bg-teal-700 disabled:opacity-50 transition flex items-center justify-center gap-2">
                               {busy === p.id ? <><Spinner size={13} /> {confirming ? "Confirming…" : "Opening…"}</> : me.plan === "elite" ? "Elite already active" : `Get the pass · ${rupees(price)}`}
                             </button>
-                          ) : <p className="mt-3 text-[11px] text-center text-gray-600">Parent se pay karwao ↓</p>
+                          ) : <p className="mt-3 text-[11px] text-center text-gray-600">Ask a parent to pay ↓</p>
                         ) : <p className="mt-3 text-[11px] text-gray-600">For {p.exam} students.</p>}
                       </div>
                     );
@@ -306,12 +313,12 @@ export default function Plans() {
               </p>
               {link ? (
                 <div className="space-y-2">
-                  <div className="text-[11px] break-all rounded-xl bg-bg-panel border border-bg-border px-3 py-2 select-all">{link.url}</div>
+                  <div className="text-[11px] break-all rounded-xl bg-bg-panel border border-bg-border px-3 py-2 select-all">{parentUrl}</div>
                   <div className="flex gap-2">
                     <button onClick={shareLink} className="flex-1 text-xs font-semibold py-2 rounded-xl bg-violet-600 text-white hover:bg-violet-700 transition flex items-center justify-center gap-1.5"><Share2 size={13} /> Share</button>
-                    <a href={`https://wa.me/?text=${encodeURIComponent(`JNEET+ AI plan payment link (valid for 7 days): ${link.url}`)}`} target="_blank" rel="noopener noreferrer"
+                    <a href={`https://wa.me/?text=${encodeURIComponent(`JNEET+ AI plan payment link (valid for 7 days): ${parentUrl}`)}`} target="_blank" rel="noopener noreferrer"
                       className="flex-1 text-xs font-semibold py-2 rounded-xl border border-bg-border hover:bg-bg-hover transition flex items-center justify-center gap-1.5">WhatsApp</a>
-                    <button onClick={async () => { try { await navigator.clipboard.writeText(link.url); toast.success("Link copied"); } catch { toast.error("Couldn't copy"); } }}
+                    <button onClick={async () => { try { await navigator.clipboard.writeText(parentUrl); toast.success("Link copied"); } catch { toast.error("Couldn't copy"); } }}
                       aria-label="Copy link" className="px-3 text-xs rounded-xl border border-bg-border hover:bg-bg-hover transition"><Copy size={13} /></button>
                   </div>
                   <p className="text-[10px] text-gray-600">Valid till {istDate(link.expiresAt)}.</p>
