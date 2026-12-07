@@ -212,6 +212,9 @@ export function scoreQuick(questions, answers, { exam, startedAt, submittedAt, d
     .filter((c) => c.wrong + c.skipped > 0)
     .sort((x, y) => (y.wrong * 2 + y.skipped) - (x.wrong * 2 + x.skipped) || x.correct - y.correct || x.chapter.localeCompare(y.chapter))
     .slice(0, 3);
+  // Strongest chapter (for the share card): most right answers, at least 2, fewest wrong.
+  const best = [...chapters.values()].filter((c) => c.correct >= 2)
+    .sort((x, y) => y.correct - x.correct || x.wrong - y.wrong || x.chapter.localeCompare(y.chapter))[0];
   const limitSec = durationMinutes * 60;
   const tookSec = Math.max(0, Math.round((new Date(submittedAt) - new Date(startedAt)) / 1000));
   return {
@@ -223,6 +226,7 @@ export function scoreQuick(questions, answers, { exam, startedAt, submittedAt, d
       timeTakenSec: Math.min(tookSec, limitSec + 120), timeLimitSec: limitSec,
       subjects: [...subjects.values()],
       weakChapters,
+      topChapter: best ? best.chapter : null,
     },
   };
 }

@@ -17,6 +17,7 @@ import { predictJee, predictNeet } from "../utils/rankPredict.js";
 import { freeMockApi, store, FM_ACTIVE, rememberFreeMockSource } from "../api/freeMockApi.js";
 import { EXAMS, friendly, fmtTime } from "../components/freemock/shared.js";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
+import { ShareScoreButton } from "../components/share/ShareScoreButton.jsx";
 
 // The CBT screen (with the maths renderer) is a separate chunk, fetched
 // while the student is still choosing the exam — fast on Slow 3G.
@@ -112,6 +113,9 @@ function Result({ r, onRetake }) {
     } catch { return null; }
   }, [r]);
   const cta = isLoggedIn ? "/dashboard" : "/register";
+  const shareCard = useMemo(() => ({
+    exam: r.exam, label: "Free Quick Mock", marks: r.marks, maxMarks: r.maxMarks, topChapter: r.topChapter ?? null, date: new Date(),
+  }), [r]);
 
   return (
     <div className="max-w-3xl mx-auto px-5 pt-10 pb-16">
@@ -124,6 +128,7 @@ function Result({ r, onRetake }) {
           {rank ? <Stat label={rank.label} value={`~${rank.value.toLocaleString("en-IN")}`} /> : null}
         </div>
         <p className="text-[13px] text-[#6E6A76] mt-3">{r.correct} right · {r.wrong} wrong · {r.skipped} skipped. Rank is a rough estimate from a short test, scaled to the full paper.</p>
+        <ShareScoreButton card={shareCard} className="mt-4 w-full sm:w-auto bg-white !border-[#E2DED6] text-[#17161C]" />
       </div>
 
       <h2 className="text-[18px] font-bold mt-8 mb-3 text-[#17161C]">Subject-wise</h2>
