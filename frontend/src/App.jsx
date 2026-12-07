@@ -11,6 +11,7 @@ import { lazy, Suspense, useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import { Toaster }          from "react-hot-toast";
 import ConnectionStatus     from "./components/ui/ConnectionStatus";
+import Canonical            from "./components/seo/Canonical";
 import { AuthProvider, useAuth } from "./context/AuthContext.jsx";
 import { ChatProvider }     from "./context/ChatContext.jsx";
 import { ThemeProvider, useTheme } from "./context/ThemeContext.jsx";
@@ -196,6 +197,7 @@ export default function App() {
           <Toaster position="top-center" toastOptions={TOAST_CONFIG} />
           <ConnectionStatus />
           <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+            <Canonical />
             <FreeMockClaimer />
             <ChatScope>
             <RouteTracker />

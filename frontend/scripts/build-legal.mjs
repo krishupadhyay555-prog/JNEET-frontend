@@ -13,6 +13,10 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const paras = (arr = []) => arr.map((t) => `<p>${esc(t)}</p>`).join("\n");
 const list = (arr = []) => (arr.length ? `<ul>${arr.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : "");
 
+// The static .html copy (used by Razorpay/print) is the same text as the
+// app route, so it points Google to the route as the one to index.
+const ROUTE = { "privacy.html": "privacy", "terms.html": "terms", "refund-policy.html": "refund", "delivery-policy.html": "delivery" };
+
 function page(doc) {
   const body = doc.sections
     .map((s) => `<h2>${esc(s.h)}</h2>\n${paras(s.p)}\n${list(s.ul)}\n${paras(s.p2)}`)
@@ -27,7 +31,7 @@ function page(doc) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(doc.title)} — ${esc(BUSINESS.product)}</title>
 <meta name="description" content="${esc(doc.title)} for ${esc(BUSINESS.product)}.">
-<link rel="canonical" href="${esc(BUSINESS.website)}/${doc.file}">
+<link rel="canonical" href="${esc(BUSINESS.website)}/${ROUTE[doc.file] || doc.file}">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fdfbfc;color:#2d2a32;line-height:1.7;padding:40px 20px 80px}
