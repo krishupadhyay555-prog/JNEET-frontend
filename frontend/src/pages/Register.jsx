@@ -277,7 +277,7 @@ export default function Register() {
       {formErr ? <Notice tone="error">{formErr}</Notice> : null}
       {invite?.kind === "referral" ? (
         <Notice tone="info">
-          {invite.inviter} invited you. Verify your email and finish one test — you get {invite.friendDays} days of Pro free.
+          {invite.inviter} invited you. Verify your email and finish one test (answer 5+ questions) — you get {invite.friendDays} days of Pro free.
         </Notice>
       ) : invite?.kind === "affiliate" ? (
         <Notice tone="info">Creator code {invite.code} saved — ₹50 off an Exam Pass at checkout.</Notice>

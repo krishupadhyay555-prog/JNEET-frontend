@@ -7,7 +7,7 @@ import User from "../models/User.js";
 import TestAttempt from "../models/TestAttempt.js";
 import Referral from "../models/Referral.js";
 import RewardGrant from "../models/RewardGrant.js";
-import { abuseCheck, grantDays, maybeCountReferral, revokeReferral, approveReferral, MAX_COUNTED_PER_MONTH } from "../services/referrals.js";
+import { abuseCheck, grantDays, maybeCountReferral, revokeReferral, approveReferral, settleInviter, MAX_COUNTED_PER_MONTH } from "../services/referrals.js";
 
 vi.hoisted(() => { process.env.ADMIN_EMAILS = "boss@example.com"; });
 vi.mock("../services/emailService.js", async (orig) => (await import("./mailbox.js")).mailMock(orig));
@@ -30,10 +30,10 @@ async function friendOf(code, overrides = {}) {
   const s = await signedInClient({ name: "Asha Verma", email: gmail(), deviceId: `dev-friend-${(dev += 1)}`, source: { ref: code.toLowerCase() }, ...overrides });
   return { ...s, user: await User.findOne({ email: s.body.email }) };
 }
-async function finishTest(c, user, mode = "test") {
-  const q = { questionId: new mongoose.Types.ObjectId(), subject: "Physics", chapter: "Optics", type: "mcq", questionText: "q", options: ["a", "b", "c", "d"], correctIndex: 1 };
-  const t = await TestAttempt.create({ userId: user._id, examMode: "NEET", subject: "Physics", chapter: "Optics", mode, questions: [q], totalQuestions: 1, maxMarks: 4 });
-  const r = await c.post(`/api/test/${t._id}/submit`).send({ answers: [{ questionId: String(q.questionId), selectedIndex: 1 }] });
+async function finishTest(c, user, mode = "test", answered = 6) {
+  const qs = Array.from({ length: 6 }, () => ({ questionId: new mongoose.Types.ObjectId(), subject: "Physics", chapter: "Optics", type: "mcq", questionText: "q", options: ["a", "b", "c", "d"], correctIndex: 1 }));
+  const t = await TestAttempt.create({ userId: user._id, examMode: "NEET", subject: "Physics", chapter: "Optics", mode, questions: qs, totalQuestions: qs.length, maxMarks: 4 * qs.length });
+  const r = await c.post(`/api/test/${t._id}/submit`).send({ answers: qs.slice(0, answered).map((q, i) => ({ questionId: String(q.questionId), selectedIndex: i % 2 })) });
   expect(r.status).toBe(200);
 }
 const planOf = (email) => User.findOne({ email }).select("plan planExpiresAt planPassUntil").lean();
@@ -201,5 +201,32 @@ describe("founder approve / revoke", () => {
     expect((await boss.c.post(`/api/admin/referrals/${ref._id}/revoke`)).status).toBe(200);
     expect((await a.c.get("/api/admin/referrals")).status).toBe(404);
     expect(await maybeCountReferral(f.user._id)).toBeNull();
+  });
+});
+
+describe("hardening", () => {
+  it("an empty or near-empty submit doesn't count; a real test later does", async () => {
+    const a = await inviter();
+    const f = await friendOf(a.code);
+    await finishTest(f.c, f.user, "test", 1);
+    await finishTest(f.c, f.user, "test", 4);
+    expect((await Referral.findOne({ friendId: f.user._id })).status).toBe("pending");
+    await finishTest(f.c, f.user, "test", 5);
+    expect((await Referral.findOne({ friendId: f.user._id })).status).toBe("counted");
+  });
+
+  it("two settle runs at the same instant pay one 3-friend step only once", async () => {
+    const a = await inviter();
+    for (let i = 0; i < 3; i += 1) {
+      const f = await friendOf(a.code, { name: `Duo${"klm"[i]} Q` });
+      await Referral.create({ referrerId: a.user._id, friendId: f.user._id, code: a.code, status: "counted", countedAt: new Date() }).catch(() => {});
+      await Referral.updateOne({ friendId: f.user._id }, { $set: { status: "counted", countedAt: new Date() } });
+    }
+    await Promise.all([settleInviter(a.user._id), settleInviter(a.user._id), settleInviter(a.user._id)]);
+    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer", revokedAt: null })).toBe(1);
+    const u = await planOf(a.user.email);
+    const days = (new Date(u.planExpiresAt) - Date.now()) / DAY;
+    expect(days).toBeGreaterThan(29);
+    expect(days).toBeLessThan(31);
   });
 });

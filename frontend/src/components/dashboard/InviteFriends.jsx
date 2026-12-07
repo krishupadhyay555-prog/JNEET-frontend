@@ -44,7 +44,7 @@ export function InviteFriends({ examMode }) {
         <span className="ml-auto text-[10px] text-gray-600 tabular-nums">{data.counted} counted</span>
       </div>
       <p className="text-[11px] text-gray-600 leading-relaxed mb-3">
-        Each friend gets {data.rules.friendDays} days of Pro. You get 1 month of Pro for every {data.perReward} friends who verify their email and finish one test.
+        Each friend gets {data.rules.friendDays} days of Pro. You get 1 month of Pro for every {data.perReward} friends who verify their email and finish one test (at least 5 questions answered).
       </p>
 
       <div className="flex items-center gap-2 mb-3">

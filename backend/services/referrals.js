@@ -15,6 +15,7 @@ import User from "../models/User.js";
 import Referral from "../models/Referral.js";
 import RewardGrant from "../models/RewardGrant.js";
 import Affiliate from "../models/Affiliate.js";
+import TestAttempt from "../models/TestAttempt.js";
 import { effectivePlan } from "../utils/plan.js";
 import { computeNewPeriod } from "./payments/billing.js";
 import { isDisposableEmail } from "../utils/disposableEmails.js";
@@ -26,6 +27,7 @@ export const REFERRER_DAYS = 30;
 export const FRIENDS_PER_REWARD = 3;
 export const MAX_REWARDS_PER_YEAR = 6;
 export const MAX_COUNTED_PER_MONTH = 20;
+export const MIN_ANSWERED = 5;          // a "finished test" needs at least 5 answered questions (no empty submits)
 const DAY_MS = 86_400_000;
 const PUBLIC_DOMAINS = new Set(["gmail.com", "googlemail.com", "yahoo.com", "yahoo.in", "yahoo.co.in", "outlook.com", "hotmail.com",
   "live.com", "icloud.com", "me.com", "rediffmail.com", "proton.me", "protonmail.com", "zoho.com", "aol.com", "msn.com"]);
@@ -125,15 +127,19 @@ export async function abuseCheck(friend, inviter) {
 
 // ── Plan days ────────────────────────────────────────────────────
 /** Adds free Pro days on the server. Paid passes keep their end; the days go after it. */
-export async function grantDays(userId, days, { kind, referralIds = [] } = {}) {
+export async function grantDays(userId, days, { kind, referralIds = [], grantId = null } = {}) {
   const now = new Date();
+  // grantId: a row already claimed by settleInviter (so two runs can't both pay one step).
+  const save = (fields) => (grantId
+    ? RewardGrant.findByIdAndUpdate(grantId, { $set: fields }, { new: true })
+    : RewardGrant.create({ userId, kind, days, referralIds, ...fields }));
   for (let attempt = 0; attempt < 4; attempt += 1) {
     const user = await User.findById(userId).select("plan planExpiresAt").lean();
     if (!user) return null;
     const before = effectivePlan(user, now);
     // Manual grant with no end date: nothing to extend (never put an end on it).
     if (before !== "free" && !user.planExpiresAt) {
-      return RewardGrant.create({ userId, kind, days, referralIds, addedMs: 0, planBefore: before });
+      return save({ addedMs: 0, planBefore: before });
     }
     const period = computeNewPeriod(user, "pro", days, now);
     const endBefore = before === "free" ? null : new Date(user.planExpiresAt);
@@ -143,7 +149,7 @@ export async function grantDays(userId, days, { kind, referralIds = [] } = {}) {
       { $set: { plan: period.tier, planExpiresAt: period.end } }
     );
     if (upd.modifiedCount === 1) {
-      return RewardGrant.create({ userId, kind, days, referralIds, addedMs, planBefore: before, endBefore, endAfter: period.end });
+      return save({ addedMs, planBefore: before, endBefore, endAfter: period.end });
     }
   }
   throw new Error("reward update kept conflicting");
@@ -151,7 +157,7 @@ export async function grantDays(userId, days, { kind, referralIds = [] } = {}) {
 
 /** Takes back exactly the time one grant added (never below today). */
 export async function takeBackGrant(grant) {
-  const g = await RewardGrant.findOneAndUpdate({ _id: grant._id, revokedAt: null }, { $set: { revokedAt: new Date() } }, { new: true }).lean();
+  const g = await RewardGrant.findOneAndUpdate({ _id: grant._id, revokedAt: null }, { $set: { revokedAt: new Date() }, $unset: { step: "" } }, { new: true }).lean();
   if (!g || !g.addedMs) return;
   const now = new Date();
   for (let attempt = 0; attempt < 4; attempt += 1) {
@@ -179,8 +185,23 @@ export async function settleInviter(referrerId) {
     const n = steps.length + i;
     const ids = counted.slice(n * FRIENDS_PER_REWARD, (n + 1) * FRIENDS_PER_REWARD).map((r) => r._id);
     const lastYear = await RewardGrant.countDocuments({ userId: referrerId, kind: "referrer", revokedAt: null, createdAt: { $gt: new Date(Date.now() - 365 * DAY_MS) } });
-    if (lastYear >= MAX_REWARDS_PER_YEAR) await RewardGrant.create({ userId: referrerId, kind: "capped", days: 0, referralIds: ids });
-    else await grantDays(referrerId, REFERRER_DAYS, { kind: "referrer", referralIds: ids });
+    const capped = lastYear >= MAX_REWARDS_PER_YEAR;
+    // Claim this step first: a unique (userId, step) index lets only one of two
+    // friends counting at the same instant pay it out.
+    let claim;
+    try {
+      claim = await RewardGrant.create({ userId: referrerId, kind: capped ? "capped" : "referrer", step: n, days: capped ? 0 : REFERRER_DAYS, referralIds: ids });
+    } catch (err) {
+      if (err?.code === 11000) return;               // another run is paying this step
+      throw err;
+    }
+    if (capped) continue;
+    try {
+      await grantDays(referrerId, REFERRER_DAYS, { kind: "referrer", referralIds: ids, grantId: claim._id });
+    } catch (err) {
+      await RewardGrant.deleteOne({ _id: claim._id });   // free the step so the next run can retry
+      throw err;
+    }
   }
 }
 
@@ -210,6 +231,10 @@ export async function maybeCountReferral(friendId) {
     User.findById(ref.referrerId).select("email isActive +signupNet +signupDevice").lean(),
   ]);
   if (!friend?.isEmailVerified) return null;
+  // A real attempt, not an empty submit: at least MIN_ANSWERED answered questions.
+  const real = await TestAttempt.exists({ userId: friendId, mode: "test", status: "submitted",
+    $expr: { $gte: [{ $add: [{ $ifNull: ["$correctCount", 0] }, { $ifNull: ["$wrongCount", 0] }] }, MIN_ANSWERED] } });
+  if (!real) return null;                            // stays pending: the next real test can count
   if (!inviter || inviter.isActive === false) {
     await Referral.updateOne({ _id: ref._id, status: "pending" }, { $set: { status: "blocked", reason: "inviter account closed" } });
     return null;
@@ -253,7 +278,7 @@ export async function revokeReferral(id, reason = "revoked by founder") {
     const extra = steps.length - Math.floor(counted / FRIENDS_PER_REWARD);
     for (const s of steps.slice(0, Math.max(0, extra))) {
       if (s.kind === "referrer") await takeBackGrant(s);
-      else await RewardGrant.updateOne({ _id: s._id }, { $set: { revokedAt: new Date() } });
+      else await RewardGrant.updateOne({ _id: s._id }, { $set: { revokedAt: new Date() }, $unset: { step: "" } });
     }
   }
   return ref;
@@ -266,7 +291,7 @@ export async function referralSummary(userId) {
   const counted = await Referral.countDocuments({ referrerId: userId, status: "counted" });
   const months = await RewardGrant.countDocuments({ userId, kind: "referrer", revokedAt: null });
   const yearMonths = await RewardGrant.countDocuments({ userId, kind: "referrer", revokedAt: null, createdAt: { $gt: new Date(Date.now() - 365 * DAY_MS) } });
-  const label = { pending: "Joined — needs to finish 1 test", counted: "Counted", flagged: "Under review", blocked: "Not eligible",
+  const label = { pending: "Joined — needs to finish 1 test (5+ answers)", counted: "Counted", flagged: "Under review", blocked: "Not eligible",
     over_limit: "Monthly limit reached", revoked: "Not eligible" };
   return {
     code,
@@ -275,7 +300,7 @@ export async function referralSummary(userId) {
     perReward: FRIENDS_PER_REWARD,
     monthsEarned: months,
     capReached: yearMonths >= MAX_REWARDS_PER_YEAR,
-    rules: { friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, maxMonthsPerYear: MAX_REWARDS_PER_YEAR, maxPerMonth: MAX_COUNTED_PER_MONTH },
+    rules: { minAnswered: MIN_ANSWERED, friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, maxMonthsPerYear: MAX_REWARDS_PER_YEAR, maxPerMonth: MAX_COUNTED_PER_MONTH },
     history: rows.slice(0, 20).map((r) => ({ name: r.friendFirstName || "Friend", status: r.status, label: label[r.status], at: r.countedAt ?? r.createdAt })),
   };
 }
