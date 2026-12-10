@@ -2,7 +2,7 @@
 
 > **Permanent memory file.** Every session (human or AI) reads this first.
 > Update the boxes the moment something is done (`[ ]` → `[x]`), add the date, and never delete an item — strike it (`~~like this~~`) with a reason if it is dropped.
-> Last updated: **7 Dec 2026** (growth pack: referral, share card, creator codes — D21 + LG5). Before that: **6 Dec 2026** (overnight run: PRs #75–#82, FEAT-DEC 2–5 built). Before that: **1 Dec 2026** (founder "go" for Voice → Sarvam, Study profile, AI memory, Analysis coach, Verified answers — §1 FEAT-DEC). Before that: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
+> Last updated: **10 Dec 2026** (status check: payments still OFF; stale ticks fixed). Before that: **7 Dec 2026** (growth pack: referral, share card, creator codes — D21 + LG5). Before that: **6 Dec 2026** (overnight run: PRs #75–#82, FEAT-DEC 2–5 built). Before that: **1 Dec 2026** (founder "go" for Voice → Sarvam, Study profile, AI memory, Analysis coach, Verified answers — §1 FEAT-DEC). Before that: **19 Nov 2026** (launch sprint section + founder to-dos F1–F7). Before that: **16 Nov 2026** (OneShot complete, every page English + Hinglish; PYQs started — PR #30). Founder order (16 Nov): PYQs (all JEE Main + NEET, nothing missed), then diagrams, then the rest. ⚠️ claude.ai "Allowed websites" is set to **All websites** only while PYQs are collected — switch it back to standard + NTA domains when done. Work status: **ACTIVE** — 13 Nov founder order: **JEE OneShots first, as fast as possible** (JEE Main Session 1 is in late January 2027), every chapter complete and verified → then new questions. Everything else waits for the founder's OK (see §5 D-m).
 > Founder gave Claude project-lead permission (12 Nov): Claude runs commands, tests, local seeds and opens PRs; the founder merges PRs, runs live-database commands from the laptop and handles every password/key — Claude never sees or asks for them.
 
 **Motto:** *Roz thoda, sahi tareeke se, bina pressure — samjho, yaad rakho, khud karo.*
@@ -30,6 +30,8 @@
 ---
 
 ## 0.5 Live status — what is actually on the website (check every session)
+
+> **10 Dec 2026 check:** no open PRs; live: 14,962 questions, 11,354 PYQs, 100 OneShots; `/api/payments/plans` → **enabled:false (payments OFF)**. Founder left: Razorpay live (F1/L10), OpenAI key + limits (F5/L3), paid hosting (F2–F4, L7), UptimeRobot, L8 smoke test. Free Mock QR codes (per channel, UTM `dec_launch`) given in chat 10 Dec.
 
 Code only goes live after its PR is **merged into `main`**. Until then the founder will not see it, even if it is "done" here.
 
@@ -96,7 +98,7 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #81 | Admin audit log (`GET /api/admin/audit`) | ⏳ Open — independent |
 | #82 | 44 px touch areas on phone (Send/Stop, sidebar, WMS, target exam) | ⏳ Open — independent |
 | #83 | Server-side test deadline: All-India = start + duration + 2 min, after that only autosaved answers count; late practice mocks marked "late", out of trends | ⏳ Open (6 Dec) — merge after #77 and #80 |
-| #85 | **Growth pack**: invite friends (code + `/r/CODE`, counts after email OTP + 1 test, 7 days Pro / 1 month per 3 friends), share score card (PNG + QR), creator codes (₹50 off passes, 15% commission report + CSV) | ⏳ Open (7 Dec) |
+| #85 | **Growth pack**: invite friends (code + `/r/CODE`, counts after email OTP + 1 test, 7 days Pro / 1 month per 3 friends), share score card (PNG + QR), creator codes (₹50 off passes, 15% commission report + CSV) | ✅ Merged 7 Dec — live (10 Dec check: no open PRs) |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
@@ -118,7 +120,7 @@ Honest target (told to founder 18 Nov): 1,000 buyers in one week is not realisti
 - [ ] F3 **L7** Render Starter → Standard + Atlas Flex (backups) — free tiers sleep / cap at ~100 ops/s.
 - [ ] F4 **Brevo Starter** — free plan = 300 emails/day ≈ 150–250 signups/day, OTP stops after that.
 - [ ] F5 **L3** OpenAI key + credit on Render; confirm AI doubts answer on the live site.
-- [ ] F6 L2 Turnstile keys, L5 `EMAIL_FROM` / `FRONTEND_URL`.
+- [ ] F6 ~~L2 Turnstile keys~~ (done 1 Dec 2026, captcha visible since #62), L5 `EMAIL_FROM` / `FRONTEND_URL`.
 - [ ] F7 Reply to the 3 decisions below (prices, free vs paid, affiliate commission).
 
 **Proposed sales plan (waiting for founder's 3 decisions — Claude builds after "go"):**
@@ -197,9 +199,9 @@ Founder: L3 OpenAI key, L7 Render Starter + Atlas, L9 hosting, L10 Razorpay (≈
 - [x] **L1** Merge PR #2 (captcha + email logo + seed script skips empty files) — merged 11 Nov 2026.
 - [x] **L-seed** Seed after PR #6 — done 12 Nov 2026 from the laptop (`C:\Projects\JNEET-frontend\backend`): `node seed/seedQuestions.js --prune` (3,471 stale listed, 16,439 total) then `--prune --yes` (3,471 deleted, **12,968** left).
 - [x] **L-seed-2** (done 14 Nov 2026 from the laptop: 13,095 / 13,095 seeded, 0 stale — every file count matched the repo) Seed after PR #10 (127 fill-in-the-blanks): same laptop folder → `git pull origin main` → `node seed/seedQuestions.js --prune` (expect total **13,095**, stale 0) → `--prune --yes`.
-- [ ] **L2** Cloudflare Turnstile: site key → Vercel `VITE_TURNSTILE_SITE_KEY` (redeploy); secret → Render `TURNSTILE_SECRET_KEY`. Test login / register / forgot-password.
+- [x] **L2** (done 1 Dec 2026 — keys on Vercel + Render, captcha live) Cloudflare Turnstile: site key → Vercel `VITE_TURNSTILE_SITE_KEY` (redeploy); secret → Render `TURNSTILE_SECRET_KEY`. Test login / register / forgot-password.
 - [ ] **L3** OpenAI key + $10 credit on Render (`OPENAI_API_KEY`), confirm model IDs (`gpt-6-luna`, `gpt-6.1-sol`), run `node scripts/ai-eval.mjs` and read the 6 answers. *AI chat does not work without this.*
-- [ ] **L4** `api.jneetai.com` custom domain on Render + DNS at Hostinger (need nameserver screenshot) → Vercel `VITE_API_BASE_URL=https://api.jneetai.com/api` → Render `COOKIE_SAMESITE=lax`.
+- [x] **L4** (done — 10 Dec 2026 check: `api.jneetai.com/health` → ok) `api.jneetai.com` custom domain on Render + DNS at Hostinger (need nameserver screenshot) → Vercel `VITE_API_BASE_URL=https://api.jneetai.com/api` → Render `COOKIE_SAMESITE=lax`.
   - 12 Nov 2026: Render part done — `https://api.jneetai.com/health` answers over HTTPS (UptimeRobot "Up"). Still to do: Vercel `VITE_API_BASE_URL` + redeploy, then Render `COOKIE_SAMESITE=lax`.
 - [ ] **L5** Render: `EMAIL_FROM=no-reply@jneetai.com`; `FRONTEND_URL` order `https://jneetai.com,https://www.jneetai.com,https://jneet-frontend.vercel.app` (first entry drives email links + logo).
 - [ ] **L6** Legal details in `frontend/src/legal/content.js` → `BUSINESS`.
@@ -279,7 +281,7 @@ Founder: L3 OpenAI key, L7 Render Starter + Atlas, L9 hosting, L10 Razorpay (≈
 ## 3. Section B — What should change
 
 - [ ] **B1 "Toughest" → "right tough".** Difficulty set from real student accuracy (<40% correct = tough); weaker students climb a ladder (moderate → tough) so they don't quit. Default mix for ready students 70–80% tough; student can ask for easy/moderate.
-- [ ] **B2 AI memory.** Chat always knows the student's WMS weak topics and past mistakes ("Pichli baar torque mein sign galat kiya tha"). ~₹0.
+- [x] **B2 AI memory.** (done 6 Dec 2026, PR #75) Chat always knows the student's WMS weak topics and past mistakes ("Pichli baar torque mein sign galat kiya tha"). ~₹0.
 - [ ] **B3 Free tier = value first.** 7-day Pro reverse trial, then back to Free.
 - [ ] **B4 Pricing.** *(14 Nov 2026: payments built in PR #13 — Free/Pro/Elite, 1 m = 30 days / 4 m = 120 days, placeholder prices ₹199/₹699 Pro, ₹349/₹1,199 Elite changeable from Render; parent payment link done. Still open: final prices, "4-month pass never ends before the exam date" idea, exam-season pass naming, expiry reminder email.)* Monthly + **exam-season pass** (JEE Jan/Apr, NEET May) + **parent payment link** (paid on the web, never in-app). Suggested Pro ₹149–199/mo or season pass ₹499–799 (to validate).
   - 12 Nov 2026 (founder): plan names stay **Free / Pro / Elite** ("Advanced plan" would clash with JEE Advanced). Durations **1 month + 4 months** (founder prefers 4 over 3: Jan–Apr). Open point: a fixed Jan–Apr pass ends *before* NEET (May) and JEE Advanced (May/June) — proposal: the 4-month pass never ends before the student's exam date. Main + Advanced combo = Elite level only; optional **"Advanced Crash" (~45 days, sold after JEE Main results)**.
@@ -331,7 +333,7 @@ Founder: L3 OpenAI key, L7 Render Starter + Atlas, L9 hosting, L10 Razorpay (≈
 ### D-b. Learning that raises marks
 - [x] **D7 Mistake Notebook (auto)** — done 23 Nov 2026 (PR #43): wrong answers (and skipped in full tests) auto-saved; back after 1 day, then 3 days; 2 right in a row clears it; wrong → tomorrow. Counts free, revision Pro + Elite. All-India mistakes added only after the mock closes. Reason tags still to do.
 - [ ] **D8 Flashcards with spaced repetition** (formulas, NCERT Biology facts, reactions).
-- [ ] **D9 NTA-style exam interface** (palette, mark-for-review, negative marking, timer).
+- [x] **D9 NTA-style exam interface** (done 19 Nov 2026, PR #36) (palette, mark-for-review, negative marking, timer).
 - [ ] **D10 Deep mock analysis** (time per question, marks lost to silly mistakes, attempt strategy).
 - [x] **D11 Percentile/rank estimate** from past NTA trends, clearly labelled "estimate" — PR #39, 20 Nov 2026 (`/rank-predictor` + result card).
 - [ ] **D12 "Why was my answer wrong"** — AI compares chosen vs correct option.
