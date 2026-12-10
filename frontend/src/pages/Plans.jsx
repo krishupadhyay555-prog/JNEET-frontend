@@ -348,7 +348,7 @@ export default function Plans() {
             <p className="text-[10px] text-gray-600 text-center leading-relaxed">
               Prices in INR, taxes included. Payments are handled by Razorpay — we never see card or UPI details.
               Paid plans are non-refundable, except for our own errors (double charge, wrong amount, plan not activated).{" "}
-              Pay karke aap <Link to="/terms" className="underline">Terms</Link> aur <Link to="/refund" className="underline">Refund Policy</Link> se agree karte ho.
+              By paying, you agree to our <Link to="/terms" className="underline">Terms</Link> and <Link to="/refund" className="underline">Refund Policy</Link>.
             </p>
           </>
         )}
