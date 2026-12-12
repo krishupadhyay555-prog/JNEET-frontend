@@ -13,6 +13,7 @@ vi.hoisted(() => { process.env.ADMIN_EMAILS = "boss@example.com"; });
 vi.mock("../services/emailService.js", async (orig) => (await import("./mailbox.js")).mailMock(orig));
 
 beforeAll(connectTestDb);
+process.env.REFERRAL_OFFER_ENDS = "2099-01-01T00:00:00Z";   // tests must not depend on today's date
 afterAll(disconnectTestDb);
 beforeEach(async () => { await Promise.all([User.deleteMany({}), TestAttempt.deleteMany({}), Referral.deleteMany({}), RewardGrant.deleteMany({})]); clearMailbox(); });
 
@@ -73,7 +74,7 @@ describe("counting", () => {
     await finishTest(f.c, f.user);                                                // second test: no second reward
     expect(await RewardGrant.countDocuments({ userId: f.user._id, kind: "friend" })).toBe(1);
     const me = (await a.c.get("/api/referral/me")).body;
-    expect(me).toMatchObject({ counted: 1, perReward: 1, monthsEarned: 1 });
+    expect(me).toMatchObject({ counted: 1, perReward: 3, progress: 1, monthsEarned: 0 });
     expect(me.history[0]).toMatchObject({ name: "Asha", status: "counted" });
   });
 
@@ -86,28 +87,28 @@ describe("counting", () => {
     expect((await User.findOne({ email: body.email }).lean()).referredBy.code).toBe(a.code);
   });
 
-  it("inviter gets 7 days per counted friend", async () => {
+  it("inviter gets 7 days once, after 3 friends", async () => {
     const a = await inviter();
     for (let i = 0; i < 3; i += 1) { const f = await friendOf(a.code, { name: `Friend${"abc"[i]} X` }); await finishTest(f.c, f.user); }
     const p = await planOf(a.body.email);
     expect(p.plan).toBe("pro");
-    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(21);
-    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 3, monthsEarned: 3 });
+    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(7);
+    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 3, monthsEarned: 1, capReached: true });
   });
 
-  it("caps the inviter at 28 days a year", async () => {
+  it("after the offer ends a friend no longer counts and the code lookup stops", async () => {
     const a = await inviter();
-    for (let i = 0; i < 4; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 7 });
-    const fakes = [];
-    for (let i = 0; i < 21; i += 1) fakes.push({ referrerId: a.user._id, friendId: new mongoose.Types.ObjectId(), code: a.code, status: "counted", countedAt: new Date(Date.now() - 40 * DAY) });
-    await Referral.insertMany(fakes.slice(0, 4));                               // 4 counted = 4 rewards, all granted
-    { const f = await friendOf(a.code, { name: "Palx Y" }); await finishTest(f.c, f.user); }
-    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer" })).toBe(4);
-    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "capped" })).toBe(1);
-    expect((await planOf(a.body.email)).plan).toBe("free");
+    const f = await friendOf(a.code);
+    process.env.REFERRAL_OFFER_ENDS = "2020-01-01T00:00:00Z";
+    try {
+      await finishTest(f.c, f.user);
+      expect((await Referral.findOne({ friendId: f.user._id }).lean()).status).toBe("over_limit");
+      expect((await planOf(f.body.email)).plan).toBe("free");
+      expect((await client().get(`/api/referral/code/${a.code}`)).status).not.toBe(200);
+    } finally { process.env.REFERRAL_OFFER_ENDS = "2099-01-01T00:00:00Z"; }
   });
 
-  it(`max ${MAX_COUNTED_PER_MONTH} counted friends per inviter per month`, async () => {
+  it(`max ${MAX_COUNTED_PER_MONTH} counted friends per inviter, ever`, async () => {
     const a = await inviter();
     await Referral.insertMany(Array.from({ length: MAX_COUNTED_PER_MONTH }, () => ({ referrerId: a.user._id, friendId: new mongoose.Types.ObjectId(), code: a.code, status: "counted", countedAt: new Date() })));
     const f = await friendOf(a.code);
@@ -176,12 +177,12 @@ describe("founder approve / revoke", () => {
   it("approve a flagged one gives rewards; revoke takes friend + inviter rewards back", async () => {
     const a = await inviter();
     const friends = [];
-    for (let i = 0; i < 1; i += 1) { const f = await friendOf(a.code, { name: `Mate${"pqr"[i]} Z` }); await finishTest(f.c, f.user); friends.push(f); }
+    for (let i = 0; i < 3; i += 1) { const f = await friendOf(a.code, { name: `Mate${"pqr"[i]} Z` }); await finishTest(f.c, f.user); friends.push(f); }
     expect((await planOf(a.body.email)).plan).toBe("pro");
     const ref = await Referral.findOne({ friendId: friends[0].user._id }).lean();
     await revokeReferral(ref._id);
     expect((await planOf(friends[0].body.email)).plan).toBe("free");
-    expect((await planOf(a.body.email)).plan).toBe("free");                    // their only friend revoked → 7 days removed
+    expect((await planOf(a.body.email)).plan).toBe("free");                    // back to 2 counted → 7 days removed
     expect((await Referral.findById(ref._id).lean()).status).toBe("revoked");
 
     await Referral.updateOne({ _id: ref._id }, { $set: { status: "flagged" } });
@@ -217,7 +218,7 @@ describe("hardening", () => {
 
   it("two settle runs at the same instant pay one friend only once", async () => {
     const a = await inviter();
-    for (let i = 0; i < 1; i += 1) {
+    for (let i = 0; i < 3; i += 1) {
       const f = await friendOf(a.code, { name: `Duo${"klm"[i]} Q` });
       await Referral.create({ referrerId: a.user._id, friendId: f.user._id, code: a.code, status: "counted", countedAt: new Date() }).catch(() => {});
       await Referral.updateOne({ friendId: f.user._id }, { $set: { status: "counted", countedAt: new Date() } });

@@ -27,8 +27,8 @@ import { validateGrowth, ruleGrowth } from "./validate.js";
 
 export { getGrowthFacts } from "./facts.js";
 
-// Founder: coach speaks Hinglish (student language) unless Study language = English.
-const langOf = (user) => (user.studyLanguage === "english" ? "english" : "hinglish");
+// Founder 12 Dec: English by default; Hinglish only if the student chose it.
+const langOf = (user) => (user.studyLanguage === "hinglish" ? "hinglish" : "english");
 const inflight = new Map();
 
 async function askModel(facts, lang, user) {

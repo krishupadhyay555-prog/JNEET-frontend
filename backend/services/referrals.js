@@ -22,12 +22,17 @@ import { isDisposableEmail } from "../utils/disposableEmails.js";
 import { normalizeEmail } from "../utils/email.js";
 import { makeReferralCode, normalizeCode, firstName } from "../utils/codes.js";
 
-// Founder 12 Dec: small rewards so nobody farms free Pro till the exam.
+// Founder 12 Dec (FINAL): exclusive December launch offer, one time only.
+// Invite 3 friends → when all 3 verify + finish a test, inviter gets 7 days
+// of Pro ONCE; each friend gets 5 days. Ends 31 Dec 2026 23:59 IST.
 export const FRIEND_DAYS = 5;
-export const REFERRER_DAYS = 7;          // per counted friend
-export const FRIENDS_PER_REWARD = 1;
-export const MAX_REWARDS_PER_YEAR = 4;   // inviter: at most 28 free days in any 12 months
-export const MAX_COUNTED_PER_MONTH = 10;
+export const REFERRER_DAYS = 7;
+export const FRIENDS_PER_REWARD = 3;
+export const MAX_REWARDS_TOTAL = 1;      // once per account, ever
+export const MAX_COUNTED_TOTAL = 3;      // 4th friend onwards: no reward
+export const MAX_COUNTED_PER_MONTH = MAX_COUNTED_TOTAL; // old name, kept for imports
+export const offerEndsAt = () => new Date(process.env.REFERRAL_OFFER_ENDS || "2026-12-31T18:29:59.999Z");
+export const offerOpen = (now = new Date()) => now <= offerEndsAt();
 export const MIN_ANSWERED = 5;          // a "finished test" needs at least 5 answered questions (no empty submits)
 const DAY_MS = 86_400_000;
 const PUBLIC_DOMAINS = new Set(["gmail.com", "googlemail.com", "yahoo.com", "yahoo.in", "yahoo.co.in", "outlook.com", "hotmail.com",
@@ -63,7 +68,7 @@ export async function lookupCode(raw) {
   const code = normalizeCode(raw);
   if (!code) return null;
   const u = await User.findOne({ referralCode: code, isActive: { $ne: false } }).select("name").lean();
-  if (u) return { kind: "referral", code, inviter: firstName(u.name), friendDays: FRIEND_DAYS };
+  if (u) return offerOpen() ? { kind: "referral", code, inviter: firstName(u.name), friendDays: FRIEND_DAYS } : null;
   const a = await Affiliate.findOne({ code, active: true }).select("code").lean();
   if (a) return { kind: "affiliate", code, discount: 5000, passesOnly: true };
   return null;
@@ -172,12 +177,8 @@ export async function takeBackGrant(grant) {
 }
 
 // ── Counting ─────────────────────────────────────────────────────
-function istMonthStart(now = new Date()) {
-  const ist = new Date(now.getTime() + 330 * 60_000);
-  return new Date(Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), 1) - 330 * 60_000);
-}
 
-/** Gives the inviter REFERRER_DAYS for each counted friend (capped per year). */
+/** Gives the inviter REFERRER_DAYS once, after FRIENDS_PER_REWARD counted friends. */
 export async function settleInviter(referrerId) {
   const counted = await Referral.find({ referrerId, status: "counted" }).sort({ countedAt: 1 }).select("_id").lean();
   const steps = await RewardGrant.find({ userId: referrerId, kind: { $in: ["referrer", "capped"] }, revokedAt: null }).lean();
@@ -185,8 +186,8 @@ export async function settleInviter(referrerId) {
   for (let i = 0; i < owed; i += 1) {
     const n = steps.length + i;
     const ids = counted.slice(n * FRIENDS_PER_REWARD, (n + 1) * FRIENDS_PER_REWARD).map((r) => r._id);
-    const lastYear = await RewardGrant.countDocuments({ userId: referrerId, kind: "referrer", revokedAt: null, createdAt: { $gt: new Date(Date.now() - 365 * DAY_MS) } });
-    const capped = lastYear >= MAX_REWARDS_PER_YEAR;
+    const given = await RewardGrant.countDocuments({ userId: referrerId, kind: "referrer", revokedAt: null });
+    const capped = given >= MAX_REWARDS_TOTAL;
     // Claim this step first: a unique (userId, step) index lets only one of two
     // friends counting at the same instant pay it out.
     let claim;
@@ -245,9 +246,13 @@ export async function maybeCountReferral(friendId) {
     await Referral.updateOne({ _id: ref._id, status: "pending" }, { $set: { status: bad.status, reason: bad.reason } });
     return null;
   }
-  const thisMonth = await Referral.countDocuments({ referrerId: ref.referrerId, status: "counted", countedAt: { $gte: istMonthStart() } });
-  if (thisMonth >= MAX_COUNTED_PER_MONTH) {
-    await Referral.updateOne({ _id: ref._id, status: "pending" }, { $set: { status: "over_limit", reason: `inviter reached ${MAX_COUNTED_PER_MONTH} this month` } });
+  if (!offerOpen()) {
+    await Referral.updateOne({ _id: ref._id, status: "pending" }, { $set: { status: "over_limit", reason: "December offer ended" } });
+    return null;
+  }
+  const already = await Referral.countDocuments({ referrerId: ref.referrerId, status: "counted" });
+  if (already >= MAX_COUNTED_TOTAL) {
+    await Referral.updateOne({ _id: ref._id, status: "pending" }, { $set: { status: "over_limit", reason: `inviter already has ${MAX_COUNTED_TOTAL} friends` } });
     return null;
   }
   return count(ref);
@@ -291,17 +296,18 @@ export async function referralSummary(userId) {
   const rows = await Referral.find({ referrerId: userId }).sort({ createdAt: -1 }).limit(50).lean();
   const counted = await Referral.countDocuments({ referrerId: userId, status: "counted" });
   const months = await RewardGrant.countDocuments({ userId, kind: "referrer", revokedAt: null });
-  const yearMonths = await RewardGrant.countDocuments({ userId, kind: "referrer", revokedAt: null, createdAt: { $gt: new Date(Date.now() - 365 * DAY_MS) } });
   const label = { pending: "Joined — needs to finish 1 test (5+ answers)", counted: "Counted", flagged: "Under review", blocked: "Not eligible",
-    over_limit: "Monthly limit reached", revoked: "Not eligible" };
+    over_limit: "Not counted (limit or offer ended)", revoked: "Not eligible" };
   return {
     code,
     counted,
-    progress: counted % FRIENDS_PER_REWARD,
+    progress: Math.min(counted, FRIENDS_PER_REWARD),
     perReward: FRIENDS_PER_REWARD,
     monthsEarned: months,
-    capReached: yearMonths >= MAX_REWARDS_PER_YEAR,
-    rules: { minAnswered: MIN_ANSWERED, friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, maxRewardsPerYear: MAX_REWARDS_PER_YEAR, maxPerMonth: MAX_COUNTED_PER_MONTH },
+    capReached: months >= MAX_REWARDS_TOTAL,
+    offerOpen: offerOpen(),
+    offerEndsAt: offerEndsAt().toISOString(),
+    rules: { minAnswered: MIN_ANSWERED, friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, friendsNeeded: FRIENDS_PER_REWARD },
     history: rows.slice(0, 20).map((r) => ({ name: r.friendFirstName || "Friend", status: r.status, label: label[r.status], at: r.countedAt ?? r.createdAt })),
   };
 }

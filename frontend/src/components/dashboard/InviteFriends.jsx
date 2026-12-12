@@ -35,15 +35,18 @@ export function InviteFriends({ examMode }) {
   const wa = `https://wa.me/?text=${encodeURIComponent(`${text} ${link}`)}`;
   const tg = `https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(text)}`;
 
+  if (!data.offerOpen && !data.capReached) return null;   // December offer over
+
   return (
     <section className="bg-bg-card border border-bg-border rounded-2xl p-4 animate-fade-up" aria-labelledby="invite-title">
       <div className="flex items-center gap-2 mb-1">
         <Users size={14} className="text-violet-500" />
         <h2 id="invite-title" className="text-xs font-semibold text-fg-primary">Invite friends</h2>
+        <span className="text-[10px] font-semibold uppercase tracking-wide text-violet-600 bg-violet-600/10 rounded-full px-2 py-0.5">Exclusive December offer</span>
         <span className="ml-auto text-[10px] text-gray-600 tabular-nums">{data.counted} counted</span>
       </div>
       <p className="text-[11px] text-gray-600 leading-relaxed mb-3">
-        Each friend gets {data.rules.friendDays} days of Pro. You get {data.rules.referrerDays} days of Pro for each friend who verifies their email and finishes one test (at least 5 questions answered), up to {data.rules.maxRewardsPerYear * data.rules.referrerDays} days a year.
+        Invite 3 friends. When all 3 verify their email and finish one test (at least {data.rules.minAnswered} questions answered), you get {data.rules.referrerDays} days of Pro (one time only) and each friend gets {data.rules.friendDays} days of Pro. Offer ends 31 Dec 2026.
       </p>
 
       <div className="flex items-center gap-2 mb-3">
@@ -70,8 +73,8 @@ export function InviteFriends({ examMode }) {
 
       <p className="text-[11px] text-gray-600 mb-1 tabular-nums">
         {data.capReached
-          ? `Yearly limit of ${data.rules.maxRewardsPerYear * data.rules.referrerDays} free days reached`
-          : `Free days earned so far: ${data.monthsEarned * data.rules.referrerDays}`}
+          ? `Done — you got your ${data.rules.referrerDays} days of Pro. Thank you!`
+          : `${data.progress}/${data.rules.friendsNeeded} friends counted`}
       </p>
 
       {data.history.length > 0 && (
