@@ -58,7 +58,7 @@ describe("referral code + link", () => {
 });
 
 describe("counting", () => {
-  it("does NOT count on sign-up; counts after verified email + 1 finished test; friend gets 7 days Pro", async () => {
+  it("does NOT count on sign-up; counts after verified email + 1 finished test; friend gets 5 days Pro", async () => {
     const a = await inviter();
     const f = await friendOf(a.code);
     expect(await Referral.findOne({ friendId: f.user._id }).lean()).toMatchObject({ status: "pending", friendFirstName: "Asha" });
@@ -69,11 +69,11 @@ describe("counting", () => {
     expect((await Referral.findOne({ friendId: f.user._id }).lean()).status).toBe("counted");
     const p = await planOf(f.body.email);
     expect(p.plan).toBe("pro");
-    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(7);
+    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(5);
     await finishTest(f.c, f.user);                                                // second test: no second reward
-    expect(await RewardGrant.countDocuments({ userId: f.user._id })).toBe(1);
+    expect(await RewardGrant.countDocuments({ userId: f.user._id, kind: "friend" })).toBe(1);
     const me = (await a.c.get("/api/referral/me")).body;
-    expect(me).toMatchObject({ counted: 1, progress: 1, perReward: 3, monthsEarned: 0 });
+    expect(me).toMatchObject({ counted: 1, perReward: 1, monthsEarned: 1 });
     expect(me.history[0]).toMatchObject({ name: "Asha", status: "counted" });
   });
 
@@ -86,18 +86,18 @@ describe("counting", () => {
     expect((await User.findOne({ email: body.email }).lean()).referredBy.code).toBe(a.code);
   });
 
-  it("inviter gets 1 month per 3 counted friends", async () => {
+  it("inviter gets 7 days per counted friend", async () => {
     const a = await inviter();
     for (let i = 0; i < 3; i += 1) { const f = await friendOf(a.code, { name: `Friend${"abc"[i]} X` }); await finishTest(f.c, f.user); }
     const p = await planOf(a.body.email);
     expect(p.plan).toBe("pro");
-    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(30);
-    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 3, progress: 0, monthsEarned: 1 });
+    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(21);
+    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 3, monthsEarned: 3 });
   });
 
-  it("caps the inviter at 6 months a year", async () => {
+  it("caps the inviter at 28 days a year", async () => {
     const a = await inviter();
-    for (let i = 0; i < 6; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 30 });
+    for (let i = 0; i < 4; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 7 });
     const fakes = [];
     for (let i = 0; i < 21; i += 1) fakes.push({ referrerId: a.user._id, friendId: new mongoose.Types.ObjectId(), code: a.code, status: "counted", countedAt: new Date(Date.now() - 40 * DAY) });
     await Referral.insertMany(fakes.slice(0, 18));                              // 18 counted = 6 steps, all granted
@@ -215,9 +215,9 @@ describe("hardening", () => {
     expect((await Referral.findOne({ friendId: f.user._id })).status).toBe("counted");
   });
 
-  it("two settle runs at the same instant pay one 3-friend step only once", async () => {
+  it("two settle runs at the same instant pay one friend only once", async () => {
     const a = await inviter();
-    for (let i = 0; i < 3; i += 1) {
+    for (let i = 0; i < 1; i += 1) {
       const f = await friendOf(a.code, { name: `Duo${"klm"[i]} Q` });
       await Referral.create({ referrerId: a.user._id, friendId: f.user._id, code: a.code, status: "counted", countedAt: new Date() }).catch(() => {});
       await Referral.updateOne({ friendId: f.user._id }, { $set: { status: "counted", countedAt: new Date() } });
@@ -226,7 +226,7 @@ describe("hardening", () => {
     expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer", revokedAt: null })).toBe(1);
     const u = await planOf(a.user.email);
     const days = (new Date(u.planExpiresAt) - Date.now()) / DAY;
-    expect(days).toBeGreaterThan(29);
-    expect(days).toBeLessThan(31);
+    expect(days).toBeGreaterThan(6);
+    expect(days).toBeLessThan(8);
   });
 });

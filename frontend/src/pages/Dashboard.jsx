@@ -383,10 +383,6 @@ export default function Dashboard() {
           <GrowthCoach />
         </div>
 
-        <div className="mb-6">
-          <InviteFriends examMode={examMode} />
-        </div>
-
         <p className="text-[10px] text-gray-700 uppercase tracking-widest mb-3 font-medium">
           Features
         </p>
@@ -394,6 +390,11 @@ export default function Dashboard() {
           {features.map((f) => (
             <FeatureCard key={f.title} {...f} />
           ))}
+        </div>
+
+        {/* Founder 12 Dec: invite card sits at the very bottom, not mid-dashboard. */}
+        <div className="mt-6 mb-20">
+          <InviteFriends examMode={examMode} />
         </div>
       </div>
 

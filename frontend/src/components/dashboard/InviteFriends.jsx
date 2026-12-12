@@ -34,7 +34,6 @@ export function InviteFriends({ examMode }) {
   const text = `I'm preparing for ${exam} on JNEET+ AI — mock tests, PYQs and an AI mentor. Join with my link and get ${data.rules.friendDays} days of Pro free:`;
   const wa = `https://wa.me/?text=${encodeURIComponent(`${text} ${link}`)}`;
   const tg = `https://t.me/share/url?url=${encodeURIComponent(link)}&text=${encodeURIComponent(text)}`;
-  const left = data.perReward - data.progress;
 
   return (
     <section className="bg-bg-card border border-bg-border rounded-2xl p-4 animate-fade-up" aria-labelledby="invite-title">
@@ -44,7 +43,7 @@ export function InviteFriends({ examMode }) {
         <span className="ml-auto text-[10px] text-gray-600 tabular-nums">{data.counted} counted</span>
       </div>
       <p className="text-[11px] text-gray-600 leading-relaxed mb-3">
-        Each friend gets {data.rules.friendDays} days of Pro. You get 1 month of Pro for every {data.perReward} friends who verify their email and finish one test (at least 5 questions answered).
+        Each friend gets {data.rules.friendDays} days of Pro. You get {data.rules.referrerDays} days of Pro for each friend who verifies their email and finishes one test (at least 5 questions answered), up to {data.rules.maxRewardsPerYear * data.rules.referrerDays} days a year.
       </p>
 
       <div className="flex items-center gap-2 mb-3">
@@ -69,18 +68,11 @@ export function InviteFriends({ examMode }) {
         </a>
       </div>
 
-      <div className="mb-1" aria-label={`${data.progress} of ${data.perReward} friends towards your next free month`}>
-        <div className="flex justify-between text-[11px] mb-1">
-          <span className="text-fg-primary font-semibold tabular-nums">{data.progress}/{data.perReward} friends</span>
-          <span className="text-gray-600">
-            {data.capReached ? "Yearly limit of 6 free months reached" : `${left} more for 1 month of Pro`}
-          </span>
-        </div>
-        <div className="h-1.5 rounded-full bg-bg-border overflow-hidden" role="progressbar" aria-valuemin={0} aria-valuemax={data.perReward} aria-valuenow={data.progress}>
-          <div className="h-full bg-violet-600 rounded-full transition-all duration-500" style={{ width: `${(data.progress / data.perReward) * 100}%` }} />
-        </div>
-        {data.monthsEarned > 0 && <p className="text-[10px] text-gray-600 mt-1.5">Free months earned so far: {data.monthsEarned}</p>}
-      </div>
+      <p className="text-[11px] text-gray-600 mb-1 tabular-nums">
+        {data.capReached
+          ? `Yearly limit of ${data.rules.maxRewardsPerYear * data.rules.referrerDays} free days reached`
+          : `Free days earned so far: ${data.monthsEarned * data.rules.referrerDays}`}
+      </p>
 
       {data.history.length > 0 && (
         <div className="mt-2 border-t border-bg-border pt-2">
