@@ -26,8 +26,8 @@ import { makeReferralCode, normalizeCode, firstName } from "../utils/codes.js";
 export const FRIEND_DAYS = 5;
 export const REFERRER_DAYS = 7;          // per counted friend
 export const FRIENDS_PER_REWARD = 1;
-export const MAX_REWARDS_PER_YEAR = 4;   // inviter: at most 28 free days in any 12 months
-export const MAX_COUNTED_PER_MONTH = 10;
+export const MAX_REWARDS_PER_MONTH = 2;  // founder 12 Dec: inviter rewarded at most twice a month (14 days)
+export const MAX_COUNTED_PER_MONTH = 2;
 export const MIN_ANSWERED = 5;          // a "finished test" needs at least 5 answered questions (no empty submits)
 const DAY_MS = 86_400_000;
 const PUBLIC_DOMAINS = new Set(["gmail.com", "googlemail.com", "yahoo.com", "yahoo.in", "yahoo.co.in", "outlook.com", "hotmail.com",
@@ -185,8 +185,8 @@ export async function settleInviter(referrerId) {
   for (let i = 0; i < owed; i += 1) {
     const n = steps.length + i;
     const ids = counted.slice(n * FRIENDS_PER_REWARD, (n + 1) * FRIENDS_PER_REWARD).map((r) => r._id);
-    const lastYear = await RewardGrant.countDocuments({ userId: referrerId, kind: "referrer", revokedAt: null, createdAt: { $gt: new Date(Date.now() - 365 * DAY_MS) } });
-    const capped = lastYear >= MAX_REWARDS_PER_YEAR;
+    const thisMonthRewards = await RewardGrant.countDocuments({ userId: referrerId, kind: "referrer", revokedAt: null, createdAt: { $gte: istMonthStart() } });
+    const capped = thisMonthRewards >= MAX_REWARDS_PER_MONTH;
     // Claim this step first: a unique (userId, step) index lets only one of two
     // friends counting at the same instant pay it out.
     let claim;
@@ -291,7 +291,7 @@ export async function referralSummary(userId) {
   const rows = await Referral.find({ referrerId: userId }).sort({ createdAt: -1 }).limit(50).lean();
   const counted = await Referral.countDocuments({ referrerId: userId, status: "counted" });
   const months = await RewardGrant.countDocuments({ userId, kind: "referrer", revokedAt: null });
-  const yearMonths = await RewardGrant.countDocuments({ userId, kind: "referrer", revokedAt: null, createdAt: { $gt: new Date(Date.now() - 365 * DAY_MS) } });
+  const monthRewards = await RewardGrant.countDocuments({ userId, kind: "referrer", revokedAt: null, createdAt: { $gte: istMonthStart() } });
   const label = { pending: "Joined — needs to finish 1 test (5+ answers)", counted: "Counted", flagged: "Under review", blocked: "Not eligible",
     over_limit: "Monthly limit reached", revoked: "Not eligible" };
   return {
@@ -300,8 +300,8 @@ export async function referralSummary(userId) {
     progress: counted % FRIENDS_PER_REWARD,
     perReward: FRIENDS_PER_REWARD,
     monthsEarned: months,
-    capReached: yearMonths >= MAX_REWARDS_PER_YEAR,
-    rules: { minAnswered: MIN_ANSWERED, friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, maxRewardsPerYear: MAX_REWARDS_PER_YEAR, maxPerMonth: MAX_COUNTED_PER_MONTH },
+    capReached: monthRewards >= MAX_REWARDS_PER_MONTH,
+    rules: { minAnswered: MIN_ANSWERED, friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, maxRewardsPerMonth: MAX_REWARDS_PER_MONTH, maxPerMonth: MAX_COUNTED_PER_MONTH },
     history: rows.slice(0, 20).map((r) => ({ name: r.friendFirstName || "Friend", status: r.status, label: label[r.status], at: r.countedAt ?? r.createdAt })),
   };
 }

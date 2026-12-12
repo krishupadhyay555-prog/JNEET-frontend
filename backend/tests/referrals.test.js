@@ -88,21 +88,21 @@ describe("counting", () => {
 
   it("inviter gets 7 days per counted friend", async () => {
     const a = await inviter();
-    for (let i = 0; i < 3; i += 1) { const f = await friendOf(a.code, { name: `Friend${"abc"[i]} X` }); await finishTest(f.c, f.user); }
+    for (let i = 0; i < 2; i += 1) { const f = await friendOf(a.code, { name: `Friend${"abc"[i]} X` }); await finishTest(f.c, f.user); }
     const p = await planOf(a.body.email);
     expect(p.plan).toBe("pro");
-    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(21);
-    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 3, monthsEarned: 3 });
+    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(14);
+    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 2, monthsEarned: 2 });
   });
 
-  it("caps the inviter at 28 days a year", async () => {
+  it("caps the inviter at 2 rewards a month", async () => {
     const a = await inviter();
-    for (let i = 0; i < 4; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 7 });
+    for (let i = 0; i < 2; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 7 });
     const fakes = [];
     for (let i = 0; i < 21; i += 1) fakes.push({ referrerId: a.user._id, friendId: new mongoose.Types.ObjectId(), code: a.code, status: "counted", countedAt: new Date(Date.now() - 40 * DAY) });
-    await Referral.insertMany(fakes.slice(0, 4));                               // 4 counted = 4 rewards, all granted
+    await Referral.insertMany(fakes.slice(0, 2).map((x) => ({ ...x, countedAt: new Date(Date.now() - 40 * DAY) })));  // 2 old counted = 2 rewards
     { const f = await friendOf(a.code, { name: "Palx Y" }); await finishTest(f.c, f.user); }
-    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer" })).toBe(4);
+    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer" })).toBe(2);
     expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "capped" })).toBe(1);
     expect((await planOf(a.body.email)).plan).toBe("free");
   });
