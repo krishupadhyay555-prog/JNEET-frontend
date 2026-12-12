@@ -26,6 +26,7 @@
 //  disposable-email block, passwordChangedAt session invalidation.
 // ============================================================
 
+import { previewPlan } from "../services/adminAccess.js";
 import { attachCodeAtSignup, onEmailVerified } from "../services/referrals.js";
 import bcrypt   from "bcryptjs";
 import crypto   from "crypto";
@@ -360,6 +361,11 @@ export const getMe = async (req, res, next) => {
       return res.status(404).json({ success: false, error: "User account not found or deactivated." });
     }
 
+    if (req.user.preview) {
+      const p = previewPlan(req.user.preview);
+      const student = toStudent({ ...user, plan: p.plan, planExpiresAt: p.planExpiresAt, planPassUntil: p.planPassUntil, planExam: p.plan === "free" ? null : user.examMode });
+      return res.status(200).json({ success: true, student: { ...student, preview: req.user.preview, previewEndsAt: req.user.previewEndsAt } });
+    }
     return res.status(200).json({ success: true, student: toStudent(user) });
 
   } catch (err) {

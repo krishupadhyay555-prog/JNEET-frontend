@@ -18,6 +18,8 @@ import User from "../models/User.js";
 import { env } from "../config/env.js";
 import { isAiLocked } from "../utils/studentPayload.js";
 import { setSessionCookie } from "../utils/authCookie.js";
+import { isAdminEmail } from "./admin.js";
+import { readElevation, previewPlan, ADMIN_COOKIE } from "../services/adminAccess.js";
 
 export const protect = async (req, res, next) => {
   try {
@@ -89,6 +91,16 @@ export const protect = async (req, res, next) => {
       chatLocked: Boolean(user.policy?.locked),
       createdAt: user.createdAt ?? null,
     };
+
+    // Admin preview (own requests only, only during a valid 30-min admin
+    // session): plan checks see the previewed plan. The database is untouched.
+    if (req.cookies?.[ADMIN_COOKIE] && isAdminEmail(user.email)) {
+      const el = await readElevation(req, user);
+      if (el?.row?.preview) {
+        const p = previewPlan(el.row.preview);
+        Object.assign(req.user, { plan: p.plan, planPass: p.planPass, preview: el.row.preview, previewEndsAt: el.expiresAt });
+      }
+    }
 
     next();
 

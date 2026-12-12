@@ -114,6 +114,11 @@ const envSchema = z.object({
   // Founder-only admin dashboard: comma-separated login emails allowed to
   // open /admin. Empty = nobody (the route answers 404 to everyone).
   ADMIN_EMAILS: z.string().optional(),
+  // Second admin step (preview access): bcrypt hash of a separate admin
+  // password, made on the founder's laptop (backend/scripts/makeAdminHash.mjs).
+  // Unset or not a bcrypt hash = the admin step is off (the site still
+  // starts). Never the password itself.
+  ADMIN_PASSWORD_HASH: z.string().optional(),
 
   // Guard: the AI is locked for under-18 users until a parent approves.
   // Set to "false" only for local testing.

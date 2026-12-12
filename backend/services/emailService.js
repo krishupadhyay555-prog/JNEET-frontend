@@ -186,6 +186,18 @@ export async function sendLoginOtp(toEmail, otp, studentName) {
   return sendEmail({ to: toEmail, subject: `${otp} is your JNEET+ AI login code`, html, text });
 }
 
+export async function sendAdminAccessOtp(toEmail, otp) {
+  const html = layout({
+    preheader: `Admin access code ${otp}`,
+    heading: "Admin access code",
+    bodyHtml: `<p>Use this code with your admin password to open admin preview access:</p>${codeBlock(otp)}
+      <p>This code is valid for <strong>10 minutes</strong>. Never share it with anyone.</p>`,
+    footerHtml: "If this wasn't you, change your account password and your admin password now.",
+  });
+  const text = `Admin access code: ${otp}\n\nValid for 10 minutes. Never share it. If this wasn't you, change your passwords now.\n\n— JNEET+ AI`;
+  return sendEmail({ to: toEmail, subject: `${otp} is your JNEET+ AI admin access code`, html, text });
+}
+
 // ── Parental consent mails ──────────────────────────────────────
 export async function sendParentConsentRequest(parentEmail, { studentName, approveUrl }) {
   const student = firstName(studentName);

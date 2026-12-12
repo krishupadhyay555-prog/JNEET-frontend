@@ -43,8 +43,12 @@ router.post("/parent/:token/verify", consentLimiter, validate(verifySchema), par
 
 // Student
 router.get( "/me",          protect, userLimiter, getMine);
-router.post("/order",       protect, userLimiter, validate(orderSchema), createOrder);
-router.post("/verify",      protect, userLimiter, validate(verifySchema), verify);
-router.post("/parent-link", protect, userLimiter, parentLink);
+// Admin preview never creates a payment (the plan shown is not real).
+const noPreview = (req, res, next) => (req.user?.preview
+  ? res.status(403).json({ success: false, code: "ADMIN_PREVIEW", error: "Payments are off while you preview a plan. End the preview first." })
+  : next());
+router.post("/order",       protect, userLimiter, noPreview, validate(orderSchema), createOrder);
+router.post("/verify",      protect, userLimiter, noPreview, validate(verifySchema), verify);
+router.post("/parent-link", protect, userLimiter, noPreview, parentLink);
 
 export default router;
