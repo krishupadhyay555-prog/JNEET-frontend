@@ -102,6 +102,7 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #83 | Server-side test deadline: All-India = start + duration + 2 min, after that only autosaved answers count; late practice mocks marked "late", out of trends | ⏳ Open (6 Dec) — merge after #77 and #80 |
 | #85 | **Growth pack**: invite friends (code + `/r/CODE`, counts after email OTP + 1 test, 7 days Pro / 1 month per 3 friends), share score card (PNG + QR), creator codes (₹50 off passes, 15% commission report + CSV) | ✅ Merged 7 Dec — live (10 Dec check: no open PRs) |
 | #88 | **All-India 75–80% PYQs + verify script + practice paper · Growth Coach ("My coach")** — founder runs `scripts/buildAllIndiaPaper.js` for 13 Dec (JEE + NEET) and 6 Dec `--practice` after merge | ⏳ Open (12 Dec) |
+| #92 | **Closed All-India Mocks = practice past papers (auto) · English default study language** | ⏳ Open (12 Dec) |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
