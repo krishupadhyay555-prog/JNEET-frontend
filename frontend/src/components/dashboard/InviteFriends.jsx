@@ -43,7 +43,7 @@ export function InviteFriends({ examMode }) {
         <span className="ml-auto text-[10px] text-gray-600 tabular-nums">{data.counted} counted</span>
       </div>
       <p className="text-[11px] text-gray-600 leading-relaxed mb-3">
-        Each friend gets {data.rules.friendDays} days of Pro. You get {data.rules.referrerDays} days of Pro for each friend who verifies their email and finishes one test (at least 5 questions answered), up to {data.rules.maxRewardsPerMonth} friends ({data.rules.maxRewardsPerMonth * data.rules.referrerDays} days) a month.
+        Each friend gets {data.rules.friendDays} days of Pro. You get {data.rules.referrerDays} days of Pro once a month when a friend verifies their email and finishes one test (at least 5 questions answered). Up to {data.rules.maxPerMonth} friends a month can join with your code.
       </p>
 
       <div className="flex items-center gap-2 mb-3">
@@ -70,7 +70,7 @@ export function InviteFriends({ examMode }) {
 
       <p className="text-[11px] text-gray-600 mb-1 tabular-nums">
         {data.capReached
-          ? `This month's limit reached (${data.rules.maxRewardsPerMonth} friends) — more next month`
+          ? `You got your ${data.rules.referrerDays} days this month — invite again next month`
           : `Free days earned so far: ${data.monthsEarned * data.rules.referrerDays}`}
       </p>
 

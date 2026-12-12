@@ -86,23 +86,23 @@ describe("counting", () => {
     expect((await User.findOne({ email: body.email }).lean()).referredBy.code).toBe(a.code);
   });
 
-  it("inviter gets 7 days per counted friend", async () => {
+  it("inviter gets 7 days once a month, even with 2 friends", async () => {
     const a = await inviter();
     for (let i = 0; i < 2; i += 1) { const f = await friendOf(a.code, { name: `Friend${"abc"[i]} X` }); await finishTest(f.c, f.user); }
     const p = await planOf(a.body.email);
     expect(p.plan).toBe("pro");
-    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(14);
-    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 2, monthsEarned: 2 });
+    expect(Math.round((new Date(p.planExpiresAt) - Date.now()) / DAY)).toBe(7);
+    expect((await a.c.get("/api/referral/me")).body).toMatchObject({ counted: 2, monthsEarned: 1, capReached: true });
   });
 
-  it("caps the inviter at 2 rewards a month", async () => {
+  it("caps the inviter at 1 reward a month", async () => {
     const a = await inviter();
-    for (let i = 0; i < 2; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 7 });
+    for (let i = 0; i < 1; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 7 });
     const fakes = [];
     for (let i = 0; i < 21; i += 1) fakes.push({ referrerId: a.user._id, friendId: new mongoose.Types.ObjectId(), code: a.code, status: "counted", countedAt: new Date(Date.now() - 40 * DAY) });
-    await Referral.insertMany(fakes.slice(0, 2).map((x) => ({ ...x, countedAt: new Date(Date.now() - 40 * DAY) })));  // 2 old counted = 2 rewards
+    await Referral.insertMany(fakes.slice(0, 1).map((x) => ({ ...x, countedAt: new Date(Date.now() - 40 * DAY) })));  // 2 old counted = 2 rewards
     { const f = await friendOf(a.code, { name: "Palx Y" }); await finishTest(f.c, f.user); }
-    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer" })).toBe(2);
+    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer" })).toBe(1);
     expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "capped" })).toBe(1);
     expect((await planOf(a.body.email)).plan).toBe("free");
   });
