@@ -245,7 +245,7 @@ export default function AllIndiaMock() {
             {data.practice?.length > 0 && (
               <section className="glass-panel rounded-2xl p-5">
                 <p className="text-sm font-semibold mb-1">Practice past papers</p>
-                <p className="text-[11px] text-gray-600 mb-3">Full timed paper, NTA marking, answers after you submit. Practice only — no rank list.</p>
+                <p className="text-[11px] text-gray-600 mb-3">Every closed All-India paper. Full timed paper, NTA marking, answers after you submit. Open to everyone, even if you sat it — practice only, your rank stays the same.</p>
                 <div className="space-y-2">
                   {data.practice.map((p) => (
                     <div key={p.id} className="flex items-center justify-between gap-3 rounded-xl border border-bg-border px-3 py-2.5">

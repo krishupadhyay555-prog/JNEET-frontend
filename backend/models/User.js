@@ -155,8 +155,10 @@ const userSchema = new mongoose.Schema(
     //              in another language; OneShot pages in Hinglish.
     studyLanguage: {
       type:    String,
-      enum:    ["auto", "english", "hinglish"],
-      default: "auto",
+      // Dec 2026: default English; "match" = Match my language (chosen);
+      // legacy "auto" (never chosen) is read as English — utils/studyLanguage.js
+      enum:    ["auto", "match", "english", "hinglish"],
+      default: "english",
     },
     // AI memory (Dec 2026): the AI mentor may read a short summary of the
     // student's own test / revision / Mistake Notebook numbers. Study data

@@ -133,7 +133,7 @@ describe("OneShot languages (English default, Hinglish option)", () => {
       expect(pref.body.student.studyLanguage).toBe("hinglish");
       expect((await a.get(`/api/oneshot/${slug}`)).body.oneshot.lang).toBe("hinglish");
       expect((await a.get(`/api/oneshot/${slug}?lang=english`)).body.oneshot.lang).toBe("english");
-      await a.patch("/api/user/preferences").send({ studyLanguage: "auto" });
+      await a.patch("/api/user/preferences").send({ studyLanguage: "auto" });   // old app sends "auto" → stored as Match my language
     }
     if (hinglishOnly.length) {
       const r = await a.get(`/api/oneshot/${hinglishOnly[0]}`);
@@ -149,7 +149,7 @@ describe("OneShot languages (English default, Hinglish option)", () => {
     const r = await a.patch("/api/user/preferences").send({ persona: "fun" });
     expect(r.status).toBe(200);
     expect(r.body.student.persona).toBe("fun");
-    expect(r.body.student.studyLanguage).toBe("auto");
+    expect(r.body.student.studyLanguage).toBe("english")   // default English (Dec 2026);
   });
 });
 

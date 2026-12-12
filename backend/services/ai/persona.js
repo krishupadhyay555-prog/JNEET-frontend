@@ -106,8 +106,11 @@ export function normalizePersona(persona) {
   return persona === "fun" ? "fun" : "mentor";
 }
 
+// "match" (Match my language, chosen in Settings) → reply in the student's
+// language; anything else unknown (legacy "auto", missing) → English.
 export function normalizeStudyLanguage(lang) {
-  return lang === "english" || lang === "hinglish" ? lang : "auto";
+  if (lang === "match") return "auto";
+  return lang === "hinglish" ? "hinglish" : "english";
 }
 
 const LANGUAGE_DEFAULTS = {
@@ -122,7 +125,7 @@ STUDY LANGUAGE: the student chose Hinglish. When they write in English or Hingli
 const ENGLISH_NOTE = `
 STUDY LANGUAGE: the student chose English. When they write in English or Hinglish, reply in clear, simple English. If they write in another language (Hindi, Bengali, Tamil, …), reply in that language.`;
 
-export function buildSystemPrompt({ examMode, persona = "mentor", distress = false, studyLanguage = "auto" } = {}) {
+export function buildSystemPrompt({ examMode, persona = "mentor", distress = false, studyLanguage = "english" } = {}) {
   const mode = examMode === "JEE" ? "JEE" : "NEET";
   const lang = normalizeStudyLanguage(studyLanguage);
   const style = normalizePersona(persona) === "fun" && !distress ? FUN_STYLE : MENTOR_STYLE;

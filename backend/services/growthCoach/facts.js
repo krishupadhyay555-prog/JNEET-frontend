@@ -133,13 +133,13 @@ export function _resetFactsCache() { cache.clear(); }
 
 export async function getGrowthFacts(userId, examMode, { now = new Date() } = {}) {
   const k = `${userId}|${examMode}`;
-  const newest = await TestAttempt.findOne({ userId, examMode, status: "submitted" }).sort({ submittedAt: -1 }).select("submittedAt").lean();
+  const newest = await TestAttempt.findOne({ userId, examMode, status: "submitted", practiceOfMockId: null }).sort({ submittedAt: -1 }).select("submittedAt").lean();
   const openCount = await MistakeEntry.countDocuments({ userId, examMode, resolvedAt: null });
   const stamp = `${newest?.submittedAt?.getTime?.() ?? 0}|${openCount}|${istDay(now)}`;
   const hit = cache.get(k);
   if (hit && hit.stamp === stamp) return hit.facts;
 
-  const raw = await TestAttempt.find({ userId, examMode, status: "submitted", submittedAt: { $gte: new Date(now.getTime() - WINDOW_DAYS * DAY) } })
+  const raw = await TestAttempt.find({ userId, examMode, status: "submitted", practiceOfMockId: null, submittedAt: { $gte: new Date(now.getTime() - WINDOW_DAYS * DAY) } })
     .sort({ submittedAt: -1 }).limit(MAX_ATTEMPTS)
     .select("mode late subject chapter allIndiaMockId submittedAt questions.subject questions.chapter questions.selectedIndex questions.correctIndex questions.timeSpentSec questions.type questions.source")
     .lean();

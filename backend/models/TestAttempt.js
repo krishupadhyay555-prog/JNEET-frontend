@@ -118,6 +118,9 @@ const testAttemptSchema = new mongoose.Schema(
     //       ONLY from answers the server autosaved before the deadline.
     lastSavedAt:        { type: Date, default: null },
     late:               { type: Boolean, default: false },
+    // An All-India past paper taken as practice (Dec 2026): no rank, and left
+    // out of trends / WMS / Growth Coach / AI memory (like `late`).
+    practiceOfMockId:   { type: mongoose.Schema.Types.ObjectId, ref: "AllIndiaMock", default: null },
     scoredFromAutosave: { type: Boolean, default: false },
   },
   { timestamps: true }

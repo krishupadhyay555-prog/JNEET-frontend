@@ -14,7 +14,7 @@ import { useAuth }  from "../../context/AuthContext.jsx";
 import { userApi }  from "../../api/userApi.js";
 
 const OPTIONS = [
-  { value: "auto",     title: "Match my language", blurb: "The AI replies in the language you write — English, Hindi, Bengali, Tamil, Marathi, Gujarati… OneShot pages in English." },
+  { value: "match",    title: "Match my language", blurb: "The AI replies in the language you write — English, Hindi, Bengali, Tamil, Marathi, Gujarati… OneShot pages in English." },
   { value: "english",  title: "English",           blurb: "AI replies and OneShot pages in simple English." },
   { value: "hinglish", title: "Hinglish",          blurb: "AI replies and OneShot pages in Hinglish (Hindi in English letters)." },
 ];
@@ -22,7 +22,7 @@ const OPTIONS = [
 export function StudyLanguageSettings() {
   const { user, setStudent } = useAuth();
   const [saving, setSaving] = useState(null);
-  const current = user?.studyLanguage ?? "auto";
+  const current = ["match", "hinglish"].includes(user?.studyLanguage) ? user.studyLanguage : "english";   // default English
 
   const choose = async (value) => {
     if (value === current || saving) return;

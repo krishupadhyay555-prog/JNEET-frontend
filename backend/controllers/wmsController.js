@@ -24,6 +24,7 @@ export const getSummary = async (req, res, next) => {
       userId: req.user.id,
       examMode: req.user.examMode,   // each exam has its own weak/strong map
       status: "submitted",
+      practiceOfMockId: null,        // All-India past-paper practice is not a trend
     })
       .sort({ submittedAt: -1 })
       .limit(WMS_RECENT_ATTEMPTS)
