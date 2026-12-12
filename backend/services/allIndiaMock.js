@@ -4,8 +4,11 @@
 //  exam (JEE Main / NEET UG), same questions for everyone, then a rank
 //  list. The paper is made the first time anyone asks for that week
 //  (no cron job needed) and stored, so every sitting is identical.
-//  Paper: mostly real PYQs (NTA images + NTA's answer) plus our "tough"
-//  bank questions, PYQs used in earlier All-India Mocks avoided.
+//  Paper (founder, 12 Dec 2026): 75–80% real PYQs (NTA images + NTA's
+//  final key) + 20–25% of our TOUGHEST bank questions (tough only, no
+//  easier fallback), spread per subject like the real paper; PYQs used
+//  in earlier All-India papers avoided. Every question is checked by
+//  services/allIndiaVerify.js and swapped until 0 failures.
 //  Rank list: marks (high → low), then time taken (short → long). Names
 //  are never shown — each student is a code like #K7Q2 (most students
 //  are under 18; founder 19 Nov: no names, no prizes for now).
@@ -14,21 +17,30 @@
 import crypto from "crypto";
 import AllIndiaMock from "../models/AllIndiaMock.js";
 import TestAttempt from "../models/TestAttempt.js";
-import { buildFullPaper } from "../controllers/testController.js";
+import Question from "../models/Question.js";
+import { buildFullPaper, bankSnapshot, sampleUnique } from "../controllers/testController.js";
+import { samplePyq, pyqSnapshot } from "./pyqPool.js";
+import { verifyPaper } from "./allIndiaVerify.js";
 
 const IST_MS = 330 * 60 * 1000;            // India has no daylight saving
 const OPEN_HOUR_IST = 8;                    // 08:00 IST Sunday
 const GRACE_MS = 10 * 60 * 1000;            // late submit (network) still counts within 10 min
 
-// Mostly PYQs, the rest from our hardest bank questions.
-const ALL_INDIA_MIX = {
+// PYQs per subject; the rest of each subject is tough bank MCQs.
+//   JEE 75 Q: per subject 14 MCQ + 5 numerical PYQs (= all 5 numericals, as
+//             NTA) + 6 tough bank MCQs → 57 PYQ = 76%.
+//   NEET 180 Q: 35 + 35 + 70 PYQs, 10 + 10 + 20 tough bank → 140 = 77.8%.
+export const ALL_INDIA_MIX = {
   JEE:  {
     Mathematics: { mcq: 14, numeric: 5 },
     Physics:     { mcq: 14, numeric: 5 },
     Chemistry:   { mcq: 14, numeric: 5 },
   },
-  NEET: { Physics: { mcq: 25 }, Chemistry: { mcq: 25 }, Biology: { mcq: 50 } },
+  NEET: { Physics: { mcq: 35 }, Chemistry: { mcq: 35 }, Biology: { mcq: 70 } },
 };
+const PAPER_SIZE = { JEE: 75, NEET: 180 };   // NTA sizes (testController FULL_TEST_CONFIG)
+const TOUGH = { difficulty: "tough" };
+const MAX_ROUNDS = 25;
 
 const EXAM_TITLE = { JEE: "JEE Main", NEET: "NEET UG" };
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -69,28 +81,84 @@ export function statusOf(mock, now = new Date()) {
   return "closed";
 }
 
+// PYQ refs already used by earlier All-India papers of this exam.
+export async function usedPyqRefs(examMode, exceptWeekKey = null) {
+  const earlier = await AllIndiaMock.find({ examMode, ...(exceptWeekKey ? { weekKey: { $ne: exceptWeekKey } } : {}) }).select("pyqRefs").lean();
+  return new Set(earlier.flatMap((m) => m.pyqRefs ?? []));
+}
+
+// One replacement for a failed question: same source, subject and type.
+async function replacement(examMode, q, paper, usedRefs) {
+  if (q.source === "pyq") {
+    const taken = new Set([...usedRefs, ...paper.map((x) => x.pyqRef).filter(Boolean)]);
+    const [p] = samplePyq(examMode, q.subject, q.type === "numeric" ? "numeric" : "mcq", 1, taken);
+    return p && !taken.has(p.ref) ? pyqSnapshot(p) : null;
+  }
+  const ids = paper.filter((x) => x.source !== "pyq").map((x) => x.questionId);
+  const [b] = await sampleUnique({ examMode, subject: q.subject, ...TOUGH }, 1, ids);
+  if (!b || ids.some((id) => String(id) === String(b._id))) return null;
+  const full = await Question.findById(b._id).lean();
+  return full ? bankSnapshot(full) : null;
+}
+
+// Builds a paper and checks every question; a failed one is swapped and the
+// whole paper re-checked until 0 failures (or MAX_ROUNDS → null).
+// `computedCheck(questions)` → Map(questionId → "ok"|"mismatch"|"not_computed")
+// re-computes bank numericals in code (the laptop script passes it).
+export async function buildVerifiedPaper(examMode, { usedRefs = new Set(), computedCheck = null, imageRoot } = {}) {
+  const paper = await buildFullPaper(examMode, { mix: ALL_INDIA_MIX[examMode], avoid: usedRefs, bankFilter: TOUGH, bankStrict: true });
+  if (paper.shortfall) return { error: `not enough questions: ${paper.shortfall}` };
+  const questions = paper.questions;
+  if (questions.length !== PAPER_SIZE[examMode]) return { error: `paper has ${questions.length} questions, needs ${PAPER_SIZE[examMode]} (duplicates in the pool)` };
+  const swapped = [];
+  let verification;
+  let rounds = 0;
+  while (rounds < MAX_ROUNDS) {
+    rounds++;
+    const computed = computedCheck ? await computedCheck(questions) : null;
+    verification = verifyPaper(questions, examMode, { usedRefs, computed, imageRoot });
+    if (verification.failures.length === 0) break;
+    for (const f of verification.failures) {
+      const old = questions[f.index];
+      swapped.push({ subject: old.subject, ref: old.pyqRef ?? String(old.questionId), problems: f.problems });
+      const next = await replacement(examMode, old, questions, usedRefs);
+      if (!next) return { error: `no clean replacement left for ${old.subject} ${old.source} (${f.problems.join("; ")})`, swapped, verification };
+      questions[f.index] = next;
+    }
+  }
+  if (verification.failures.length) return { error: `still ${verification.failures.length} failures after ${rounds} rounds`, swapped, verification };
+  return { questions, maxMarks: paper.maxMarks, durationMinutes: paper.durationMinutes, rounds, swapped, verification };
+}
+
+export function mockDoc(examMode, weekKey, paper, { practiceOnly = false } = {}) {
+  const { opensAt, closesAt, lastStartAt } = windowFor(weekKey, paper.durationMinutes);
+  return {
+    examMode, weekKey,
+    title: `${EXAM_TITLE[examMode]} All-India Mock · ${prettyDate(weekKey)}${practiceOnly ? " (practice paper)" : ""}`,
+    opensAt, closesAt, lastStartAt,
+    durationMinutes: paper.durationMinutes,
+    maxMarks: paper.maxMarks,
+    questions: paper.questions,
+    pyqRefs: paper.questions.map((q) => q.pyqRef).filter(Boolean),
+    practiceOnly,
+  };
+}
+
 // Finds or makes the mock for `weekKey`. Making it twice at once is safe:
 // the unique (examMode, weekKey) index keeps one, the loser re-reads it.
+// (The founder normally pre-builds it with scripts/buildAllIndiaPaper.js,
+// which also re-computes bank numericals in code.)
 export async function getOrCreateMock(examMode, weekKey) {
   const found = await AllIndiaMock.findOne({ examMode, weekKey });
   if (found) return found;
 
-  const earlier = await AllIndiaMock.find({ examMode }).select("pyqRefs").lean();
-  const avoid = new Set(earlier.flatMap((m) => m.pyqRefs ?? []));
-  const paper = await buildFullPaper(examMode, { mix: ALL_INDIA_MIX[examMode], avoid, bankFilter: { difficulty: "tough" } });
-  if (paper.shortfall) return null;
-
-  const { opensAt, closesAt, lastStartAt } = windowFor(weekKey, paper.durationMinutes);
+  const paper = await buildVerifiedPaper(examMode, { usedRefs: await usedPyqRefs(examMode) });
+  if (paper.error) {
+    console.error(`[all-india] ${examMode} ${weekKey}: ${paper.error}`);
+    return null;
+  }
   try {
-    return await AllIndiaMock.create({
-      examMode, weekKey,
-      title: `${EXAM_TITLE[examMode]} All-India Mock · ${prettyDate(weekKey)}`,
-      opensAt, closesAt, lastStartAt,
-      durationMinutes: paper.durationMinutes,
-      maxMarks: paper.maxMarks,
-      questions: paper.questions,
-      pyqRefs: paper.questions.map((q) => q.pyqRef).filter(Boolean),
-    });
+    return await AllIndiaMock.create(mockDoc(examMode, weekKey, paper));
   } catch (err) {
     if (err?.code === 11000) return AllIndiaMock.findOne({ examMode, weekKey });
     throw err;
@@ -188,7 +256,8 @@ export async function summary(mock, userId, now = new Date()) {
     maxMarks: mock.maxMarks,
     totalQuestions: mock.questions.length,
     pyqCount: mock.questions.filter((q) => q.source === "pyq").length,
-    status: statusOf(mock, now),
+    status: mock.practiceOnly ? "practice" : statusOf(mock, now),
+    practiceOnly: Boolean(mock.practiceOnly),
     participants,
     mine: mine ? { attemptId: mine._id, status: mine.status, marksObtained: mine.status === "submitted" ? mine.marksObtained : null } : null,
   };

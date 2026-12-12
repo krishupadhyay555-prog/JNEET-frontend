@@ -36,7 +36,7 @@ export function countRows(rows) {
 }
 
 /** Attempts of All-India Mocks that have not closed yet must stay hidden. */
-async function openMockIds(attempts, now) {
+export async function openMockIds(attempts, now) {
   const ids = [...new Set(attempts.filter((a) => a.allIndiaMockId).map((a) => String(a.allIndiaMockId)))];
   if (!ids.length) return new Set();
   const open = await AllIndiaMock.find({ _id: { $in: ids }, closesAt: { $gt: now } }).select("_id").lean();

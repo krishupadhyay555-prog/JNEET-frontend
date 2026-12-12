@@ -24,6 +24,7 @@ import { ReviewAnswer } from "../components/tests/ReviewAnswer.jsx";
 import { PredictedRank } from "../components/tests/PredictedRank.jsx";
 import { DeepAnalysis } from "../components/tests/DeepAnalysis.jsx";
 import { AiCoach } from "../components/tests/AiCoach.jsx";
+import { GrowthCoach } from "../components/dashboard/GrowthCoach.jsx";
 import { Spinner } from "../components/ui/Spinner.jsx";
 import toast from "react-hot-toast";
 import { ShareScoreButton } from "../components/share/ShareScoreButton.jsx";
@@ -112,6 +113,7 @@ export default function TestResult() {
         {shareCard && <ShareScoreButton card={shareCard} className="w-full" />}
         <PredictedRank attempt={attempt} />
         {attempt.mode === "test" && !reviewLocked && <AiCoach attemptId={attemptId} />}
+        {!reviewLocked && <GrowthCoach compact />}
         {attempt.mode === "test" && !reviewLocked && <DeepAnalysis attemptId={attemptId} />}
 
         {attempt.allIndiaMockId && (

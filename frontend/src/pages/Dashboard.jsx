@@ -19,6 +19,7 @@ import { notesApi } from "../api/notesApi.js";
 import { oneshotApi } from "../api/learnApi.js";
 import { useRecap } from "../hooks/useRecap.js";
 import { TodayPlan } from "../components/dashboard/TodayPlan.jsx";
+import { GrowthCoach } from "../components/dashboard/GrowthCoach.jsx";
 import toast from "react-hot-toast";
 import {
   RefreshCw, ClipboardList, BarChart3, TrendingUp, StickyNote,
@@ -377,6 +378,10 @@ export default function Dashboard() {
             : "Pick a chapter — MCQs + fill in the blanks"}
           onOpenRevision={() => navigate("/revision")}
         />
+
+        <div className="mb-6">
+          <GrowthCoach />
+        </div>
 
         <div className="mb-6">
           <InviteFriends examMode={examMode} />

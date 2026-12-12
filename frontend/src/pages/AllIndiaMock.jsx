@@ -140,6 +140,18 @@ export default function AllIndiaMock() {
     }
   };
 
+  const practise = async (mockId) => {
+    setStarting(true);
+    try {
+      const res = await allIndiaApi.start(mockId);
+      navigate(`/test/attempt/${res.data.attemptId}`);
+    } catch (err) {
+      toast.error(err.response?.data?.error || "Could not start the practice paper.");
+    } finally {
+      setStarting(false);
+    }
+  };
+
   const mine = cur?.mine;
   return (
     <div className="min-h-screen bg-bg-base text-fg-primary">
@@ -227,6 +239,24 @@ export default function AllIndiaMock() {
             {data.last?.mine?.status === "submitted" && (
               <section className="glass-panel rounded-2xl p-5">
                 <Leaderboard mockId={data.last.id} exam={data.last.examMode} title={`Last week: ${data.last.title}`} />
+              </section>
+            )}
+
+            {data.practice?.length > 0 && (
+              <section className="glass-panel rounded-2xl p-5">
+                <p className="text-sm font-semibold mb-1">Practice past papers</p>
+                <p className="text-[11px] text-gray-600 mb-3">Full timed paper, NTA marking, answers after you submit. Practice only — no rank list.</p>
+                <div className="space-y-2">
+                  {data.practice.map((p) => (
+                    <div key={p.id} className="flex items-center justify-between gap-3 rounded-xl border border-bg-border px-3 py-2.5">
+                      <div className="min-w-0">
+                        <p className="text-xs font-medium truncate">{p.title}</p>
+                        <p className="text-[10px] text-gray-600">{p.totalQuestions} questions · {p.pyqCount} PYQs · {Math.round(p.durationMinutes / 60 * 10) / 10} h</p>
+                      </div>
+                      <button onClick={() => practise(p.id)} disabled={starting} className="bg-violet-600 hover:bg-violet-500 disabled:opacity-50 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shrink-0">Practise</button>
+                    </div>
+                  ))}
+                </div>
               </section>
             )}
 

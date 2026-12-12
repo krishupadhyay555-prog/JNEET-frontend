@@ -36,6 +36,7 @@ import {
 import { loadHistory } from "../services/ai/history.js";
 import { checkMonthlyCap } from "../services/ai/monthlyCap.js";
 import { studyProfileBlock } from "../services/studyProfile.js";
+import { growthBlockForChat } from "../services/growthCoach/index.js";
 import { findVerified, verifiedBlock } from "../services/verifiedAnswers.js";
 import { inOpenAllIndia } from "../middleware/allIndiaLock.js";
 
@@ -254,6 +255,8 @@ export const askAI = async (req, res, next) => {
       let studyProfile = "";
       if (!distress) {
         try { studyProfile = await studyProfileBlock(user); } catch (err) { console.warn("[AI] study profile skipped:", err.message); }
+        // Growth Coach facts (patterns, trends, consistency) — also after the fixed prefix
+        if (studyProfile) { try { studyProfile += await growthBlockForChat(user); } catch (err) { console.warn("[AI] growth facts skipped:", err.message); } }
       }
       const result = await streamAnswer({
         userId: user.id,

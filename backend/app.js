@@ -32,6 +32,7 @@ import testRoutes    from "./routes/testRoutes.js";
 import notesRoutes   from "./routes/notesRoutes.js";
 import oneshotRoutes from "./routes/oneshotRoutes.js";
 import pyqRoutes     from "./routes/pyqRoutes.js";
+import growthRoutes from "./routes/growthRoutes.js";
 import allIndiaRoutes from "./routes/allIndiaRoutes.js";
 import recapRoutes   from "./routes/recapRoutes.js";
 import consentRoutes from "./routes/consentRoutes.js";
@@ -111,6 +112,7 @@ app.use("/api/pyq",     protect, userLimiter, pyqRoutes);
 app.use("/api/all-india/:mockId/start", protect, heavyLimiter); // copies a full paper
 app.use("/api/all-india", protect, userLimiter, allIndiaRoutes);
 app.use("/api/recap",   protect, userLimiter, recapRoutes);
+app.use("/api/growth-coach", protect, userLimiter, growthRoutes);
 app.use("/api/mistakes", protect, userLimiter, mistakeRoutes);
 app.use("/api/pyq-explain", protect, heavyLimiter, pyqExplainRoutes);
 app.use("/api/admin",   protect, userLimiter, requireAdmin, adminRoutes); // founder only (ADMIN_EMAILS)
