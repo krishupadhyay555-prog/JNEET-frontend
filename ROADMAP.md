@@ -33,7 +33,7 @@
 
 ## 0.5 Live status — what is actually on the website (check every session)
 
-> **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. Audit PR #93 opened (see table).
+> **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. PRs #93–#97 opened (audit, chat tip, notes & bookmarks, admin preview, rank predictor) — each based on main, no shared files.
 > **10 Dec 2026 check:** no open PRs; live: 14,962 questions, 11,354 PYQs, 100 OneShots; `/api/payments/plans` → **enabled:false (payments OFF)**. Founder left: Razorpay live (F1/L10), OpenAI key + limits (F5/L3), paid hosting (F2–F4, L7), UptimeRobot, L8 smoke test. Free Mock QR codes (per channel, UTM `dec_launch`) given in chat 10 Dec.
 
 Code only goes live after its PR is **merged into `main`**. Until then the founder will not see it, even if it is "done" here.
@@ -105,6 +105,10 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #88 | **All-India 75–80% PYQs + verify script + practice paper · Growth Coach ("My coach")** — founder runs `scripts/buildAllIndiaPaper.js` for 13 Dec (JEE + NEET) and 6 Dec `--practice` after merge | ⏳ Open (12 Dec) |
 | #92 | **Closed All-India Mocks = practice past papers (auto) · English default study language** | ✅ Merged 12 Dec |
 | #93 | **Audit 12 Dec**: Mistake Notebook (All-India lands without reopening, Revision wrongs saved at once, un-mark "fixed" + Undo, chapter/source filters), founder account restore in grace, data export + Mistake Notebook/coach notes, 404 noindex, 44 px taps, 390 px page sweep (`tests/e2e/sweep.*`) | ⏳ Open (12 Dec) |
+| #94 | **Chat welcome tip** — small card, once per account (server `chatTipSeen`), bump `CHAT_TIP_VERSION` to show once more | ⏳ Open (12 Dec) |
+| #95 | **Notes & Bookmarks** — question bookmarks (only after the key was seen) + "Revise these", tag filter, optimistic save, delete with Undo. Follow-up: add bookmarks to "Download my data" after #93 merges | ⏳ Open (12 Dec) |
+| #96 | **Admin preview access** — email OTP + admin password (`ADMIN_PASSWORD_HASH`), 30-min session, 5-try lock, audit, no payments, admins off leaderboards. Founder: run `node scripts/makeAdminHash.mjs`, set the hash on Render | ⏳ Open (12 Dec) |
+| #97 | **Rank predictor** — data re-verified vs NTA figures, confidence per result, known-point tests | ⏳ Open (12 Dec) |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
