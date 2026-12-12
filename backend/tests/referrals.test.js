@@ -44,7 +44,7 @@ describe("referral code + link", () => {
     expect(a.code).toMatch(/^KRISH[2-9A-HJ-NP-Z]{2,3}$/);
     expect((await a.c.get("/api/referral/me")).body.code).toBe(a.code);          // stable
     const look = await client().get(`/api/referral/code/${a.code.toLowerCase()}`);
-    expect(look.body).toMatchObject({ kind: "referral", inviter: "Krish", friendDays: 7 });
+    expect(look.body).toMatchObject({ kind: "referral", inviter: "Krish", friendDays: 5 });
     expect(JSON.stringify(look.body)).not.toContain("Upadhyay");
     expect((await client().get("/api/referral/code/NOPE99")).status).toBe(404);
   });
@@ -100,9 +100,9 @@ describe("counting", () => {
     for (let i = 0; i < 4; i += 1) await RewardGrant.create({ userId: a.user._id, kind: "referrer", days: 7 });
     const fakes = [];
     for (let i = 0; i < 21; i += 1) fakes.push({ referrerId: a.user._id, friendId: new mongoose.Types.ObjectId(), code: a.code, status: "counted", countedAt: new Date(Date.now() - 40 * DAY) });
-    await Referral.insertMany(fakes.slice(0, 18));                              // 18 counted = 6 steps, all granted
-    for (let i = 0; i < 3; i += 1) { const f = await friendOf(a.code, { name: `Pal${"xyz"[i]} Y` }); await finishTest(f.c, f.user); }
-    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer" })).toBe(6);
+    await Referral.insertMany(fakes.slice(0, 4));                               // 4 counted = 4 rewards, all granted
+    { const f = await friendOf(a.code, { name: "Palx Y" }); await finishTest(f.c, f.user); }
+    expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "referrer" })).toBe(4);
     expect(await RewardGrant.countDocuments({ userId: a.user._id, kind: "capped" })).toBe(1);
     expect((await planOf(a.body.email)).plan).toBe("free");
   });
@@ -176,12 +176,12 @@ describe("founder approve / revoke", () => {
   it("approve a flagged one gives rewards; revoke takes friend + inviter rewards back", async () => {
     const a = await inviter();
     const friends = [];
-    for (let i = 0; i < 3; i += 1) { const f = await friendOf(a.code, { name: `Mate${"pqr"[i]} Z` }); await finishTest(f.c, f.user); friends.push(f); }
+    for (let i = 0; i < 1; i += 1) { const f = await friendOf(a.code, { name: `Mate${"pqr"[i]} Z` }); await finishTest(f.c, f.user); friends.push(f); }
     expect((await planOf(a.body.email)).plan).toBe("pro");
     const ref = await Referral.findOne({ friendId: friends[0].user._id }).lean();
     await revokeReferral(ref._id);
     expect((await planOf(friends[0].body.email)).plan).toBe("free");
-    expect((await planOf(a.body.email)).plan).toBe("free");                    // back to 2 counted → month removed
+    expect((await planOf(a.body.email)).plan).toBe("free");                    // their only friend revoked → 7 days removed
     expect((await Referral.findById(ref._id).lean()).status).toBe("revoked");
 
     await Referral.updateOne({ _id: ref._id }, { $set: { status: "flagged" } });
