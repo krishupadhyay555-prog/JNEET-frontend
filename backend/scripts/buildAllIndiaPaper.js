@@ -99,13 +99,18 @@ export async function run(args, { computedCheck = pythonComputedCheck(), now = n
   return { saved };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+// Windows: drive-letter / slash case can differ, so compare normalised paths.
+const norm = (p) => path.resolve(p).toLowerCase();
+const isMain = process.argv[1] && norm(fileURLToPath(import.meta.url)) === norm(process.argv[1]);
+if (isMain) {
   dotenv.config();
+  console.log("Connecting to the database…");
   const uri = process.env.MONGO_URI || process.env.MONGODB_URI;
   try {
     const args = parseArgs(process.argv.slice(2));
     if (!uri) throw new Error("MONGO_URI / MONGODB_URI missing in backend/.env");
     await mongoose.connect(uri);
+    console.log("Connected. Building the paper (can take 1–2 min)…");
     const r = await run(args);
     process.exitCode = r.error ? 1 : 0;
   } catch (err) {
