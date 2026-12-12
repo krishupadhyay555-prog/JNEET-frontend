@@ -238,3 +238,33 @@ export function predictNeet({ marks } = {}) {
   };
   return out;
 }
+
+// ---------- confidence ----------
+// How much the data behind ONE result can be trusted. It says nothing new
+// about paper difficulty (that is the range); it says how good our anchors
+// are at these marks.
+
+/** @returns {{ level: "high"|"medium"|"low", reason: string }} */
+export function jeeConfidence(result, shift = "typical") {
+  const { marks, percentile } = result;
+  if (marks <= 0 || marks >= JEE_FACTS.maxMarks) return { level: "high", reason: "At these marks the percentile is fixed by NTA's formula." };
+  const s = JEE_SHIFTS.find((x) => x.id === shift);
+  if (s?.estimated && percentile.mid > 99) {
+    return { level: "low", reason: "No 99.9 percentile point was published for this Session 2 shift, so the top of its curve is estimated." };
+  }
+  if (percentile.mid >= 99.9) return { level: "low", reason: "Above 99.9 percentile only a few published points exist, and one or two marks change the rank a lot." };
+  if (percentile.mid < 90) return { level: "medium", reason: "Below 90 percentile we use NTA's typical marks-vs-percentile curve, scaled to the shift — not shift-wise data." };
+  if (shift === "range") return { level: "medium", reason: "The range covers every shift — your exact shift decides where you land in it." };
+  return { level: "high", reason: "Between 90 and 99.9 percentile every shift has published marks-vs-percentile data." };
+}
+
+/** @returns {{ level: "high"|"medium"|"low", reason: string }} */
+export function neetConfidence(marks, yearKey) {
+  const y = NEET_YEARS[yearKey];
+  if (marks < y.qualifyingGeneral) {
+    return { level: "low", reason: `Below the General qualifying mark (${y.qualifyingGeneral}) there is no published data point, so the rank is a rough estimate.` };
+  }
+  if (marks >= y.topper) return { level: "high", reason: `At or above the ${y.year} topper's ${y.topper} marks the rank is 1.` };
+  if (yearKey === "y2026" && marks >= 690) return { level: "high", reason: "NTA published the exact counts at 690+ and 700+ marks for 2026." };
+  return { level: "medium", reason: "Between official points the rank is interpolated from published analyses." };
+}
