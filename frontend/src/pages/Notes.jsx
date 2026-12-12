@@ -12,8 +12,9 @@
 //  save/delete flow — UNCHANGED from v3.
 // ============================================================
 
-import { useState, useEffect, useRef, useCallback } from "react";
-import { useNavigate } from "react-router-dom";
+import { useState, useEffect, useRef, useCallback, useMemo } from "react";
+import { useNavigate, useSearchParams } from "react-router-dom";
+import { BookmarksPanel } from "../components/notes/BookmarksPanel.jsx";
 import { ProfileMenu } from "../components/ProfileMenu.jsx";
 import { ContextMenu } from "../components/ui/ContextMenu.jsx";
 import { notesApi, pendingCount, flushOutbox } from "../api/notesApi.js";
@@ -126,8 +127,28 @@ function NoteCard({ note, index, onOpen, onRequestMenu }) {
   );
 }
 
+function Tabs({ tab, onChange }) {
+  return (
+    <div role="tablist" aria-label="Notes or bookmarks" className="grid grid-cols-2 gap-1 p-1 mb-4 rounded-xl bg-bg-panel border border-bg-border">
+      {[["notes", "Notes"], ["bookmarks", "Bookmarks"]].map(([id, label]) => (
+        <button key={id} type="button" role="tab" aria-selected={tab === id} onClick={() => onChange(id)}
+          className={`min-h-[40px] rounded-lg text-sm font-semibold transition ${tab === id ? "bg-bg-card text-fg-primary shadow-sm" : "text-gray-600 hover:text-fg-primary"}`}>
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 export default function Notes() {
   const navigate = useNavigate();
+  const [params, setParams] = useSearchParams();
+  const tab = params.get("tab") === "bookmarks" ? "bookmarks" : "notes";
+  const setTab = (t) => setParams(t === "bookmarks" ? { tab: "bookmarks" } : {}, { replace: true });
+  const [tagFilter, setTagFilter] = useState("");
+  const [revisingBookmarks, setRevisingBookmarks] = useState(false);
+  // Deletes wait a few seconds so "Undo" can cancel them (nothing is sent until then).
+  const pendingDeletes = useRef(new Map());
 
   const [offline, setOffline] = useState(false);   // showing the on-device copy
   const [pending, setPending] = useState(0);       // changes waiting to sync
@@ -230,47 +251,72 @@ export default function Notes() {
       return;
     }
     setSaving(true);
+    // Optimistic: the list shows the change at once; the server answer replaces it.
+    const id = activeNoteId;
+    const draft = { content: editContent, tag: editTag };
+    const preview = { _id: id ?? `tmp-${Date.now()}`, ...draft, preview: draft.content.split("\n").find((l) => l.trim()) || draft.content, updatedAt: new Date().toISOString() };
+    const before = notes;
+    setNotes((list) => [preview, ...list.filter((n) => n._id !== id)]);
+    closeEditor();
     try {
-      let res;
-      if (activeNoteId) {
-        res = await notesApi.update(activeNoteId, { content: editContent, tag: editTag });
-      } else {
-        res = await notesApi.create({ content: editContent, tag: editTag });
-      }
+      const res = id ? await notesApi.update(id, draft) : await notesApi.create(draft);
       toast.success(res.data.offline ? "Saved on this device — will sync when you're online" : "Note saved");
-      closeEditor();
       loadNotes(searchQuery);
-    } catch {
-      toast.error("Couldn't save this note. Try again.");
+    } catch (err) {
+      setNotes(before);
+      toast.error(err?.response?.data?.error || "Couldn't save this note. Try again.");
     } finally {
       setSaving(false);
     }
   };
 
-  const handleDelete = async () => {
-    if (!activeNoteId) return;
-    setDeleting(true);
+  const commitDelete = useCallback(async (noteId) => {
+    const p = pendingDeletes.current.get(noteId);
+    if (!p) return;
+    pendingDeletes.current.delete(noteId);
+    clearTimeout(p.timer);
     try {
-      const r = await notesApi.remove(activeNoteId);
-      toast.success(r.data.offline ? "Deleted — will sync when you're online" : "Note deleted");
-      closeEditor();
-      loadNotes(searchQuery);
+      await notesApi.remove(noteId);
     } catch {
-      toast.error("Couldn't delete this note. Try again.");
-    } finally {
-      setDeleting(false);
+      toast.error("Couldn't delete this note. It's back in your list.");
+      loadNotes();
     }
+  }, [loadNotes]);
+
+  // Leaving the page sends any delete still waiting for its Undo window.
+  useEffect(() => () => { for (const id of [...pendingDeletes.current.keys()]) commitDelete(id); }, [commitDelete]);
+
+  const deleteWithUndo = (noteId) => {
+    const note = notes.find((n) => n._id === noteId);
+    setNotes((list) => list.filter((n) => n._id !== noteId));
+    const timer = setTimeout(() => commitDelete(noteId), 6000);
+    pendingDeletes.current.set(noteId, { timer, note });
+    toast((t) => (
+      <span className="flex items-center gap-3 text-sm">Note deleted.
+        <button type="button" className="font-semibold underline min-h-[44px]" onClick={() => {
+          toast.dismiss(t.id);
+          const p = pendingDeletes.current.get(noteId);
+          if (!p) return;
+          clearTimeout(p.timer);
+          pendingDeletes.current.delete(noteId);
+          if (p.note) setNotes((list) => [...list, p.note].sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt)));
+        }}>Undo</button>
+      </span>
+    ), { duration: 6000 });
   };
 
-  const handleQuickDelete = async (noteId) => {
-    try {
-      const r = await notesApi.remove(noteId);
-      toast.success(r.data.offline ? "Deleted — will sync when you're online" : "Note deleted");
-      loadNotes(searchQuery);
-    } catch {
-      toast.error("Couldn't delete this note. Try again.");
-    }
+  const handleDelete = () => {
+    if (!activeNoteId) return;
+    setDeleting(true);
+    deleteWithUndo(activeNoteId);
+    closeEditor();
+    setDeleting(false);
   };
+
+  const handleQuickDelete = (noteId) => deleteWithUndo(noteId);
+
+  const tags = useMemo(() => [...new Set(notes.map((n) => (n.tag || "").trim()).filter(Boolean))].sort(), [notes]);
+  const shownNotes = tagFilter ? notes.filter((n) => (n.tag || "").trim() === tagFilter) : notes;
 
   return (
     <div className="min-h-screen bg-bg-base text-fg-primary">
@@ -278,12 +324,13 @@ export default function Notes() {
         <div className="flex items-center gap-3">
           <button
             onClick={() => (view === "editor" ? closeEditor() : navigate("/dashboard"))}
+            aria-label="Back" title="Back"
             className="text-gray-600 hover:text-fg-primary transition p-1 rounded-lg hover:bg-bg-hover"
           >
             <ArrowLeft size={17} />
           </button>
           <span className="font-bold text-sm tracking-wide">
-            {view === "editor" ? (activeNoteId ? "Edit Note" : "New Note") : "Notes"}
+            {view === "editor" ? (activeNoteId ? "Edit Note" : "New Note") : "Notes & Bookmarks"}
           </span>
         </div>
         <ProfileMenu />
@@ -297,9 +344,15 @@ export default function Notes() {
         </div>
       )}
 
-      {view === "list" ? (
+      {view === "list" && tab === "bookmarks" ? (
         <div className="max-w-2xl mx-auto px-5 py-6 animate-fade-up">
-          <div className="relative mb-5">
+          {!revisingBookmarks && <Tabs tab={tab} onChange={setTab} />}
+          <BookmarksPanel onRevising={setRevisingBookmarks} />
+        </div>
+      ) : view === "list" ? (
+        <div className="max-w-2xl mx-auto px-5 py-6 animate-fade-up">
+          <Tabs tab={tab} onChange={setTab} />
+          <div className="relative mb-3">
             {searching ? (
               <Loader2 size={14} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-500 animate-spin" />
             ) : (
@@ -310,19 +363,32 @@ export default function Notes() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search your notes..."
-              className="w-full bg-bg-panel border border-bg-border rounded-xl pl-10 pr-9 py-2.5
+              aria-label="Search notes"
+              className="w-full min-h-[44px] bg-bg-panel border border-bg-border rounded-xl pl-10 pr-11 py-2.5
                 text-sm text-fg-primary placeholder-gray-500 focus:outline-none
                 focus:border-violet-500/50 transition-all duration-150"
             />
             {searchQuery && (
               <button
                 onClick={() => setSearchQuery("")}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-fg-primary transition p-0.5"
+                aria-label="Clear search"
+                className="absolute right-0 top-0 w-11 h-11 flex items-center justify-center text-gray-500 hover:text-fg-primary transition"
               >
                 <X size={13} />
               </button>
             )}
           </div>
+
+          {tags.length > 0 && (
+            <div className="flex gap-2 overflow-x-auto pb-1 mb-3 -mx-1 px-1" role="group" aria-label="Filter by tag">
+              {["", ...tags].map((t) => (
+                <button key={t || "all"} type="button" onClick={() => setTagFilter(t)} aria-pressed={tagFilter === t}
+                  className={`min-h-[36px] px-3 rounded-full text-xs font-semibold border whitespace-nowrap transition ${tagFilter === t ? "bg-violet-600 text-white border-violet-600" : "border-bg-border text-gray-600 hover:text-fg-primary"}`}>
+                  {t || "All"}
+                </button>
+              ))}
+            </div>
+          )}
 
           {loading ? (
             <div className="space-y-2.5">
@@ -330,18 +396,19 @@ export default function Notes() {
                 <div key={i} className="h-20 rounded-xl skeleton" />
               ))}
             </div>
-          ) : notes.length === 0 ? (
+          ) : shownNotes.length === 0 ? (
             <div className="text-center pt-16 px-4">
               <StickyNote size={28} className="text-gray-700 mx-auto mb-3" />
               <p className="text-sm text-gray-600 leading-relaxed">
                 {searchQuery
                   ? `No notes found for "${searchQuery}".`
+                  : tagFilter ? `No notes tagged "${tagFilter}".`
                   : "No notes yet. Save formulas, definitions, or anything you want to remember."}
               </p>
             </div>
           ) : (
             <div className="space-y-2.5">
-              {notes.map((n, i) => (
+              {shownNotes.map((n, i) => (
                 <NoteCard
                   key={n._id}
                   note={n}
@@ -402,6 +469,7 @@ export default function Notes() {
                 value={editTag}
                 onChange={(e) => setEditTag(e.target.value)}
                 placeholder="Tag (optional) — e.g. Physics formula"
+                aria-label="Tag"
                 maxLength={40}
                 className="mb-3 bg-bg-panel border border-bg-border rounded-xl px-4 py-2
                   text-xs text-fg-primary placeholder-gray-500 focus:outline-none
@@ -411,6 +479,7 @@ export default function Notes() {
                 value={editContent}
                 onChange={(e) => setEditContent(e.target.value)}
                 placeholder="Write anything — a formula, a definition, a quick reminder..."
+                aria-label="Note"
                 maxLength={10000}
                 autoFocus
                 className="flex-1 w-full bg-transparent text-[0.9rem] leading-relaxed text-fg-primary
@@ -422,8 +491,8 @@ export default function Notes() {
                   <button
                     onClick={handleDelete}
                     disabled={deleting || saving}
-                    className="flex items-center gap-1.5 text-xs text-red-500/80 hover:text-red-500
-                      transition disabled:opacity-50 px-2 py-1.5 rounded-lg hover:bg-red-500/10"
+                    className="min-h-[44px] flex items-center gap-1.5 text-xs text-red-500/80 hover:text-red-500
+                      transition disabled:opacity-50 px-3 rounded-lg hover:bg-red-500/10"
                   >
                     <Trash2 size={13} />
                     {deleting ? "Deleting..." : "Delete"}
@@ -434,7 +503,7 @@ export default function Notes() {
                   onClick={handleSave}
                   disabled={saving || deleting || !editContent.trim()}
                   className="bg-violet-600 hover:bg-violet-500 disabled:opacity-50 disabled:cursor-not-allowed
-                    text-white text-xs font-semibold px-5 py-2.5 rounded-xl transition-all duration-150
+                    text-white text-xs font-semibold px-5 min-h-[44px] rounded-xl transition-all duration-150
                     active:scale-[0.97]"
                 >
                   {saving ? "Saving..." : "Save Note"}

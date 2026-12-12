@@ -12,6 +12,7 @@ import { ExplainWithAi } from "./ExplainWithAi.jsx";
 import { Check, X } from "lucide-react";
 import { useState } from "react";
 import { ReportQuestion } from "./ReportQuestion.jsx";
+import { BookmarkQuestion } from "./BookmarkQuestion.jsx";
 import { PyqBadge, PyqImage, ZoomView } from "./CbtQuestion.jsx";
 import { fitW } from "../pyq/pyqImage.js";
 
@@ -108,7 +109,10 @@ export function ReviewAnswer({ question, index, mode = "revision", attemptId }) 
       )}
       {isPyq && <div className="mt-3"><ExplainWithAi questionId={question.questionId} /></div>}
       <ZoomView src={zoom} onClose={() => setZoom(null)} />
-      <ReportQuestion attemptId={attemptId} questionId={question.questionId} />
+      <div className="flex flex-wrap items-center">
+        <BookmarkQuestion attemptId={attemptId} questionId={question.questionId} />
+        <ReportQuestion attemptId={attemptId} questionId={question.questionId} />
+      </div>
     </div>
   );
 }
