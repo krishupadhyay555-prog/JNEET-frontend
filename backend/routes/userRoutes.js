@@ -29,6 +29,7 @@ import {
   updatePreferences,
   acceptTerms,
   updateExamMode,
+  markChatTipSeen,
 } from "../controllers/userController.js";
 
 const router = Router();
@@ -43,5 +44,6 @@ router.patch( "/date-of-birth", otpIpLimiter, validate(dateOfBirthSchema),   set
 router.post(  "/accept-terms",  authLimiter, acceptTerms);
 router.patch( "/preferences",   validate(preferencesSchema),    updatePreferences);
 router.patch( "/exam-mode",     validate(examModeSchema),       updateExamMode);
+router.post(  "/chat-tip/seen", markChatTipSeen);   // welcome tip in chat shown once
 
 export default router;

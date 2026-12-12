@@ -17,6 +17,7 @@
 
 import { storedStudyLanguage } from "../utils/studyLanguage.js";
 import User from "../models/User.js";
+import { CHAT_TIP_VERSION } from "../config/tips.js";
 import { effectivePlan } from "../utils/plan.js";
 import { toStudent } from "../utils/studentPayload.js";
 import { setSessionCookie, clearSessionCookie } from "../utils/authCookie.js";
@@ -243,4 +244,13 @@ export const updatePreferences = async (req, res, next) => {
   } catch (err) {
     next(err);
   }
+};
+
+// The chat welcome tip was shown: never again for this version (any device).
+export const markChatTipSeen = async (req, res, next) => {
+  try {
+    const user = await User.findOneAndUpdate({ _id: req.user.id }, { $max: { chatTipSeen: CHAT_TIP_VERSION } }, { new: true }).lean();
+    if (!user) return res.status(404).json({ success: false, error: "Account not found." });
+    return res.json({ success: true, student: toStudent(user) });
+  } catch (err) { return next(err); }
 };

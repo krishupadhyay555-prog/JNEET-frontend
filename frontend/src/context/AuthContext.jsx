@@ -127,6 +127,12 @@ export function AuthProvider({ children }) {
     return res.data.student;
   }, []);
 
+  // Chat welcome tip shown → saved on the server so no device shows it again.
+  const markChatTipSeen = useCallback(async () => {
+    const res = await userApi.chatTipSeen();
+    setUser(res.data.student);
+  }, []);
+
   // Switch between NEET and JEE (each keeps its own chats, tests and progress).
   const switchExamMode = useCallback(async (examMode) => {
     const res = await userApi.updateExamMode(examMode);
@@ -174,6 +180,7 @@ export function AuthProvider({ children }) {
         setStudent,
         updateTargetExam,
         switchExamMode,
+        markChatTipSeen,
         updateProfile,
         changePassword,
         deleteAccount,

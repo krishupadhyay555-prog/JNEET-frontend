@@ -96,6 +96,7 @@ const userSchema = new mongoose.Schema(
     },
     targetExam: { type: String, trim: true, default: null },
     targetExamPromptDismissed: { type: Boolean, default: false },
+    chatTipSeen: { type: Number, default: 0 },   // version of the chat welcome tip already shown (config/tips.js)
 
     dateOfBirth: { type: Date, default: null },
     // Hashed network (IPv4 / IPv6 /64) and device id at sign-up, only to cap

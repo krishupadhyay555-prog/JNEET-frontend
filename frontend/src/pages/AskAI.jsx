@@ -18,6 +18,7 @@
 // ============================================================
 
 import { useState, useRef, useEffect, useCallback } from "react";
+import { ChatWelcomeTip } from "../components/chat/ChatWelcomeTip.jsx";
 import { useAuth }           from "../context/AuthContext.jsx";
 import { useMediaQuery }     from "../hooks/useMediaQuery.js";
 import { useChat }           from "../context/ChatContext.jsx";
@@ -219,6 +220,8 @@ export default function AskAI() {
 
           <ProfileMenu />
         </div>
+
+        <ChatWelcomeTip />
 
         {!backendError && !recapHidden && (
           <RecapBanner

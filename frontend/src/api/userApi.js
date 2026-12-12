@@ -11,6 +11,7 @@ export const userApi = {
   changePassword:    (data) => api.patch("/user/password", data),
   deleteAccount:     (data) => api.delete("/user/account", { data }),
   setDateOfBirth:    (data) => api.patch("/user/date-of-birth", data),
+  chatTipSeen:       ()     => api.post("/user/chat-tip/seen"),
   acceptTerms:       ()     => api.post("/user/accept-terms"),
   updateExamMode: (examMode) => api.patch("/user/exam-mode", { examMode }),
   updatePreferences: (data) => api.patch("/user/preferences", data),
