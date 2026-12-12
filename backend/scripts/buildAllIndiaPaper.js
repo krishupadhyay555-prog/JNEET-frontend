@@ -13,7 +13,7 @@
 //  Never touches a week that already has sittings (prints and skips).
 //  --practice: a past week that was missed → saved as a practice paper
 //  (no rank list), only if that week has no leaderboard data.
-//  Needs: MONGO_URI (or MONGODB_URI) in backend/.env, python3 + sympy.
+//  Needs: MONGO_URI (or MONGODB_URI) in backend/.env, Python 3 + sympy (Windows: py -m pip install sympy).
 // ============================================================
 
 import fs from "fs";
@@ -51,8 +51,14 @@ export function pythonComputedCheck() {
     const todo = questions.filter((q) => isNumericalAnswer(q) && !cache.has(String(q.questionId)));
     if (todo.length) {
       const input = JSON.stringify(todo.map((q) => ({ key: String(q.questionId), examMode: q.examMode, questionText: q.questionText, correct: q.options[q.correctIndex] })));
-      const r = spawnSync("python3", [VERIFY_PY], { input, encoding: "utf-8", maxBuffer: 16 * 1024 * 1024 });
-      if (r.status !== 0) throw new Error(`verify_computed.py failed (run: pip install sympy):\n${(r.stderr || "").slice(-800)}`);
+      // Windows has "py"/"python", Linux/Mac "python3"; PYTHON env wins.
+      const tries = [process.env.PYTHON, "python3", "python", "py"].filter(Boolean);
+      let r;
+      for (const cmd of tries) {
+        r = spawnSync(cmd, [VERIFY_PY], { input, encoding: "utf-8", maxBuffer: 16 * 1024 * 1024 });
+        if (!r.error && r.status === 0) break;
+      }
+      if (r.error || r.status !== 0) throw new Error(`verify_computed.py failed — install Python, then: py -m pip install sympy\n${(r.stderr || r.error?.message || "").slice(-800)}`);
       for (const [k, v] of Object.entries(JSON.parse(r.stdout))) cache.set(k, v);
     }
     return cache;
