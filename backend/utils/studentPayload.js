@@ -5,6 +5,7 @@
 //  returned a field (wmsData) that no longer exists.
 // ============================================================
 
+import { effectiveStudyLanguage } from "../utils/studyLanguage.js";
 import { env } from "../config/env.js";
 import { getTargetExamOption } from "../config/targetExams.js";
 import { effectivePlan } from "./plan.js";
@@ -49,7 +50,7 @@ export function toStudent(user) {
     planExam:   effectivePlan(user) === "free" ? null : (user.planExam ?? null),
     planPass:   effectivePlan(user) !== "free" && Boolean(user.planPassUntil && new Date(user.planPassUntil) > new Date()),
     persona:    user.persona ?? "mentor",
-    studyLanguage: user.studyLanguage ?? "auto",
+    studyLanguage: effectiveStudyLanguage(user.studyLanguage),
     aiMemory: user.aiMemory !== false,
     ...(isAdminEmail(user.email) ? { isAdmin: true } : {}),
     hasDateOfBirth: !!user.dateOfBirth,

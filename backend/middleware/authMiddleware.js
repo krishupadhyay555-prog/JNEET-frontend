@@ -11,6 +11,7 @@
 //  don't each re-query the user.
 // ============================================================
 
+import { effectiveStudyLanguage } from "../utils/studyLanguage.js";
 import { effectivePlan } from "../utils/plan.js";
 import jwt  from "jsonwebtoken";
 import User from "../models/User.js";
@@ -81,7 +82,7 @@ export const protect = async (req, res, next) => {
       planExam: user.planExam ?? null,
       planPass: effectivePlan(user) !== "free" && Boolean(user.planPassUntil && new Date(user.planPassUntil) > new Date()),
       persona:  user.persona ?? "mentor",
-      studyLanguage: user.studyLanguage ?? "auto",
+      studyLanguage: effectiveStudyLanguage(user.studyLanguage),
       aiMemory: user.aiMemory !== false,
       aiLocked: isAiLocked(user),
       chatPausedUntil: user.policy?.pausedUntil ?? null,

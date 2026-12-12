@@ -51,7 +51,7 @@ export async function openMockIds(attempts, now) {
 export async function collectStudyHistory(userId, examMode, { now = new Date(), before = null } = {}) {
   const until = before ? new Date(Math.min(new Date(before).getTime(), now.getTime())) : now;
   const raw = await TestAttempt.find({
-    userId, examMode, status: "submitted",
+    userId, examMode, status: "submitted", practiceOfMockId: null,   // All-India past-paper practice stays out
     submittedAt: { $gte: new Date(now.getTime() - HISTORY_DAYS * DAY), $lte: until },
   })
     .sort({ submittedAt: -1 }).limit(MAX_ATTEMPTS)

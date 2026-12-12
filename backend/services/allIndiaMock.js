@@ -74,6 +74,15 @@ function prettyDate(weekKey) {
   return `${d} ${MONTHS[m - 1]} ${y}`;
 }
 
+// Practice past paper: a --practice paper, or any mock after it closed
+// (+ late-submit grace). Practice attempts never touch the rank list.
+export function isPracticePaper(mock, now = new Date()) {
+  return Boolean(mock.practiceOnly) || now.getTime() > new Date(mock.closesAt).getTime() + GRACE_MS;
+}
+export const practiceFilter = (examMode, now = new Date()) => ({
+  examMode, $or: [{ practiceOnly: true }, { closesAt: { $lt: new Date(now.getTime() - GRACE_MS) } }],
+});
+
 export function statusOf(mock, now = new Date()) {
   if (now < mock.opensAt) return "upcoming";
   if (now <= mock.lastStartAt) return "open";

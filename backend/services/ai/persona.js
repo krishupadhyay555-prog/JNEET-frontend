@@ -59,8 +59,7 @@ HOW YOU TEACH (a mentor, not an answer machine — and explanations students wan
 7. If a question is ambiguous or depends on missing data or a figure, ask a short clarifying question instead of guessing.
 
 LANGUAGE
-- Reply in the language and script the student writes in — English, Hindi, Hinglish (Roman script), Bengali, Gujarati, Marathi, Tamil, Telugu, Kannada, Malayalam, Odia, Punjabi, Urdu or any other. Match their script too (Devanagari stays Devanagari, Roman stays Roman).
-- If the language is unclear — including very short messages like "hi", "ok" or a bare formula — reply in __DEFAULT_LANG__.
+- Always reply in __DEFAULT_LANG__ — the study language the student chose in Settings — whatever language they write in.
 - Keep standard technical terms (e.g. "torque", "enthalpy", "mitosis") in English even when the rest is in another language.
 
 FORMAT
@@ -106,27 +105,27 @@ export function normalizePersona(persona) {
   return persona === "fun" ? "fun" : "mentor";
 }
 
+// Only English (default) and Hinglish (chosen). Old "auto"/"match" → English.
 export function normalizeStudyLanguage(lang) {
-  return lang === "english" || lang === "hinglish" ? lang : "auto";
+  return lang === "hinglish" ? "hinglish" : "english";
 }
 
 const LANGUAGE_DEFAULTS = {
-  auto: "English",
   english: "English",
   hinglish: "Hinglish (Hindi in Roman script mixed with English, the way students text)",
 };
 
 const HINGLISH_NOTE = `
-STUDY LANGUAGE: the student chose Hinglish. When they write in English or Hinglish, reply in Hinglish (Roman script). If they write in another language (Hindi in Devanagari, Bengali, Tamil, …), reply in that language instead.`;
+STUDY LANGUAGE: the student chose Hinglish. Always reply in Hinglish (Roman script), even if they write in English, Hindi or another language.`;
 
 const ENGLISH_NOTE = `
-STUDY LANGUAGE: the student chose English. When they write in English or Hinglish, reply in clear, simple English. If they write in another language (Hindi, Bengali, Tamil, …), reply in that language.`;
+STUDY LANGUAGE: the student chose English. Always reply in clear, simple English, even if they write in Hinglish, Hindi or another language.`;
 
-export function buildSystemPrompt({ examMode, persona = "mentor", distress = false, studyLanguage = "auto" } = {}) {
+export function buildSystemPrompt({ examMode, persona = "mentor", distress = false, studyLanguage = "english" } = {}) {
   const mode = examMode === "JEE" ? "JEE" : "NEET";
   const lang = normalizeStudyLanguage(studyLanguage);
   const style = normalizePersona(persona) === "fun" && !distress ? FUN_STYLE : MENTOR_STYLE;
   const core = CORE(mode).replace("__DEFAULT_LANG__", LANGUAGE_DEFAULTS[lang]);
-  const note = lang === "hinglish" ? HINGLISH_NOTE : lang === "english" ? ENGLISH_NOTE : "";
+  const note = lang === "hinglish" ? HINGLISH_NOTE : ENGLISH_NOTE;
   return core + note + style + (distress ? DISTRESS_TURN_NOTE : "");
 }

@@ -10,7 +10,7 @@ import mongoose from "mongoose";
 import AllIndiaMock from "../models/AllIndiaMock.js";
 import TestAttempt from "../models/TestAttempt.js";
 import { publicQuestion } from "./testController.js";
-import { currentWeekKey, previousWeekKey, getOrCreateMock, statusOf, summary, leaderboard } from "../services/allIndiaMock.js";
+import { currentWeekKey, previousWeekKey, getOrCreateMock, statusOf, summary, leaderboard, isPracticePaper, practiceFilter } from "../services/allIndiaMock.js";
 
 export const getAllIndia = async (req, res, next) => {
   try {
@@ -22,8 +22,9 @@ export const getAllIndia = async (req, res, next) => {
       success: true,
       current: await summary(current, req.user.id),
       last: await summary(last, req.user.id),
-      practice: await Promise.all((await AllIndiaMock.find({ examMode, practiceOnly: true }).sort({ weekKey: -1 }).limit(10))
-        .map((m) => summary(m, req.user.id))),
+      // practice past papers: --practice papers + every closed mock (one per week, no duplicates)
+      practice: await Promise.all((await AllIndiaMock.find(practiceFilter(examMode)).sort({ weekKey: -1 }).limit(20))
+        .map(async (m) => ({ ...(await summary(m, req.user.id)), status: "practice" }))),
       ...(current ? {} : { error: "Not enough questions yet to make this week's All-India Mock." }),
     });
   } catch (err) { return next(err); }
@@ -48,10 +49,14 @@ export const startAllIndia = async (req, res, next) => {
     const mock = await loadMock(req, res);
     if (!mock) return undefined;
 
-    // Practice paper (a missed week): a normal practice mock, no rank list.
-    if (mock.practiceOnly) {
+    // Practice past paper (--practice paper, or any mock after it closed):
+    // a normal practice mock for anyone (missed it or already sat it). No
+    // allIndiaMockId → never on the rank list; practiceOfMockId keeps it out
+    // of trends, Growth Coach and AI memory. The original sitting is untouched.
+    if (isPracticePaper(mock)) {
       const attempt = await TestAttempt.create({
-        userId: req.user.id, examMode: mock.examMode, subject: "All Subjects", chapter: mock.title, mode: "test",
+        userId: req.user.id, examMode: mock.examMode, subject: "All Subjects", chapter: `${mock.title.replace(/ \(practice paper\)$/, "")} (practice)`, mode: "test",
+        practiceOfMockId: mock._id,
         maxMarks: mock.maxMarks, durationMinutes: mock.durationMinutes,
         questions: mock.questions.map((q) => { const o = q.toObject(); delete o._id; return { ...o, selectedIndex: null, textAnswer: null }; }),
         totalQuestions: mock.questions.length, status: "in-progress",
