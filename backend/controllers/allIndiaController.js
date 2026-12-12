@@ -22,6 +22,8 @@ export const getAllIndia = async (req, res, next) => {
       success: true,
       current: await summary(current, req.user.id),
       last: await summary(last, req.user.id),
+      practice: await Promise.all((await AllIndiaMock.find({ examMode, practiceOnly: true }).sort({ weekKey: -1 }).limit(10))
+        .map((m) => summary(m, req.user.id))),
       ...(current ? {} : { error: "Not enough questions yet to make this week's All-India Mock." }),
     });
   } catch (err) { return next(err); }
@@ -45,6 +47,21 @@ export const startAllIndia = async (req, res, next) => {
   try {
     const mock = await loadMock(req, res);
     if (!mock) return undefined;
+
+    // Practice paper (a missed week): a normal practice mock, no rank list.
+    if (mock.practiceOnly) {
+      const attempt = await TestAttempt.create({
+        userId: req.user.id, examMode: mock.examMode, subject: "All Subjects", chapter: mock.title, mode: "test",
+        maxMarks: mock.maxMarks, durationMinutes: mock.durationMinutes,
+        questions: mock.questions.map((q) => { const o = q.toObject(); delete o._id; return { ...o, selectedIndex: null, textAnswer: null }; }),
+        totalQuestions: mock.questions.length, status: "in-progress",
+      });
+      return res.json({
+        success: true, practice: true, attemptId: attempt._id, totalQuestions: attempt.totalQuestions,
+        maxMarks: attempt.maxMarks, durationMinutes: attempt.durationMinutes, startedAt: attempt.startedAt,
+        questions: attempt.questions.map(publicQuestion),
+      });
+    }
 
     const existing = await TestAttempt.findOne({ allIndiaMockId: mock._id, userId: req.user.id }).select("_id status").lean();
     if (existing?.status === "submitted") {

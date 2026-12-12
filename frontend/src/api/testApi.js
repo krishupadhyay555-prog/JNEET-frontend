@@ -43,4 +43,5 @@ export const learnApi = {
   explainPyq: (questionId)   => api.post("/pyq-explain", { questionId: String(questionId) }),
   analysis:   (attemptId)    => api.get(`/test/${attemptId}/analysis`),
   coach:      (attemptId)    => api.get(`/test/${attemptId}/coach`, { timeout: 60000 }),
+  growth:     ()             => api.get("/growth-coach", { timeout: 60000 }),   // long-term "My coach"
 };

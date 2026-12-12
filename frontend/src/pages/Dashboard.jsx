@@ -19,6 +19,7 @@ import { notesApi } from "../api/notesApi.js";
 import { oneshotApi } from "../api/learnApi.js";
 import { useRecap } from "../hooks/useRecap.js";
 import { TodayPlan } from "../components/dashboard/TodayPlan.jsx";
+import { GrowthCoach } from "../components/dashboard/GrowthCoach.jsx";
 import toast from "react-hot-toast";
 import {
   RefreshCw, ClipboardList, BarChart3, TrendingUp, StickyNote,
@@ -379,7 +380,7 @@ export default function Dashboard() {
         />
 
         <div className="mb-6">
-          <InviteFriends examMode={examMode} />
+          <GrowthCoach />
         </div>
 
         <p className="text-[10px] text-gray-700 uppercase tracking-widest mb-3 font-medium">
@@ -389,6 +390,11 @@ export default function Dashboard() {
           {features.map((f) => (
             <FeatureCard key={f.title} {...f} />
           ))}
+        </div>
+
+        {/* Founder 12 Dec: invite card sits at the very bottom, not mid-dashboard. */}
+        <div className="mt-6 mb-20">
+          <InviteFriends examMode={examMode} />
         </div>
       </div>
 

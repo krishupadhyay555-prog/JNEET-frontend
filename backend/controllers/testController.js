@@ -274,7 +274,21 @@ export const startTest = async (req, res, next) => {
 //   avoid:      PYQ refs to avoid while enough fresh ones are left
 //   bankFilter: extra filter for bank questions (All-India: { difficulty: "tough" } first)
 // Returns { questions } or { shortfall: "Physics (need 10, have 3), …" }.
-export async function buildFullPaper(examMode, { mix = PYQ_MIX[examMode] ?? {}, avoid = new Set(), bankFilter = null } = {}) {
+// A bank question as stored in a paper. `difficulty`/`level` are kept only
+// in memory (the attempt schema drops them) so the All-India checks see them.
+export function bankSnapshot(q) {
+  const o = shuffleOptions(q);
+  return {
+    questionId: o._id, source: "bank", subject: o.subject, chapter: o.chapter, type: "mcq",
+    questionText: o.questionText, options: o.options, correctIndex: o.correctIndex, selectedIndex: null,
+    imageUrl: o.imageUrl || null, explanation: o.explanation || "", difficulty: o.difficulty, level: o.level,
+  };
+}
+export { sampleUnique };
+
+// bankStrict: only questions matching bankFilter (All-India: tough only) —
+// no fallback to easier ones; a short pool is reported as a shortfall.
+export async function buildFullPaper(examMode, { mix = PYQ_MIX[examMode] ?? {}, avoid = new Set(), bankFilter = null, bankStrict = false } = {}) {
   const config = FULL_TEST_CONFIG[examMode] ?? FULL_TEST_CONFIG.NEET;
   const plan = config.subjects.map((s) => {
     const m = mix[s.subject] ?? {};
@@ -285,26 +299,19 @@ export async function buildFullPaper(examMode, { mix = PYQ_MIX[examMode] ?? {}, 
 
   const shortfalls = [];
   for (const s of plan) {
-    const available = await Question.countDocuments({ examMode, subject: s.subject, ...SERVABLE });
+    const available = await Question.countDocuments({ examMode, subject: s.subject, ...SERVABLE, ...(bankStrict ? bankFilter : {}) });
     if (available < s.bankCount) shortfalls.push(`${s.subject} (need ${s.bankCount}, have ${available})`);
   }
   if (shortfalls.length > 0) return { shortfall: shortfalls.join(", ") };
 
   // Like the real NTA paper: one section per subject in NTA's order, MCQs
   // first (bank + PYQ shuffled together), then the numericals (Section B).
-  const toSnap = (q) => {
-    const o = shuffleOptions(q);
-    return {
-      questionId: o._id, source: "bank", subject: o.subject, chapter: o.chapter, type: "mcq",
-      questionText: o.questionText, options: o.options, correctIndex: o.correctIndex, selectedIndex: null,
-      imageUrl: o.imageUrl || null, explanation: o.explanation || "",
-    };
-  };
+  const toSnap = bankSnapshot;
   const snaps = [];
   for (const s of plan) {
     let bankQs = [];
     if (bankFilter) bankQs = await sampleUnique({ examMode, subject: s.subject, ...bankFilter }, s.bankCount);
-    if (bankQs.length < s.bankCount) {
+    if (bankQs.length < s.bankCount && !bankStrict) {
       const more = await pickRandomForSubject(examMode, s.subject, s.bankCount - bankQs.length, bankQs.map((q) => q._id));
       bankQs = [...bankQs, ...more];
     }

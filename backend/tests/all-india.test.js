@@ -36,7 +36,8 @@ const q = (n, over = {}) => ({
   examMode: 'JEE', subject: 'Physics', chapter: 'Kinematics', difficulty: 'tough',
   questionText: `Question ${n}?`, options: ['A', 'B', 'C', 'D'], correctIndex: 1, explanation: `Because ${n}`, ...over,
 })
-const bank = (subject, n) => Array.from({ length: n }, (_, i) => q(`${subject}-${i}`, { subject, chapter: `${subject} ch` }))
+const REAL_CH = { Mathematics: 'Definite Integrals', Physics: 'Kinematics', Chemistry: 'Equilibrium', Biology: 'Evolution' }
+const bank = (subject, n) => Array.from({ length: n }, (_, i) => q(`${subject}-${i}`, { subject, chapter: REAL_CH[subject] }))
 
 describe('All-India Mock week (IST)', () => {
   it('a Monday points to the coming Sunday; Sunday morning to the same day', () => {

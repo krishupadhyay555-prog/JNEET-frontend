@@ -22,6 +22,9 @@ const allIndiaMockSchema = new mongoose.Schema(
     maxMarks:        { type: Number, required: true },
     questions:       { type: [attemptQuestionSchema], default: [] },
     pyqRefs:         { type: [String], default: [] },     // PYQs used, so later mocks use fresh ones
+    // A missed week rebuilt later as a practice paper (no rank list): each
+    // start is a normal practice attempt, never on a leaderboard.
+    practiceOnly:    { type: Boolean, default: false },
   },
   { timestamps: true }
 );

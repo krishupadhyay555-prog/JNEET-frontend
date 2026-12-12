@@ -22,11 +22,12 @@ import { isDisposableEmail } from "../utils/disposableEmails.js";
 import { normalizeEmail } from "../utils/email.js";
 import { makeReferralCode, normalizeCode, firstName } from "../utils/codes.js";
 
-export const FRIEND_DAYS = 7;
-export const REFERRER_DAYS = 30;
-export const FRIENDS_PER_REWARD = 3;
-export const MAX_REWARDS_PER_YEAR = 6;
-export const MAX_COUNTED_PER_MONTH = 20;
+// Founder 12 Dec: small rewards so nobody farms free Pro till the exam.
+export const FRIEND_DAYS = 5;
+export const REFERRER_DAYS = 7;          // per counted friend
+export const FRIENDS_PER_REWARD = 1;
+export const MAX_REWARDS_PER_YEAR = 4;   // inviter: at most 28 free days in any 12 months
+export const MAX_COUNTED_PER_MONTH = 10;
 export const MIN_ANSWERED = 5;          // a "finished test" needs at least 5 answered questions (no empty submits)
 const DAY_MS = 86_400_000;
 const PUBLIC_DOMAINS = new Set(["gmail.com", "googlemail.com", "yahoo.com", "yahoo.in", "yahoo.co.in", "outlook.com", "hotmail.com",
@@ -176,7 +177,7 @@ function istMonthStart(now = new Date()) {
   return new Date(Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), 1) - 330 * 60_000);
 }
 
-/** Gives the inviter any 1-month rewards they have earned (3 friends each). */
+/** Gives the inviter REFERRER_DAYS for each counted friend (capped per year). */
 export async function settleInviter(referrerId) {
   const counted = await Referral.find({ referrerId, status: "counted" }).sort({ countedAt: 1 }).select("_id").lean();
   const steps = await RewardGrant.find({ userId: referrerId, kind: { $in: ["referrer", "capped"] }, revokedAt: null }).lean();
@@ -300,7 +301,7 @@ export async function referralSummary(userId) {
     perReward: FRIENDS_PER_REWARD,
     monthsEarned: months,
     capReached: yearMonths >= MAX_REWARDS_PER_YEAR,
-    rules: { minAnswered: MIN_ANSWERED, friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, maxMonthsPerYear: MAX_REWARDS_PER_YEAR, maxPerMonth: MAX_COUNTED_PER_MONTH },
+    rules: { minAnswered: MIN_ANSWERED, friendDays: FRIEND_DAYS, referrerDays: REFERRER_DAYS, maxRewardsPerYear: MAX_REWARDS_PER_YEAR, maxPerMonth: MAX_COUNTED_PER_MONTH },
     history: rows.slice(0, 20).map((r) => ({ name: r.friendFirstName || "Friend", status: r.status, label: label[r.status], at: r.countedAt ?? r.createdAt })),
   };
 }

@@ -70,7 +70,7 @@ export async function buildFacts(attempt, { now = new Date() } = {}) {
 }
 
 // ── Validation ───────────────────────────────────────────────
-function numbersIn(value, out = new Set()) {
+export function numbersIn(value, out = new Set()) {
   if (value === null || value === undefined) return out;
   if (typeof value === "number") { out.add(String(value)); return out; }
   if (typeof value === "string") { for (const n of value.match(/\d+(?:\.\d+)?/g) ?? []) out.add(String(Number(n))); return out; }
