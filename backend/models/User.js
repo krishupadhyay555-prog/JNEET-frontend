@@ -155,7 +155,7 @@ const userSchema = new mongoose.Schema(
     //              in another language; OneShot pages in Hinglish.
     studyLanguage: {
       type:    String,
-      // Dec 2026: default English; "match" = Match my language (chosen);
+      // Dec 2026: only english (default) / hinglish. "auto"/"match" kept only so old saved docs stay valid; read as English.
       // legacy "auto" (never chosen) is read as English — utils/studyLanguage.js
       enum:    ["auto", "match", "english", "hinglish"],
       default: "english",

@@ -2,8 +2,7 @@
 //  JNEET+ AI — components/settings/StudyLanguageSettings.jsx
 //  The app itself is always in English. This only decides the
 //  language of STUDY content: the AI mentor's replies and OneShot pages.
-//    auto     — AI answers in whatever language you write (default)
-//    english  — AI and OneShot in English
+//    english  — AI and OneShot in English (default)
 //    hinglish — AI and OneShot in Hinglish
 // ============================================================
 
@@ -14,7 +13,6 @@ import { useAuth }  from "../../context/AuthContext.jsx";
 import { userApi }  from "../../api/userApi.js";
 
 const OPTIONS = [
-  { value: "match",    title: "Match my language", blurb: "The AI replies in the language you write — English, Hindi, Bengali, Tamil, Marathi, Gujarati… OneShot pages in English." },
   { value: "english",  title: "English",           blurb: "AI replies and OneShot pages in simple English." },
   { value: "hinglish", title: "Hinglish",          blurb: "AI replies and OneShot pages in Hinglish (Hindi in English letters)." },
 ];
@@ -22,7 +20,7 @@ const OPTIONS = [
 export function StudyLanguageSettings() {
   const { user, setStudent } = useAuth();
   const [saving, setSaving] = useState(null);
-  const current = ["match", "hinglish"].includes(user?.studyLanguage) ? user.studyLanguage : "english";   // default English
+  const current = user?.studyLanguage === "hinglish" ? "hinglish" : "english";   // default English
 
   const choose = async (value) => {
     if (value === current || saving) return;

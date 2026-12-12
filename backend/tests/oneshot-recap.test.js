@@ -133,7 +133,7 @@ describe("OneShot languages (English default, Hinglish option)", () => {
       expect(pref.body.student.studyLanguage).toBe("hinglish");
       expect((await a.get(`/api/oneshot/${slug}`)).body.oneshot.lang).toBe("hinglish");
       expect((await a.get(`/api/oneshot/${slug}?lang=english`)).body.oneshot.lang).toBe("english");
-      await a.patch("/api/user/preferences").send({ studyLanguage: "auto" });   // old app sends "auto" → stored as Match my language
+      await a.patch("/api/user/preferences").send({ studyLanguage: "auto" });   // old app sends "auto" → stored as English
     }
     if (hinglishOnly.length) {
       const r = await a.get(`/api/oneshot/${hinglishOnly[0]}`);
@@ -154,11 +154,12 @@ describe("OneShot languages (English default, Hinglish option)", () => {
 });
 
 describe("AI language rules", () => {
-  it("defaults to English when unclear, follows the student's language, and honours Hinglish", async () => {
+  it("English by default, Hinglish only when chosen; no other languages", async () => {
     const { buildSystemPrompt } = await import("../services/ai/persona.js");
     const auto = buildSystemPrompt({ examMode: "NEET" });
-    expect(auto).toMatch(/Bengali, Gujarati, Marathi/);
-    expect(auto).toMatch(/unclear[^\n]*reply in English\./);
+    expect(auto).toMatch(/Always reply in English/);
+    expect(auto).toMatch(/student chose English/);
+    expect(auto).not.toMatch(/Bengali|Tamil|Match their script/);
     expect(auto).not.toMatch(/__DEFAULT_LANG__/);
     const hi = buildSystemPrompt({ examMode: "JEE", studyLanguage: "hinglish" });
     expect(hi).toMatch(/student chose Hinglish/);

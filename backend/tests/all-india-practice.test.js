@@ -91,7 +91,7 @@ describe('closed All-India Mock → practice past paper', () => {
 })
 
 describe('English by default', () => {
-  it('new user → English in profile, AI chat, coach; old "auto" read as English; Match my language still selectable', async () => {
+  it('new user → English in profile, AI chat, coach; old "auto" read as English; no Match my language', async () => {
     const { c, student } = await signedInClient({ examMode: 'NEET' })
     const userId = student.id ?? student._id
     expect((await User.findById(userId).lean()).studyLanguage).toBe('english')
@@ -106,8 +106,10 @@ describe('English by default', () => {
     expect(g.body.coach?.lowData ?? '').toMatch(/^(The more tests|)/)
     expect(g.body.coach?.lowData ?? '').not.toMatch(/Jitne/)
 
-    const p = await c.patch('/api/user/preferences').send({ studyLanguage: 'match' })
-    expect(p.body.student.studyLanguage).toBe('match')
-    expect(buildSystemPrompt({ examMode: 'NEET', studyLanguage: 'match' })).not.toMatch(/student chose English/)
+    const p = await c.patch('/api/user/preferences').send({ studyLanguage: 'match' })   // old app value
+    expect(p.body.student.studyLanguage).toBe('english')
+    expect(buildSystemPrompt({ examMode: 'NEET', studyLanguage: 'match' })).toMatch(/student chose English/)
+    const h = await c.patch('/api/user/preferences').send({ studyLanguage: 'hinglish' })
+    expect(h.body.student.studyLanguage).toBe('hinglish')
   })
 })

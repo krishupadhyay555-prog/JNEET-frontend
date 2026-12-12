@@ -44,7 +44,7 @@ export const preferencesSchema = z.object({
   persona: z.enum(["mentor", "fun"], {
     invalid_type_error: "Invalid teaching style",
   }).optional(),
-  studyLanguage: z.enum(["auto", "match", "english", "hinglish"], {
+  studyLanguage: z.enum(["english", "hinglish", "auto", "match"], {
     invalid_type_error: "Invalid study language",
   }).optional(),
   aiMemory: z.boolean().optional(),
