@@ -26,7 +26,7 @@ import { makeReferralCode, normalizeCode, firstName } from "../utils/codes.js";
 export const FRIEND_DAYS = 5;
 export const REFERRER_DAYS = 7;          // per counted friend
 export const FRIENDS_PER_REWARD = 1;
-export const MAX_REWARDS_PER_MONTH = 2;  // founder 12 Dec: inviter rewarded at most twice a month (14 days)
+export const MAX_REWARDS_PER_MONTH = 1;  // founder 12 Dec: inviter gets 7 days at most once a month, however many friends join
 export const MAX_COUNTED_PER_MONTH = 2;
 export const MIN_ANSWERED = 5;          // a "finished test" needs at least 5 answered questions (no empty submits)
 const DAY_MS = 86_400_000;
