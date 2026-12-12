@@ -37,6 +37,8 @@ export const mistakesApi = {
   list:    (params)          => api.get("/mistakes", { params }),
   answer:  (id, data)        => api.post(`/mistakes/${id}/answer`, data),
   master:  (id)              => api.post(`/mistakes/${id}/master`),
+  unmaster:(id)              => api.post(`/mistakes/${id}/unmaster`),
+  chapters:(params)          => api.get("/mistakes/chapters", { params }),
 };
 
 export const learnApi = {

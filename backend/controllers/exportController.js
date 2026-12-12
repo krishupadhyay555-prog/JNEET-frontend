@@ -17,6 +17,9 @@ import AiUsage from "../models/AiUsage.js";
 import Payment from "../models/Payment.js";
 import QuestionReport from "../models/QuestionReport.js";
 import SupportMessage from "../models/SupportMessage.js";
+import MistakeEntry from "../models/MistakeEntry.js";
+import AttemptCoach from "../models/AttemptCoach.js";
+import GrowthCoach from "../models/GrowthCoach.js";
 
 const SECRET = /Hash$|^password$|Otp|LockedUntil$|^payLockUntil$|^failedLoginAttempts$/;
 function clean(obj) {
@@ -46,9 +49,12 @@ export const exportMyData = async (req, res, next) => {
       SupportMessage.find({ userId }).select("ref topic message status createdAt").lean(),
     ]);
     if (!user) return res.status(404).json({ success: false, error: "User not found." });
-    const [invites, rewards] = await Promise.all([
+    const [invites, rewards, mistakes, testCoach, growthCoach] = await Promise.all([
       Referral.find({ referrerId: userId }).select("friendFirstName status countedAt createdAt").lean(),
       RewardGrant.find({ userId }).select("kind days endAfter revokedAt createdAt").lean(),
+      MistakeEntry.find({ userId }).select("-userId -__v").lean(),
+      AttemptCoach.find({ userId }).select("attemptId lang coach createdAt").lean(),
+      GrowthCoach.find({ userId }).select("day lang coach createdAt").lean(),
     ]);
     // No answer key in the export for a test still being taken, or for an
     // All-India Mock that hasn't closed (it would leak the key to others).
@@ -63,7 +69,8 @@ export const exportMyData = async (req, res, next) => {
       exportedAt: new Date().toISOString(),
       about: "Everything JNEET+ AI holds about your account. Payment card/UPI details are never stored by us (Razorpay handles them).",
       account: user, chats, notes, testAttempts: attempts, aiUsage: usage, payments, questionReports: reports, supportMessages: support,
-      friendsInvited: invites, freeDayRewards: rewards,
+      friendsInvited: invites, freeDayRewards: rewards, mistakeNotebook: mistakes,
+      aiCoachNotes: { tests: testCoach, growth: growthCoach },
     });
     const day = new Date().toISOString().slice(0, 10);
     res.setHeader("Content-Type", "application/json; charset=utf-8");

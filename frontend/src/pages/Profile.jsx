@@ -15,7 +15,7 @@
 //  UNCHANGED.
 // ============================================================
 
-import { useState } from "react";
+import { useState, useId } from "react";
 import { useGoBack } from "../hooks/useGoBack.js";
 import { ArrowLeft, User, Lock, Calendar, Target, Save } from "lucide-react";
 import { useAuth } from "../context/AuthContext.jsx";
@@ -39,10 +39,12 @@ function SectionCard({ icon, title, children }) {
 }
 
 function TextField({ label, ...props }) {
+  const id = useId();
   return (
     <div>
-      <label className="text-xs text-gray-500 block mb-1.5 font-medium">{label}</label>
+      <label htmlFor={id} className="text-xs text-gray-500 block mb-1.5 font-medium">{label}</label>
       <input
+        id={id}
         {...props}
         className="w-full bg-bg-panel border border-bg-border rounded-xl px-4 py-2.5
           text-sm text-fg-primary placeholder-gray-500 focus:outline-none

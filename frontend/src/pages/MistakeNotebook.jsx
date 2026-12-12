@@ -5,7 +5,7 @@
 //  3 days; two right answers in a row clear it. Pro & Elite; free
 //  users see their counts.
 // ─────────────────────────────────────────────────────────────
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, BookX, CheckCircle2, Lock, RotateCcw, XCircle } from "lucide-react";
 import toast from "react-hot-toast";
@@ -102,10 +102,15 @@ export default function MistakeNotebook() {
   const [loadFailed, setLoadFailed] = useState(false);
   const [tab, setTab] = useState("due");
   const [subject, setSubject] = useState("");
+  const [chapter, setChapter] = useState("");
+  const [source, setSource] = useState("");
+  const [chapters, setChapters] = useState([]);
   const [items, setItems] = useState([]);
   const [reviewing, setReviewing] = useState(null);
 
   const [reloadKey, setReloadKey] = useState(0);
+  const filters = useMemo(() => ({ ...(subject ? { subject } : {}), ...(chapter ? { chapter } : {}), ...(source ? { source } : {}) }),
+    [subject, chapter, source]);
   const load = useCallback(() => setReloadKey((k) => k + 1), []);
 
   useEffect(() => { document.title = "Mistake Notebook — JNEET+ AI"; }, []);
@@ -117,19 +122,41 @@ export default function MistakeNotebook() {
         setLoadFailed(false);
         setSummary(data);
         if (!data.unlocked) return;
-        const res = await mistakesApi.list({ status: tab, ...(subject ? { subject } : {}), limit: 50 });
-        if (!off) setItems(res.data.items);
+        const [res, ch] = await Promise.all([
+          mistakesApi.list({ status: tab, ...filters, limit: 50 }),
+          mistakesApi.chapters({ status: tab, ...(subject ? { subject } : {}), ...(source ? { source } : {}) }),
+        ]);
+        if (off) return;
+        setItems(res.data.items);
+        setChapters(ch.data.chapters ?? []);
       })
       .catch(() => { if (!off) setLoadFailed(true); });
     return () => { off = true; };
-  }, [tab, subject, reloadKey]);
+  }, [tab, filters, subject, source, reloadKey]);
 
   const startReview = async () => {
-    const { data } = await mistakesApi.list({ status: "due", ...(subject ? { subject } : {}), limit: 10 });
+    const { data } = await mistakesApi.list({ status: "due", ...filters, limit: 10 });
     if (data.items.length) setReviewing(data.items);
+    else toast("Nothing due for this filter.");
   };
-  const master = async (id) => {
-    await mistakesApi.master(id).catch(() => {});
+  // Optimistic: the row goes at once; "Undo" puts it back exactly as it was.
+  const setFixed = async (m, fixed) => {
+    setItems((list) => list.filter((x) => x.id !== m.id));
+    try {
+      await (fixed ? mistakesApi.master(m.id) : mistakesApi.unmaster(m.id));
+      toast((t) => (
+        <span className="flex items-center gap-3 text-sm">
+          {fixed ? "Marked as fixed." : "Moved back to open."}
+          <button type="button" className="font-semibold underline min-h-[44px]" onClick={async () => {
+            toast.dismiss(t.id);
+            await (fixed ? mistakesApi.unmaster(m.id) : mistakesApi.master(m.id)).catch(() => toast.error("Could not undo. Try again."));
+            load();
+          }}>Undo</button>
+        </span>
+      ), { duration: 6000 });
+    } catch {
+      toast.error("Could not save. Try again.");
+    }
     load();
   };
 
@@ -179,12 +206,25 @@ export default function MistakeNotebook() {
                 <div className="flex flex-wrap gap-2">
                   {TABS.map(([id, label]) => (
                     <button key={id} type="button" onClick={() => setTab(id)}
-                      className={`px-3 py-1.5 rounded-lg text-xs font-semibold border ${tab === id ? "bg-teal-600 text-white border-teal-600" : "border-bg-border"}`}>{label}</button>
+                      className={`min-h-[44px] px-3 rounded-lg text-xs font-semibold border ${tab === id ? "bg-teal-600 text-white border-teal-600" : "border-bg-border"}`}>{label}</button>
                   ))}
-                  <select value={subject} onChange={(e) => setSubject(e.target.value)} aria-label="Subject"
-                    className="ml-auto rounded-lg border border-bg-border bg-bg-card text-xs px-2 py-1.5">
+                </div>
+                <div className="grid grid-cols-3 gap-2">
+                  <select value={subject} onChange={(e) => { setSubject(e.target.value); setChapter(""); }} aria-label="Subject"
+                    className="min-h-[44px] min-w-0 rounded-lg border border-bg-border bg-bg-card text-xs px-2">
                     <option value="">All subjects</option>
                     {summary.bySubject.map((s) => <option key={s.subject} value={s.subject}>{s.subject} ({s.open})</option>)}
+                  </select>
+                  <select value={chapter} onChange={(e) => setChapter(e.target.value)} aria-label="Chapter"
+                    className="min-h-[44px] min-w-0 rounded-lg border border-bg-border bg-bg-card text-xs px-2">
+                    <option value="">All chapters</option>
+                    {chapters.map((c) => <option key={c.chapter} value={c.chapter}>{c.chapter} ({c.n})</option>)}
+                  </select>
+                  <select value={source} onChange={(e) => setSource(e.target.value)} aria-label="Source"
+                    className="min-h-[44px] min-w-0 rounded-lg border border-bg-border bg-bg-card text-xs px-2">
+                    <option value="">All sources</option>
+                    <option value="pyq">PYQs</option>
+                    <option value="bank">Practice questions</option>
                   </select>
                 </div>
 
@@ -204,9 +244,10 @@ export default function MistakeNotebook() {
                             {m.resolvedAt ? "Cleared" : `${m.reason === "skipped" ? "Skipped" : `Wrong ×${m.wrongCount}`} · ${when(m.nextReviewAt)}`}
                           </p>
                         </div>
-                        {!m.resolvedAt && (
-                          <button type="button" onClick={() => master(m.id)} className="text-[11px] font-semibold text-gray-600 hover:text-fg-primary shrink-0">I know this</button>
-                        )}
+                        <button type="button" onClick={() => setFixed(m, !m.resolvedAt)}
+                          className="min-h-[44px] px-2 text-[11px] font-semibold text-gray-600 hover:text-fg-primary shrink-0">
+                          {m.resolvedAt ? "Move back" : "I know this"}
+                        </button>
                       </li>
                     ))}
                   </ul>

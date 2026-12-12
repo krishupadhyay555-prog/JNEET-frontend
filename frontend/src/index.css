@@ -476,3 +476,13 @@ html.light {
 /* Bigger touch area (44×44) for small icon buttons, without changing how they look. */
 .tap-target { position: relative; }
 .tap-target::after { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
+/* Same invisible 44 px hit area for small icon buttons used on many pages
+   (Back, Menu, show password, sidebar, Send, theme, Revise chapter). Layout
+   does not move; only the touch area grows. Absolute/fixed buttons keep
+   their own positioning. */
+:is([title="Back"], [aria-label="Back"], [aria-label="Menu"], [aria-label$=" password"], [aria-label$=" passwords"],
+  [aria-label="Open sidebar"], [aria-label="Send message"], [title^="Switch to"], [aria-label^="Revise "]):not(.absolute):not(.fixed):not(.sticky) { position: relative; }
+:is([title="Back"], [aria-label="Back"], [aria-label="Menu"], [aria-label$=" password"], [aria-label$=" passwords"],
+  [aria-label="Open sidebar"], [aria-label="Send message"], [title^="Switch to"], [aria-label^="Revise "])::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%);
+}
