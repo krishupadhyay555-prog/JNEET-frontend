@@ -33,7 +33,7 @@
 
 ## 0.5 Live status — what is actually on the website (check every session)
 
-> **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. Audit PR A opened (see table).
+> **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. Audit PR #93 opened (see table).
 > **10 Dec 2026 check:** no open PRs; live: 14,962 questions, 11,354 PYQs, 100 OneShots; `/api/payments/plans` → **enabled:false (payments OFF)**. Founder left: Razorpay live (F1/L10), OpenAI key + limits (F5/L3), paid hosting (F2–F4, L7), UptimeRobot, L8 smoke test. Free Mock QR codes (per channel, UTM `dec_launch`) given in chat 10 Dec.
 
 Code only goes live after its PR is **merged into `main`**. Until then the founder will not see it, even if it is "done" here.
@@ -104,7 +104,7 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #85 | **Growth pack**: invite friends (code + `/r/CODE`, counts after email OTP + 1 test, 7 days Pro / 1 month per 3 friends), share score card (PNG + QR), creator codes (₹50 off passes, 15% commission report + CSV) | ✅ Merged 7 Dec — live (10 Dec check: no open PRs) |
 | #88 | **All-India 75–80% PYQs + verify script + practice paper · Growth Coach ("My coach")** — founder runs `scripts/buildAllIndiaPaper.js` for 13 Dec (JEE + NEET) and 6 Dec `--practice` after merge | ⏳ Open (12 Dec) |
 | #92 | **Closed All-India Mocks = practice past papers (auto) · English default study language** | ✅ Merged 12 Dec |
-| PR A | **Audit 12 Dec**: Mistake Notebook (All-India lands without reopening, Revision wrongs saved at once, un-mark "fixed" + Undo, chapter/source filters), founder account restore in grace, data export + Mistake Notebook/coach notes, 404 noindex, 44 px taps, 390 px page sweep (`tests/e2e/sweep.*`) | ⏳ Open (12 Dec) |
+| #93 | **Audit 12 Dec**: Mistake Notebook (All-India lands without reopening, Revision wrongs saved at once, un-mark "fixed" + Undo, chapter/source filters), founder account restore in grace, data export + Mistake Notebook/coach notes, 404 noindex, 44 px taps, 390 px page sweep (`tests/e2e/sweep.*`) | ⏳ Open (12 Dec) |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
