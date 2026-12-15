@@ -5,6 +5,7 @@
 //  returned a field (wmsData) that no longer exists.
 // ============================================================
 
+import { chatTipDue } from "../config/tips.js";
 import { effectiveStudyLanguage } from "../utils/studyLanguage.js";
 import { env } from "../config/env.js";
 import { getTargetExamOption } from "../config/targetExams.js";
@@ -52,6 +53,7 @@ export function toStudent(user) {
     persona:    user.persona ?? "mentor",
     studyLanguage: effectiveStudyLanguage(user.studyLanguage),
     aiMemory: user.aiMemory !== false,
+    chatTip: chatTipDue(user),
     ...(isAdminEmail(user.email) ? { isAdmin: true } : {}),
     hasDateOfBirth: !!user.dateOfBirth,
     consent: {
