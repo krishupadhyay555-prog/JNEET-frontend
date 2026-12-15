@@ -13,7 +13,7 @@ import { PublicShell, PageHero, PrimaryButton } from "../components/public/Publi
 import { BUSINESS } from "../legal/content.js";
 import SeoFaq from "../components/public/SeoFaq.jsx";
 import { seoPage } from "../seo/seoContent.js";
-import { predictJee, predictNeet, validateJeeMarks, validateNeetMarks, expectedJeeRankFromPercentile } from "../utils/rankPredict.js";
+import { predictJee, predictNeet, validateJeeMarks, validateNeetMarks, expectedJeeRankFromPercentile, jeeConfidence, neetConfidence } from "../utils/rankPredict.js";
 import { JEE_SHIFTS, JEE_FACTS, NEET_YEARS, sources, asOf } from "../utils/rankData.js";
 
 const HONEST_LINE = "An estimate from official NTA result data and published shift-wise analyses — your real rank depends on your paper.";
@@ -62,6 +62,21 @@ function MarksField({ id, label, hint, value, onChange, error, min, max, step = 
       <p id={`${id}-hint`} className="mt-1.5 text-[12.5px] text-[#6E6A76]">{hint}</p>
       {error && <p id={`${id}-err`} role="alert" className="mt-1 text-[13px] font-medium text-[#BE123C]">{error}</p>}
     </div>
+  );
+}
+
+const CONF = {
+  high:   ["High confidence", "bg-[#ECFDF5] text-[#047857] border-[#A7F3D0]"],
+  medium: ["Medium confidence", "bg-[#FFFBEB] text-[#92400E] border-[#FDE68A]"],
+  low:    ["Low confidence", "bg-[#FFF1F2] text-[#BE123C] border-[#FECDD3]"],
+};
+function Confidence({ c }) {
+  const [label, tone] = CONF[c.level];
+  return (
+    <p className="text-[13px] text-[#5F5B67] leading-relaxed">
+      <span className={`inline-block mr-2 px-2 py-0.5 rounded-full border text-[12px] font-semibold ${tone}`}>{label}</span>
+      {c.reason}
+    </p>
   );
 }
 
@@ -280,6 +295,7 @@ function JeeMarksPanel() {
                 sub={`Most likely about ${fmtInt(result.rank.mid)} of ${fmtInt(JEE_FACTS.uniqueCandidates)}`}
               />
             </div>
+            <Confidence c={jeeConfidence(result, shift)} />
 
             <StatusBox
               status={result.advancedEligible}
@@ -321,7 +337,7 @@ function JeeMarksPanel() {
 
 // ---------- NEET UG ----------
 
-function NeetYearCard({ y, r, qualifies }) {
+function NeetYearCard({ y, r, qualifies, marks }) {
   return (
     <div className={`${card} p-4 sm:p-5 flex flex-col`}>
       <p className="text-[12px] font-semibold uppercase tracking-wider text-[#0F766E]">If your paper is like {y.title}</p>
@@ -333,6 +349,7 @@ function NeetYearCard({ y, r, qualifies }) {
       <p className="mt-1 text-[13.5px] text-[#5F5B67] tabular-nums">
         Most likely about {fmtInt(r.rank.mid)} of {fmtInt(y.appeared)} — {fmtTop(r.topPercent)}
       </p>
+      <div className="mt-3"><Confidence c={neetConfidence(marks, y.key)} /></div>
       <div className="mt-4 pt-3 border-t border-[#EFEDE7] flex items-start gap-2 text-[13.5px]">
         {qualifies
           ? <CheckCircle2 size={18} className="shrink-0 mt-px text-[#059669]" aria-hidden="true" />
@@ -412,8 +429,8 @@ function NeetMarksPanel() {
         ) : (
           <div className="space-y-4">
             <div className="grid gap-3 sm:grid-cols-2">
-              <NeetYearCard y={y26} r={result.y2026} qualifies={result.qualifies.general2026} />
-              <NeetYearCard y={y25} r={result.y2025} qualifies={result.qualifies.general2025} />
+              <NeetYearCard y={y26} r={result.y2026} qualifies={result.qualifies.general2026} marks={result.marks} />
+              <NeetYearCard y={y25} r={result.y2025} qualifies={result.qualifies.general2025} marks={result.marks} />
             </div>
 
             <StandBar

@@ -190,3 +190,45 @@ describe("impossible marks", () => {
     expect(vJee(-75)).toBeNull();
   });
 });
+
+import { jeeConfidence, neetConfidence } from "./rankPredict.js";
+
+describe("confidence", () => {
+  it("JEE: high in the published 90–99.9 band, medium below 90 or for all shifts, low at the very top", () => {
+    expect(jeeConfidence(predictJee({ marks: 150 })).level).toBe("high");             // ~97.7 percentile
+    expect(jeeConfidence(predictJee({ marks: 40 })).level).toBe("medium");            // below 90
+    expect(jeeConfidence(predictJee({ marks: 150, shift: "range" }), "range").level).toBe("medium");
+    expect(jeeConfidence(predictJee({ marks: 280 })).level).toBe("low");              // ≥ 99.9
+    expect(jeeConfidence(predictJee({ marks: 300 })).level).toBe("high");
+    expect(jeeConfidence(predictJee({ marks: 0 })).level).toBe("high");
+    const est = JEE_SHIFTS.find((s) => s.estimated);
+    expect(jeeConfidence(predictJee({ marks: 230, shift: est.id }), est.id).level).toBe("low");
+  });
+
+  it("NEET: low below the General qualifying mark, high at official 2026 counts, medium between", () => {
+    expect(neetConfidence(150, "y2026").level).toBe("low");     // < 213
+    expect(neetConfidence(213, "y2026").level).toBe("medium");
+    expect(neetConfidence(695, "y2026").level).toBe("high");
+    expect(neetConfidence(715, "y2026").level).toBe("high");
+    expect(neetConfidence(143, "y2025").level).toBe("low");     // < 144
+    expect(neetConfidence(600, "y2025").level).toBe("medium");
+    expect(neetConfidence(690, "y2025").level).toBe("high");    // above the 686 topper
+  });
+});
+
+describe("known published points (marks → percentile / rank)", () => {
+  it("each shift's own table: the 99 and 90 percentile marks give exactly 99 and 90", () => {
+    for (const s of JEE_SHIFTS) {
+      expect(predictJee({ marks: s.marks[99], shift: s.id }).percentile.mid).toBeCloseTo(99, 6);
+      expect(predictJee({ marks: s.marks[90], shift: s.id }).percentile.mid).toBeCloseTo(90, 6);
+    }
+  });
+  it("22 Jan S1: 186 → 99, 243 → 99.9; NEET 2026: 213 → 9,96,935, 690 → 138, 700 → 19", () => {
+    expect(predictJee({ marks: 186, shift: "2026-01-22-s1" }).percentile.mid).toBeCloseTo(99, 6);
+    expect(predictJee({ marks: 243, shift: "2026-01-22-s1" }).percentile.mid).toBeCloseTo(99.9, 6);
+    expect(predictNeet({ marks: 213 }).y2026.rank.mid).toBe(996935);
+    expect(predictNeet({ marks: 690 }).y2026.rank.mid).toBe(138);
+    expect(predictNeet({ marks: 700 }).y2026.rank.mid).toBe(19);
+    expect(predictNeet({ marks: 144 }).y2025.rank.mid).toBe(1101151);
+  });
+});
