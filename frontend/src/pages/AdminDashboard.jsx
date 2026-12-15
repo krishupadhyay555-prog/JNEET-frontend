@@ -18,6 +18,7 @@ import { ReferralsPanel } from "../components/admin/ReferralsPanel.jsx";
 import { AffiliatesPanel } from "../components/admin/AffiliatesPanel.jsx";
 import { ReportedQuestions } from "../components/admin/ReportedQuestions.jsx";
 import { SupportInbox } from "../components/admin/SupportInbox.jsx";
+import { RestoreAccount } from "../components/admin/RestoreAccount.jsx";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
 
 const nf = new Intl.NumberFormat("en-IN");
@@ -276,6 +277,10 @@ export default function AdminDashboard() {
             <ReferralsPanel />
 
             <AffiliatesPanel />
+
+            <Section title="Restore a deleted account">
+              <RestoreAccount />
+            </Section>
 
             <Section title="Recent signups">
               <div className="overflow-x-auto">

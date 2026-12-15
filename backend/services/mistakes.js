@@ -9,6 +9,7 @@
 import mongoose from "mongoose";
 import MistakeEntry from "../models/MistakeEntry.js";
 import TestAttempt from "../models/TestAttempt.js";
+import AllIndiaMock from "../models/AllIndiaMock.js";
 import { sameNumber } from "./pyqPool.js";
 import { isBlankCorrect } from "./blankAnswer.js";
 
@@ -29,34 +30,61 @@ function snapshot(q) {
   return out;
 }
 
+function mistakeOp(attempt, q, wrong, now) {
+  return {
+    updateOne: {
+      filter: { userId: attempt.userId, key: keyOf(q) },
+      update: {
+        $set: {
+          examMode: attempt.examMode, subject: q.subject, chapter: q.chapter, q: snapshot(q),
+          nextReviewAt: new Date(now.getTime() + INTERVAL_DAYS[0] * DAY),
+          resolvedAt: null, streak: 0, stage: 0, lastAttemptId: attempt._id,
+          ...(wrong ? { reason: "wrong" } : {}),
+        },
+        ...(wrong ? {} : { $setOnInsert: { reason: "skipped" } }),
+        $inc: wrong ? { wrongCount: 1 } : { skipCount: 1 },
+      },
+      upsert: true,
+    },
+  };
+}
+
 /** Copy an attempt's wrong (and full-test skipped) questions. Idempotent per attempt. */
 export async function recordMistakes(attempt, now = new Date()) {
   if (!attempt || attempt.status !== "submitted" || attempt.mistakesLogged) return 0;
   const ops = [];
   for (const q of attempt.questions) {
+    // Revision: a question answered in /answer was copied right then (recordRevisionMistake).
+    if (attempt.mode === "revision" && q.revealedAt) continue;
     const skipped = q.selectedIndex === null || q.selectedIndex === undefined;
     const wrong = !skipped && q.selectedIndex !== q.correctIndex;
     if (!wrong && !(skipped && attempt.mode === "test")) continue;
-    ops.push({
-      updateOne: {
-        filter: { userId: attempt.userId, key: keyOf(q) },
-        update: {
-          $set: {
-            examMode: attempt.examMode, subject: q.subject, chapter: q.chapter, q: snapshot(q),
-            nextReviewAt: new Date(now.getTime() + INTERVAL_DAYS[0] * DAY),
-            resolvedAt: null, streak: 0, stage: 0, lastAttemptId: attempt._id,
-            ...(wrong ? { reason: "wrong" } : {}),
-          },
-          ...(wrong ? {} : { $setOnInsert: { reason: "skipped" } }),
-          $inc: wrong ? { wrongCount: 1 } : { skipCount: 1 },
-        },
-        upsert: true,
-      },
-    });
+    ops.push(mistakeOp(attempt, q, wrong, now));
   }
   if (ops.length) await MistakeEntry.bulkWrite(ops, { ordered: false });
   await TestAttempt.updateOne({ _id: attempt._id }, { $set: { mistakesLogged: true } });
   return ops.length;
+}
+
+/** Revision: a wrong answer is copied the moment it is checked, so it is
+ *  not lost when the student closes the tab without submitting. */
+export async function recordRevisionMistake(attempt, q, now = new Date()) {
+  if (!attempt || attempt.mode !== "revision") return 0;
+  await MistakeEntry.bulkWrite([mistakeOp(attempt, q, true, now)]);
+  return 1;
+}
+
+/** All-India: mistakes are copied only after the mock closes. Do it for
+ *  every closed sitting not copied yet, so they land even if the student
+ *  never reopens the result. Cheap: usually zero rows match. */
+export async function backfillAllIndiaMistakes(userId, now = new Date()) {
+  const pending = await TestAttempt.find({ userId, status: "submitted", mistakesLogged: false, allIndiaMockId: { $exists: true } }).lean();
+  if (!pending.length) return 0;
+  const closed = new Set((await AllIndiaMock.find({ _id: { $in: pending.map((a) => a.allIndiaMockId) }, closesAt: { $lt: now } })
+    .select("_id").lean()).map((m) => String(m._id)));
+  let n = 0;
+  for (const a of pending) if (closed.has(String(a.allIndiaMockId))) n += await recordMistakes(a, now);
+  return n;
 }
 
 /** Same rules as the test screen: MCQ index, numeric value, fill-in-the-blank text. */

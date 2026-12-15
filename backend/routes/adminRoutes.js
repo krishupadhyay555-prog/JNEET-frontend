@@ -25,6 +25,7 @@ import { z } from "zod";
 import Affiliate from "../models/Affiliate.js";
 import { affiliateReport, affiliateCsv, createAffiliate, markCommissionsPaid } from "../services/affiliates.js";
 import AdminAudit from "../models/AdminAudit.js";
+import { GRACE_DAYS } from "../services/accountPurge.js";
 
 const router = Router();
 router.use(auditAdmin);   // every founder action is logged (AdminAudit)
@@ -53,6 +54,23 @@ router.get("/referrals", async (req, res, next) => {
     })) });
   } catch (err) { return next(err); }
 });
+// Undo a student's own "Delete account" inside the 30-day grace: the
+// account was only deactivated, so turning it back on restores everything.
+const restoreSchema = z.object({ email: z.string().trim().email().max(254) });
+router.post("/users/restore", validate(restoreSchema), async (req, res, next) => {
+  try {
+    const email = req.body.email.toLowerCase();
+    const user = await User.findOne({ email }).select("_id deletedAt").lean();
+    if (!user) return res.status(404).json({ success: false, error: "No account with that email (it may already be erased)." });
+    if (!user.deletedAt) return res.status(409).json({ success: false, error: "This account was not deleted." });
+    if (Date.now() - new Date(user.deletedAt).getTime() > GRACE_DAYS * 86_400_000) {
+      return res.status(409).json({ success: false, error: `The ${GRACE_DAYS}-day grace period is over.` });
+    }
+    await User.updateOne({ _id: user._id, deletedAt: user.deletedAt }, { $set: { isActive: true, deletedAt: null } });
+    return res.json({ success: true });
+  } catch (err) { return next(err); }
+});
+
 router.post("/referrals/:id/approve", async (req, res, next) => {
   try {
     const r = await approveReferral(req.params.id);

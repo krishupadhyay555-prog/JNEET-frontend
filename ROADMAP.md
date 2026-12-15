@@ -33,6 +33,7 @@
 
 ## 0.5 Live status — what is actually on the website (check every session)
 
+> **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. PRs #93–#97 opened (audit, chat tip, notes & bookmarks, admin preview, rank predictor) — each based on main, no shared files.
 > **10 Dec 2026 check:** no open PRs; live: 14,962 questions, 11,354 PYQs, 100 OneShots; `/api/payments/plans` → **enabled:false (payments OFF)**. Founder left: Razorpay live (F1/L10), OpenAI key + limits (F5/L3), paid hosting (F2–F4, L7), UptimeRobot, L8 smoke test. Free Mock QR codes (per channel, UTM `dec_launch`) given in chat 10 Dec.
 
 Code only goes live after its PR is **merged into `main`**. Until then the founder will not see it, even if it is "done" here.
@@ -102,7 +103,12 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #83 | Server-side test deadline: All-India = start + duration + 2 min, after that only autosaved answers count; late practice mocks marked "late", out of trends | ⏳ Open (6 Dec) — merge after #77 and #80 |
 | #85 | **Growth pack**: invite friends (code + `/r/CODE`, counts after email OTP + 1 test, 7 days Pro / 1 month per 3 friends), share score card (PNG + QR), creator codes (₹50 off passes, 15% commission report + CSV) | ✅ Merged 7 Dec — live (10 Dec check: no open PRs) |
 | #88 | **All-India 75–80% PYQs + verify script + practice paper · Growth Coach ("My coach")** — founder runs `scripts/buildAllIndiaPaper.js` for 13 Dec (JEE + NEET) and 6 Dec `--practice` after merge | ⏳ Open (12 Dec) |
-| #92 | **Closed All-India Mocks = practice past papers (auto) · English default study language** | ⏳ Open (12 Dec) |
+| #92 | **Closed All-India Mocks = practice past papers (auto) · English default study language** | ✅ Merged 12 Dec |
+| #93 | **Audit 12 Dec**: Mistake Notebook (All-India lands without reopening, Revision wrongs saved at once, un-mark "fixed" + Undo, chapter/source filters), founder account restore in grace, data export + Mistake Notebook/coach notes, 404 noindex, 44 px taps, 390 px page sweep (`tests/e2e/sweep.*`) | ⏳ Open (12 Dec) |
+| #94 | **Chat welcome tip** — small card, once per account (server `chatTipSeen`), bump `CHAT_TIP_VERSION` to show once more | ⏳ Open (12 Dec) |
+| #95 | **Notes & Bookmarks** — question bookmarks (only after the key was seen) + "Revise these", tag filter, optimistic save, delete with Undo. Follow-up: add bookmarks to "Download my data" after #93 merges | ⏳ Open (12 Dec) |
+| #96 | **Admin preview access** — email OTP + admin password (`ADMIN_PASSWORD_HASH`), 30-min session, 5-try lock, audit, no payments, admins off leaderboards. Founder: run `node scripts/makeAdminHash.mjs`, set the hash on Render | ⏳ Open (12 Dec) |
+| #97 | **Rank predictor** — data re-verified vs NTA figures, confidence per result, known-point tests | ⏳ Open (12 Dec) |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
@@ -339,7 +345,7 @@ Founder: L3 OpenAI key, L7 Render Starter + Atlas, L9 hosting, L10 Razorpay (≈
 - [ ] **D6 Daily 9 PM Live Challenge** — 15 questions, instant rank.
 
 ### D-b. Learning that raises marks
-- [x] **D7 Mistake Notebook (auto)** — done 23 Nov 2026 (PR #43): wrong answers (and skipped in full tests) auto-saved; back after 1 day, then 3 days; 2 right in a row clears it; wrong → tomorrow. Counts free, revision Pro + Elite. All-India mistakes added only after the mock closes. Reason tags still to do.
+- [x] **D7 Mistake Notebook (auto)** — done 23 Nov 2026 (PR #43): wrong answers (and skipped in full tests) auto-saved; back after 1 day, then 3 days; 2 right in a row clears it; wrong → tomorrow. Counts free, revision Pro + Elite. All-India mistakes added only after the mock closes. Reason tags still to do. 12 Dec 2026: All-India mistakes land after close without reopening the result; Revision wrong answers saved at once; "I know this" has Undo + "Move back"; filters subject/chapter/source (PYQ vs practice). Practice past papers: wrong answers DO go to the notebook (not to trends/rank).
 - [ ] **D8 Flashcards with spaced repetition** (formulas, NCERT Biology facts, reactions).
 - [x] **D9 NTA-style exam interface** (done 19 Nov 2026, PR #36) (palette, mark-for-review, negative marking, timer).
 - [ ] **D10 Deep mock analysis** (time per question, marks lost to silly mistakes, attempt strategy).

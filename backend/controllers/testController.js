@@ -21,7 +21,7 @@ import { countReferralSoon } from "../services/referrals.js";
 import { env } from "../config/env.js";
 import Question    from "../models/Question.js";
 import TestAttempt from "../models/TestAttempt.js";
-import { recordMistakes } from "../services/mistakes.js";
+import { recordMistakes, recordRevisionMistake } from "../services/mistakes.js";
 import { analyseAttempt } from "../services/testAnalysis.js";
 import AllIndiaMock from "../models/AllIndiaMock.js";
 import { isBlankCorrect } from "../services/blankAnswer.js";
@@ -430,6 +430,12 @@ export const answerQuestion = async (req, res, next) => {
     );
     if (!claim.modifiedCount) {
       return res.status(409).json({ success: false, code: "ALREADY_ANSWERED", error: "You've already answered this question." });
+    }
+
+    // Revision: a wrong answer goes to the Mistake Notebook now, not only on submit.
+    if (chosen !== null && !isCorrect) {
+      await recordRevisionMistake(attempt, { ...(question.toObject?.() ?? question), selectedIndex: chosen, textAnswer: typed })
+        .catch((e) => console.error("[mistakes]", e.message));
     }
 
     if (question.type !== "mcq") {
