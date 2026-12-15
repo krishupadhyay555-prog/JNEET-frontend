@@ -16,6 +16,7 @@ import GrowthCoach from "../models/GrowthCoach.js";
 import Referral from "../models/Referral.js";
 import RewardGrant from "../models/RewardGrant.js";
 import MistakeEntry from "../models/MistakeEntry.js";
+import QuestionBookmark from "../models/QuestionBookmark.js";
 import TestAttempt from "../models/TestAttempt.js";
 import AiUsage   from "../models/AiUsage.js";
 import AiDaily   from "../models/AiDaily.js";
@@ -37,6 +38,7 @@ export async function purgeDeletedAccounts(now = new Date()) {
       AttemptCoach.deleteMany({ userId: _id }),
       GrowthCoach.deleteMany({ userId: _id }),
       MistakeEntry.deleteMany({ userId: _id }),
+      QuestionBookmark.deleteMany({ userId: _id }),
       Referral.deleteMany({ $or: [{ referrerId: _id }, { friendId: _id }] }),
       RewardGrant.deleteMany({ userId: _id }),
       AiUsage.deleteMany({ userId: _id }),

@@ -42,6 +42,7 @@ import adminRoutes   from "./routes/adminRoutes.js";
 import supportRoutes from "./routes/supportRoutes.js";
 import freeMockRoutes from "./routes/freeMockRoutes.js";
 import mistakeRoutes from "./routes/mistakeRoutes.js";
+import bookmarkRoutes from "./routes/bookmarkRoutes.js";
 import pyqExplainRoutes from "./routes/pyqExplainRoutes.js";
 import { getPublicStats } from "./controllers/publicController.js";
 import { requireAdmin } from "./middleware/admin.js";
@@ -114,6 +115,7 @@ app.use("/api/all-india", protect, userLimiter, allIndiaRoutes);
 app.use("/api/recap",   protect, userLimiter, recapRoutes);
 app.use("/api/growth-coach", protect, userLimiter, growthRoutes);
 app.use("/api/mistakes", protect, userLimiter, mistakeRoutes);
+app.use("/api/bookmarks", protect, userLimiter, bookmarkRoutes);   // question bookmarks (Notes → Bookmarks)
 app.use("/api/pyq-explain", protect, heavyLimiter, pyqExplainRoutes);
 app.use("/api/admin",   protect, userLimiter, requireAdmin, adminRoutes); // founder only (ADMIN_EMAILS)
 app.use("/api/referral", referralRoutes);  // invite friends (own limiters inside)

@@ -19,6 +19,7 @@ import { ExplainWithAi } from "../components/tests/ExplainWithAi.jsx";
 import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ReportQuestion } from "../components/tests/ReportQuestion.jsx";
+import { BookmarkQuestion } from "../components/tests/BookmarkQuestion.jsx";
 import { ArrowLeft, Check, X as XIcon, SkipForward, ChevronRight } from "lucide-react";
 import { testApi } from "../api/testApi.js";
 import { Spinner } from "../components/ui/Spinner.jsx";
@@ -445,6 +446,7 @@ export default function RevisionSession() {
             </div>
           )}
           <ZoomView src={zoom} onClose={() => setZoom(null)} />
+          {currentFeedback && <BookmarkQuestion key={`b-${currentQuestion.questionId}`} attemptId={attemptId} questionId={currentQuestion.questionId} />}
           <ReportQuestion key={`r-${currentQuestion.questionId}`} attemptId={attemptId} questionId={currentQuestion.questionId} />
         </div>
 
