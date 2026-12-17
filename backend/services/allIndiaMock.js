@@ -17,6 +17,8 @@
 import crypto from "crypto";
 import AllIndiaMock from "../models/AllIndiaMock.js";
 import TestAttempt from "../models/TestAttempt.js";
+import User from "../models/User.js";
+import { env } from "../config/env.js";
 import Question from "../models/Question.js";
 import { buildFullPaper, bankSnapshot, sampleUnique } from "../controllers/testController.js";
 import { samplePyq, pyqSnapshot } from "./pyqPool.js";
@@ -197,7 +199,9 @@ async function countedSittings(mock, now = new Date()) {
   return rows;
 }
 async function loadSittings(mock) {
-  const rows = await TestAttempt.find({ allIndiaMockId: mock._id, status: "submitted" })
+  // Admin accounts (incl. plan preview) never appear on the rank list.
+  const admins = env.ADMIN_EMAIL_SET.size ? await User.find({ email: { $in: [...env.ADMIN_EMAIL_SET] } }).select("_id").lean() : [];
+  const rows = await TestAttempt.find({ allIndiaMockId: mock._id, status: "submitted", ...(admins.length ? { userId: { $nin: admins.map((a) => a._id) } } : {}) })
     .select("userId marksObtained startedAt submittedAt scoredFromAutosave").lean();
   const limit = mock.durationMinutes * 60 * 1000 + GRACE_MS;
   return rows

@@ -12,6 +12,7 @@ import { otpIpLimiter, otpEmailLimiter } from "../limiters/otpLimiter.js";
 import { validate }     from "../middleware/validate.js";
 import { requireCaptcha } from "../middleware/captcha.js";
 import { protect }      from "../middleware/authMiddleware.js";
+import adminAccessRoutes from "./adminAccessRoutes.js";
 import {
   registerSchema,
   loginSchema,
@@ -39,6 +40,9 @@ import {
 } from "../controllers/authController.js";
 
 const router = Router();
+
+// Admin preview access (OTP + admin password, 30 min). Admins only.
+router.use("/admin-access", adminAccessRoutes);
 
 // Endpoints that send an email: validate -> IP limit -> mailbox limit
 const sendsCode = [otpIpLimiter, otpEmailLimiter];

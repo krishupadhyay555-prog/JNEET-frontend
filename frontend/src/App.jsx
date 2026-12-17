@@ -11,6 +11,7 @@ import { lazy, Suspense, useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import { Toaster }          from "react-hot-toast";
 import ConnectionStatus     from "./components/ui/ConnectionStatus";
+import { AdminPreviewBanner } from "./components/admin/AdminPreviewBanner.jsx";
 import Canonical            from "./components/seo/Canonical";
 import { AuthProvider, useAuth } from "./context/AuthContext.jsx";
 import { ChatProvider }     from "./context/ChatContext.jsx";
@@ -73,6 +74,7 @@ const Landing         = lazyPage(() => import("./pages/Landing.jsx"));
 const Plans           = lazyPage(() => import("./pages/Plans.jsx"));
 const ParentPay       = lazyPage(() => import("./pages/ParentPay.jsx"));
 const AdminDashboard  = lazyPage(() => import("./pages/AdminDashboard.jsx"));
+const AdminAccess     = lazyPage(() => import("./pages/AdminAccess.jsx"));
 
 // Soft page-to-page transition (keyed on the path so every navigation animates).
 function PageTransition({ children }) {
@@ -199,6 +201,7 @@ export default function App() {
           <ConnectionStatus />
           <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
             <Canonical />
+            <AdminPreviewBanner />
             <FreeMockClaimer />
             <ChatScope>
             <RouteTracker />
@@ -243,6 +246,7 @@ export default function App() {
               <Route path="/oneshot"   element={<ProtectedRoute><OneShot /></ProtectedRoute>} />
               <Route path="/plans"     element={<ProtectedRoute><Plans /></ProtectedRoute>} />
               <Route path="/admin"     element={<ProtectedRoute><AdminDashboard /></ProtectedRoute>} />
+              <Route path="/admin/access" element={<ProtectedRoute><AdminAccess /></ProtectedRoute>} />
               <Route path="/oneshot/:slug" element={<ProtectedRoute><OneShotChapter /></ProtectedRoute>} />
               <Route path="/pyq"         element={<ProtectedRoute><PYQ /></ProtectedRoute>} />
               <Route path="/pyq/chapter" element={<ProtectedRoute><PYQPaper /></ProtectedRoute>} />
