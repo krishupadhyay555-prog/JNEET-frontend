@@ -505,7 +505,7 @@ export function ChatProvider({ children }) {
             setAiNotice({ code: info.code, message: errMsg, resumesAt: info.resumesAt ?? null });
           } else if (info.code === "CHAT_LOCKED") {
             setAiNotice({ code: info.code, message: errMsg, lock: info.lock ?? null });
-          } else if (["PARENT_CONSENT_REQUIRED", "AI_BUSY", "AI_NOT_CONFIGURED"].includes(info.code)) {
+          } else if (["PARENT_CONSENT_REQUIRED", "AI_BUSY", "AI_PAUSED", "AI_NOT_CONFIGURED"].includes(info.code)) {
             setAiNotice({ code: info.code, message: errMsg });
           } else {
             toast.error(errMsg || "The AI mentor couldn't respond. Please try again.");

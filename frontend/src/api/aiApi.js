@@ -27,6 +27,12 @@ export function streamAsk(prompt, sessionId, { onToken, onDone, onError }, { rep
     ? "/api"
     : (import.meta.env.VITE_API_BASE_URL || "/api");
 
+  // Watchdog: if no answer text arrives in 60 s, stop waiting and tell the
+  // student (never an endless spinner).
+  let timedOut = false;
+  let watchdog = setTimeout(() => { timedOut = true; controller.abort(); }, 60_000);
+  const stopWatchdog = () => { if (watchdog) { clearTimeout(watchdog); watchdog = null; } };
+
   (async () => {
     try {
       const response = await fetch(`${baseURL}/ai/ask`, {
@@ -38,6 +44,7 @@ export function streamAsk(prompt, sessionId, { onToken, onDone, onError }, { rep
       });
 
       if (!response.ok) {
+        stopWatchdog();
         let data = {};
         try { data = await response.json(); } catch { /* non-JSON error body */ }
         onError?.(data.error || "Something went wrong. Please try again.", {
@@ -75,10 +82,12 @@ export function streamAsk(prompt, sessionId, { onToken, onDone, onError }, { rep
           try { data = JSON.parse(jsonStr); } catch { continue; }
 
           if (data.error) {
+            stopWatchdog();
             onError?.(data.error, { status: 200, code: data.code ?? null });
             return;
           }
           if (data.token) {
+            stopWatchdog();
             fullText += data.token;
             onToken?.(data.token, fullText);
           }
@@ -89,11 +98,16 @@ export function streamAsk(prompt, sessionId, { onToken, onDone, onError }, { rep
         }
       }
 
+      stopWatchdog();
       if (fullText) onDone?.(fullText, null);
       else onError?.("The connection closed before an answer arrived. Please try again.", { code: "STREAM_CLOSED" });
 
     } catch (err) {
-      if (err.name === "AbortError") return;
+      stopWatchdog();
+      if (err.name === "AbortError") {
+        if (timedOut) onError?.("The AI mentor is taking too long to reply. Please try again in a minute.", { code: "TIMEOUT" });
+        return;
+      }
       onError?.("Connection lost. Check your internet and try again.", { code: "NETWORK" });
     }
   })();
