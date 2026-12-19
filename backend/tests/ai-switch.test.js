@@ -9,7 +9,7 @@ import { aiPaused, isOverBudget, _resetSwitchCache, _resetBudgetCache } from "..
 import { connectTestDb, disconnectTestDb, signedInClient } from "./helpers.js";
 
 beforeAll(connectTestDb);
-afterAll(disconnectTestDb);
+afterAll(async () => { _resetSwitchCache(); await disconnectTestDb(); });
 beforeEach(async () => {
   await Promise.all([AiSwitch.deleteMany({}), AiUsage.deleteMany({})]);
   delete process.env.AI_PAUSED; delete process.env.AI_DAILY_BUDGET_INR; delete process.env.AI_HOURLY_BUDGET_INR;
@@ -46,9 +46,8 @@ describe("hourly spike guard", () => {
     expect(aiPaused()).toBe(true);
   });
 
-  it("defaults to a quarter of the daily budget", async () => {
-    process.env.AI_DAILY_BUDGET_INR = "400";
+  it("is off unless AI_HOURLY_BUDGET_INR is set", async () => {
     const { hourlyBudgetInr } = await import("../services/ai/budget.js");
-    expect(hourlyBudgetInr()).toBe(100);
+    expect(hourlyBudgetInr()).toBe(0);
   });
 });

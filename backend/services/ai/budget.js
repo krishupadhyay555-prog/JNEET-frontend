@@ -41,7 +41,7 @@ export async function todaysSpendInr(now = new Date()) {
 //   1. AI_PAUSED=1 on Render (needs a restart, ~1–3 min)
 //   2. /admin "Pause AI" button — instant, stored in Mongo (AiSwitch)
 //   3. Hourly spike guard — auto-pauses for 60 min if the last hour's
-//      spend passes AI_HOURLY_BUDGET_INR (default: ¼ of the daily budget)
+//      spend passes AI_HOURLY_BUDGET_INR (set it on Render, e.g. 150)
 const SWITCH_MS = 10_000;
 let remote = { paused: false, at: 0, loading: null };
 let spikeUntil = 0;
@@ -66,9 +66,7 @@ export function aiPaused() {
 
 export function hourlyBudgetInr() {
   const v = Number(process.env.AI_HOURLY_BUDGET_INR);
-  if (Number.isFinite(v) && v > 0) return v;
-  const d = dailyBudgetInr();
-  return d ? d / 4 : 0;
+  return Number.isFinite(v) && v > 0 ? v : 0;   // off unless set (Render: AI_HOURLY_BUDGET_INR=150)
 }
 
 let hourCache = { spend: 0, at: 0 };
