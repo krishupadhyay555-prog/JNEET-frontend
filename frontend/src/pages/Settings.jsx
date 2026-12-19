@@ -38,7 +38,6 @@ import { StudyLanguageSettings } from "../components/settings/StudyLanguageSetti
 import { AiMemorySettings } from "../components/settings/AiMemorySettings.jsx";
 import { ParentConsentSettings } from "../components/settings/ParentConsentSettings.jsx";
 import { ChangePasswordSettings } from "../components/settings/ChangePasswordSettings.jsx";
-import { DataPrivacySettings } from "../components/settings/DataPrivacySettings.jsx";
 
 function SectionCard({ icon, title, subtitle, children }) {
   return (
@@ -227,7 +226,6 @@ export default function Settings() {
         </SectionCard>
 
         <SectionCard icon={<FileDown size={14} className="text-violet-400" />} title="Your data" subtitle="Download a copy of everything we hold about you.">
-          <DataPrivacySettings />
         </SectionCard>
 
         {/* Danger zone */}

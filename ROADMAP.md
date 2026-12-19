@@ -31,6 +31,8 @@
 
 - **Default language = English (founder 12 Dec 2026).** Everything new, changed or fixed — UI text, AI coach/cards, emails, messages — is in English by default. Another language (Hinglish etc.) only when the student picks it or the founder asks for it.
 
+- **No "Download my data" button (founder 19 Dec 2026)** — PW/Unacademy don't offer one. DPDP access requests come via Contact/grievance email; admin exports with `/api/admin/users/export?email=…` and emails the JSON within 30 days.
+
 ## 0.5 Live status — what is actually on the website (check every session)
 
 > **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. PRs #93–#97 opened (audit, chat tip, notes & bookmarks, admin preview, rank predictor) — each based on main, no shared files.

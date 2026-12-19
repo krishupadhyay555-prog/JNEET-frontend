@@ -1,6 +1,7 @@
 // ============================================================
 //  JNEET+ AI — controllers/exportController.js
-//    GET /api/user/export  → "Download my data" (DPDP right of access)
+//    GET /api/admin/users/:userId/export or /api/admin/users/export?email=… (admin only;
+//    founder sends the file to a student who asks — DPDP right of access)
 //  One JSON file with everything we hold about the signed-in student.
 //  Secrets (password hash, OTP/token hashes, lock fields) are never
 //  included — they are select:false on the model and also stripped here.
@@ -37,7 +38,11 @@ function clean(obj) {
 
 export const exportMyData = async (req, res, next) => {
   try {
-    const userId = req.user.id;
+    // Founder 19 Dec: no self-serve button. Admin exports a student's data
+    // when they ask (DPDP s.11 access request via Contact / grievance email).
+    let userId = req.params.userId;
+    if (!userId && req.query.email) userId = (await User.findOne({ email: String(req.query.email).trim().toLowerCase() }).select("_id").lean())?._id;
+    if (!/^[a-f0-9]{24}$/i.test(String(userId ?? ""))) return res.status(400).json({ success: false, error: "Invalid user id." });
     const [user, chats, notes, attempts, usage, payments, reports, support] = await Promise.all([
       User.findById(userId).lean(),
       Chat.find({ userId }).lean(),
@@ -74,7 +79,7 @@ export const exportMyData = async (req, res, next) => {
     });
     const day = new Date().toISOString().slice(0, 10);
     res.setHeader("Content-Type", "application/json; charset=utf-8");
-    res.setHeader("Content-Disposition", `attachment; filename="jneet-my-data-${day}.json"`);
+    res.setHeader("Content-Disposition", `attachment; filename="jneet-user-data-${day}.json"`);
     res.setHeader("Cache-Control", "no-store");
     return res.send(JSON.stringify(data, null, 2));
   } catch (err) { return next(err); }

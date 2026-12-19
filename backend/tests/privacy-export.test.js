@@ -1,6 +1,7 @@
 // DPDP "Download my data" must hold everything we keep about the student,
 // incl. the Mistake Notebook and the AI coach notes written about them.
 import { describe, it, expect, beforeAll, afterAll, beforeEach, vi } from "vitest";
+vi.hoisted(() => { process.env.ADMIN_EMAILS = "boss@example.com"; });
 vi.mock("../services/emailService.js", async (orig) => (await import("./mailbox.js")).mailMock(orig));
 
 import mongoose from "mongoose";
@@ -23,7 +24,8 @@ describe("data export", () => {
     await MistakeEntry.create([{ ...m, userId: uid, key: "bank:1" }, { ...m, userId: oid, key: "bank:2" }]);
     await AttemptCoach.collection.insertOne({ attemptId: new mongoose.Types.ObjectId(), userId: uid, lang: "english", coach: { summary: "Work on optics" }, model: "x", costInr: 0.4 });
     await GrowthCoach.collection.insertOne({ userId: uid, day: "2026-12-12", lang: "english", coach: { summary: "Keep going" }, model: "x", costInr: 0.3 });
-    const r = await me.c.get("/api/user/export");
+    const boss = await signedInClient({ email: "boss@example.com" });
+    const r = await boss.c.get(`/api/admin/users/${uid}/export`);
     expect(r.status).toBe(200);
     const data = JSON.parse(r.text);
     expect(data.mistakeNotebook).toHaveLength(1);

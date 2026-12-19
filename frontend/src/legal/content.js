@@ -128,7 +128,7 @@ export const LEGAL = {
         ul: [
           "tell you what personal data we hold and how it is used;",
           "correct inaccurate data (you can edit your name in Profile);",
-          "get a copy of your data (Settings → Download my data gives you one file with everything we hold);",
+          "get a copy of your data (write to us via the Contact page or the grievance email; we reply within 30 days);",
           "erase your data (use Settings → Delete account, or email us);",
           "withdraw consent (a parent can withdraw AI approval at any time);",
           "resolve a complaint — see section 12.",
