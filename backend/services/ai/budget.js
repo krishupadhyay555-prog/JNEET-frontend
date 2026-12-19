@@ -9,6 +9,7 @@
 // ============================================================
 
 import AiUsage from "../../models/AiUsage.js";
+import AiSwitch from "../../models/AiSwitch.js";
 import { istDayKey } from "./quota.js";
 import { sendAdminAlert } from "../emailService.js";
 
@@ -36,12 +37,78 @@ export async function todaysSpendInr(now = new Date()) {
 // Save; Render restarts in ~1 min, no code deploy) and every AI call stops
 // — chat, explain, voice, titles, recap. Distress messages still get a
 // fixed helpline reply. Remove the variable (or set 0) to turn AI back on.
-export function aiPaused() {
-  return /^(1|true|yes|on)$/i.test(String(process.env.AI_PAUSED ?? "").trim());
+// Three ways AI stops (any one is enough):
+//   1. AI_PAUSED=1 on Render (needs a restart, ~1–3 min)
+//   2. /admin "Pause AI" button — instant, stored in Mongo (AiSwitch)
+//   3. Hourly spike guard — auto-pauses for 60 min if the last hour's
+//      spend passes AI_HOURLY_BUDGET_INR (set it on Render, e.g. 150)
+const SWITCH_MS = 10_000;
+let remote = { paused: false, at: 0, loading: null };
+let spikeUntil = 0;
+
+export async function refreshAiSwitch(force = false) {
+  const now = Date.now();
+  if (!force && now - remote.at < SWITCH_MS) return remote.paused;
+  if (remote.loading) return remote.loading;
+  remote.loading = AiSwitch.findById("global").lean()
+    .then((d) => { remote = { paused: !!d?.paused, at: Date.now(), loading: null }; return remote.paused; })
+    .catch((err) => { console.warn("[AI] switch read failed:", err.message); remote.loading = null; return remote.paused; });
+  return remote.loading;
 }
 
+export function aiPaused() {
+  if (/^(1|true|yes|on)$/i.test(String(process.env.AI_PAUSED ?? "").trim())) return true;
+  if (remote.paused) return true;
+  if (Date.now() < spikeUntil) return true;
+  if (Date.now() - remote.at > SWITCH_MS) refreshAiSwitch();   // background refresh
+  return false;
+}
+
+export function hourlyBudgetInr() {
+  const v = Number(process.env.AI_HOURLY_BUDGET_INR);
+  return Number.isFinite(v) && v > 0 ? v : 0;   // off unless set (Render: AI_HOURLY_BUDGET_INR=150)
+}
+
+let hourCache = { spend: 0, at: 0 };
+async function lastHourSpendInr(now = new Date()) {
+  if (now.getTime() - hourCache.at < CACHE_MS) return hourCache.spend;
+  const rows = await AiUsage.aggregate([
+    { $match: { createdAt: { $gte: new Date(now.getTime() - 60 * 60_000) } } },
+    { $group: { _id: null, total: { $sum: { $ifNull: ["$costInr", 0] } } } },
+  ]);
+  hourCache = { spend: rows[0]?.total ?? 0, at: now.getTime() };
+  return hourCache.spend;
+}
+
+export function aiSwitchStatus() {
+  return {
+    envPaused: /^(1|true|yes|on)$/i.test(String(process.env.AI_PAUSED ?? "").trim()),
+    adminPaused: remote.paused,
+    spikePausedUntil: spikeUntil > Date.now() ? new Date(spikeUntil).toISOString() : null,
+    dailyBudgetInr: dailyBudgetInr(),
+    hourlyBudgetInr: hourlyBudgetInr(),
+  };
+}
+
+export function _resetSwitchCache() { remote = { paused: false, at: 0, loading: null }; spikeUntil = 0; hourCache = { spend: 0, at: 0 }; }
+
 export async function isOverBudget() {
+  await refreshAiSwitch();
   if (aiPaused()) return true;
+  const hourly = hourlyBudgetInr();
+  if (hourly) {
+    try {
+      const h = await lastHourSpendInr();
+      if (h >= hourly) {
+        spikeUntil = Date.now() + 60 * 60_000;
+        sendAdminAlert("AI spend spike — AI paused for 60 minutes", [
+          `Last hour: ₹${h.toFixed(2)} (limit ₹${hourly.toFixed(2)}).`,
+          "AI resumes by itself in 60 minutes. To stop it for longer: /admin → AI switch → Pause AI.",
+        ], { area: "ai" }).catch(() => {});
+        return true;
+      }
+    } catch (err) { console.warn("[AI] hourly check failed:", err.message); }
+  }
   const budget = dailyBudgetInr();
   if (!budget) return false;
   try {

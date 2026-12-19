@@ -1,3 +1,5 @@
+import AiSwitch from "../models/AiSwitch.js";
+import { refreshAiSwitch, aiSwitchStatus, todaysSpendInr } from "../services/ai/budget.js";
 // ============================================================
 //  JNEET+ AI — routes/adminRoutes.js  (mounted at /api/admin)
 //  Founder-only. protect + requireAdmin are applied in app.js, so a
@@ -34,6 +36,24 @@ router.use(auditAdmin);   // every founder action is logged (AdminAudit)
 // DPDP access request: founder downloads one student's data and emails it to them.
 router.get("/users/export", exportMyData);            // ?email=student@x.com
 router.get("/users/:userId/export", exportMyData);
+
+// Instant AI on/off (no redeploy). Every change is in the admin audit log.
+router.get("/ai-switch", async (req, res, next) => {
+  try {
+    await refreshAiSwitch(true);
+    const d = await AiSwitch.findById("global").lean();
+    res.json({ success: true, ...aiSwitchStatus(), reason: d?.reason ?? "", changedAt: d?.updatedAt ?? null, todaySpendInr: await todaysSpendInr() });
+  } catch (err) { next(err); }
+});
+router.post("/ai-switch", async (req, res, next) => {
+  try {
+    if (typeof req.body?.paused !== "boolean") return res.status(400).json({ success: false, error: "paused must be true or false." });
+    const reason = String(req.body.reason ?? "").slice(0, 200);
+    await AiSwitch.updateOne({ _id: "global" }, { $set: { paused: req.body.paused, reason, by: req.user.email ?? "" } }, { upsert: true });
+    await refreshAiSwitch(true);
+    res.json({ success: true, ...aiSwitchStatus() });
+  } catch (err) { next(err); }
+});
 
 router.get("/stats", async (req, res, next) => {
   try {

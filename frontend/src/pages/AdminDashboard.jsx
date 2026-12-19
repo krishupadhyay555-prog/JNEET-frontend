@@ -19,6 +19,7 @@ import { AffiliatesPanel } from "../components/admin/AffiliatesPanel.jsx";
 import { ReportedQuestions } from "../components/admin/ReportedQuestions.jsx";
 import { SupportInbox } from "../components/admin/SupportInbox.jsx";
 import { RestoreAccount } from "../components/admin/RestoreAccount.jsx";
+import { AiSwitch } from "../components/admin/AiSwitch.jsx";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
 
 const nf = new Intl.NumberFormat("en-IN");
@@ -269,6 +270,10 @@ export default function AdminDashboard() {
                 ]} />
               </Section>
             </div>
+
+            <Section title="AI switch">
+              <AiSwitch />
+            </Section>
 
             <SupportInbox />
 
