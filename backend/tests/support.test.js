@@ -53,7 +53,7 @@ describe("data export (admin only)", () => {
     const s = await signedInClient();
     const uid = (await User.findOne({ email: s.body.email }).lean())._id;
     expect((await s.c.get("/api/user/export")).status).toBe(404);
-    expect((await s.c.get(`/api/admin/users/${uid}/export`)).status).toBe(403);
+    expect((await s.c.get(`/api/admin/users/${uid}/export`)).status).toBe(404);   // admin routes hide from students
     const boss = await signedInClient({ email: "boss@example.com" });
     const r = await boss.c.get(`/api/admin/users/${uid}/export`);
     expect(r.status).toBe(200);
