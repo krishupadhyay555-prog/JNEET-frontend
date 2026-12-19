@@ -2,7 +2,7 @@
 parse(pdf) -> {(exam_date 'DD.MM.YYYY', code): {qno: answer}}
 answer: "1".."4", "a,b" (several accepted), "Dropped".
 Formats: 2020/2021 "BOOK : E1   EXAM DATE : 13.09.2020" + "Q.No Key" columns; 2023 table "|QNO |RES|" under "BOOK CODE : E1" (5 = dropped, B = 1 & 3, E = 2 & 4 correct);
-2024/2025 "Q.No. Answer" columns under "Test Booklet Code : T1" ("1,3" = both accepted)."""
+2024–2026 "Q.No. Answer" columns under "Test Booklet Code : T1" ("1,3" = both accepted)."""
 import re, subprocess
 
 LEGEND_2023 = {"5": "Dropped", "B": "1,3", "E": "2,4"}
@@ -33,7 +33,7 @@ def parse(pdf):
                     raise ValueError(f"{date} {code} Q{q}: unexpected {a!r}")
                 cur[int(q)] = a
         else:
-            tok = line.split()
+            tok = re.sub(r"\b([1-4]),\s+(?=[1-4]\b)", r"\1,", line).split()   # 2026 prints "2, 3"
             if len(tok) < 2 or len(tok) % 2 or not all(re.fullmatch(r"\d{1,3}", x) for x in tok[0::2]):
                 continue
             if not all(re.fullmatch(r"[1-4](,[1-4])*|Drop(ped)?", x) for x in tok[1::2]):
