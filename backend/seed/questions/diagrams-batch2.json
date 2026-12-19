@@ -1,0 +1,3458 @@
+[
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "5x − 2y + 5 = 0",
+   "5x − 2y − 5 = 0",
+   "2x − 5y − 5 = 0",
+   "5x + 2y − 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (5 − (0))/(3 − (1)) = 5/2. Using y − y₁ = m(x − x₁) through A(1, 0) and clearing fractions: 5x − 2y − 5 = 0.",
+  "imageUrl": "/diagrams/bank/c701947a23bf.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "5/2",
+   "5/4",
+   "5/8",
+   "7/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 5x − 2y − 5 = 0. x-intercept = 1, y-intercept = -5/2. Area = ½·|x-int|·|y-int| = 5/4.",
+  "imageUrl": "/diagrams/bank/a960543a51dd.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 6y − 15 = 0",
+   "x − 6y + 15 = 0",
+   "6x − y + 15 = 0",
+   "x + 6y + 15 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (3 − (2))/(3 − (-3)) = 1/6. Using y − y₁ = m(x − x₁) through A(−3, 2) and clearing fractions: x − 6y + 15 = 0.",
+  "imageUrl": "/diagrams/bank/75cbb28c100a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "75/2",
+   "75/4",
+   "75/8",
+   "35/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: x − 6y + 15 = 0. x-intercept = -15, y-intercept = 5/2. Area = ½·|x-int|·|y-int| = 75/4.",
+  "imageUrl": "/diagrams/bank/93c7c829c577.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "5x − 2y + 2 = 0",
+   "5x − 2y − 2 = 0",
+   "2x − 5y − 2 = 0",
+   "5x + 2y − 2 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (-1))/(2 − (0)) = 5/2. Using y − y₁ = m(x − x₁) through A(0, −1) and clearing fractions: 5x − 2y − 2 = 0.",
+  "imageUrl": "/diagrams/bank/207b451523ad.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "2/5",
+   "1/5",
+   "1/10",
+   "7/5"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 5x − 2y − 2 = 0. x-intercept = 2/5, y-intercept = -1. Area = ½·|x-int|·|y-int| = 1/5.",
+  "imageUrl": "/diagrams/bank/31f775bd201d.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "4x + y + 1 = 0",
+   "4x − y = 0",
+   "x − 4y = 0",
+   "4x + y = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (0))/(1 − (0)) = 4. Using y − y₁ = m(x − x₁) through A(0, 0) and clearing fractions: 4x − y = 0.",
+  "imageUrl": "/diagrams/bank/57bb8ba9bcf6.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 2y + 3 = 0",
+   "x − 2y − 3 = 0",
+   "2x − y − 3 = 0",
+   "x + 2y − 3 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (0 − (-2))/(3 − (-1)) = 1/2. Using y − y₁ = m(x − x₁) through A(−1, −2) and clearing fractions: x − 2y − 3 = 0.",
+  "imageUrl": "/diagrams/bank/df3ab62a4d99.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 4y + 5 = 0",
+   "x − 4y − 5 = 0",
+   "4x − y − 5 = 0",
+   "x + 4y − 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (0 − (-1))/(5 − (1)) = 1/4. Using y − y₁ = m(x − x₁) through A(1, −1) and clearing fractions: x − 4y − 5 = 0.",
+  "imageUrl": "/diagrams/bank/65b2f8aad32c.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 6y − 21 = 0",
+   "x − 6y + 21 = 0",
+   "6x − y + 21 = 0",
+   "x + 6y + 21 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (3))/(3 − (-3)) = 1/6. Using y − y₁ = m(x − x₁) through A(−3, 3) and clearing fractions: x − 6y + 21 = 0.",
+  "imageUrl": "/diagrams/bank/d88f6c0180f1.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "147/2",
+   "147/4",
+   "147/8",
+   "49/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: x − 6y + 21 = 0. x-intercept = -21, y-intercept = 7/2. Area = ½·|x-int|·|y-int| = 147/4.",
+  "imageUrl": "/diagrams/bank/a1163bd55a0a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x + y − 9 = 0",
+   "3x + y + 9 = 0",
+   "x + 3y + 9 = 0",
+   "3x − y + 9 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-3 − (0))/(-2 − (-3)) = -3. Using y − y₁ = m(x − x₁) through A(−3, 0) and clearing fractions: 3x + y + 9 = 0.",
+  "imageUrl": "/diagrams/bank/5775d391de35.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "27",
+   "27/2",
+   "27/4",
+   "12"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 3x + y + 9 = 0. x-intercept = -3, y-intercept = -9. Area = ½·|x-int|·|y-int| = 27/2.",
+  "imageUrl": "/diagrams/bank/8a53d2198f2b.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x − 2y − 5 = 0",
+   "3x − 2y + 5 = 0",
+   "2x − 3y + 5 = 0",
+   "3x + 2y + 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (-2))/(1 − (-3)) = 3/2. Using y − y₁ = m(x − x₁) through A(−3, −2) and clearing fractions: 3x − 2y + 5 = 0.",
+  "imageUrl": "/diagrams/bank/cd82dd0e2008.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "4x + 3y + 14 = 0",
+   "4x + 3y − 14 = 0",
+   "3x + 4y − 14 = 0",
+   "4x − 3y − 14 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-2 − (2))/(5 − (2)) = -4/3. Using y − y₁ = m(x − x₁) through A(2, 2) and clearing fractions: 4x + 3y − 14 = 0.",
+  "imageUrl": "/diagrams/bank/f3d09bbf0ddc.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x + y − 4 = 0",
+   "2x + y + 4 = 0",
+   "x + 2y + 4 = 0",
+   "2x − y + 4 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-2 − (0))/(-1 − (-2)) = -2. Using y − y₁ = m(x − x₁) through A(−2, 0) and clearing fractions: 2x + y + 4 = 0.",
+  "imageUrl": "/diagrams/bank/016dcc0fdcf2.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "8",
+   "4",
+   "2",
+   "6"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 2x + y + 4 = 0. x-intercept = -2, y-intercept = -4. Area = ½·|x-int|·|y-int| = 4.",
+  "imageUrl": "/diagrams/bank/2c72bb3a5e87.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 6y − 7 = 0",
+   "x − 6y + 7 = 0",
+   "6x − y + 7 = 0",
+   "x + 6y + 7 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (2 − (1))/(5 − (-1)) = 1/6. Using y − y₁ = m(x − x₁) through A(−1, 1) and clearing fractions: x − 6y + 7 = 0.",
+  "imageUrl": "/diagrams/bank/80ab21cb33e6.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x + 3y − 5 = 0",
+   "2x + 3y + 5 = 0",
+   "3x + 2y + 5 = 0",
+   "2x − 3y + 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-3 − (1))/(2 − (-4)) = -2/3. Using y − y₁ = m(x − x₁) through A(−4, 1) and clearing fractions: 2x + 3y + 5 = 0.",
+  "imageUrl": "/diagrams/bank/a8a56d0fce50.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x − y − 4 = 0",
+   "2x − y + 4 = 0",
+   "x − 2y + 4 = 0",
+   "2x + y + 4 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (2))/(0 − (-1)) = 2. Using y − y₁ = m(x − x₁) through A(−1, 2) and clearing fractions: 2x − y + 4 = 0.",
+  "imageUrl": "/diagrams/bank/37bddb71a256.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x − y − 9 = 0",
+   "2x − y + 9 = 0",
+   "x − 2y + 9 = 0",
+   "2x + y + 9 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (3 − (1))/(-3 − (-4)) = 2. Using y − y₁ = m(x − x₁) through A(−4, 1) and clearing fractions: 2x − y + 9 = 0.",
+  "imageUrl": "/diagrams/bank/7f793206440d.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "81/2",
+   "81/4",
+   "81/8",
+   "27/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 2x − y + 9 = 0. x-intercept = -9/2, y-intercept = 9. Area = ½·|x-int|·|y-int| = 81/4.",
+  "imageUrl": "/diagrams/bank/7d60bb7acfef.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x − 5y − 7 = 0",
+   "3x − 5y + 7 = 0",
+   "5x − 3y + 7 = 0",
+   "3x + 5y + 7 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (2 − (-1))/(1 − (-4)) = 3/5. Using y − y₁ = m(x − x₁) through A(−4, −1) and clearing fractions: 3x − 5y + 7 = 0.",
+  "imageUrl": "/diagrams/bank/10c020d7ce02.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "49/15",
+   "49/30",
+   "49/60",
+   "56/15"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 3x − 5y + 7 = 0. x-intercept = -7/3, y-intercept = 7/5. Area = ½·|x-int|·|y-int| = 49/30.",
+  "imageUrl": "/diagrams/bank/48cda7c8a92e.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x − y + 2 = 0",
+   "3x − y − 2 = 0",
+   "x − 3y − 2 = 0",
+   "3x + y − 2 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (-2))/(2 − (0)) = 3. Using y − y₁ = m(x − x₁) through A(0, −2) and clearing fractions: 3x − y − 2 = 0.",
+  "imageUrl": "/diagrams/bank/c6b48ec2a6aa.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "4/3",
+   "2/3",
+   "1/3",
+   "8/3"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 3x − y − 2 = 0. x-intercept = 2/3, y-intercept = -2. Area = ½·|x-int|·|y-int| = 2/3.",
+  "imageUrl": "/diagrams/bank/f0bc60cdc7b8.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x − y + 1 = 0",
+   "2x − y − 1 = 0",
+   "x − 2y − 1 = 0",
+   "2x + y − 1 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (3 − (-1))/(2 − (0)) = 2. Using y − y₁ = m(x − x₁) through A(0, −1) and clearing fractions: 2x − y − 1 = 0.",
+  "imageUrl": "/diagrams/bank/a8f1de729962.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "3/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 2x − y − 1 = 0. x-intercept = 1/2, y-intercept = -1. Area = ½·|x-int|·|y-int| = 1/4.",
+  "imageUrl": "/diagrams/bank/c39e3cc48e3e.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 2y − 4 = 0",
+   "x − 2y + 4 = 0",
+   "2x − y + 4 = 0",
+   "x + 2y + 4 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (2))/(4 − (0)) = 1/2. Using y − y₁ = m(x − x₁) through A(0, 2) and clearing fractions: x − 2y + 4 = 0.",
+  "imageUrl": "/diagrams/bank/b8a128168699.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "7x − 4y − 13 = 0",
+   "7x − 4y + 13 = 0",
+   "4x − 7y + 13 = 0",
+   "7x + 4y + 13 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (5 − (-2))/(1 − (-3)) = 7/4. Using y − y₁ = m(x − x₁) through A(−3, −2) and clearing fractions: 7x − 4y + 13 = 0.",
+  "imageUrl": "/diagrams/bank/b361f4762c51.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "169/28",
+   "169/56",
+   "169/112",
+   "143/28"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 7x − 4y + 13 = 0. x-intercept = -13/7, y-intercept = 13/4. Area = ½·|x-int|·|y-int| = 169/56.",
+  "imageUrl": "/diagrams/bank/8002b4df1ec3.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 2y − 5 = 0",
+   "x − 2y + 5 = 0",
+   "2x − y + 5 = 0",
+   "x + 2y + 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (4 − (1))/(3 − (-3)) = 1/2. Using y − y₁ = m(x − x₁) through A(−3, 1) and clearing fractions: x − 2y + 5 = 0.",
+  "imageUrl": "/diagrams/bank/cbd0d2ebb4ae.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "25/2",
+   "25/4",
+   "25/8",
+   "15/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: x − 2y + 5 = 0. x-intercept = -5, y-intercept = 5/2. Area = ½·|x-int|·|y-int| = 25/4.",
+  "imageUrl": "/diagrams/bank/03e6149df904.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x − y − 2 = 0",
+   "3x − y + 2 = 0",
+   "x − 3y + 2 = 0",
+   "3x + y + 2 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (5 − (-1))/(1 − (-1)) = 3. Using y − y₁ = m(x − x₁) through A(−1, −1) and clearing fractions: 3x − y + 2 = 0.",
+  "imageUrl": "/diagrams/bank/9abfd14107b5.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x − y − 1 = 0",
+   "2x − y + 1 = 0",
+   "x − 2y + 1 = 0",
+   "2x + y + 1 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (3 − (-3))/(1 − (-2)) = 2. Using y − y₁ = m(x − x₁) through A(−2, −3) and clearing fractions: 2x − y + 1 = 0.",
+  "imageUrl": "/diagrams/bank/534d797bf6e0.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x + 2y + 3 = 0",
+   "3x + 2y − 3 = 0",
+   "2x + 3y − 3 = 0",
+   "3x − 2y − 3 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-3 − (0))/(3 − (1)) = -3/2. Using y − y₁ = m(x − x₁) through A(1, 0) and clearing fractions: 3x + 2y − 3 = 0.",
+  "imageUrl": "/diagrams/bank/b4f31d4b4cb8.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "3/2",
+   "3/4",
+   "3/8",
+   "5/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 3x + 2y − 3 = 0. x-intercept = 1, y-intercept = 3/2. Area = ½·|x-int|·|y-int| = 3/4.",
+  "imageUrl": "/diagrams/bank/97f08121fe2c.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "5x + 8y + 9 = 0",
+   "5x + 8y − 9 = 0",
+   "8x + 5y − 9 = 0",
+   "5x − 8y − 9 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-2 − (3))/(5 − (-3)) = -5/8. Using y − y₁ = m(x − x₁) through A(−3, 3) and clearing fractions: 5x + 8y − 9 = 0.",
+  "imageUrl": "/diagrams/bank/c6744566dd1a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "81/40",
+   "81/80",
+   "81/160",
+   "117/40"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 5x + 8y − 9 = 0. x-intercept = 9/5, y-intercept = 9/8. Area = ½·|x-int|·|y-int| = 81/80.",
+  "imageUrl": "/diagrams/bank/b96f620551ff.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "7x − 2y + 18 = 0",
+   "7x − 2y − 18 = 0",
+   "2x − 7y − 18 = 0",
+   "7x + 2y − 18 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (5 − (-2))/(4 − (2)) = 7/2. Using y − y₁ = m(x − x₁) through A(2, −2) and clearing fractions: 7x − 2y − 18 = 0.",
+  "imageUrl": "/diagrams/bank/f8fd425fa788.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x − 2y + 5 = 0",
+   "x − 2y − 5 = 0",
+   "2x − y − 5 = 0",
+   "x + 2y − 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (0 − (-2))/(5 − (1)) = 1/2. Using y − y₁ = m(x − x₁) through A(1, −2) and clearing fractions: x − 2y − 5 = 0.",
+  "imageUrl": "/diagrams/bank/4cea227646c6.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "1",
+   "1/2",
+   "1/4",
+   "2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: x + y + 1 = 0. x-intercept = -1, y-intercept = -1. Area = ½·|x-int|·|y-int| = 1/2.",
+  "imageUrl": "/diagrams/bank/d2a5e0d5fe20.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "5x − 2y − 5 = 0",
+   "5x − 2y + 5 = 0",
+   "2x − 5y + 5 = 0",
+   "5x + 2y + 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (5 − (0))/(1 − (-1)) = 5/2. Using y − y₁ = m(x − x₁) through A(−1, 0) and clearing fractions: 5x − 2y + 5 = 0.",
+  "imageUrl": "/diagrams/bank/95ae985a5d00.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x + 5y + 5 = 0",
+   "x + 5y − 5 = 0",
+   "5x + y − 5 = 0",
+   "x − 5y − 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (0 − (1))/(5 − (0)) = -1/5. Using y − y₁ = m(x − x₁) through A(0, 1) and clearing fractions: x + 5y − 5 = 0.",
+  "imageUrl": "/diagrams/bank/13a569cf4c02.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "5",
+   "5/2",
+   "5/4",
+   "6"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: x + 5y − 5 = 0. x-intercept = 5, y-intercept = 1. Area = ½·|x-int|·|y-int| = 5/2.",
+  "imageUrl": "/diagrams/bank/137cb94093eb.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "5x − 2y − 4 = 0",
+   "5x − 2y + 4 = 0",
+   "2x − 5y + 4 = 0",
+   "5x + 2y + 4 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (2 − (-3))/(0 − (-2)) = 5/2. Using y − y₁ = m(x − x₁) through A(−2, −3) and clearing fractions: 5x − 2y + 4 = 0.",
+  "imageUrl": "/diagrams/bank/3c2e32e34152.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "8/5",
+   "4/5",
+   "2/5",
+   "14/5"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 5x − 2y + 4 = 0. x-intercept = -4/5, y-intercept = 2. Area = ½·|x-int|·|y-int| = 4/5.",
+  "imageUrl": "/diagrams/bank/8a07ab7387ac.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "7x − 3y − 1 = 0",
+   "7x − 3y + 1 = 0",
+   "3x − 7y + 1 = 0",
+   "7x + 3y + 1 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (5 − (-2))/(2 − (-1)) = 7/3. Using y − y₁ = m(x − x₁) through A(−1, −2) and clearing fractions: 7x − 3y + 1 = 0.",
+  "imageUrl": "/diagrams/bank/df311e00b4d2.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "1/21",
+   "1/42",
+   "1/84",
+   "10/21"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 7x − 3y + 1 = 0. x-intercept = -1/7, y-intercept = 1/3. Area = ½·|x-int|·|y-int| = 1/42.",
+  "imageUrl": "/diagrams/bank/3ac133014b16.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x + 7y − 15 = 0",
+   "2x + 7y + 15 = 0",
+   "7x + 2y + 15 = 0",
+   "2x − 7y + 15 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-3 − (-1))/(3 − (-4)) = -2/7. Using y − y₁ = m(x − x₁) through A(−4, −1) and clearing fractions: 2x + 7y + 15 = 0.",
+  "imageUrl": "/diagrams/bank/77b2aeee6719.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "225/14",
+   "225/28",
+   "225/56",
+   "135/14"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 2x + 7y + 15 = 0. x-intercept = -15/2, y-intercept = -15/7. Area = ½·|x-int|·|y-int| = 225/28.",
+  "imageUrl": "/diagrams/bank/c39855392f44.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "5x + 2y + 16 = 0",
+   "5x + 2y − 16 = 0",
+   "2x + 5y − 16 = 0",
+   "5x − 2y − 16 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-2 − (3))/(4 − (2)) = -5/2. Using y − y₁ = m(x − x₁) through A(2, 3) and clearing fractions: 5x + 2y − 16 = 0.",
+  "imageUrl": "/diagrams/bank/733b1208b869.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "128/5",
+   "64/5",
+   "32/5",
+   "56/5"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 5x + 2y − 16 = 0. x-intercept = 16/5, y-intercept = 8. Area = ½·|x-int|·|y-int| = 64/5.",
+  "imageUrl": "/diagrams/bank/0467d24a80be.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x + 5y + 9 = 0",
+   "x + 5y − 9 = 0",
+   "5x + y − 9 = 0",
+   "x − 5y − 9 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (1 − (2))/(4 − (-1)) = -1/5. Using y − y₁ = m(x − x₁) through A(−1, 2) and clearing fractions: x + 5y − 9 = 0.",
+  "imageUrl": "/diagrams/bank/7fc14f8386ea.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "81/5",
+   "81/10",
+   "81/20",
+   "54/5"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: x + 5y − 9 = 0. x-intercept = 9, y-intercept = 9/5. Area = ½·|x-int|·|y-int| = 81/10.",
+  "imageUrl": "/diagrams/bank/55569026a23e.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x − 5y + 7 = 0",
+   "2x − 5y − 7 = 0",
+   "5x − 2y − 7 = 0",
+   "2x + 5y − 7 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-1 − (-3))/(1 − (-4)) = 2/5. Using y − y₁ = m(x − x₁) through A(−4, −3) and clearing fractions: 2x − 5y − 7 = 0.",
+  "imageUrl": "/diagrams/bank/38715c7532af.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "5x + 3y − 9 = 0",
+   "5x + 3y + 9 = 0",
+   "3x + 5y + 9 = 0",
+   "5x − 3y + 9 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-3 − (2))/(0 − (-3)) = -5/3. Using y − y₁ = m(x − x₁) through A(−3, 2) and clearing fractions: 5x + 3y + 9 = 0.",
+  "imageUrl": "/diagrams/bank/be2457ec2499.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "27/5",
+   "27/10",
+   "27/20",
+   "24/5"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 5x + 3y + 9 = 0. x-intercept = -9/5, y-intercept = -3. Area = ½·|x-int|·|y-int| = 27/10.",
+  "imageUrl": "/diagrams/bank/5a91ea4c03f3.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "4x − 7y + 5 = 0",
+   "4x − 7y − 5 = 0",
+   "7x − 4y − 5 = 0",
+   "4x + 7y − 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (1 − (-3))/(3 − (-4)) = 4/7. Using y − y₁ = m(x − x₁) through A(−4, −3) and clearing fractions: 4x − 7y − 5 = 0.",
+  "imageUrl": "/diagrams/bank/1e8005622cf1.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "25/28",
+   "25/56",
+   "25/112",
+   "55/28"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 4x − 7y − 5 = 0. x-intercept = 5/4, y-intercept = -5/7. Area = ½·|x-int|·|y-int| = 25/56.",
+  "imageUrl": "/diagrams/bank/99ebd1c6d659.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "4x − y + 6 = 0",
+   "4x − y − 6 = 0",
+   "x − 4y − 6 = 0",
+   "4x + y − 6 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (2 − (-2))/(2 − (1)) = 4. Using y − y₁ = m(x − x₁) through A(1, −2) and clearing fractions: 4x − y − 6 = 0.",
+  "imageUrl": "/diagrams/bank/0b0eb240085f.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "9",
+   "9/2",
+   "9/4",
+   "15/2"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 4x − y − 6 = 0. x-intercept = 3/2, y-intercept = -6. Area = ½·|x-int|·|y-int| = 9/2.",
+  "imageUrl": "/diagrams/bank/bb661fd4cd81.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x − 7y + 1 = 0",
+   "3x − 7y − 1 = 0",
+   "7x − 3y − 1 = 0",
+   "3x + 7y − 1 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (2 − (-1))/(5 − (-2)) = 3/7. Using y − y₁ = m(x − x₁) through A(−2, −1) and clearing fractions: 3x − 7y − 1 = 0.",
+  "imageUrl": "/diagrams/bank/40817f2aa590.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x + y − 2 = 0",
+   "2x + y + 2 = 0",
+   "x + 2y + 2 = 0",
+   "2x − y + 2 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-2 − (0))/(0 − (-1)) = -2. Using y − y₁ = m(x − x₁) through A(−1, 0) and clearing fractions: 2x + y + 2 = 0.",
+  "imageUrl": "/diagrams/bank/27bca0100aaf.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "2",
+   "1",
+   "1/2",
+   "3"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 2x + y + 2 = 0. x-intercept = -1, y-intercept = -2. Area = ½·|x-int|·|y-int| = 1.",
+  "imageUrl": "/diagrams/bank/2f23cc82c3a9.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x + y + 6 = 0",
+   "2x + y − 6 = 0",
+   "x + 2y − 6 = 0",
+   "2x − y − 6 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (0 − (2))/(3 − (2)) = -2. Using y − y₁ = m(x − x₁) through A(2, 2) and clearing fractions: 2x + y − 6 = 0.",
+  "imageUrl": "/diagrams/bank/5f3fb0c48d54.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x − 3y − 5 = 0",
+   "2x − 3y + 5 = 0",
+   "3x − 2y + 5 = 0",
+   "2x + 3y + 5 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (3 − (-1))/(2 − (-4)) = 2/3. Using y − y₁ = m(x − x₁) through A(−4, −1) and clearing fractions: 2x − 3y + 5 = 0.",
+  "imageUrl": "/diagrams/bank/18557c89757d.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x − 5y − 13 = 0",
+   "3x − 5y + 13 = 0",
+   "5x − 3y + 13 = 0",
+   "3x + 5y + 13 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (5 − (2))/(4 − (-1)) = 3/5. Using y − y₁ = m(x − x₁) through A(−1, 2) and clearing fractions: 3x − 5y + 13 = 0.",
+  "imageUrl": "/diagrams/bank/4867f46d5fd6.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "169/15",
+   "169/30",
+   "169/60",
+   "104/15"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 3x − 5y + 13 = 0. x-intercept = -13/3, y-intercept = 13/5. Area = ½·|x-int|·|y-int| = 169/30.",
+  "imageUrl": "/diagrams/bank/debb22cbcf42.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "x + 4y − 1 = 0",
+   "x + 4y + 1 = 0",
+   "4x + y + 1 = 0",
+   "x − 4y + 1 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (-1 − (0))/(3 − (-1)) = -1/4. Using y − y₁ = m(x − x₁) through A(−1, 0) and clearing fractions: x + 4y + 1 = 0.",
+  "imageUrl": "/diagrams/bank/6ff0e6911762.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "1/4",
+   "1/8",
+   "1/16",
+   "5/4"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: x + 4y + 1 = 0. x-intercept = -1, y-intercept = -1/4. Area = ½·|x-int|·|y-int| = 1/8.",
+  "imageUrl": "/diagrams/bank/769baac1a939.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "3x − y + 3 = 0",
+   "3x − y − 3 = 0",
+   "x − 3y − 3 = 0",
+   "3x + y − 3 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (0 − (-3))/(1 − (0)) = 3. Using y − y₁ = m(x − x₁) through A(0, −3) and clearing fractions: 3x − y − 3 = 0.",
+  "imageUrl": "/diagrams/bank/6535e7a05c53.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "3",
+   "3/2",
+   "3/4",
+   "4"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 3x − y − 3 = 0. x-intercept = 1, y-intercept = -3. Area = ½·|x-int|·|y-int| = 3/2.",
+  "imageUrl": "/diagrams/bank/70772f77eab7.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a straight line through the marked points A and B. Its equation is:",
+  "options": [
+   "2x − 3y + 1 = 0",
+   "2x − 3y − 1 = 0",
+   "3x − 2y − 1 = 0",
+   "2x + 3y − 1 = 0"
+  ],
+  "correctIndex": 1,
+  "explanation": "Slope = (3 − (-1))/(5 − (-1)) = 2/3. Using y − y₁ = m(x − x₁) through A(−1, −1) and clearing fractions: 2x − 3y − 1 = 0.",
+  "imageUrl": "/diagrams/bank/52d43f05ea11.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+  "options": [
+   "1/6",
+   "1/12",
+   "1/24",
+   "5/6"
+  ],
+  "correctIndex": 1,
+  "explanation": "Line: 2x − 3y − 1 = 0. x-intercept = 1/2, y-intercept = -1/3. Area = ½·|x-int|·|y-int| = 1/12.",
+  "imageUrl": "/diagrams/bank/2e6fe01917b3.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "36",
+   "19",
+   "9",
+   "18"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-36| = 18.",
+  "imageUrl": "/diagrams/bank/39cd9493345d.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "48",
+   "25",
+   "12",
+   "24"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|48| = 24.",
+  "imageUrl": "/diagrams/bank/e7bbde0a8ad7.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "6",
+   "4",
+   "3/2",
+   "3"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-6| = 3.",
+  "imageUrl": "/diagrams/bank/743a45285c4a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-4| = 2.",
+  "imageUrl": "/diagrams/bank/dbad9f7fa0eb.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "12",
+   "7",
+   "3",
+   "6"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|12| = 6.",
+  "imageUrl": "/diagrams/bank/ffd738057bef.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "18",
+   "10",
+   "9/2",
+   "9"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|18| = 9.",
+  "imageUrl": "/diagrams/bank/db0b49480f43.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "13",
+   "15/2",
+   "13/4",
+   "13/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|13| = 13/2.",
+  "imageUrl": "/diagrams/bank/78187931dca9.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "10",
+   "6",
+   "5/2",
+   "5"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-10| = 5.",
+  "imageUrl": "/diagrams/bank/660fb8951550.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "7",
+   "9/2",
+   "7/4",
+   "7/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-7| = 7/2.",
+  "imageUrl": "/diagrams/bank/562cfdb4ff96.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "1",
+   "3/2",
+   "1/4",
+   "1/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-1| = 1/2.",
+  "imageUrl": "/diagrams/bank/99efe639e6e8.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "27",
+   "29/2",
+   "27/4",
+   "27/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|27| = 27/2.",
+  "imageUrl": "/diagrams/bank/b40f7bd6ac75.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "30",
+   "16",
+   "15/2",
+   "15"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|30| = 15.",
+  "imageUrl": "/diagrams/bank/899f27580871.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "16",
+   "9",
+   "4",
+   "8"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|16| = 8.",
+  "imageUrl": "/diagrams/bank/2c5ce0e9f269.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "15",
+   "17/2",
+   "15/4",
+   "15/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|15| = 15/2.",
+  "imageUrl": "/diagrams/bank/84ee424a434e.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "25",
+   "27/2",
+   "25/4",
+   "25/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-25| = 25/2.",
+  "imageUrl": "/diagrams/bank/bd021dfaae80.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "31",
+   "33/2",
+   "31/4",
+   "31/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-31| = 31/2.",
+  "imageUrl": "/diagrams/bank/fd7442db0e78.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "40",
+   "21",
+   "10",
+   "20"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|40| = 20.",
+  "imageUrl": "/diagrams/bank/ed80825e3a29.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "35",
+   "37/2",
+   "35/4",
+   "35/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-35| = 35/2.",
+  "imageUrl": "/diagrams/bank/3b88f0539202.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "3",
+   "5/2",
+   "3/4",
+   "3/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|3| = 3/2.",
+  "imageUrl": "/diagrams/bank/f9291b06d04e.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "14",
+   "8",
+   "7/2",
+   "7"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|14| = 7.",
+  "imageUrl": "/diagrams/bank/ef20476deb0a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "21",
+   "23/2",
+   "21/4",
+   "21/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|-21| = 21/2.",
+  "imageUrl": "/diagrams/bank/de05f74c6545.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Straight Lines",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+  "options": [
+   "17",
+   "19/2",
+   "17/4",
+   "17/2"
+  ],
+  "correctIndex": 3,
+  "explanation": "Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|17| = 17/2.",
+  "imageUrl": "/diagrams/bank/c4a7dc03db3f.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 4x + 2y − 20 = 0",
+   "x² + y² + 4x − 2y − 28 = 0",
+   "x² + y² + 4x − 2y − 20 = 0",
+   "x² + y² + 4x − 2y = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-6 − (-2))² + (-2 − (1))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 4x − 2y − 20 = 0.",
+  "imageUrl": "/diagrams/bank/5b9a4bd0a668.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 4y − 21 = 0",
+   "x² + y² − 4y − 29 = 0",
+   "x² + y² − 4y − 21 = 0",
+   "x² + y² − 4y − 1 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-4 − (0))² + (-1 − (2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 4y − 21 = 0.",
+  "imageUrl": "/diagrams/bank/617a6cc0f871.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 2x + 2y − 23 = 0",
+   "x² + y² + 2x − 2y − 31 = 0",
+   "x² + y² + 2x − 2y − 23 = 0",
+   "x² + y² + 2x − 2y − 3 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (3 − (-1))² + (4 − (1))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 2x − 2y − 23 = 0.",
+  "imageUrl": "/diagrams/bank/22035b75a15f.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 2y − 24 = 0",
+   "x² + y² − 2y − 32 = 0",
+   "x² + y² − 2y − 24 = 0",
+   "x² + y² − 2y − 4 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-4 − (0))² + (-2 − (1))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 2y − 24 = 0.",
+  "imageUrl": "/diagrams/bank/e975d200cbf4.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 4x − 21 = 0",
+   "x² + y² − 4x − 29 = 0",
+   "x² + y² − 4x − 21 = 0",
+   "x² + y² − 4x − 1 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (6 − (2))² + (3 − (0))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 4x − 21 = 0.",
+  "imageUrl": "/diagrams/bank/d09183ea3e4f.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 2x − 4y − 20 = 0",
+   "x² + y² − 2x + 4y − 26 = 0",
+   "x² + y² − 2x + 4y − 20 = 0",
+   "x² + y² − 2x + 4y = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (4 − (1))² + (2 − (-2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 2x + 4y − 20 = 0.",
+  "imageUrl": "/diagrams/bank/14fe30fa9dee.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 4x − 2y − 20 = 0",
+   "x² + y² − 4x + 2y − 28 = 0",
+   "x² + y² − 4x + 2y − 20 = 0",
+   "x² + y² − 4x + 2y = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-2 − (2))² + (-4 − (-1))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 4x + 2y − 20 = 0.",
+  "imageUrl": "/diagrams/bank/2af677f43214.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 4x − 4y − 17 = 0",
+   "x² + y² + 4x + 4y − 27 = 0",
+   "x² + y² + 4x + 4y − 17 = 0",
+   "x² + y² + 4x + 4y + 3 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (3 − (-2))² + (-2 − (-2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 4x + 4y − 17 = 0.",
+  "imageUrl": "/diagrams/bank/8f6d566e2ec0.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 4x + 4y − 17 = 0",
+   "x² + y² + 4x − 4y − 23 = 0",
+   "x² + y² + 4x − 4y − 17 = 0",
+   "x² + y² + 4x − 4y + 3 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (1 − (-2))² + (6 − (2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 4x − 4y − 17 = 0.",
+  "imageUrl": "/diagrams/bank/6785024ecc06.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 4x − 2y − 20 = 0",
+   "x² + y² + 4x + 2y − 28 = 0",
+   "x² + y² + 4x + 2y − 20 = 0",
+   "x² + y² + 4x + 2y = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-6 − (-2))² + (-4 − (-1))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 4x + 2y − 20 = 0.",
+  "imageUrl": "/diagrams/bank/aa5e9afc07e7.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 4y − 21 = 0",
+   "x² + y² + 4y − 29 = 0",
+   "x² + y² + 4y − 21 = 0",
+   "x² + y² + 4y − 1 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-4 − (0))² + (-5 − (-2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 4y − 21 = 0.",
+  "imageUrl": "/diagrams/bank/2ef91a0be33e.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 2x + 2y − 23 = 0",
+   "x² + y² − 2x − 2y − 31 = 0",
+   "x² + y² − 2x − 2y − 23 = 0",
+   "x² + y² − 2x − 2y − 3 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (5 − (1))² + (4 − (1))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 2x − 2y − 23 = 0.",
+  "imageUrl": "/diagrams/bank/8f6c4dba1437.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 2x − 4y − 20 = 0",
+   "x² + y² + 2x + 4y − 30 = 0",
+   "x² + y² + 2x + 4y − 20 = 0",
+   "x² + y² + 2x + 4y = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (4 − (-1))² + (-2 − (-2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 2x + 4y − 20 = 0.",
+  "imageUrl": "/diagrams/bank/735ee5888393.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 4x − 21 = 0",
+   "x² + y² + 4x − 29 = 0",
+   "x² + y² + 4x − 21 = 0",
+   "x² + y² + 4x − 1 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (2 − (-2))² + (-3 − (0))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 4x − 21 = 0.",
+  "imageUrl": "/diagrams/bank/bfde629db0ec.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 4x + 4y − 17 = 0",
+   "x² + y² − 4x − 4y − 27 = 0",
+   "x² + y² − 4x − 4y − 17 = 0",
+   "x² + y² − 4x − 4y + 3 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (7 − (2))² + (2 − (2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 4x − 4y − 17 = 0.",
+  "imageUrl": "/diagrams/bank/c9cba315ce47.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 4x − 4y − 17 = 0",
+   "x² + y² − 4x + 4y − 23 = 0",
+   "x² + y² − 4x + 4y − 17 = 0",
+   "x² + y² − 4x + 4y + 3 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-1 − (2))² + (2 − (-2))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 4x + 4y − 17 = 0.",
+  "imageUrl": "/diagrams/bank/b95a001fa013.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² − 2x − 24 = 0",
+   "x² + y² + 2x − 34 = 0",
+   "x² + y² + 2x − 24 = 0",
+   "x² + y² + 2x − 4 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (4 − (-1))² + (0 − (0))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² + 2x − 24 = 0.",
+  "imageUrl": "/diagrams/bank/73621b78c723.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+  "options": [
+   "x² + y² + 2x − 24 = 0",
+   "x² + y² − 2x − 30 = 0",
+   "x² + y² − 2x − 24 = 0",
+   "x² + y² − 2x − 4 = 0"
+  ],
+  "correctIndex": 2,
+  "explanation": "Radius² = CP² = (-2 − (1))² + (4 − (0))² = 25. (x − h)² + (y − k)² = r² expands to x² + y² − 2x − 24 = 0.",
+  "imageUrl": "/diagrams/bank/9b6d0131e31d.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows the parabola y² = 8x with focus S and a point P on it. The focal distance SP is:",
+  "options": [
+   "18",
+   "22",
+   "20",
+   "12"
+  ],
+  "correctIndex": 2,
+  "explanation": "For y² = 4ax, a = 2. Focal distance of P(x, y) = x + a = 18 + 2 = 20.",
+  "imageUrl": "/diagrams/bank/2896ea23a1f6.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows the parabola y² = 8x with focus S and a point P on it. The focal distance SP is:",
+  "options": [
+   "8",
+   "12",
+   "10",
+   "14"
+  ],
+  "correctIndex": 2,
+  "explanation": "For y² = 4ax, a = 2. Focal distance of P(x, y) = x + a = 8 + 2 = 10.",
+  "imageUrl": "/diagrams/bank/c5b0a9b7119b.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows the parabola y² = 4x with focus S and a point P on it. The focal distance SP is:",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "correctIndex": 3,
+  "explanation": "For y² = 4ax, a = 1. Focal distance of P(x, y) = x + a = 4 + 1 = 5.",
+  "imageUrl": "/diagrams/bank/c8e1bcd20c7e.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows the parabola y² = 8x with focus S and a point P on it. The focal distance SP is:",
+  "options": [
+   "2",
+   "6",
+   "4",
+   "8"
+  ],
+  "correctIndex": 2,
+  "explanation": "For y² = 4ax, a = 2. Focal distance of P(x, y) = x + a = 2 + 2 = 4.",
+  "imageUrl": "/diagrams/bank/3bbd74ac7a57.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Mathematics",
+  "chapter": "Conic Sections",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The figure shows the parabola y² = 4x with focus S and a point P on it. The focal distance SP is:",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "correctIndex": 3,
+  "explanation": "For y² = 4ax, a = 1. Focal distance of P(x, y) = x + a = 1 + 1 = 2.",
+  "imageUrl": "/diagrams/bank/7a7c15a09b9f.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "54.7 min",
+   "78.9 min",
+   "182 min",
+   "0.00878 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (4.00 − 3.62)/30 = 0.0127 min⁻¹. t½ = 0.693/k = 54.7 min.",
+  "imageUrl": "/diagrams/bank/b9754a45fcc5.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "54.7 min",
+   "78.9 min",
+   "182 min",
+   "0.00878 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (4.00 − 3.62)/30 = 0.0127 min⁻¹. t½ = 0.693/k = 54.7 min.",
+  "imageUrl": "/diagrams/bank/b9754a45fcc5.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "13.9 min",
+   "20 min",
+   "46.1 min",
+   "0.0347 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.20 − 2.45)/15 = 0.05 min⁻¹. t½ = 0.693/k = 13.9 min.",
+  "imageUrl": "/diagrams/bank/4335ee798ccb.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "13.9 min",
+   "20 min",
+   "46.1 min",
+   "0.0347 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.20 − 2.45)/15 = 0.05 min⁻¹. t½ = 0.693/k = 13.9 min.",
+  "imageUrl": "/diagrams/bank/4335ee798ccb.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "28.1 min",
+   "40.5 min",
+   "93.4 min",
+   "0.0171 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.20 − 2.83)/15 = 0.0247 min⁻¹. t½ = 0.693/k = 28.1 min.",
+  "imageUrl": "/diagrams/bank/46cae7bb03a5.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "28.1 min",
+   "40.5 min",
+   "93.4 min",
+   "0.0171 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.20 − 2.83)/15 = 0.0247 min⁻¹. t½ = 0.693/k = 28.1 min.",
+  "imageUrl": "/diagrams/bank/46cae7bb03a5.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "17.3 min",
+   "25 min",
+   "57.6 min",
+   "0.0277 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.00)/25 = 0.04 min⁻¹. t½ = 0.693/k = 17.3 min.",
+  "imageUrl": "/diagrams/bank/1c090404503a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "17.3 min",
+   "25 min",
+   "57.6 min",
+   "0.0277 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.00)/25 = 0.04 min⁻¹. t½ = 0.693/k = 17.3 min.",
+  "imageUrl": "/diagrams/bank/1c090404503a.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "34.7 min",
+   "50 min",
+   "115 min",
+   "0.0139 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.40 − 1.80)/30 = 0.02 min⁻¹. t½ = 0.693/k = 34.7 min.",
+  "imageUrl": "/diagrams/bank/7e5706110a25.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "34.7 min",
+   "50 min",
+   "115 min",
+   "0.0139 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.40 − 1.80)/30 = 0.02 min⁻¹. t½ = 0.693/k = 34.7 min.",
+  "imageUrl": "/diagrams/bank/7e5706110a25.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "27.4 min",
+   "39.5 min",
+   "90.9 min",
+   "0.0176 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.62)/15 = 0.0253 min⁻¹. t½ = 0.693/k = 27.4 min.",
+  "imageUrl": "/diagrams/bank/beb9b313a01a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "27.4 min",
+   "39.5 min",
+   "90.9 min",
+   "0.0176 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.62)/15 = 0.0253 min⁻¹. t½ = 0.693/k = 27.4 min.",
+  "imageUrl": "/diagrams/bank/beb9b313a01a.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "34.6 min",
+   "50 min",
+   "115 min",
+   "0.0139 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.40)/30 = 0.02 min⁻¹. t½ = 0.693/k = 34.6 min.",
+  "imageUrl": "/diagrams/bank/7f3207e95fef.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "34.6 min",
+   "50 min",
+   "115 min",
+   "0.0139 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.40)/30 = 0.02 min⁻¹. t½ = 0.693/k = 34.6 min.",
+  "imageUrl": "/diagrams/bank/7f3207e95fef.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "8.66 min",
+   "12.5 min",
+   "28.8 min",
+   "0.0554 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.20 − 2.40)/10 = 0.08 min⁻¹. t½ = 0.693/k = 8.66 min.",
+  "imageUrl": "/diagrams/bank/b8b240662e99.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "8.66 min",
+   "12.5 min",
+   "28.8 min",
+   "0.0554 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.20 − 2.40)/10 = 0.08 min⁻¹. t½ = 0.693/k = 8.66 min.",
+  "imageUrl": "/diagrams/bank/b8b240662e99.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "55.9 min",
+   "80.6 min",
+   "186 min",
+   "0.00859 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.40 − 2.09)/25 = 0.0124 min⁻¹. t½ = 0.693/k = 55.9 min.",
+  "imageUrl": "/diagrams/bank/acb36bb1e38a.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "55.9 min",
+   "80.6 min",
+   "186 min",
+   "0.00859 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.40 − 2.09)/25 = 0.0124 min⁻¹. t½ = 0.693/k = 55.9 min.",
+  "imageUrl": "/diagrams/bank/acb36bb1e38a.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "6.93 min",
+   "10 min",
+   "23 min",
+   "0.0693 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (4.00 − 2.00)/20 = 0.1 min⁻¹. t½ = 0.693/k = 6.93 min.",
+  "imageUrl": "/diagrams/bank/bc2f1e4c3108.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "6.93 min",
+   "10 min",
+   "23 min",
+   "0.0693 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (4.00 − 2.00)/20 = 0.1 min⁻¹. t½ = 0.693/k = 6.93 min.",
+  "imageUrl": "/diagrams/bank/bc2f1e4c3108.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "27.7 min",
+   "40 min",
+   "92.1 min",
+   "0.0173 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.75)/10 = 0.025 min⁻¹. t½ = 0.693/k = 27.7 min.",
+  "imageUrl": "/diagrams/bank/f7dafbfeab28.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "27.7 min",
+   "40 min",
+   "92.1 min",
+   "0.0173 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (2.00 − 1.75)/10 = 0.025 min⁻¹. t½ = 0.693/k = 27.7 min.",
+  "imageUrl": "/diagrams/bank/f7dafbfeab28.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "57.7 min",
+   "83.3 min",
+   "192 min",
+   "0.00832 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.00 − 2.88)/10 = 0.012 min⁻¹. t½ = 0.693/k = 57.7 min.",
+  "imageUrl": "/diagrams/bank/32b7db5433da.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "57.7 min",
+   "83.3 min",
+   "192 min",
+   "0.00832 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (3.00 − 2.88)/10 = 0.012 min⁻¹. t½ = 0.693/k = 57.7 min.",
+  "imageUrl": "/diagrams/bank/32b7db5433da.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "27.9 min",
+   "40.3 min",
+   "92.9 min",
+   "0.0172 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (4.00 − 3.38)/25 = 0.0248 min⁻¹. t½ = 0.693/k = 27.9 min.",
+  "imageUrl": "/diagrams/bank/eaf1f2f8fe84.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+  "options": [
+   "27.9 min",
+   "40.3 min",
+   "92.9 min",
+   "0.0172 min"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight ln[A]–t line means first order with slope −k. k = (4.00 − 3.38)/25 = 0.0248 min⁻¹. t½ = 0.693/k = 27.9 min.",
+  "imageUrl": "/diagrams/bank/eaf1f2f8fe84.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.04 mol L⁻¹ s⁻¹",
+   "0.04 s⁻¹",
+   "0.02 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.8/20 = 0.04 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/60099577de32.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.04 mol L⁻¹ s⁻¹",
+   "0.04 s⁻¹",
+   "0.02 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.8/20 = 0.04 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/60099577de32.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.01 mol L⁻¹ s⁻¹",
+   "0.01 s⁻¹",
+   "0.005 mol L⁻¹ s⁻¹",
+   "0.0173 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/40 = 0.01 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/0d2afafa83a9.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.01 mol L⁻¹ s⁻¹",
+   "0.01 s⁻¹",
+   "0.005 mol L⁻¹ s⁻¹",
+   "0.0173 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/40 = 0.01 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/0d2afafa83a9.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.00625 mol L⁻¹ s⁻¹",
+   "0.00625 s⁻¹",
+   "0.00313 mol L⁻¹ s⁻¹",
+   "0.00866 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.5/80 = 0.00625 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/16d8a6c1eddf.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.00625 mol L⁻¹ s⁻¹",
+   "0.00625 s⁻¹",
+   "0.00313 mol L⁻¹ s⁻¹",
+   "0.00866 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.5/80 = 0.00625 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/16d8a6c1eddf.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.024 mol L⁻¹ s⁻¹",
+   "0.024 s⁻¹",
+   "0.012 mol L⁻¹ s⁻¹",
+   "0.0277 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.6/25 = 0.024 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/9f0c58db491b.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.024 mol L⁻¹ s⁻¹",
+   "0.024 s⁻¹",
+   "0.012 mol L⁻¹ s⁻¹",
+   "0.0277 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.6/25 = 0.024 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/9f0c58db491b.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.016 mol L⁻¹ s⁻¹",
+   "0.016 s⁻¹",
+   "0.008 mol L⁻¹ s⁻¹",
+   "0.0139 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.8/50 = 0.016 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/041ccf8d3585.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.016 mol L⁻¹ s⁻¹",
+   "0.016 s⁻¹",
+   "0.008 mol L⁻¹ s⁻¹",
+   "0.0139 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.8/50 = 0.016 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/041ccf8d3585.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.05 mol L⁻¹ s⁻¹",
+   "0.05 s⁻¹",
+   "0.025 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.0/20 = 0.05 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/5efc0ce233a4.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.05 mol L⁻¹ s⁻¹",
+   "0.05 s⁻¹",
+   "0.025 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.0/20 = 0.05 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/5efc0ce233a4.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.006 mol L⁻¹ s⁻¹",
+   "0.006 s⁻¹",
+   "0.003 mol L⁻¹ s⁻¹",
+   "0.00693 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.6/100 = 0.006 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/921da3723408.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.006 mol L⁻¹ s⁻¹",
+   "0.006 s⁻¹",
+   "0.003 mol L⁻¹ s⁻¹",
+   "0.00693 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.6/100 = 0.006 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/921da3723408.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.005 mol L⁻¹ s⁻¹",
+   "0.005 s⁻¹",
+   "0.0025 mol L⁻¹ s⁻¹",
+   "0.00866 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/80 = 0.005 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/d208550d2e02.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.005 mol L⁻¹ s⁻¹",
+   "0.005 s⁻¹",
+   "0.0025 mol L⁻¹ s⁻¹",
+   "0.00866 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/80 = 0.005 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/d208550d2e02.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.02 mol L⁻¹ s⁻¹",
+   "0.02 s⁻¹",
+   "0.01 mol L⁻¹ s⁻¹",
+   "0.0173 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.8/40 = 0.02 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/85c3dd603dac.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.02 mol L⁻¹ s⁻¹",
+   "0.02 s⁻¹",
+   "0.01 mol L⁻¹ s⁻¹",
+   "0.0173 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.8/40 = 0.02 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/85c3dd603dac.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.048 mol L⁻¹ s⁻¹",
+   "0.048 s⁻¹",
+   "0.024 mol L⁻¹ s⁻¹",
+   "0.0277 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.2/25 = 0.048 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/6177b04afa09.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.048 mol L⁻¹ s⁻¹",
+   "0.048 s⁻¹",
+   "0.024 mol L⁻¹ s⁻¹",
+   "0.0277 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.2/25 = 0.048 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/6177b04afa09.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.03 mol L⁻¹ s⁻¹",
+   "0.03 s⁻¹",
+   "0.015 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.6/20 = 0.03 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/b95b384ff7c3.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.03 mol L⁻¹ s⁻¹",
+   "0.03 s⁻¹",
+   "0.015 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.6/20 = 0.03 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/b95b384ff7c3.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.06 mol L⁻¹ s⁻¹",
+   "0.06 s⁻¹",
+   "0.03 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.2/20 = 0.06 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/bcac02b16b72.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.06 mol L⁻¹ s⁻¹",
+   "0.06 s⁻¹",
+   "0.03 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.2/20 = 0.06 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/bcac02b16b72.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.025 mol L⁻¹ s⁻¹",
+   "0.025 s⁻¹",
+   "0.0125 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.5/20 = 0.025 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/4b99ad401949.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.025 mol L⁻¹ s⁻¹",
+   "0.025 s⁻¹",
+   "0.0125 mol L⁻¹ s⁻¹",
+   "0.0347 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.5/20 = 0.025 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/4b99ad401949.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.004 mol L⁻¹ s⁻¹",
+   "0.004 s⁻¹",
+   "0.002 mol L⁻¹ s⁻¹",
+   "0.00693 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/100 = 0.004 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/3ab4e07bd6f5.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.004 mol L⁻¹ s⁻¹",
+   "0.004 s⁻¹",
+   "0.002 mol L⁻¹ s⁻¹",
+   "0.00693 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/100 = 0.004 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/3ab4e07bd6f5.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.008 mol L⁻¹ s⁻¹",
+   "0.008 s⁻¹",
+   "0.004 mol L⁻¹ s⁻¹",
+   "0.0139 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/50 = 0.008 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/6d03c03314fd.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.008 mol L⁻¹ s⁻¹",
+   "0.008 s⁻¹",
+   "0.004 mol L⁻¹ s⁻¹",
+   "0.0139 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 0.4/50 = 0.008 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/6d03c03314fd.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.012 mol L⁻¹ s⁻¹",
+   "0.012 s⁻¹",
+   "0.006 mol L⁻¹ s⁻¹",
+   "0.00693 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.2/100 = 0.012 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/28343643abd5.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+  "options": [
+   "0.012 mol L⁻¹ s⁻¹",
+   "0.012 s⁻¹",
+   "0.006 mol L⁻¹ s⁻¹",
+   "0.00693 s⁻¹"
+  ],
+  "correctIndex": 0,
+  "explanation": "A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = 1.2/100 = 0.012 mol L⁻¹ s⁻¹ (unit of a zero-order k).",
+  "imageUrl": "/diagrams/bank/28343643abd5.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "207 kJ mol⁻¹",
+   "90.1 kJ mol⁻¹",
+   "39.1 kJ mol⁻¹",
+   "10.8 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (-1.25 − 2.00)/((3.3 − 3.0) × 10⁻³) = −10833 K. Ea = −slope × R = 90.1 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/56085f940715.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "207 kJ mol⁻¹",
+   "90.1 kJ mol⁻¹",
+   "39.1 kJ mol⁻¹",
+   "10.8 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (-1.25 − 2.00)/((3.3 − 3.0) × 10⁻³) = −10833 K. Ea = −slope × R = 90.1 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/56085f940715.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "115 kJ mol⁻¹",
+   "49.9 kJ mol⁻¹",
+   "21.7 kJ mol⁻¹",
+   "6 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (0.80 − 2.00)/((3.2 − 3.0) × 10⁻³) = −6000 K. Ea = −slope × R = 49.9 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/be4136330817.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "115 kJ mol⁻¹",
+   "49.9 kJ mol⁻¹",
+   "21.7 kJ mol⁻¹",
+   "6 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (0.80 − 2.00)/((3.2 − 3.0) × 10⁻³) = −6000 K. Ea = −slope × R = 49.9 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/be4136330817.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "138 kJ mol⁻¹",
+   "59.9 kJ mol⁻¹",
+   "26 kJ mol⁻¹",
+   "7.2 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.56 − 3.00)/((3.2 − 3.0) × 10⁻³) = −7200 K. Ea = −slope × R = 59.9 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/54fdcb62cb49.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "138 kJ mol⁻¹",
+   "59.9 kJ mol⁻¹",
+   "26 kJ mol⁻¹",
+   "7.2 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.56 − 3.00)/((3.2 − 3.0) × 10⁻³) = −7200 K. Ea = −slope × R = 59.9 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/54fdcb62cb49.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "231 kJ mol⁻¹",
+   "100 kJ mol⁻¹",
+   "43.5 kJ mol⁻¹",
+   "12 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.59 − 4.00)/((3.0 − 2.8) × 10⁻³) = −12050 K. Ea = −slope × R = 100 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/c9d3c074dd23.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "231 kJ mol⁻¹",
+   "100 kJ mol⁻¹",
+   "43.5 kJ mol⁻¹",
+   "12 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.59 − 4.00)/((3.0 − 2.8) × 10⁻³) = −12050 K. Ea = −slope × R = 100 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/c9d3c074dd23.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "91.9 kJ mol⁻¹",
+   "39.9 kJ mol⁻¹",
+   "17.3 kJ mol⁻¹",
+   "4.8 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.56 − 3.00)/((3.3 − 3.0) × 10⁻³) = −4800 K. Ea = −slope × R = 39.9 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/0dad267335c8.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "91.9 kJ mol⁻¹",
+   "39.9 kJ mol⁻¹",
+   "17.3 kJ mol⁻¹",
+   "4.8 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.56 − 3.00)/((3.3 − 3.0) × 10⁻³) = −4800 K. Ea = −slope × R = 39.9 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/0dad267335c8.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "172 kJ mol⁻¹",
+   "74.8 kJ mol⁻¹",
+   "32.5 kJ mol⁻¹",
+   "9 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.20 − 3.00)/((3.0 − 2.8) × 10⁻³) = −9000 K. Ea = −slope × R = 74.8 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/d19b7cca68df.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "172 kJ mol⁻¹",
+   "74.8 kJ mol⁻¹",
+   "32.5 kJ mol⁻¹",
+   "9 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (1.20 − 3.00)/((3.0 − 2.8) × 10⁻³) = −9000 K. Ea = −slope × R = 74.8 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/d19b7cca68df.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "184 kJ mol⁻¹",
+   "79.8 kJ mol⁻¹",
+   "34.7 kJ mol⁻¹",
+   "9.6 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (0.08 − 2.00)/((3.0 − 2.8) × 10⁻³) = −9600 K. Ea = −slope × R = 79.8 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/98b56b8489c4.svg"
+ },
+ {
+  "examMode": "JEE",
+  "subject": "Chemistry",
+  "chapter": "Chemical Kinetics",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+  "options": [
+   "184 kJ mol⁻¹",
+   "79.8 kJ mol⁻¹",
+   "34.7 kJ mol⁻¹",
+   "9.6 kJ mol⁻¹"
+  ],
+  "correctIndex": 1,
+  "explanation": "ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = (0.08 − 2.00)/((3.0 − 2.8) × 10⁻³) = −9600 K. Ea = −slope × R = 79.8 kJ mol⁻¹.",
+  "imageUrl": "/diagrams/bank/98b56b8489c4.svg"
+ }
+]
