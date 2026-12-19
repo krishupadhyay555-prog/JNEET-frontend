@@ -33,6 +33,8 @@
 
 - **No "Download my data" button (founder 19 Dec 2026)** — PW/Unacademy don't offer one. DPDP access requests come via Contact/grievance email; admin exports with `/api/admin/users/export?email=…` and emails the JSON within 30 days.
 
+- **AI safety switch (19 Dec 2026):** 3 ways AI stops — `/admin → AI switch → Pause AI` (instant, preferred), auto spike guard (last hour > `AI_HOURLY_BUDGET_INR`, default ¼ of `AI_DAILY_BUDGET_INR` → paused 60 min + email), and `AI_PAUSED=1` on Render (backup). Plus OpenAI project hard limit.
+
 ## 0.5 Live status — what is actually on the website (check every session)
 
 > **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. PRs #93–#97 opened (audit, chat tip, notes & bookmarks, admin preview, rank predictor) — each based on main, no shared files.
