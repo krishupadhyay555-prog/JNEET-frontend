@@ -145,6 +145,8 @@ export function AiNotice({ notice, onDismiss, onUnlocked, onLockUpdate }) {
     }
   } else if (notice.code === "AI_BUSY") {
     title = "The AI mentor is very busy today";
+  } else if (notice.code === "AI_PAUSED") {
+    title = "The AI mentor is taking a short break";
   }
 
   return (
