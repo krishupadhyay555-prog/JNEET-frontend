@@ -485,10 +485,14 @@ export function ChatProvider({ children }) {
 
         onError: (errMsg, info = {}) => {
           partialRef.current = null;
+          // Check BEFORE clearing the ref: clearing first made this always
+          // false for an existing chat, so the spinner never stopped and no
+          // notice (paused / daily limit / busy) ever showed (fixed 19 Dec).
+          const active = belongsToActiveSession();
           if (streamSessionRef.current === streamOwnerSessionId) {
             streamSessionRef.current = null;
           }
-          if (!belongsToActiveSession()) return;
+          if (!active) return;
           setIsStreaming(false);
           setStreamingText("");
           if (truncateFromId) {
