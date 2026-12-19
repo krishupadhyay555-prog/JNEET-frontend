@@ -132,13 +132,13 @@ def fam_line(k):
         p.dot((x1, y1), "A" + P(x1, y1)); p.dot((x2, y2), "B" + P(x2, y2))
         fig = p.svg()
         add("JEE", "Mathematics", "Straight Lines", "moderate",
-            "The figure shows a straight line through the marked points A and B. Its equation is:",
+            f"The figure shows a straight line through the marked points A{P(x1, y1)} and B{P(x2, y2)}. Its equation is:",
             lin(a, b, c), [lin(a, b, -c) if c else lin(a, -b, 1), lin(b if b > 0 else -b, a if b > 0 else -a, c), lin(a, -b, c)],
             f"Slope = ({y2} − ({y1}))/({x2} − ({x1})) = {frac(Fr(dy, dx))}. Using y − y₁ = m(x − x₁) through A{P(x1, y1)} and clearing fractions: {lin(a, b, c)}.", fig)
         if a and b and c:
             area = abs(Fr(-c, a) * Fr(-c, b)) / 2
             add("JEE", "Mathematics", "Straight Lines", "tough",
-                "The line through the marked points A and B (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
+                f"The line through the marked points A{P(x1, y1)} and B{P(x2, y2)} (see figure) cuts the coordinate axes. The area (in square units) of the triangle it forms with the axes is:",
                 frac(area), [frac(area * 2), frac(area / 2), frac(abs(Fr(-c, a)) + abs(Fr(-c, b)))],
                 f"Line: {lin(a, b, c)}. x-intercept = {frac(Fr(-c, a))}, y-intercept = {frac(Fr(-c, b))}. Area = ½·|x-int|·|y-int| = {frac(area)}.", fig)
 
@@ -154,7 +154,7 @@ def fam_triangle(k):
         p.path(pts + [pts[0]])
         for n, q in zip("ABC", pts): p.dot(q, n + P(*q))
         add("JEE", "Mathematics", "Straight Lines", "moderate",
-            "Find the area (in square units) of triangle ABC whose vertices are marked in the figure.",
+            f"Find the area (in square units) of triangle ABC with vertices A{P(ax, ay)}, B{P(bx, by)} and C{P(cx, cy)}, as marked in the figure.",
             frac(area), [frac(area * 2), frac(area + 1), frac(area / 2) if area / 2 != area + 1 else frac(area + 2)],
             f"Area = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)| = ½|{det}| = {frac(area)}.", p.svg())
 
@@ -182,7 +182,7 @@ def fam_circle(k):
         p.dot((h, kk), "C" + P(h, kk)); p.dot((px, py), "P" + P(px, py))
         p.line((h, kk), (px, py), dash=True, w=1.4)
         add("JEE", "Mathematics", "Conic Sections", "moderate",
-            "The figure shows a circle with centre C passing through the point P. The equation of the circle is:",
+            f"The figure shows a circle with centre C{P(h, kk)} passing through the point P{P(px, py)}. The equation of the circle is:",
             circ_eq(h, kk, r2), [circ_eq(-h, -kk, r2), circ_eq(h, kk, r2 + 2 * abs(dx)), circ_eq(h, kk, int(r))],
             f"Radius² = CP² = ({px} − ({h}))² + ({py} − ({kk}))² = {r2}. (x − h)² + (y − k)² = r² expands to {circ_eq(h, kk, r2)}.", p.svg())
 
@@ -200,7 +200,7 @@ def fam_parabola(k):
         p.line((a, 0), (px, py), dash=True, w=1.4)
         d = a * (1 + t * t)
         add("JEE", "Mathematics", "Conic Sections", "moderate",
-            f"The figure shows the parabola y² = {4 * a}x with focus S and a point P on it. The focal distance SP is:",
+            f"The figure shows the parabola y² = {4 * a}x with focus S and the point P{P(px, py)} on it. The focal distance SP is:",
             str(d), [str(px), str(d + a), str(abs(py))] if abs(py) not in (d, px, d + a) else [str(px), str(d + a), str(d + 2 * a)],
             f"For y² = 4ax, a = {a}. Focal distance of P(x, y) = x + a = {px} + {a} = {d}.", p.svg())
 
@@ -219,7 +219,7 @@ def fam_first_order(k):
         p.dot((0, y0), f"{y0:.2f}", dx=8, dy=-6); p.dot((t1, y1), f"({t1} min, {y1:.2f})", dx=6, dy=-10)
         half = 0.693 / kd
         add("BOTH", "Chemistry", "Chemical Kinetics", "moderate",
-            "For a reaction, ln[A] versus time gives the straight line shown. The half-life of the reaction is:",
+            f"For a reaction, ln[A] versus time gives the straight line shown (ln[A] = {y0:.2f} at t = 0 and {y1:.2f} at t = {t1} min). The half-life of the reaction is:",
             f"{sig(half)} min", [f"{sig(1 / kd)} min", f"{sig(2.303 / kd)} min", f"{sig(0.693 * kd)} min"],
             f"A straight ln[A]–t line means first order with slope −k. k = ({y0:.2f} − {y1:.2f})/{t1} = {sig(kd)} min⁻¹. t½ = 0.693/k = {sig(half)} min.", p.svg())
 
@@ -233,7 +233,7 @@ def fam_zero_order(k):
         p.line((0, a0), (T0, 0))
         p.dot((0, a0), f"{a0} M", dx=8, dy=-6); p.dot((T0, 0), f"{T0} s", dx=-4, dy=-10, anchor="end")
         add("BOTH", "Chemistry", "Chemical Kinetics", "moderate",
-            "The concentration of reactant A falls linearly with time as shown. The rate constant of the reaction is:",
+            f"The concentration of reactant A falls linearly with time as shown, from {a0} M at t = 0 to zero at t = {T0} s. The rate constant of the reaction is:",
             f"{sig(kd)} mol L⁻¹ s⁻¹", [f"{sig(kd)} s⁻¹", f"{sig(kd / 2)} mol L⁻¹ s⁻¹", f"{sig(0.693 / T0)} s⁻¹"],
             f"A straight [A]–t line means zero order: [A] = [A]₀ − kt. k = {a0}/{T0} = {sig(kd)} mol L⁻¹ s⁻¹ (unit of a zero-order k).", p.svg())
 
@@ -254,7 +254,7 @@ def fam_arrhenius(k):
         p.line((x1 - 0.15, y1 + (y2 - y1) / (x2 - x1) * -0.15), (x2 + 0.15, y2 + (y2 - y1) / (x2 - x1) * 0.15))
         p.dot((x1, y1), f"({x1}, {y1:.2f})".replace("-", "−"), dx=6, dy=-10); p.dot((x2, y2), f"({x2}, {y2:.2f})".replace("-", "−"), dx=-6, dy=-10, anchor="end")
         add("BOTH", "Chemistry", "Chemical Kinetics", "tough",
-            "The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction is shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):",
+            f"The Arrhenius plot (ln k against 1/T, with 1/T in units of 10⁻³ K⁻¹) for a reaction passes through ({x1}, {y1:.2f}) and ({x2}, {y2:.2f}) as shown. Its activation energy is (R = 8.314 J mol⁻¹ K⁻¹):".replace("-", "−"),
             f"{sig(Ed)} kJ mol⁻¹", [f"{sig(Ed * 2.303)} kJ mol⁻¹", f"{sig(Ed / 2.303)} kJ mol⁻¹", f"{sig(-slope / 1000)} kJ mol⁻¹"],
             f"ln k = ln A − Ea/(RT), so slope = −Ea/R. Slope = ({y2:.2f} − {y1:.2f})/(({x2} − {x1}) × 10⁻³) = {sig(slope)} K. Ea = −slope × R = {sig(Ed)} kJ mol⁻¹.", p.svg())
 
@@ -265,6 +265,12 @@ if __name__ == "__main__":
     rows = [{k: v for k, v in q.items() if k != "_cat"} for q in OUT]
     seen_qa = set()                                   # same text + same answer = clone for audit_bank
     rows = [r for r in rows if not ((r["examMode"], r["questionText"], r["options"][r["correctIndex"]]) in seen_qa or seen_qa.add((r["examMode"], r["questionText"], r["options"][r["correctIndex"]])))]
+    # Drop anything audit_bank would call a clone (vs the whole bank), before writing.
+    import audit_bank
+    files = audit_bank.load(); files[os.path.basename(JSON_OUT)] = rows
+    rem, _ = audit_bank.find_duplicates(files)
+    drop = {i for f, i in rem if f == os.path.basename(JSON_OUT)}
+    rows = [r for i, r in enumerate(rows) if i not in drop]
     os.makedirs(SVG_DIR, exist_ok=True)
     for fid in {q["imageUrl"].rsplit("/", 1)[1][:-4] for q in rows}:
         with open(os.path.join(SVG_DIR, fid + ".svg"), "w") as fh:
