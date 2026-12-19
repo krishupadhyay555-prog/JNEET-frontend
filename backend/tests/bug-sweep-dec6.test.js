@@ -2,6 +2,7 @@
 // answers, answer key in "Download my data", parent-email cooldown,
 // birthdays in IST.
 import { describe, it, expect, beforeAll, afterAll, beforeEach, vi } from "vitest";
+vi.hoisted(() => { process.env.ADMIN_EMAILS = "boss@example.com"; });
 import { mailbox, clearMailbox } from "./mailbox.js";
 import { connectTestDb, disconnectTestDb, signedInClient, client, registerBody, uniqueEmail } from "./helpers.js";
 import User from "../models/User.js";
@@ -51,7 +52,9 @@ describe("Revision answer lock", () => {
 describe("Download my data", () => {
   it("has no answer key for a test still being taken", async () => {
     const { c, id } = await revision();
-    const r = await c.get("/api/user/export");
+    const uid = (await TestAttempt.findById(id).lean()).userId;
+    const boss = await signedInClient({ email: "boss@example.com" });
+    const r = await boss.c.get(`/api/admin/users/${uid}/export`);
     expect(r.status).toBe(200);
     const data = JSON.parse(r.text);
     const a = data.testAttempts.find((x) => String(x._id) === String(id));

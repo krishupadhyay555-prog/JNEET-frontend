@@ -48,18 +48,23 @@ describe("contact form", () => {
   });
 });
 
-describe("download my data", () => {
-  it("returns a JSON attachment with no secrets", async () => {
+describe("data export (admin only)", () => {
+  it("admin gets a JSON attachment with no secrets; students cannot", async () => {
     const s = await signedInClient();
-    const r = await s.c.get("/api/user/export");
+    const uid = (await User.findOne({ email: s.body.email }).lean())._id;
+    expect((await s.c.get("/api/user/export")).status).toBe(404);
+    expect((await s.c.get(`/api/admin/users/${uid}/export`)).status).toBe(403);
+    const boss = await signedInClient({ email: "boss@example.com" });
+    const r = await boss.c.get(`/api/admin/users/${uid}/export`);
     expect(r.status).toBe(200);
-    expect(r.headers["content-disposition"]).toMatch(/attachment; filename="jneet-my-data-/);
+    expect(r.headers["content-disposition"]).toMatch(/attachment; filename="jneet-user-data-/);
+    expect((await boss.c.get(`/api/admin/users/export?email=${encodeURIComponent(s.body.email)}`)).status).toBe(200);
     const text = r.text;
     const data = JSON.parse(text);
     expect(data.account.email).toBe(s.body.email);
     expect(Array.isArray(data.testAttempts)).toBe(true);
     expect(text).not.toMatch(/"password"|OtpHash|TokenHash/);
-    expect((await client().get("/api/user/export")).status).toBe(401);
+    expect((await client().get(`/api/admin/users/${uid}/export`)).status).toBe(401);
   });
 });
 

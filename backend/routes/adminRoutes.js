@@ -10,6 +10,7 @@
 //    GET   /api/admin/audit                    last 200 admin actions (every request is logged)
 // ============================================================
 
+import { exportMyData } from "../controllers/exportController.js";
 import { Router } from "express";
 import { buildAdminStats, maskEmail } from "../services/adminStats.js";
 import { validate } from "../middleware/validate.js";
@@ -29,6 +30,10 @@ import { GRACE_DAYS } from "../services/accountPurge.js";
 
 const router = Router();
 router.use(auditAdmin);   // every founder action is logged (AdminAudit)
+
+// DPDP access request: founder downloads one student's data and emails it to them.
+router.get("/users/export", exportMyData);            // ?email=student@x.com
+router.get("/users/:userId/export", exportMyData);
 
 router.get("/stats", async (req, res, next) => {
   try {
