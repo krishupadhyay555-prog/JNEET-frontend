@@ -1,0 +1,2603 @@
+[
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The percentage error in measuring mass is 2% and in speed is 3%. The maximum percentage error in kinetic energy is",
+    "options": [
+      "5%",
+      "6%",
+      "7%",
+      "8%"
+    ],
+    "correctIndex": 3,
+    "explanation": "K = ½mv² → ΔK/K = Δm/m + 2Δv/v = 2 + 6 = 8%."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The dimensional formula of the Planck constant is the same as that of",
+    "options": [
+      "angular momentum",
+      "energy",
+      "linear momentum",
+      "power"
+    ],
+    "correctIndex": 0,
+    "explanation": "h = E/ν → [ML²T⁻¹], same as L = mvr."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If force F, length L and time T are taken as fundamental units, the dimensions of mass are",
+    "options": [
+      "[F L⁻¹ T²]",
+      "[F L T⁻²]",
+      "[F L⁻¹ T⁻²]",
+      "[F² L T]"
+    ],
+    "correctIndex": 0,
+    "explanation": "F = ma → m = F/a = F T²/L."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A screw gauge has pitch 0.5 mm and 50 circular divisions. Its least count is",
+    "options": [
+      "0.005 mm",
+      "0.025 mm",
+      "0.1 mm",
+      "0.01 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "LC = pitch/divisions = 0.01 mm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A ball is projected at 20 m s⁻¹ at 30° above horizontal (g = 10 m s⁻²). Its maximum height is",
+    "options": [
+      "5 m",
+      "20 m",
+      "15 m",
+      "10 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "H = u² sin²θ/2g = 100/20 = 5 m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Range of a projectile at 15° is 50 m. Its range when projected at 45° with the same speed is",
+    "options": [
+      "50 m",
+      "70.7 m",
+      "100 m",
+      "25 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "R ∝ sin 2θ: sin 30° = ½ → max range = 100 m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A body starting from rest covers 20 m in the 4th second of uniform acceleration. Its acceleration is",
+    "options": [
+      "5 m s⁻²",
+      "2.5 m s⁻²",
+      "5.71 m s⁻²",
+      "10 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "sₙ = a(2n − 1)/2 → 20 = 3.5a → a = 5.71 m s⁻²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A boat crosses a 100 m wide river in minimum time. Speed of boat in still water 5 m s⁻¹, river flows at 3 m s⁻¹. The drift is",
+    "options": [
+      "60 m",
+      "100 m",
+      "75 m",
+      "0 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "t = 100/5 = 20 s; drift = 3 × 20 = 60 m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A stone dropped from a tower travels 25 m in the last second (g = 10 m s⁻²). Height of the tower is",
+    "options": [
+      "25 m",
+      "45 m",
+      "31 m",
+      "80 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "10(2n − 1)/2 = 25 → n = 3 s; h = ½g t² = 45 m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Position x = 4t² − t³ (m). The velocity when acceleration is zero is",
+    "options": [
+      "4 m s⁻¹",
+      "8 m s⁻¹",
+      "16/3 m s⁻¹",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "a = 8 − 6t = 0 → t = 4/3 s; v = 8t − 3t² = 32/3 − 16/3 = 16/3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Blocks of 2 kg and 3 kg on a smooth table are pushed by 20 N applied on the 2 kg block. Contact force between them is",
+    "options": [
+      "8 N",
+      "12 N",
+      "20 N",
+      "4 N"
+    ],
+    "correctIndex": 1,
+    "explanation": "a = 20/5 = 4 m s⁻²; F on 3 kg = 3 × 4 = 12 N."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an Atwood machine with masses 3 kg and 5 kg (g = 10 m s⁻²), the tension in the string is",
+    "options": [
+      "37.5 N",
+      "50 N",
+      "30 N",
+      "12.5 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "T = 2m₁m₂g/(m₁ + m₂) = 300/8 = 37.5 N."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A block slides down a 37° incline with μ = 0.5 (g = 10 m s⁻², sin 37° = 0.6). Its acceleration is",
+    "options": [
+      "6 m s⁻²",
+      "10 m s⁻²",
+      "2 m s⁻²",
+      "5 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "a = g(sin θ − μ cos θ) = 10(0.6 − 0.4) = 2 m s⁻²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Maximum speed of a car on a level circular road of radius 50 m with μ = 0.2 (g = 10 m s⁻²) is",
+    "options": [
+      "100 m s⁻¹",
+      "22 m s⁻¹",
+      "3.2 m s⁻¹",
+      "10 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = √(μrg) = 10 m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 60 kg person stands in a lift accelerating downward at 2 m s⁻² (g = 10). The scale reads",
+    "options": [
+      "480 N",
+      "600 N",
+      "720 N",
+      "120 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "N = m(g − a) = 480 N."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 0.5 kg ball hits a wall at 10 m s⁻¹ normally and rebounds at 8 m s⁻¹ in 0.1 s. Average force is",
+    "options": [
+      "10 N",
+      "90 N",
+      "50 N",
+      "9 N"
+    ],
+    "correctIndex": 1,
+    "explanation": "F = Δp/Δt = 0.5 × 18/0.1 = 90 N."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 2 kg block on a spring (k = 200 N m⁻¹) is released from compression 0.1 m on a smooth surface. Its maximum speed is",
+    "options": [
+      "2 m s⁻¹",
+      "1 m s⁻¹",
+      "10 m s⁻¹",
+      "0.5 m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "½kx² = ½mv² → v = x√(k/m) = 1 m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A pump lifts 600 kg of water per minute through 20 m (g = 10). Its power is",
+    "options": [
+      "120000 W",
+      "200 W",
+      "33.3 W",
+      "2000 W"
+    ],
+    "correctIndex": 3,
+    "explanation": "P = mgh/t = 120000/60 = 2000 W."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 1 kg ball moving at 6 m s⁻¹ collides elastically head-on with a stationary 2 kg ball. Velocity of the 2 kg ball after collision is",
+    "options": [
+      "4 m s⁻¹",
+      "6 m s⁻¹",
+      "3 m s⁻¹",
+      "2 m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "v₂ = 2m₁u₁/(m₁ + m₂) = 12/3 = 4 m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a perfectly inelastic collision, a 2 kg block at 6 m s⁻¹ sticks to a 4 kg block at rest. Kinetic energy lost is",
+    "options": [
+      "36 J",
+      "24 J",
+      "12 J",
+      "0 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "Final v = 12/6 = 2; KE: 36 → 12 J; loss 24 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Force F = (3x² − 2x) N acts on a body along x. Work done from x = 1 m to x = 2 m is",
+    "options": [
+      "8 J",
+      "2 J",
+      "4 J",
+      "6 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "W = [x³ − x²]₁² = (8 − 4) − (1 − 1) = 4 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A body is moved along a closed path in a conservative field. The net work done by the field is",
+    "options": [
+      "positive",
+      "negative",
+      "zero",
+      "equal to change in KE always positive"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conservative force: work is path-independent."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solid sphere rolls without slipping down an incline of height 7 m (g = 10). Its speed at the bottom is",
+    "options": [
+      "12 m s⁻¹",
+      "8.4 m s⁻¹",
+      "9.7 m s⁻¹",
+      "10 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = √(2gh/(1 + 2/5)) = √(10gh/7) = 10 m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Moment of inertia of a uniform rod (mass 3 kg, length 2 m) about an axis through one end perpendicular to it is",
+    "options": [
+      "4 kg m²",
+      "1 kg m²",
+      "12 kg m²",
+      "6 kg m²"
+    ],
+    "correctIndex": 0,
+    "explanation": "I = ML²/3 = 4 kg m²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A disc of MI 2 kg m² rotating at 10 rad s⁻¹ is joined coaxially by another disc of MI 3 kg m² at rest. Final angular speed is",
+    "options": [
+      "10 rad s⁻¹",
+      "4 rad s⁻¹",
+      "6.7 rad s⁻¹",
+      "5 rad s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "L conserved: 20 = 5ω → ω = 4 rad s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A torque of 20 N m acts on a wheel of MI 4 kg m² starting from rest. Angle turned in 4 s is",
+    "options": [
+      "20 rad",
+      "80 rad",
+      "10 rad",
+      "40 rad"
+    ],
+    "correctIndex": 3,
+    "explanation": "α = 5 rad s⁻²; θ = ½αt² = 40 rad."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Fraction of kinetic energy that is rotational for a rolling ring is",
+    "options": [
+      "0.4",
+      "0.5",
+      "0.29",
+      "0.33"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ring: I = MR², rotational KE = translational KE → ½."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Centre of mass of masses 1 kg at (0,0), 2 kg at (3,0) and 3 kg at (0,6) has y-coordinate",
+    "options": [
+      "6 m",
+      "2 m",
+      "1 m",
+      "3 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "y = (3 × 6)/6 = 3 m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Height above Earth's surface where g becomes g/4 (R = 6400 km) is",
+    "options": [
+      "6400 km",
+      "3200 km",
+      "12800 km",
+      "19200 km"
+    ],
+    "correctIndex": 0,
+    "explanation": "g/4 → (R + h) = 2R → h = R."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Escape speed from a planet of mass 4M_E and radius 2R_E is (v_E = 11.2 km s⁻¹)",
+    "options": [
+      "15.8 km s⁻¹",
+      "22.4 km s⁻¹",
+      "11.2 km s⁻¹",
+      "7.92 km s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "v ∝ √(M/R) = √2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A satellite's orbital radius is made 4 times. Its time period becomes",
+    "options": [
+      "4 times",
+      "2 times",
+      "16 times",
+      "8 times"
+    ],
+    "correctIndex": 3,
+    "explanation": "T ∝ r^{3/2} → 4^{1.5} = 8 times."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy needed to move a 100 kg satellite from Earth's surface to an orbit of radius 2R (g = 9.8 m s⁻², R = 6.4 × 10⁶ m) is",
+    "options": [
+      "3.14 × 10⁹ J",
+      "6.27 × 10⁹ J",
+      "1.57 × 10⁹ J",
+      "4.7 × 10⁹ J"
+    ],
+    "correctIndex": 3,
+    "explanation": "E = GMm/R − GMm/(4R) = ¾ mgR ≈ 4.70 × 10⁹ J (g = 9.8)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If Earth suddenly stops rotating, g at the equator",
+    "options": [
+      "increases",
+      "decreases",
+      "becomes zero",
+      "remains unchanged"
+    ],
+    "correctIndex": 0,
+    "explanation": "g' = g − ω²R at equator; with ω = 0, g' = g."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of length 2 m and area 1 mm² stretches 1 mm under 100 N. Young's modulus is",
+    "options": [
+      "1 × 10¹¹ N m⁻²",
+      "0.002 × 10¹¹ N m⁻²",
+      "0.5 × 10¹¹ N m⁻²",
+      "2 × 10¹¹ N m⁻²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Y = FL/(AΔL) = 2 × 10¹¹ N m⁻²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Water flows through a pipe of area 4 cm² at 2 m s⁻¹ into a narrower section of 1 cm². Speed in the narrow section is",
+    "options": [
+      "8 m s⁻¹",
+      "0.5 m s⁻¹",
+      "4 m s⁻¹",
+      "16 m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "A₁v₁ = A₂v₂ → v₂ = 8 m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Terminal velocity of a steel ball of radius 2 mm is 0.4 m s⁻¹. Terminal velocity of a 1 mm ball of the same material in the same liquid is",
+    "options": [
+      "0.2 m s⁻¹",
+      "0.8 m s⁻¹",
+      "1.6 m s⁻¹",
+      "0.1 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v ∝ r²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Excess pressure inside a soap bubble of radius 1 cm (T = 0.03 N m⁻¹) is",
+    "options": [
+      "6 Pa",
+      "3 Pa",
+      "12 Pa",
+      "24 Pa"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔP = 4T/r = 12 Pa (two surfaces)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rise of water in a capillary of radius 0.1 mm (T = 0.07 N m⁻¹, contact angle 0, g = 10) is",
+    "options": [
+      "7 cm",
+      "14 cm",
+      "28 cm",
+      "1.4 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "h = 2T/(rρg) = 0.14 m = 14 cm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A block floats with 3/5 of its volume submerged in water. Its density is",
+    "options": [
+      "400 kg m⁻³",
+      "1000 kg m⁻³",
+      "1667 kg m⁻³",
+      "600 kg m⁻³"
+    ],
+    "correctIndex": 3,
+    "explanation": "ρ = (3/5) × 1000 kg m⁻³."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heat to convert 10 g ice at 0 °C into water at 50 °C (L = 336 J g⁻¹, c = 4.2 J g⁻¹ °C⁻¹) is",
+    "options": [
+      "3360 J",
+      "5460 J",
+      "2100 J",
+      "1260 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "3360 + 2100 = 5460 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A metal rod of length 1 m (α = 2 × 10⁻⁵ K⁻¹) is heated by 100 K. Increase in length is",
+    "options": [
+      "0.02 mm",
+      "4 mm",
+      "2 mm",
+      "6 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔL = LαΔT = 2 mm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two bodies at 727 °C and 327 °C radiate as black bodies. Ratio of their emitted power per unit area is",
+    "options": [
+      "1.67",
+      "7.72",
+      "24.4",
+      "2.78"
+    ],
+    "correctIndex": 1,
+    "explanation": "P ∝ T⁴: (1000/600)⁴ ≈ 7.72."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A Carnot engine works between 500 K and 300 K. If it absorbs 1000 J, work done is",
+    "options": [
+      "600 J",
+      "1000 J",
+      "375 J",
+      "400 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "η = 1 − T₂/T₁ = 0.4 → W = 400 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A refrigerator works between 27 °C (room) and −3 °C. Its maximum coefficient of performance is",
+    "options": [
+      "0.11",
+      "10",
+      "9",
+      "0.9"
+    ],
+    "correctIndex": 2,
+    "explanation": "β = T₂/(T₁ − T₂) = 270/30 = 9."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Monatomic gas (γ = 5/3) is compressed adiabatically to 1/8 of its volume. Its temperature becomes how many times?",
+    "options": [
+      "8 times",
+      "4 times",
+      "2 times",
+      "32 times"
+    ],
+    "correctIndex": 1,
+    "explanation": "TV^{γ−1} = const → T₂/T₁ = 8^{2/3} = 4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heat given to 2 mol of a diatomic ideal gas at constant volume to raise its temperature by 10 K is (R = 8.3)",
+    "options": [
+      "415 J",
+      "581 J",
+      "249 J",
+      "208 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q = nC_vΔT = 2 × (5R/2) × 10 = 415 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "RMS speed of oxygen molecules at 300 K is about (R = 8.3, M = 0.032 kg mol⁻¹)",
+    "options": [
+      "279 m s⁻¹",
+      "483 m s⁻¹",
+      "394 m s⁻¹",
+      "683 m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "v = √(3RT/M) ≈ 483 m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "γ for a mixture of 1 mol monatomic and 1 mol diatomic ideal gas is",
+    "options": [
+      "1.67",
+      "1.4",
+      "1.53",
+      "1.5"
+    ],
+    "correctIndex": 3,
+    "explanation": "C_p/C_v = (5/2 + 7/2)R/(3/2 + 5/2)R = 6/4 = 1.5."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A mass on a spring has period 2 s. If the mass is made four times, the period becomes",
+    "options": [
+      "2 s",
+      "8 s",
+      "4 s",
+      "1 s"
+    ],
+    "correctIndex": 2,
+    "explanation": "T ∝ √m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In SHM with amplitude 10 cm, the speed is half its maximum at displacement",
+    "options": [
+      "5 cm",
+      "8.66 cm",
+      "7.07 cm",
+      "7.5 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "v = ω√(A² − x²) = ωA/2 → x = (√3/2)A ≈ 8.66 cm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A simple pendulum has period 2 s on Earth. Its period on a planet where g is one-fourth is",
+    "options": [
+      "1 s",
+      "8 s",
+      "2 s",
+      "4 s"
+    ],
+    "correctIndex": 3,
+    "explanation": "T ∝ 1/√g."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two springs of constant 100 N m⁻¹ each are connected in series to a 1 kg mass. Time period is",
+    "options": [
+      "0.889 s",
+      "0.444 s",
+      "0.628 s",
+      "1.26 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "k_eff = 50 N m⁻¹ → T = 2π√(1/50) ≈ 0.889 s."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A string of length 1 m and linear density 0.01 kg m⁻¹ is under 100 N tension. Fundamental frequency is",
+    "options": [
+      "100 Hz",
+      "50 Hz",
+      "25 Hz",
+      "0.5 Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "v = √(T/μ) = 100 m s⁻¹; f = v/2L = 50 Hz."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An organ pipe closed at one end has length 33 cm (v = 330 m s⁻¹). Its fundamental frequency is",
+    "options": [
+      "500 Hz",
+      "250 Hz",
+      "1000 Hz",
+      "750 Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "f = v/4L = 250 Hz."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A source of 500 Hz moves towards a stationary observer at 30 m s⁻¹ (v = 330 m s⁻¹). Observed frequency is",
+    "options": [
+      "550 Hz",
+      "455 Hz",
+      "545 Hz",
+      "500 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f' = f v/(v − v_s) = 550 Hz."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two tuning forks give 4 beats s⁻¹. One has 256 Hz; loading the other with wax reduces beats. Frequency of the other is",
+    "options": [
+      "252 Hz",
+      "256 Hz",
+      "264 Hz",
+      "260 Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loading lowers frequency; beats reduce only if it was above: 260 Hz."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two charges 2 μC and −8 μC are 30 cm apart. The electric field is zero at a point from the 2 μC charge, on the far side, at distance",
+    "options": [
+      "0.1 m",
+      "0.15 m",
+      "0.3 m",
+      "0.6 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "k(2)/x² = k(8)/(x + 0.3)² → x + 0.3 = 2x → x = 0.3 m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Capacitors 2 μF and 3 μF in series are connected to 100 V. Charge on each is",
+    "options": [
+      "500 μC",
+      "200 μC",
+      "300 μC",
+      "120 μC"
+    ],
+    "correctIndex": 3,
+    "explanation": "C = 6/5 = 1.2 μF; Q = 120 μC."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy stored in a 10 μF capacitor charged to 200 V is",
+    "options": [
+      "0.4 J",
+      "0.001 J",
+      "0.2 J",
+      "0.1 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "U = ½CV² = 0.2 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done in moving 2 μC from infinity to a point 0.3 m from a 3 μC charge is",
+    "options": [
+      "0.18 J",
+      "0.6 J",
+      "0.09 J",
+      "0.0162 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "W = kQq/r = 0.18 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A charge 4 μC is at the centre of a cube. Electric flux through one face is",
+    "options": [
+      "45.2 × 10⁴ N m² C⁻¹",
+      "11.3 × 10⁴ N m² C⁻¹",
+      "5.65 × 10⁴ N m² C⁻¹",
+      "7.53 × 10⁴ N m² C⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "Φ = q/6ε₀ ≈ 7.53 × 10⁴ N m² C⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A parallel-plate capacitor of 10 pF is filled with a dielectric of K = 5 between half the gap (slab thickness d/2). New capacitance is",
+    "options": [
+      "50 pF",
+      "30 pF",
+      "16.7 pF",
+      "25 pF"
+    ],
+    "correctIndex": 2,
+    "explanation": "Series of 2C and 2KC: C' = 2KC/(K + 1) = 100/6 ≈ 16.7 pF."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Inside a uniformly charged conducting spherical shell, the electric field is",
+    "options": [
+      "zero everywhere",
+      "uniform and non-zero",
+      "maximum at centre",
+      "inversely proportional to r²"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gauss's law with no enclosed charge."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A battery of emf 12 V and internal resistance 1 Ω gives current to 5 Ω. Terminal voltage is",
+    "options": [
+      "12 V",
+      "10 V",
+      "2 V",
+      "11 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "I = 2 A; V = 2 × 5 = 10 V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of resistance 16 Ω is stretched to double its length. New resistance is",
+    "options": [
+      "32 Ω",
+      "64 Ω",
+      "16 Ω",
+      "8 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "R ∝ L² at constant volume."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a balanced meter bridge with 4 Ω in the left gap, the null point is at 40 cm. Resistance in the right gap is",
+    "options": [
+      "2.7 Ω",
+      "6 Ω",
+      "4 Ω",
+      "10 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "R/S = l/(100 − l) → S = 4 × 60/40 = 6 Ω."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Three 6 Ω resistors: two in parallel, then in series with the third. Equivalent resistance is",
+    "options": [
+      "18 Ω",
+      "2 Ω",
+      "4 Ω",
+      "9 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "3 + 6 = 9 Ω."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Drift velocity of electrons in a copper wire of area 1 mm² carrying 1.6 A (n = 8 × 10²⁸ m⁻³) is",
+    "options": [
+      "0.00000000000000000000000000000000000002 × 10⁻⁴ m s⁻¹",
+      "1.25 × 10⁻⁴ m s⁻¹",
+      "0.00125 × 10⁻⁴ m s⁻¹",
+      "12.5 × 10⁻⁴ m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "v = I/(nAe) = 1.25 × 10⁻⁴ m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Power dissipated in 2 Ω when two such resistors in parallel are connected to an ideal 6 V cell is",
+    "options": [
+      "9 W",
+      "36 W",
+      "18 W",
+      "72 W"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each gets 6 V: P = V²/R = 18 W."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic field at the centre of a circular loop of radius 10 cm carrying 5 A is",
+    "options": [
+      "1 × 10⁻⁵ T",
+      "6.28 × 10⁻⁵ T",
+      "1.57 × 10⁻⁵ T",
+      "3.14 × 10⁻⁵ T"
+    ],
+    "correctIndex": 3,
+    "explanation": "B = μ₀I/2R = 3.14 × 10⁻⁵ T."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A proton (m = 1.67 × 10⁻²⁷ kg) moves at 10⁶ m s⁻¹ perpendicular to B = 0.1 T. Radius of its path is",
+    "options": [
+      "1.04 cm",
+      "20.9 cm",
+      "5.22 cm",
+      "10.4 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "r = mv/qB ≈ 0.104 m = 10.4 cm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Force per unit length between two parallel wires 10 cm apart carrying 10 A each is",
+    "options": [
+      "0.2 × 10⁻⁴ N m⁻¹",
+      "13 × 10⁻⁴ N m⁻¹",
+      "2 × 10⁻⁴ N m⁻¹",
+      "1 × 10⁻⁴ N m⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "F/l = μ₀I₁I₂/2πd = 2 × 10⁻⁴ N m⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A galvanometer of 50 Ω gives full-scale deflection at 5 mA. Shunt needed to convert it into a 5 A ammeter is",
+    "options": [
+      "100 mΩ",
+      "0.05 mΩ",
+      "20 mΩ",
+      "50.1 mΩ"
+    ],
+    "correctIndex": 3,
+    "explanation": "S = I_g G/(I − I_g) ≈ 0.050 Ω = 50.1 mΩ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 1 m rod moves at 5 m s⁻¹ perpendicular to B = 0.2 T. Induced emf is",
+    "options": [
+      "0.5 V",
+      "5 V",
+      "1 V",
+      "0.2 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "ε = Blv = 1 V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Current in a 0.5 H coil drops from 4 A to 0 in 0.1 s. Average induced emf is",
+    "options": [
+      "2 V",
+      "40 V",
+      "20 V",
+      "5 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "ε = L ΔI/Δt = 20 V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy stored in an inductor of 200 mH carrying 3 A is",
+    "options": [
+      "1.8 J",
+      "0.3 J",
+      "0.6 J",
+      "0.9 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "U = ½LI² = 0.9 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a series LCR circuit, R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω, V_rms = 200 V. The rms current is",
+    "options": [
+      "2.9 A",
+      "4 A",
+      "6.7 A",
+      "1.6 A"
+    ],
+    "correctIndex": 1,
+    "explanation": "Z = √(30² + 40²) = 50 Ω → I = 4 A."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resonant frequency of L = 0.1 H and C = 10 μF is about",
+    "options": [
+      "1000 Hz",
+      "159 Hz",
+      "159155 Hz",
+      "318 Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "f = 1/(2π√LC) ≈ 159 Hz."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Power factor of the circuit with R = 30 Ω, X_L − X_C = 40 Ω is",
+    "options": [
+      "0.6",
+      "0.8",
+      "0.75",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "cos φ = R/Z = 0.6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A transformer has 100 primary and 500 secondary turns; primary at 220 V draws 5 A (ideal). Secondary current is",
+    "options": [
+      "1 A",
+      "25 A",
+      "5 A",
+      "0.2 A"
+    ],
+    "correctIndex": 0,
+    "explanation": "I_s = I_p N_p/N_s = 1 A."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Object 30 cm in front of a concave mirror of focal length 20 cm. Image distance is",
+    "options": [
+      "12 cm",
+      "20 cm",
+      "30 cm",
+      "60 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "1/v = 1/f − 1/u = −1/20 + 1/30 → v = −60 cm (real)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Critical angle for glass of μ = 1.5 is about",
+    "options": [
+      "30°",
+      "48.6°",
+      "60°",
+      "41.8°"
+    ],
+    "correctIndex": 3,
+    "explanation": "sin C = 1/μ → C ≈ 41.8°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two thin lenses of focal lengths +20 cm and −30 cm in contact. Power of the combination is",
+    "options": [
+      "8.33 D",
+      "1.67 D",
+      "−10 D",
+      "2 D"
+    ],
+    "correctIndex": 1,
+    "explanation": "P = 5 − 3.33 = 1.67 D."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A compound microscope has objective 1 cm and eyepiece 5 cm focal lengths, tube length 20 cm. Magnification for image at D = 25 cm (approx. L/f₀ × (1 + D/fₑ)) is",
+    "options": [
+      "120",
+      "100",
+      "6",
+      "5"
+    ],
+    "correctIndex": 0,
+    "explanation": "m = (L/f₀)(1 + D/fₑ) = 20 × 6 = 120."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In YDSE, d = 0.5 mm, D = 1 m, λ = 600 nm. Fringe width is",
+    "options": [
+      "0.12 mm",
+      "2.4 mm",
+      "1.2 mm",
+      "0.6 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "β = λD/d = 1.2 mm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Unpolarised light of intensity I₀ passes through two polarisers with axes at 60°. Transmitted intensity is",
+    "options": [
+      "0.25 I₀",
+      "0.5 I₀",
+      "0.125 I₀",
+      "0.375 I₀"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = (I₀/2) cos²60° = I₀/8."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Angular width of central maximum for single slit a = 0.1 mm, λ = 500 nm is",
+    "options": [
+      "5 mrad",
+      "20 mrad",
+      "1 mrad",
+      "10 mrad"
+    ],
+    "correctIndex": 3,
+    "explanation": "2λ/a = 10⁻² rad = 10 mrad."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Photoelectrons are stopped by 1.5 V when light of 3.5 eV falls. Work function is",
+    "options": [
+      "5 eV",
+      "1.5 eV",
+      "3.5 eV",
+      "2 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "φ = hν − eV₀ = 2 eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of a proton and an α-particle accelerated through the same potential are in the ratio",
+    "options": [
+      "2",
+      "4",
+      "2.83",
+      "1.41"
+    ],
+    "correctIndex": 2,
+    "explanation": "λ = h/√(2mqV): ratio = √(m_α q_α / m_p q_p) = √8 ≈ 2.83."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of the longest wavelengths of Lyman and Balmer series of hydrogen is",
+    "options": [
+      "0.444",
+      "0.185",
+      "2.25",
+      "0.25"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ_L/λ_B = (5/36)/(3/4) = 5/27 ≈ 0.185."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Half-life of a substance is 20 min. Time for 87.5% decay is",
+    "options": [
+      "40 min",
+      "60 min",
+      "80 min",
+      "18 min"
+    ],
+    "correctIndex": 1,
+    "explanation": "Three half-lives (1 → ⅛)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Binding energy per nucleon of ⁴He if its mass defect is 0.0304 u (1 u = 931 MeV) is",
+    "options": [
+      "28.3 MeV",
+      "14.2 MeV",
+      "7.08 MeV",
+      "233 MeV"
+    ],
+    "correctIndex": 2,
+    "explanation": "BE = 28.3 MeV → 7.08 MeV per nucleon."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Activity falls from 800 to 100 counts s⁻¹ in 6 h. Decay constant is",
+    "options": [
+      "0.347 h⁻¹",
+      "1.04 h⁻¹",
+      "0.167 h⁻¹",
+      "0.866 h⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "Three half-lives in 6 h → t½ = 2 h → λ = 0.347 h⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A transistor has current gain β = 100. If base current changes by 20 μA, change in collector current is",
+    "options": [
+      "0.2 mA",
+      "20 mA",
+      "2 mA",
+      "5 mA"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔI_C = β ΔI_B = 2 mA."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a full-wave rectifier with 50 Hz input, the output ripple frequency is",
+    "options": [
+      "50 Hz",
+      "25 Hz",
+      "100 Hz",
+      "200 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both halves rectified."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Output of a NAND gate is 0 only when",
+    "options": [
+      "both inputs are 0",
+      "either input is 0",
+      "both inputs are 1",
+      "inputs differ"
+    ],
+    "correctIndex": 2,
+    "explanation": "NOT of AND."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A Zener diode is used as a voltage regulator in",
+    "options": [
+      "forward bias",
+      "reverse bias, breakdown region",
+      "reverse bias below breakdown",
+      "zero bias"
+    ],
+    "correctIndex": 1,
+    "explanation": "Voltage stays nearly constant."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the Vernier calliper experiment, a negative zero error is corrected by",
+    "options": [
+      "subtracting its magnitude",
+      "ignoring it",
+      "doubling the reading",
+      "adding its magnitude to the observed reading"
+    ],
+    "correctIndex": 3,
+    "explanation": "True = observed − (zero error); negative error → add."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the experiment to find g with a simple pendulum, one plots",
+    "options": [
+      "L against T",
+      "T against 1/L",
+      "L against T² (a straight line)",
+      "L² against T"
+    ],
+    "correctIndex": 2,
+    "explanation": "T² = 4π²L/g."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which electromagnetic radiation has the shortest wavelength?",
+    "options": [
+      "X-rays",
+      "UV",
+      "microwaves",
+      "γ-rays"
+    ],
+    "correctIndex": 3,
+    "explanation": "γ-rays come from nuclei."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an EM wave, E₀ = 300 V m⁻¹. Then B₀ is",
+    "options": [
+      "10⁻⁸ T",
+      "10⁻⁶ T",
+      "9 × 10¹⁰ T",
+      "3 × 10⁻⁸ T"
+    ],
+    "correctIndex": 1,
+    "explanation": "B₀ = E₀/c."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Susceptibility of a diamagnetic material is",
+    "options": [
+      "large and positive",
+      "small and negative",
+      "small and positive",
+      "zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Repelled by magnets."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bar magnet of moment 2 A m² in B = 0.5 T at 30° experiences a torque of",
+    "options": [
+      "1 N m",
+      "0.87 N m",
+      "0.25 N m",
+      "0.5 N m"
+    ],
+    "correctIndex": 3,
+    "explanation": "τ = mB sin θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: For a projectile, the horizontal component of velocity stays constant (no air drag).\nStatement II: At the highest point, the speed of a projectile is zero.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Speed is u cos θ at the top."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Static friction can be less than or equal to μₛN.\nStatement II: Kinetic friction depends on the area of contact.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "It is independent of contact area."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In an elastic collision both momentum and kinetic energy are conserved.\nStatement II: In an inelastic collision momentum is not conserved.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Momentum is conserved in all collisions (no external force)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Angular momentum is conserved when net external torque is zero.\nStatement II: A solid sphere and a hollow sphere of equal mass and radius rolling down the same incline reach the bottom together.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "The solid sphere reaches first (smaller I/MR²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Orbital speed of a satellite does not depend on its mass.\nStatement II: Geostationary satellites orbit in the polar plane.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "They orbit in the equatorial plane."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Bernoulli's principle is based on conservation of energy.\nStatement II: Viscosity of liquids increases with temperature.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Viscosity of liquids decreases with temperature."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Water has maximum density at 4 °C.\nStatement II: Good absorbers of radiation are poor emitters.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kirchhoff's law: good absorbers are good emitters."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In an isothermal process for an ideal gas, ΔU = 0.\nStatement II: In an adiabatic process, heat exchanged is non-zero.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adiabatic: Q = 0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Average kinetic energy per molecule depends only on temperature.\nStatement II: At the same temperature, H₂ and O₂ molecules have the same rms speed.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "v_rms ∝ 1/√M."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In SHM, acceleration is maximum at the extreme positions.\nStatement II: In SHM, velocity is maximum at the extreme positions.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Velocity is maximum at the mean position."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Sound waves in air are longitudinal.\nStatement II: Speed of sound in air increases with humidity.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Moist air is less dense."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Electric field lines never intersect.\nStatement II: Electric field lines form closed loops in electrostatics.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "They start on + and end on − charges."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The capacitance of a parallel-plate capacitor increases when a dielectric is inserted.\nStatement II: Energy stored in an isolated charged capacitor increases on inserting a dielectric.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "With Q fixed, U = Q²/2C decreases."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Kirchhoff's junction rule is based on conservation of charge.\nStatement II: Kirchhoff's loop rule is based on conservation of momentum.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loop rule: conservation of energy."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: A magnetic force does no work on a moving charge.\nStatement II: A charged particle moving parallel to B experiences maximum force.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "F = qvB sin θ = 0 for θ = 0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ferromagnetism disappears above the Curie temperature.\nStatement II: Diamagnetic materials are strongly attracted by magnets.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "They are weakly repelled."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Lenz's law follows from conservation of energy.\nStatement II: Eddy currents are reduced by using a laminated core.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Laminations increase resistance to eddy currents."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: At resonance in a series LCR circuit, the impedance is minimum.\nStatement II: At resonance, the current lags the voltage by 90°.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Current and voltage are in phase."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Electromagnetic waves do not need a medium.\nStatement II: In an EM wave E and B are in phase and mutually perpendicular.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both perpendicular to propagation."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: A convex mirror always forms a virtual, erect and diminished image of a real object.\nStatement II: Total internal reflection can occur when light goes from rarer to denser medium.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "It needs denser → rarer."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Interference needs coherent sources.\nStatement II: In YDSE, using white light gives a central white fringe.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "All wavelengths have zero path difference at the centre."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Photoelectric current depends on the intensity of light.\nStatement II: Maximum kinetic energy of photoelectrons depends on intensity.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "KE_max depends on frequency only."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In Rutherford's experiment, most α-particles passed undeflected.\nStatement II: Bohr's model explains the spectra of multi-electron atoms.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "It works only for hydrogen-like species."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Nuclear forces are short-range and charge-independent.\nStatement II: Binding energy per nucleon is maximum for uranium.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maximum near Fe-56."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In an n-type semiconductor, electrons are majority carriers.\nStatement II: Doping silicon with boron makes it n-type.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Boron (trivalent) makes p-type."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In forward bias, the depletion layer becomes thinner.\nStatement II: In reverse bias, a large current flows due to majority carriers.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Only a small current due to minority carriers."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Angle has no dimensions but has a unit (radian).\nStatement II: Strain has both dimensions and units.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strain is dimensionless and unitless."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following pairs have the same dimensions?\n(A) Work and torque\n(B) Impulse and momentum\n(C) Stress and pressure\n(D) Force and power\n(E) Planck's constant and angular momentum",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only force and power differ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are electromagnetic waves?\n(A) X-rays\n(B) Microwaves\n(C) Radio waves\n(D) Sound waves\n(E) γ-rays",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sound is a mechanical wave."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following gates are universal gates?\n(A) NAND\n(B) NOR\n(C) AND\n(D) OR\n(E) XOR",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only NAND and NOR."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are ferromagnetic at room temperature?\n(A) Iron\n(B) Cobalt\n(C) Nickel\n(D) Copper\n(E) Aluminium",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cu is diamagnetic, Al paramagnetic."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are state functions?\n(A) Internal energy\n(B) Entropy\n(C) Enthalpy\n(D) Work\n(E) Heat",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Work and heat depend on path."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are conserved in nuclear reactions?\n(A) Charge\n(B) Mass number\n(C) Total energy (including rest-mass energy)\n(D) Linear momentum\n(E) Number of protons",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Protons can change into neutrons (β decay)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A car accelerates uniformly from 10 m s⁻¹ to 30 m s⁻¹ over 200 m. Its acceleration is",
+    "options": [
+      "0.1 m s⁻²",
+      "1 m s⁻²",
+      "2 m s⁻²",
+      "4 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "v² = u² + 2as → a = 800/400 = 2 m s⁻²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 4 kg block on a rough floor (μ = 0.25, g = 10) is pulled by 20 N horizontally. Its acceleration is",
+    "options": [
+      "5 m s⁻²",
+      "2.25 m s⁻²",
+      "0 m s⁻²",
+      "2.5 m s⁻²"
+    ],
+    "correctIndex": 3,
+    "explanation": "(20 − 10)/4 = 2.5 m s⁻²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 2 kg body falls from 20 m (g = 10). Its kinetic energy just before hitting the ground is",
+    "options": [
+      "200 J",
+      "400 J",
+      "40 J",
+      "800 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "KE = mgh = 400 J."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Radius of gyration of a solid sphere of radius 5 cm about a diameter is",
+    "options": [
+      "3.16 cm",
+      "4.08 cm",
+      "3.54 cm",
+      "2 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "k = R√(2/5) ≈ 3.16 cm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Orbital speed of a satellite close to Earth's surface (g = 9.8, R = 6.4 × 10⁶ m) is",
+    "options": [
+      "11.2 km s⁻¹",
+      "3.07 km s⁻¹",
+      "9.8 km s⁻¹",
+      "7.92 km s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = √(gR) ≈ 7.92 km s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two rods of equal length and area, conductivities K and 2K, are joined in series. Equivalent conductivity is",
+    "options": [
+      "1.5 K",
+      "3 K",
+      "2 K",
+      "1.33 K"
+    ],
+    "correctIndex": 3,
+    "explanation": "K_eq = 2K₁K₂/(K₁ + K₂) = 4K/3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle in SHM has amplitude 4 cm and maximum speed 8 cm s⁻¹. Its period is",
+    "options": [
+      "12.6 s",
+      "1.57 s",
+      "0.5 s",
+      "3.14 s"
+    ],
+    "correctIndex": 3,
+    "explanation": "ω = v_max/A = 2 rad s⁻¹ → T = π s ≈ 3.14 s."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Potential at the centre of a square of side √2 m with charges +q at all four corners (q = 1 μC) is",
+    "options": [
+      "0 kV",
+      "9 kV",
+      "36 kV",
+      "18 kV"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each corner is 1 m from centre: V = 4kq = 36 kV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 100 W, 220 V bulb is connected to a 110 V supply. Power consumed is",
+    "options": [
+      "50 W",
+      "25 W",
+      "100 W",
+      "12 W"
+    ],
+    "correctIndex": 1,
+    "explanation": "P ∝ V² at fixed R."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic field inside a long solenoid of 2000 turns per metre carrying 2 A is",
+    "options": [
+      "2.51 mT",
+      "0.8 mT",
+      "10.1 mT",
+      "5.03 mT"
+    ],
+    "correctIndex": 3,
+    "explanation": "B = μ₀nI ≈ 5.03 mT."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Flux through a coil of 100 turns changes from 0.02 Wb to 0.06 Wb per turn in 0.2 s. Average emf is",
+    "options": [
+      "20 V",
+      "0.2 V",
+      "30 V",
+      "4 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "ε = NΔΦ/Δt = 20 V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Peak value of an AC voltage with rms 220 V is about",
+    "options": [
+      "220 V",
+      "311 V",
+      "156 V",
+      "440 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "V₀ = √2 V_rms ≈ 311 V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A convex lens of focal length 20 cm forms a real image of the same size as the object. Object distance is",
+    "options": [
+      "20 cm",
+      "40 cm",
+      "10 cm",
+      "80 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "u = 2f."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Brewster angle for glass of refractive index √3 is",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "correctIndex": 2,
+    "explanation": "tan θ_B = μ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Threshold wavelength for a metal of work function 3.1 eV is about",
+    "options": [
+      "400 nm",
+      "384 nm",
+      "310 nm",
+      "620 nm"
+    ],
+    "correctIndex": 0,
+    "explanation": "λ₀ = 1240/φ nm = 400 nm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kinetic energy of the electron in the ground state of hydrogen is",
+    "options": [
+      "−13.6 eV",
+      "27.2 eV",
+      "13.6 eV",
+      "3.4 eV"
+    ],
+    "correctIndex": 2,
+    "explanation": "KE = −E = 13.6 eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of α and β⁻ particles emitted when ²³⁸U (Z = 92) decays to ²⁰⁶Pb (Z = 82) is",
+    "options": [
+      "8 α and 6 β⁻",
+      "6 α and 8 β⁻",
+      "8 α and 8 β⁻",
+      "10 α and 4 β⁻"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔA = 32 → 8α (Z drops by 16 to 76); 6β⁻ raise Z to 82."
+  }
+]

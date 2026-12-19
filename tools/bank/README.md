@@ -11,3 +11,8 @@
 After merging, the founder runs `node seed/seedQuestions.js --prune` (dry run) and then
 `node seed/seedQuestions.js --prune --yes` from `backend/` so removed duplicates and fixed
 keys reach the live database.
+* `build_b6.py` — batch 6 (19 Dec 2026): 1,011 original questions (NEET Biology 349, NEET Chemistry 226,
+  JEE Chemistry 160, JEE Physics 153, JEE Maths 123) from `b6_*.py`. Numericals computed in code, maths
+  checked with sympy, statement-pair / "how many" keys derived from truth values (`b6_twostate.py`).
+  Drops anything already in the bank or typed PYQs; files over 300 are split (`*-batch6b.json`).
+  `audit_bank.py` now treats batch 6 as the copy to drop when a near-duplicate is found.

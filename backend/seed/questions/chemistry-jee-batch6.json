@@ -1,0 +1,2722 @@
+[
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "0.5 g of a mixture of Na₂CO₃ and NaHCO₃ (equimolar) needs how many mL of 0.1 M HCl for complete reaction?",
+    "options": [
+      "52.6 mL",
+      "26.3 mL",
+      "105 mL",
+      "78.9 mL"
+    ],
+    "correctIndex": 3,
+    "explanation": "Equimolar: x(106 + 84) = 0.5 → x = 2.63 mmol. HCl = 2x + x = 3x = 7.89 mmol → 78.9 mL."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The volume of 0.2 M KMnO₄ needed to oxidise 50 mL of 0.5 M FeSO₄ in acid is",
+    "options": [
+      "125 mL",
+      "41.7 mL",
+      "62.5 mL",
+      "25 mL"
+    ],
+    "correctIndex": 3,
+    "explanation": "n-factor KMnO₄ = 5, Fe²⁺ = 1: 0.2 × 5 × V = 0.5 × 50 → V = 25 mL."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An element X forms an oxide containing 40% oxygen by mass. If its oxide is XO, the atomic mass of X is",
+    "options": [
+      "16",
+      "32",
+      "24",
+      "40"
+    ],
+    "correctIndex": 2,
+    "explanation": "16/(M + 16) = 0.4 → M = 24 (Mg)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "2.0 g of a metal carbonate MCO₃ on strong heating gives 1.12 g of the oxide MO. Atomic mass of M is",
+    "options": [
+      "24",
+      "56",
+      "40",
+      "100"
+    ],
+    "correctIndex": 2,
+    "explanation": "(M + 60)/(M + 16) = 2.0/1.12 → M = 40 (Ca)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many grams of water are produced when 2.24 L of CH₄ at STP burns completely?",
+    "options": [
+      "3.6 g",
+      "1.8 g",
+      "7.2 g",
+      "4.4 g"
+    ],
+    "correctIndex": 0,
+    "explanation": "0.1 mol CH₄ → 0.2 mol H₂O = 3.6 g."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Molality of 2.5 M H₂SO₄ solution of density 1.25 g mL⁻¹ is",
+    "options": [
+      "2 m",
+      "2.49 m",
+      "2.5 m",
+      "1.67 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mass of solvent per L = 1250 − 245 = 1005 g → m = 2.5/1.005 ≈ 2.49 m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionisation energy of He⁺ (in eV) is",
+    "options": [
+      "13.6 eV",
+      "54.4 eV",
+      "27.2 eV",
+      "122 eV"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = 13.6 Z² = 54.4 eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Velocity of an electron in the second Bohr orbit of hydrogen (m s⁻¹) is about",
+    "options": [
+      "0.545 × 10⁶ m s⁻¹",
+      "2.18 × 10⁶ m s⁻¹",
+      "1.09 × 10⁶ m s⁻¹",
+      "4.36 × 10⁶ m s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "vₙ = 2.18 × 10⁶ Z/n → 1.09 × 10⁶ m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wavelength of the first line of the Lyman series of hydrogen (R = 1.097 × 10⁷ m⁻¹) is",
+    "options": [
+      "486.2 nm",
+      "820.4 nm",
+      "121.5 nm",
+      "91.16 nm"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/λ = R(1 − 1/4) → λ ≈ 121.5 nm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Uncertainty in position of an electron moving at 600 m s⁻¹, measured with 0.005% accuracy, is about (m = 9.1 × 10⁻³¹ kg)",
+    "options": [
+      "0.193 × 10⁻³ m",
+      "24.3 × 10⁻³ m",
+      "1.93 × 10⁻³ m",
+      "3.86 × 10⁻³ m"
+    ],
+    "correctIndex": 2,
+    "explanation": "Δv = 0.03 m s⁻¹; Δx ≥ h/(4πmΔv) ≈ 1.93 × 10⁻³ m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of photons of wavelength 600 nm needed to deliver 1 J of energy is",
+    "options": [
+      "6.04 × 10¹⁸",
+      "3.02 × 10¹⁸",
+      "1.51 × 10¹⁸",
+      "9.06 × 10¹⁸"
+    ],
+    "correctIndex": 1,
+    "explanation": "E per photon = hc/λ = 3.31 × 10⁻¹⁹ J → 3.02 × 10¹⁸ photons."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Light of 250 nm falls on a metal of work function 2.3 eV. Maximum kinetic energy of photoelectrons is",
+    "options": [
+      "2.66 eV",
+      "4.96 eV",
+      "7.26 eV",
+      "1.33 eV"
+    ],
+    "correctIndex": 0,
+    "explanation": "hc/λ = 4.96 eV; KE = 4.96 − 2.3 = 2.66 eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which orbital has two angular nodes and no radial node?",
+    "options": [
+      "4d",
+      "3p",
+      "3d",
+      "4f"
+    ],
+    "correctIndex": 2,
+    "explanation": "Angular nodes = l = 2; radial = n − l − 1 = 0 → 3d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Total number of electrons in Cu (Z = 29) with l = 2 is",
+    "options": [
+      "9",
+      "10",
+      "5",
+      "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cu: [Ar] 3d¹⁰ 4s¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The number of electrons with m_l = 0 in a ground-state Ne atom is",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "1s, 2s, 2p_z: 2 + 2 + 2 = 6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which set has the same shape (and not just the same hybridisation)?",
+    "options": [
+      "XeF₂, I₃⁻ and CO₂ (all linear)",
+      "NH₃, BF₃, PCl₃",
+      "SF₄, CH₄, XeF₄",
+      "H₂O, CO₂, SO₂"
+    ],
+    "correctIndex": 0,
+    "explanation": "XeF₂ and I₃⁻ are sp³d but linear."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The correct order of bond angles is",
+    "options": [
+      "AsH₃ > PH₃ > NH₃",
+      "PH₃ > NH₃ > AsH₃",
+      "NH₃ = PH₃ = AsH₃",
+      "NH₃ > PH₃ > AsH₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "Larger central atom: less bp–bp repulsion, angles approach 90°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which species has a bond order of 2.5 and is paramagnetic?",
+    "options": [
+      "CN⁻",
+      "O₂",
+      "N₂",
+      "NO"
+    ],
+    "correctIndex": 3,
+    "explanation": "NO (15 e⁻): BO 2.5, one unpaired electron."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Increasing order of bond length is",
+    "options": [
+      "O₂⁻ < O₂ < O₂⁺ < O₂²⁺",
+      "O₂²⁺ < O₂⁺ < O₂ < O₂⁻",
+      "O₂ < O₂⁺ < O₂⁻ < O₂²⁺",
+      "O₂⁺ < O₂²⁺ < O₂ < O₂⁻"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bond orders 3, 2.5, 2, 1.5; higher BO → shorter bond."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In which molecule are all bonds equal in length?",
+    "options": [
+      "PCl₅",
+      "ClF₃",
+      "SF₆",
+      "SF₄"
+    ],
+    "correctIndex": 2,
+    "explanation": "Octahedral SF₆ has equivalent bonds; PCl₅ axial bonds are longer."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The dipole moment of NF₃ is less than that of NH₃ because",
+    "options": [
+      "in NF₃ the lone-pair moment opposes the bond moments",
+      "N–F bonds are non-polar",
+      "NF₃ is planar",
+      "F is less electronegative than N"
+    ],
+    "correctIndex": 0,
+    "explanation": "In NH₃ lone pair and bond moments add."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of lone pairs on the central atom in I₃⁻, XeF₄ and SF₄ respectively is",
+    "options": [
+      "2, 2, 1",
+      "3, 2, 1",
+      "3, 1, 2",
+      "1, 2, 3"
+    ],
+    "correctIndex": 1,
+    "explanation": "I₃⁻: 3; XeF₄: 2; SF₄: 1."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The correct order of electronegativity is",
+    "options": [
+      "F > Cl > O > N",
+      "O > F > N > Cl",
+      "Cl > F > O > N",
+      "F > O > Cl > N"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pauling values: 4.0, 3.5, 3.2 (≈3.0), 3.0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Second ionisation enthalpy is highest for",
+    "options": [
+      "Mg",
+      "Al",
+      "Si",
+      "Na"
+    ],
+    "correctIndex": 3,
+    "explanation": "Na⁺ has a noble-gas core."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The correct order of atomic radii is",
+    "options": [
+      "Si > Al > Mg > Na",
+      "Mg > Na > Al > Si",
+      "Al > Si > Na > Mg",
+      "Na > Mg > Al > Si"
+    ],
+    "correctIndex": 3,
+    "explanation": "Decreases across a period."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bond enthalpies (kJ mol⁻¹): H–H 436, Cl–Cl 242, H–Cl 431. ΔH for H₂ + Cl₂ → 2HCl is",
+    "options": [
+      "247 kJ",
+      "184 kJ",
+      "−184 kJ",
+      "−237 kJ"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bonds broken − bonds formed = 678 − 862 = −184 kJ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heat required to raise 2 mol of a monatomic ideal gas from 300 K to 400 K at constant pressure is",
+    "options": [
+      "4.16 kJ",
+      "2.49 kJ",
+      "2.08 kJ",
+      "5.82 kJ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cp = 5R/2: q = nCpΔT = 2 × 20.79 × 100 = 4.16 kJ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ΔG° = −5.0 kJ mol⁻¹ at 300 K. The equilibrium constant is about",
+    "options": [
+      "7.42",
+      "1",
+      "0.135",
+      "101"
+    ],
+    "correctIndex": 0,
+    "explanation": "K = e^{−ΔG°/RT} = e^{2.005} ≈ 7.42."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "One mole of an ideal gas expands irreversibly against a constant external pressure of 2 atm from 10 L to 20 L. Work done is",
+    "options": [
+      "−20 kJ",
+      "−4.05 kJ",
+      "−2.03 kJ",
+      "2.03 kJ"
+    ],
+    "correctIndex": 2,
+    "explanation": "w = −P_ext ΔV = −20 L atm = −2.026 kJ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Enthalpy of neutralisation of a strong acid by a strong base is −57.1 kJ mol⁻¹. Heat released when 200 mL of 0.5 M HCl is mixed with 100 mL of 1.0 M NaOH is",
+    "options": [
+      "11.4 kJ",
+      "2.86 kJ",
+      "8.56 kJ",
+      "5.71 kJ"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both give 0.1 mol; heat = 5.71 kJ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For which process is ΔS negative?",
+    "options": [
+      "Dissolution of NaCl in water",
+      "Sublimation of iodine",
+      "2H₂O₂(l) → 2H₂O(l) + O₂(g)",
+      "Crystallisation of sugar from solution"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ordered solid forms from solution."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A reaction with ΔH < 0 and ΔS < 0 is spontaneous",
+    "options": [
+      "at all temperatures",
+      "at no temperature",
+      "below a certain temperature",
+      "above a certain temperature"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔG = ΔH − TΔS < 0 only when T < ΔH/ΔS."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Degree of dissociation of 0.01 M NH₄OH (Kb = 1.8 × 10⁻⁵) is",
+    "options": [
+      "4.24%",
+      "1.34%",
+      "0.18%",
+      "0.424%"
+    ],
+    "correctIndex": 0,
+    "explanation": "α = √(Kb/c) = 0.0424 → 4.24%."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.05 M Ba(OH)₂ is",
+    "options": [
+      "12.7",
+      "13.0",
+      "1.0",
+      "1.3"
+    ],
+    "correctIndex": 1,
+    "explanation": "[OH⁻] = 2 × 0.05 = 0.1 M → pOH = 1 → pH = 13.0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Solubility of AgCl (Ksp = 1.2 × 10⁻¹⁰) in 0.1 M NaCl is",
+    "options": [
+      "1.2 × 10⁻⁹ M",
+      "1.1 × 10⁻⁵ M",
+      "1.2 × 10⁻¹¹ M",
+      "1.2 × 10⁻⁸ M"
+    ],
+    "correctIndex": 0,
+    "explanation": "s = Ksp/[Cl⁻] = 1.2 × 10⁻¹⁰/0.1 = 1.2 × 10⁻⁹ M (common-ion effect); in pure water it would be √Ksp ≈ 1.1 × 10⁻⁵ M."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For PCl₅ ⇌ PCl₃ + Cl₂, Kp = 0.4 atm at total equilibrium pressure 1 atm. The degree of dissociation α is",
+    "options": [
+      "0.4",
+      "0.632",
+      "0.535",
+      "0.286"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kp = α²P/(1 − α²) → α² = 0.4/1.4 → α ≈ 0.535."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.1 M sodium acetate (pKₐ = 4.74) is",
+    "options": [
+      "5.13",
+      "8.87",
+      "11.7",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation": "pH = 7 + ½pKₐ + ½log c = 7 + 2.37 − 0.5 = 8.87."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For H₂(g) + I₂(g) ⇌ 2HI(g), increasing the total pressure",
+    "options": [
+      "shifts it forward",
+      "shifts it backward",
+      "does not shift the equilibrium",
+      "changes Kp"
+    ],
+    "correctIndex": 2,
+    "explanation": "Δn(g) = 0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which mixture forms a buffer?",
+    "options": [
+      "NH₄OH + NH₄Cl",
+      "HCl + NaCl",
+      "NaOH + NaCl",
+      "HNO₃ + NH₄NO₃"
+    ],
+    "correctIndex": 0,
+    "explanation": "Weak base + its salt with a strong acid."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given E°(Cu²⁺/Cu) = 0.34 V and E°(Cu⁺/Cu) = 0.52 V, E°(Cu²⁺/Cu⁺) is",
+    "options": [
+      "−0.18 V",
+      "0.86 V",
+      "0.16 V",
+      "0.43 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔG° additive: 2(0.34) = 1(E°) + 1(0.52) → E° = 0.16 V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For Cu + 2Ag⁺ → Cu²⁺ + 2Ag, E° = 0.46 V. log K at 298 K is",
+    "options": [
+      "15.6",
+      "7.78",
+      "31.1",
+      "3.89"
+    ],
+    "correctIndex": 0,
+    "explanation": "log K = nE°/0.0591 = 2 × 0.46/0.0591 ≈ 15.6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Conductivity of 0.02 M KCl is 0.0024 S cm⁻¹. Its molar conductivity is",
+    "options": [
+      "0.12 S cm² mol⁻¹",
+      "0.048 S cm² mol⁻¹",
+      "12 S cm² mol⁻¹",
+      "120 S cm² mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "Λm = κ × 1000/M = 120 S cm² mol⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Λm of 0.001 M acetic acid is 48.15 S cm² mol⁻¹ and Λ°m is 390.7 S cm² mol⁻¹. Its Kₐ is about",
+    "options": [
+      "0.759 × 10⁻⁵",
+      "1.73 × 10⁻⁵",
+      "12.3 × 10⁻⁵",
+      "14.1 × 10⁻⁵"
+    ],
+    "correctIndex": 1,
+    "explanation": "α = 0.1232; Kₐ = cα²/(1 − α) = 1.73 × 10⁻⁵."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Time needed to deposit 0.1 mol of Ni from Ni²⁺ solution with a current of 0.5 A is about",
+    "options": [
+      "5.36 h",
+      "10.7 h",
+      "21.4 h",
+      "16.1 h"
+    ],
+    "correctIndex": 1,
+    "explanation": "Q = 0.2 F = 19300 C; t = 38600 s ≈ 10.7 h."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the electrolysis of aqueous NaCl with inert electrodes, the products at cathode and anode are",
+    "options": [
+      "Na and Cl₂",
+      "H₂ and O₂",
+      "H₂ and Cl₂",
+      "Na and O₂"
+    ],
+    "correctIndex": 2,
+    "explanation": "H₂O is reduced before Na⁺; Cl₂ forms due to overpotential of O₂."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "n-factor of K₂Cr₂O₇ in acidic medium is",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Two Cr: +6 → +3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "1.0 g of a non-volatile solute in 50 g benzene lowers its freezing point by 0.40 K (Kf = 5.12 K kg mol⁻¹). Molar mass of solute is",
+    "options": [
+      "256 g mol⁻¹",
+      "128 g mol⁻¹",
+      "0.256 g mol⁻¹",
+      "512 g mol⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "M = 1000 Kf w/(ΔTf W) = 256 g mol⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Vapour pressure of pure water at 298 K is 23.8 mm Hg. 1 mol of urea is dissolved in 9 mol water. The vapour pressure of the solution is",
+    "options": [
+      "2.38 mm Hg",
+      "22.6 mm Hg",
+      "26.4 mm Hg",
+      "21.4 mm Hg"
+    ],
+    "correctIndex": 3,
+    "explanation": "p = x(water) p° = 0.9 × 23.8 = 21.4 mm Hg."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ideal solution with x_A = 0.4 has p°_A = 200 and p°_B = 100 mm Hg. Mole fraction of A in the vapour is",
+    "options": [
+      "0.4",
+      "0.429",
+      "0.5",
+      "0.571"
+    ],
+    "correctIndex": 3,
+    "explanation": "y_A = 80/(80 + 60) = 0.571."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Van't Hoff factor of CaCl₂ that is 80% dissociated is",
+    "options": [
+      "3",
+      "2.6",
+      "1.8",
+      "2.4"
+    ],
+    "correctIndex": 1,
+    "explanation": "i = 1 + α(n − 1) = 1 + 0.8 × 2 = 2.6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Osmotic pressure of a solution of 6 g urea per litre at 27 °C is",
+    "options": [
+      "0.222 atm",
+      "14.8 atm",
+      "2.46 atm",
+      "1.23 atm"
+    ],
+    "correctIndex": 2,
+    "explanation": "π = CRT = 0.1 × 0.0821 × 300 = 2.46 atm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A first-order reaction is 75% complete in 40 min. Its rate constant is",
+    "options": [
+      "0.0173 min⁻¹",
+      "0.0347 min⁻¹",
+      "0.0693 min⁻¹",
+      "0.0187 min⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "k = (2.303/40) log 4 = 0.0347 min⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a first-order reaction, the time taken for 99.9% completion is how many times its half-life?",
+    "options": [
+      "3",
+      "6.93",
+      "99.9",
+      "9.97"
+    ],
+    "correctIndex": 3,
+    "explanation": "t = (2.303/k) log 1000 = 6.909/k; t½ = 0.693/k → ratio ≈ 9.97."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If the temperature coefficient of a reaction is 2, raising temperature from 300 K to 340 K increases the rate by",
+    "options": [
+      "8 times",
+      "16 times",
+      "4 times",
+      "32 times"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rate factor = 2^{(340 − 300)/10} = 16."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rate = k[A]²[B]. If [A] is doubled and [B] is halved, the rate becomes",
+    "options": [
+      "four times",
+      "half",
+      "twice",
+      "unchanged"
+    ],
+    "correctIndex": 2,
+    "explanation": "2² × ½ = 2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For the reaction 2N₂O₅ → 4NO₂ + O₂, if −d[N₂O₅]/dt = 0.02 M s⁻¹, then d[O₂]/dt is",
+    "options": [
+      "0.01 M s⁻¹",
+      "0.02 M s⁻¹",
+      "0.04 M s⁻¹",
+      "0.005 M s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rate = −½ d[N₂O₅]/dt = d[O₂]/dt."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is the correct order of thermal stability?",
+    "options": [
+      "HI > HBr > HCl > HF",
+      "HCl > HF > HBr > HI",
+      "HBr > HI > HF > HCl",
+      "HF > HCl > HBr > HI"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bond enthalpy decreases down the group."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which oxide of nitrogen is paramagnetic and dimerises on cooling?",
+    "options": [
+      "NO₂",
+      "N₂O",
+      "N₂O₃",
+      "N₂O₅"
+    ],
+    "correctIndex": 0,
+    "explanation": "Odd electron; forms N₂O₄."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the highest boiling point?",
+    "options": [
+      "H₂O",
+      "H₂S",
+      "H₂Se",
+      "H₂Te"
+    ],
+    "correctIndex": 0,
+    "explanation": "Extensive hydrogen bonding."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The number of S=O bonds in H₂S₂O₇ is",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two SO₂ units linked through O, each with two S=O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In XeOF₄, the shape and lone pairs on Xe are",
+    "options": [
+      "octahedral, 0 lone pair",
+      "square pyramidal, 1 lone pair",
+      "see-saw, 1 lone pair",
+      "trigonal bipyramidal, 2 lone pairs"
+    ],
+    "correctIndex": 1,
+    "explanation": "sp³d² with one lone pair."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which gas is evolved when PCl₅ reacts with water in excess?",
+    "options": [
+      "Cl₂",
+      "HCl (with H₃PO₄ formed)",
+      "PH₃",
+      "O₂"
+    ],
+    "correctIndex": 1,
+    "explanation": "PCl₅ + 4H₂O → H₃PO₄ + 5HCl."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which ion has the highest magnetic moment?",
+    "options": [
+      "Fe³⁺",
+      "Cr³⁺",
+      "Co²⁺",
+      "Ni²⁺"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fe³⁺ has 5 unpaired electrons."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Interstitial compounds of transition metals are",
+    "options": [
+      "hard, high melting and retain metallic conductivity",
+      "soft and low melting",
+      "ionic and insulating",
+      "always non-stoichiometric gases"
+    ],
+    "correctIndex": 0,
+    "explanation": "Small atoms fill interstitial sites."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In which conversion does the oxidation state of Mn change by 3?",
+    "options": [
+      "MnO₄⁻ → Mn²⁺",
+      "MnO₄⁻ → MnO₂",
+      "MnO₄²⁻ → MnO₄⁻",
+      "Mn²⁺ → MnO₂"
+    ],
+    "correctIndex": 1,
+    "explanation": "+7 → +4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of the following is NOT a property shown by lanthanoids?",
+    "options": [
+      "Lanthanoid contraction",
+      "Formation of oxocations in common use",
+      "Predominant +3 oxidation state",
+      "Paramagnetism in most ions"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oxocations are typical of actinoids (UO₂²⁺)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Crystal field stabilisation energy of a high-spin d⁶ octahedral complex is",
+    "options": [
+      "−2.4 Δₒ",
+      "−0.6 Δₒ",
+      "−0.4 Δₒ",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "t₂g⁴eg²: 4(−0.4) + 2(0.6) = −0.4 Δₒ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The complex with the highest number of unpaired electrons is",
+    "options": [
+      "[MnF₆]³⁻",
+      "[Mn(CN)₆]³⁻",
+      "[Co(NH₃)₆]³⁺",
+      "[Fe(CN)₆]⁴⁻"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mn³⁺ d⁴ high spin with F⁻: 4 unpaired."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of stereoisomers of [Co(en)₂Cl₂]⁺ is",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "trans (achiral) + cis pair of enantiomers."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "[Co(NH₃)₅(NO₂)]²⁺ and [Co(NH₃)₅(ONO)]²⁺ are",
+    "options": [
+      "ionisation isomers",
+      "coordination isomers",
+      "hydrate isomers",
+      "linkage isomers"
+    ],
+    "correctIndex": 3,
+    "explanation": "NO₂⁻ binds via N or O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which complex absorbs light of the shortest wavelength?",
+    "options": [
+      "[CoF₆]³⁻",
+      "[Co(H₂O)₆]³⁺",
+      "[Co(CN)₆]³⁻",
+      "[Co(NH₃)₆]³⁺"
+    ],
+    "correctIndex": 2,
+    "explanation": "Largest Δₒ → highest energy absorbed."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Effective atomic number of Fe in [Fe(CN)₆]⁴⁻ is",
+    "options": [
+      "26",
+      "35",
+      "36",
+      "37"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fe²⁺ (24 e⁻) + 6 × 2 = 36."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is the most stable carbanion?",
+    "options": [
+      "CH₃⁻",
+      "(CH₃)₃C⁻",
+      "(C₆H₅)₃C⁻",
+      "C₆H₅CH₂⁻"
+    ],
+    "correctIndex": 2,
+    "explanation": "Delocalisation over three rings."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Correct order of basicity is",
+    "options": [
+      "C₆H₅NH₂ > NH₃ > CH₃NH₂",
+      "CH₃NH₂ > NH₃ > C₆H₅NH₂",
+      "NH₃ > CH₃NH₂ > C₆H₅NH₂",
+      "NH₃ > C₆H₅NH₂ > CH₃NH₂"
+    ],
+    "correctIndex": 1,
+    "explanation": "+I raises, resonance lowers basicity."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of stereoisomers of 2,3-dichlorobutane is",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two enantiomers + one meso form."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which compound is chiral?",
+    "options": [
+      "Butan-2-ol",
+      "Propan-2-ol",
+      "2-Methylpropan-2-ol",
+      "Pentan-3-ol"
+    ],
+    "correctIndex": 0,
+    "explanation": "C2 bears H, OH, CH₃, C₂H₅."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electrophile in nitration of benzene is",
+    "options": [
+      "NO₂⁺",
+      "NO₂⁻",
+      "NO⁺",
+      "HNO₃"
+    ],
+    "correctIndex": 0,
+    "explanation": "Formed by H₂SO₄ protonating HNO₃."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which shows the strongest −I effect?",
+    "options": [
+      "–Cl",
+      "–OH",
+      "–NO₂",
+      "–COOH"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nitro group is strongly electron-withdrawing."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which alkene has the highest heat of hydrogenation?",
+    "options": [
+      "trans-But-2-ene",
+      "cis-But-2-ene",
+      "But-1-ene",
+      "2-Methylpropene"
+    ],
+    "correctIndex": 2,
+    "explanation": "Least substituted, least stable."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Benzene on Friedel–Crafts alkylation with n-propyl chloride/AlCl₃ mainly gives",
+    "options": [
+      "n-propylbenzene",
+      "isopropylbenzene",
+      "toluene",
+      "ethylbenzene"
+    ],
+    "correctIndex": 1,
+    "explanation": "Primary carbocation rearranges to secondary."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which reagent converts but-2-yne into trans-but-2-ene?",
+    "options": [
+      "H₂/Pd–BaSO₄",
+      "Na in liquid NH₃",
+      "H₂/Ni excess",
+      "HgSO₄/H₂SO₄"
+    ],
+    "correctIndex": 1,
+    "explanation": "Birch-type reduction gives trans alkene; Lindlar gives cis."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is the most reactive towards electrophilic substitution?",
+    "options": [
+      "Benzene",
+      "Nitrobenzene",
+      "Phenol",
+      "Chlorobenzene"
+    ],
+    "correctIndex": 2,
+    "explanation": "–OH strongly activates (+R)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Optically active 2-bromobutane on SN2 reaction with OH⁻ gives",
+    "options": [
+      "racemic butan-2-ol",
+      "butan-2-ol with retained configuration",
+      "butan-2-ol with inverted configuration",
+      "but-2-ene only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Walden inversion."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which gives a precipitate with alcoholic AgNO₃ most readily?",
+    "options": [
+      "Benzyl chloride",
+      "Chlorobenzene",
+      "Vinyl chloride",
+      "p-Chlorotoluene"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stable benzyl carbocation."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Elimination from 2-bromobutane with alcoholic KOH mainly gives",
+    "options": [
+      "but-1-ene",
+      "butan-2-ol",
+      "but-2-ene (Saytzeff product)",
+      "butane"
+    ],
+    "correctIndex": 2,
+    "explanation": "More substituted alkene is preferred."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kolbe's reaction of sodium phenoxide with CO₂ followed by acid gives",
+    "options": [
+      "benzoic acid",
+      "salicylic acid",
+      "phenyl acetate",
+      "salicylaldehyde"
+    ],
+    "correctIndex": 1,
+    "explanation": "Electrophilic substitution at ortho."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hydroboration–oxidation of propene gives",
+    "options": [
+      "propan-2-ol",
+      "propanal",
+      "propan-1-ol",
+      "propanone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anti-Markovnikov hydration."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which alcohol is resistant to oxidation by acidified K₂Cr₂O₇ at room temperature?",
+    "options": [
+      "Propan-1-ol",
+      "Propan-2-ol",
+      "Ethanol",
+      "2-Methylpropan-2-ol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tertiary alcohols have no α-H."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aldol condensation is NOT given by",
+    "options": [
+      "acetaldehyde",
+      "benzaldehyde alone",
+      "acetone",
+      "propanal"
+    ],
+    "correctIndex": 1,
+    "explanation": "No α-hydrogen."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rosenmund reduction converts",
+    "options": [
+      "aldehyde to alcohol",
+      "acid chloride to aldehyde",
+      "ketone to alkane",
+      "nitrile to amine"
+    ],
+    "correctIndex": 1,
+    "explanation": "H₂/Pd–BaSO₄."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which acid derivative is most reactive towards nucleophilic acyl substitution?",
+    "options": [
+      "Acetamide",
+      "Ethyl acetate",
+      "Acetic anhydride",
+      "Acetyl chloride"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cl⁻ is the best leaving group."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stephen reduction converts",
+    "options": [
+      "ester to alcohol",
+      "ketone to alkane",
+      "amide to amine",
+      "nitrile to aldehyde via imine"
+    ],
+    "correctIndex": 3,
+    "explanation": "SnCl₂/HCl then hydrolysis."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gabriel phthalimide synthesis is used for preparing",
+    "options": [
+      "aromatic primary amines",
+      "secondary amines",
+      "pure primary aliphatic amines",
+      "tertiary amines"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aryl halides do not undergo SN2 with phthalimide anion."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aniline on nitration with conc. HNO₃/H₂SO₄ gives a substantial amount of meta product because",
+    "options": [
+      "–NH₂ is meta-directing",
+      "ortho positions are blocked",
+      "the anilinium ion formed in acid is meta-directing",
+      "nitration occurs through a free radical"
+    ],
+    "correctIndex": 2,
+    "explanation": "About 47% meta-nitroaniline."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which compound gives an alkali-insoluble product with Hinsberg's reagent?",
+    "options": [
+      "Aniline",
+      "Methylamine",
+      "N-methylaniline",
+      "Triethylamine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Secondary amines give sulphonamides with no acidic H."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The glycosidic linkage in maltose is",
+    "options": [
+      "β(1→4) between glucose units",
+      "α(1→2) between glucose and fructose",
+      "β(1→4) between galactose and glucose",
+      "α(1→4) between two glucose units"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lactose is β(1→4) galactose–glucose."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which amino acid is NOT optically active?",
+    "options": [
+      "Alanine",
+      "Valine",
+      "Leucine",
+      "Glycine"
+    ],
+    "correctIndex": 3,
+    "explanation": "R = H."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "At its isoelectric point, an amino acid",
+    "options": [
+      "exists as a zwitterion with no net charge and does not migrate in an electric field",
+      "is positively charged",
+      "is negatively charged",
+      "has maximum solubility in water"
+    ],
+    "correctIndex": 0,
+    "explanation": "pI: net charge zero."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which cation is precipitated by H₂S in acidic medium (group II)?",
+    "options": [
+      "Zn²⁺",
+      "Cu²⁺",
+      "Ni²⁺",
+      "Mn²⁺"
+    ],
+    "correctIndex": 1,
+    "explanation": "Low Ksp sulphides precipitate even at low [S²⁻]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Brown ring test confirms",
+    "options": [
+      "SO₄²⁻",
+      "NO₃⁻",
+      "Cl⁻",
+      "CO₃²⁻"
+    ],
+    "correctIndex": 1,
+    "explanation": "[Fe(H₂O)₅NO]²⁺ ring."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Chromyl chloride test is used for",
+    "options": [
+      "Br⁻",
+      "I⁻",
+      "Cl⁻ in the presence of other halides",
+      "SO₄²⁻"
+    ],
+    "correctIndex": 2,
+    "explanation": "Red vapours of CrO₂Cl₂."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: For a reversible adiabatic expansion of an ideal gas, TV^{γ−1} is constant.\nStatement II: In an irreversible adiabatic expansion, the entropy of the system stays constant.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Entropy of the system increases in irreversible adiabatic processes."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: For an endothermic reaction, K increases with temperature.\nStatement II: Le Chatelier's principle applies to physical as well as chemical equilibria.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "van 't Hoff equation."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In the Daniell cell, electrons flow from Zn to Cu in the external circuit.\nStatement II: The salt bridge allows electrons to move between the half-cells.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ions move through the salt bridge; electrons move through the wire."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The half-life of a first-order reaction is independent of initial concentration.\nStatement II: Radioactive decay follows second-order kinetics.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "It is first order."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The bond order of N₂⁺ and N₂⁻ is the same (2.5).\nStatement II: N₂⁺ is more stable than N₂⁻.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both have bond order 2.5; N₂⁻ has an extra electron in an antibonding orbital, so N₂⁺ is more stable."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Among halogens, fluorine shows only −1 oxidation state.\nStatement II: HF is a stronger acid than HI in water.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "HI is stronger (weaker H–I bond)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Noble gases have very low boiling points due to weak dispersion forces.\nStatement II: Helium has the highest boiling point among noble gases.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Helium has the lowest; boiling point increases down the group."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Cr²⁺ is a stronger reducing agent than Fe²⁺.\nStatement II: Mn³⁺ is a stronger oxidising agent than Cr³⁺.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cr²⁺ → Cr³⁺ (d³, stable); Mn³⁺ → Mn²⁺ (d⁵, stable)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: [Co(NH₃)₆]³⁺ is diamagnetic.\nStatement II: [CoF₆]³⁻ is diamagnetic.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "[CoF₆]³⁻ is high spin with 4 unpaired electrons."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Hyperconjugation explains the stability of the tert-butyl carbocation.\nStatement II: Inductive effect involves complete transfer of π electrons.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inductive effect is permanent polarisation of σ bonds."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Toluene undergoes electrophilic substitution faster than benzene.\nStatement II: Nitrobenzene undergoes electrophilic substitution faster than benzene.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "–NO₂ deactivates the ring."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Aryl halides are less reactive than alkyl halides towards nucleophilic substitution.\nStatement II: Electron-withdrawing groups at ortho/para positions increase the reactivity of aryl halides towards nucleophiles.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "They stabilise the Meisenheimer intermediate."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Formic acid reduces Tollens' reagent.\nStatement II: Acetic acid reduces Tollens' reagent.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Only HCOOH has an aldehyde-like H."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Diazonium salts of aromatic amines are more stable than those of aliphatic amines.\nStatement II: Benzenediazonium chloride is stored as a dry solid for months.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "It is used immediately in cold solution; dry salts can explode."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Fructose is a ketohexose.\nStatement II: Fructose reduces Tollens' reagent in alkaline medium.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "It isomerises to aldoses in base."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are extensive properties?\n(A) Mass\n(B) Volume\n(C) Internal energy\n(D) Density\n(E) Molar heat capacity",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Density and molar quantities are intensive."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following factors change the rate constant of a reaction?\n(A) Temperature\n(B) Catalyst\n(C) Concentration of reactants\n(D) Nature of the reactants\n(E) Pressure of a gaseous reactant (at fixed T)",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "k depends on temperature, catalyst (path/Ea) and nature of reactants, not on concentration."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following have a lone pair on the central atom?\n(A) XeF₄\n(B) SF₄\n(C) ClF₃\n(D) PCl₅\n(E) SF₆",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "PCl₅ and SF₆ have none."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following complexes are diamagnetic?\n(A) [Ni(CO)₄]\n(B) [Fe(CN)₆]⁴⁻\n(C) [Co(NH₃)₆]³⁺\n(D) [CoF₆]³⁻\n(E) [Fe(H₂O)₆]²⁺",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "High-spin Co³⁺ and Fe²⁺ complexes are paramagnetic."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are chiral?\n(A) 2-Chlorobutane\n(B) Lactic acid\n(C) Glyceraldehyde\n(D) Glycine\n(E) Propan-2-ol",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Glycine and propan-2-ol have no stereocentre."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following give SN1 faster than SN2 with a weak nucleophile in polar protic solvent?\n(A) (CH₃)₃CCl\n(B) C₆H₅CH₂Cl\n(C) CH₂=CHCH₂Cl\n(D) CH₃Cl\n(E) CH₃CH₂Cl",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stable carbocations: tertiary, benzylic, allylic."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following reagents can convert a ketone into a secondary alcohol?\n(A) LiAlH₄\n(B) NaBH₄\n(C) H₂/Ni\n(D) Zn-Hg/HCl\n(E) NH₂NH₂/KOH",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "The last two give alkanes."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following anions give a gas with dilute H₂SO₄?\n(A) CO₃²⁻\n(B) S²⁻\n(C) SO₃²⁻\n(D) NO₂⁻\n(E) SO₄²⁻",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "CO₂, H₂S, SO₂ and NO₂ (brown) respectively."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of a solution made by mixing 100 mL of 0.1 M HCl and 100 mL of 0.05 M NaOH is",
+    "options": [
+      "1.00",
+      "1.30",
+      "1.60",
+      "7.00"
+    ],
+    "correctIndex": 2,
+    "explanation": "Excess H⁺ = 10 − 5 = 5 mmol in 200 mL → 0.025 M → pH 1.60."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mass of glucose (M = 180) to be dissolved in 250 g water to lower its freezing point by 0.372 K (Kf = 1.86) is",
+    "options": [
+      "36 g",
+      "17.1 g",
+      "31.1 g",
+      "9 g"
+    ],
+    "correctIndex": 3,
+    "explanation": "m = 0.2 → 0.05 mol in 0.25 kg → 9 g."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resistance of a conductivity cell with 0.1 M KCl (κ = 0.0129 S cm⁻¹) is 100 Ω. The cell constant is",
+    "options": [
+      "1.29 cm⁻¹",
+      "0.000129 cm⁻¹",
+      "7752 cm⁻¹",
+      "12.9 cm⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "G* = κR = 1.29 cm⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionic product of water at 310 K is 2.7 × 10⁻¹⁴. pH of neutral water at this temperature is",
+    "options": [
+      "7.00",
+      "13.57",
+      "7.28",
+      "6.78"
+    ],
+    "correctIndex": 3,
+    "explanation": "pH = ½ pKw = 6.78 (still neutral, [H⁺] = [OH⁻])."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The energy of 2s and 2p orbitals is the same in hydrogen.\nStatement II: The energy of 2s and 2p orbitals is the same in lithium.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "In multi-electron atoms energy depends on n and l."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: O₂ is paramagnetic according to MO theory.\nStatement II: Valence bond theory explains the paramagnetism of O₂.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "VBT predicts all electrons paired."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Cp − Cv = R for one mole of an ideal gas.\nStatement II: For a diatomic ideal gas, γ = 5/3.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diatomic: γ = 7/5."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Kₐ × K_b = K_w for a conjugate acid–base pair.\nStatement II: A stronger acid has a stronger conjugate base.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Its conjugate base is weaker."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Corrosion of iron is an electrochemical process.\nStatement II: Galvanisation coats iron with tin.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Galvanisation uses zinc."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Azeotropes boil at a constant temperature.\nStatement II: Components of an azeotrope can be separated by fractional distillation.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vapour and liquid have the same composition."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: A catalyst increases the rates of forward and backward reactions equally.\nStatement II: A catalyst changes the enthalpy of reaction.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔH is unchanged."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Boron forms electron-deficient compounds such as BF₃.\nStatement II: Diborane has two three-centre two-electron bonds.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Banana bonds."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The +1 oxidation state becomes more stable down group 13.\nStatement II: Tl⁺ is more stable than Tl³⁺.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inert pair effect."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ce⁴⁺ is a good oxidising agent.\nStatement II: Eu²⁺ is a good oxidising agent.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Eu²⁺ is a reducing agent (→ Eu³⁺)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: [NiCl₄]²⁻ is tetrahedral and paramagnetic.\nStatement II: [Ni(CO)₄] is tetrahedral and diamagnetic.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ni(0) d¹⁰ in [Ni(CO)₄]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Electromeric effect is a temporary effect.\nStatement II: Inductive effect is transmitted without decrease along a carbon chain.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "It weakens rapidly with distance."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Markovnikov's rule applies to addition of HBr to symmetrical alkenes.\nStatement II: Peroxide effect is observed only with HBr, not with HCl or HI.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Symmetric alkenes give one product either way."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Tertiary alcohols undergo dehydration most easily.\nStatement II: Phenols undergo nucleophilic substitution of –OH easily.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "C–O of phenol has partial double-bond character."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Benzaldehyde undergoes Cannizzaro reaction.\nStatement II: Acetaldehyde undergoes Cannizzaro reaction.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "It has α-H; it gives aldol."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Amides are less basic than amines.\nStatement II: Acetanilide is used to moderate the activating effect of –NH₂ in aniline.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acetylation reduces activation."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Starch gives a blue colour with iodine.\nStatement II: Cellulose is digested by human digestive enzymes.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Humans lack cellulase."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following orbitals have one radial node?\n(A) 2s\n(B) 3p\n(C) 4d\n(D) 5f\n(E) 1s",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Radial nodes = n − l − 1."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following have a square planar shape?\n(A) XeF₄\n(B) [Ni(CN)₄]²⁻\n(C) [PtCl₄]²⁻\n(D) SF₄\n(E) CH₄",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "SF₄ see-saw; CH₄ tetrahedral."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following increase the yield of NH₃ in N₂ + 3H₂ ⇌ 2NH₃ (ΔH < 0)?\n(A) Increasing pressure\n(B) Lowering temperature\n(C) Removing NH₃\n(D) Adding catalyst\n(E) Adding inert gas at constant pressure",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Catalyst only speeds up; inert gas at constant P shifts backward."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following metals can liberate H₂ from dilute HCl?\n(A) Zn\n(B) Fe\n(C) Mg\n(D) Cu\n(E) Ag",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Metals with negative E°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following species have d⁵ configuration?\n(A) Mn²⁺\n(B) Fe³⁺\n(C) Cr⁺\n(D) Co²⁺\n(E) Ni²⁺",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Co²⁺ d⁷, Ni²⁺ d⁸."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following react with Na metal to liberate H₂?\n(A) Ethanol\n(B) Phenol\n(C) Acetic acid\n(D) Diethyl ether\n(E) Benzene",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Need acidic O–H."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following give a 2,4-DNP derivative?\n(A) Acetone\n(B) Acetaldehyde\n(C) Benzophenone\n(D) Acetic acid\n(E) Ethanol",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Carbonyls of aldehydes and ketones."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following can be prepared by Gabriel phthalimide synthesis?\n(A) Ethylamine\n(B) Benzylamine\n(C) Propylamine\n(D) Aniline\n(E) Dimethylamine",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only primary aliphatic amines."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: pH of pure water decreases as temperature rises.\nStatement II: Pure water becomes acidic at higher temperature.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "[H⁺] = [OH⁻]; it stays neutral."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: E°cell is an intensive property.\nStatement II: ΔG° of a cell reaction is an intensive property.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔG° depends on the amount (extensive)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Dipole moment of CH₂Cl₂ is non-zero.\nStatement II: Dipole moment of trans-1,2-dichloroethene is non-zero.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trans isomer is non-polar."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Free expansion of an ideal gas into vacuum is irreversible.\nStatement II: Free expansion of an ideal gas changes its temperature.\nChoose the correct option.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "No work, no heat: ΔU = 0, so T is unchanged."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are hydrolysed by water?\n(A) PCl₅\n(B) SiCl₄\n(C) BCl₃\n(D) CCl₄\n(E) SF₆",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "CCl₄ and SF₆ are kinetically inert (no vacant orbital access)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following give ketones on hydration with HgSO₄/dil. H₂SO₄?\n(A) Propyne\n(B) But-1-yne\n(C) But-2-yne\n(D) Ethyne\n(E) Ethene",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ethyne gives acetaldehyde; ethene is not hydrated this way."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are essential amino acids?\n(A) Valine\n(B) Leucine\n(C) Lysine\n(D) Glycine\n(E) Alanine",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Glycine and alanine are made in the body."
+  }
+]
