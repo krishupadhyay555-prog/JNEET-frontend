@@ -1,0 +1,3718 @@
+[
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If dy/dx + 3y = 6 and y(0) = 0, then y(ln 3) equals",
+    "options": [
+      "2",
+      "2/27",
+      "56/27",
+      "52/27"
+    ],
+    "correctIndex": 3,
+    "explanation": "y = q/p + (y₀ − q/p)e^{−px}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If dy/dx + 4y = 8 and y(0) = 1, then y(ln 2) equals",
+    "options": [
+      "2",
+      "17/16",
+      "31/16",
+      "17/8"
+    ],
+    "correctIndex": 2,
+    "explanation": "y = q/p + (y₀ − q/p)e^{−px}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The radius of the circle through (0, 0), (6, 0) and (0, 8) is",
+    "options": [
+      "5",
+      "25",
+      "10",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Solve for g, f, c then r = √(g² + f² − c)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The radius of the circle through (1, 1), (7, 1) and (1, 9) is",
+    "options": [
+      "25",
+      "5",
+      "10",
+      "√41"
+    ],
+    "correctIndex": 1,
+    "explanation": "Solve for g, f, c then r = √(g² + f² − c)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The radius of the circle through (2, 3), (5, 7) and (8, 3) is",
+    "options": [
+      "625/64",
+      "25/8",
+      "25/4",
+      "√2561/8"
+    ],
+    "correctIndex": 1,
+    "explanation": "Solve for g, f, c then r = √(g² + f² − c)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The radius of the circle through (−1, 0), (3, 0) and (1, 4) is",
+    "options": [
+      "25/4",
+      "5",
+      "5/2",
+      "√13/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Solve for g, f, c then r = √(g² + f² − c)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cosine of the acute angle between the planes x + 2y + 2z = 5 and 2x − y + 2z = 7 is",
+    "options": [
+      "4",
+      "4/9",
+      "√65/9",
+      "8/9"
+    ],
+    "correctIndex": 1,
+    "explanation": "|n₁·n₂|/(|n₁||n₂|)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cosine of the acute angle between the planes 2x + y + 2z = 5 and x + 2y + 2z = 7 is",
+    "options": [
+      "8/9",
+      "8",
+      "√17/9",
+      "4/9"
+    ],
+    "correctIndex": 0,
+    "explanation": "|n₁·n₂|/(|n₁||n₂|)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cosine of the acute angle between the planes x + y + z = 5 and x − y + z = 7 is",
+    "options": [
+      "1/3",
+      "1",
+      "2√2/3",
+      "2/3"
+    ],
+    "correctIndex": 0,
+    "explanation": "|n₁·n₂|/(|n₁||n₂|)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cosine of the acute angle between the planes 3x + 4y = 5 and 4y + 3z = 7 is",
+    "options": [
+      "16/25",
+      "16",
+      "3√41/25",
+      "8/25"
+    ],
+    "correctIndex": 0,
+    "explanation": "|n₁·n₂|/(|n₁||n₂|)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cosine of the acute angle between the planes 6x + 2y + 3z = 5 and 2x − y + 2z = 7 is",
+    "options": [
+      "16",
+      "√185/21",
+      "16/21",
+      "8/21"
+    ],
+    "correctIndex": 2,
+    "explanation": "|n₁·n₂|/(|n₁||n₂|)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ellipse has semi-major axis 5 and eccentricity 3/5. The distance between its foci is",
+    "options": [
+      "6",
+      "3",
+      "50/3",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation": "2ae."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ellipse has semi-major axis 5 and eccentricity 3/5. The length of its latus rectum is",
+    "options": [
+      "16/5",
+      "8",
+      "32/5",
+      "32/25"
+    ],
+    "correctIndex": 2,
+    "explanation": "2b²/a with b² = a²(1 − e²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ellipse has semi-major axis 6 and eccentricity 1/2. The length of its latus rectum is",
+    "options": [
+      "9",
+      "9/2",
+      "6√3",
+      "3/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "2b²/a with b² = a²(1 − e²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ellipse has semi-major axis 4 and eccentricity 3/4. The length of its latus rectum is",
+    "options": [
+      "7/2",
+      "7/4",
+      "2√7",
+      "7/8"
+    ],
+    "correctIndex": 0,
+    "explanation": "2b²/a with b² = a²(1 − e²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ellipse has semi-major axis 10 and eccentricity 4/5. The distance between its foci is",
+    "options": [
+      "8",
+      "25",
+      "16",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "2ae."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ellipse has semi-major axis 10 and eccentricity 4/5. The length of its latus rectum is",
+    "options": [
+      "18/5",
+      "12",
+      "18/25",
+      "36/5"
+    ],
+    "correctIndex": 3,
+    "explanation": "2b²/a with b² = a²(1 − e²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The point dividing the join of (1, 2) and (7, 10) internally in the ratio 2 : 3 is",
+    "options": [
+      "(17/5, 26/5)",
+      "(23/5, 34/5)",
+      "(4, 6)",
+      "(−11, −14)"
+    ],
+    "correctIndex": 0,
+    "explanation": "(mx₂ + nx₁)/(m + n)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The point dividing the join of (−3, 4) and (5, −2) internally in the ratio 1 : 3 is",
+    "options": [
+      "(3, −1/2)",
+      "(−1, 5/2)",
+      "(1, 1)",
+      "(−7, 7)"
+    ],
+    "correctIndex": 1,
+    "explanation": "(mx₂ + nx₁)/(m + n)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The point dividing the join of (2, −1) and (8, 7) internally in the ratio 3 : 1 is",
+    "options": [
+      "(13/2, 5)",
+      "(7/2, 1)",
+      "(5, 3)",
+      "(11, 11)"
+    ],
+    "correctIndex": 0,
+    "explanation": "(mx₂ + nx₁)/(m + n)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The point dividing the join of (0, 5) and (9, −1) internally in the ratio 1 : 2 is",
+    "options": [
+      "(6, 1)",
+      "(9/2, 2)",
+      "(3, 3)",
+      "(−9, 11)"
+    ],
+    "correctIndex": 2,
+    "explanation": "(mx₂ + nx₁)/(m + n)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If a = (2, 3, 1) and b = (1, −1, 2), then (a + b)·(a − b) equals ____.",
+    "answers": [
+      "8"
+    ],
+    "explanation": "|a|² − |b|².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If a = (1, 2, −1) and b = (3, 0, 2), then (a + b)·(a − b) equals ____.",
+    "answers": [
+      "-7"
+    ],
+    "explanation": "|a|² − |b|².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If a = (4, −1, 2) and b = (1, 1, 1), then (a + b)·(a − b) equals ____.",
+    "answers": [
+      "18"
+    ],
+    "explanation": "|a|² − |b|².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If a = (2, 2, 1) and b = (1, −2, 2), then (a + b)·(a − b) equals ____.",
+    "answers": [
+      "0"
+    ],
+    "explanation": "|a|² − |b|².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions and Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If sin A = 3/5 and cos B = 5/13, with A and B acute, then sin(A + B) equals",
+    "options": [
+      "−33/65",
+      "56/65",
+      "−16/65",
+      "63/65"
+    ],
+    "correctIndex": 3,
+    "explanation": "sin A cos B + cos A sin B."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions and Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If sin A = 8/17 and cos B = 3/5, with A and B acute, then sin(A + B) equals",
+    "options": [
+      "84/85",
+      "−36/85",
+      "77/85",
+      "13/85"
+    ],
+    "correctIndex": 0,
+    "explanation": "sin A cos B + cos A sin B."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions and Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If sin A = 5/13 and cos B = 4/5, with A and B acute, then sin(A + B) equals",
+    "options": [
+      "−16/65",
+      "56/65",
+      "63/65",
+      "33/65"
+    ],
+    "correctIndex": 1,
+    "explanation": "sin A cos B + cos A sin B."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bag has 3 red and 5 blue balls. 2 balls are drawn at random. The probability that all are of the same colour is",
+    "options": [
+      "3/28",
+      "13/28",
+      "17/32",
+      "15/28"
+    ],
+    "correctIndex": 1,
+    "explanation": "(ʳCₙ + ᵇCₙ)/ᵗᵒᵗCₙ without replacement."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bag has 4 red and 4 blue balls. 3 balls are drawn at random. The probability that all are of the same colour is",
+    "options": [
+      "1/7",
+      "1/14",
+      "1/4",
+      "6/7"
+    ],
+    "correctIndex": 0,
+    "explanation": "(ʳCₙ + ᵇCₙ)/ᵗᵒᵗCₙ without replacement."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bag has 6 red and 4 blue balls. 3 balls are drawn at random. The probability that all are of the same colour is",
+    "options": [
+      "1/6",
+      "7/25",
+      "4/5",
+      "1/5"
+    ],
+    "correctIndex": 3,
+    "explanation": "(ʳCₙ + ᵇCₙ)/ᵗᵒᵗCₙ without replacement."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a binomial variable with n = 10 and p = 1/2, the variance is",
+    "options": [
+      "5",
+      "√10/2",
+      "5/2",
+      "7/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "npq."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a binomial variable with n = 12 and p = 1/3, the variance is",
+    "options": [
+      "4",
+      "4/3",
+      "8/3",
+      "2√6/3"
+    ],
+    "correctIndex": 2,
+    "explanation": "npq."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a binomial variable with n = 20 and p = 1/4, the variance is",
+    "options": [
+      "5",
+      "15/4",
+      "5/4",
+      "√15/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "npq."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a binomial variable with n = 9 and p = 2/3, the variance is",
+    "options": [
+      "6",
+      "4",
+      "√2",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "npq."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area bounded by the curve y = (x − 1)(4 − x) and the x-axis is",
+    "options": [
+      "9",
+      "9/4",
+      "11/2",
+      "9/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ₐᵇ (x − a)(b − x) dx = (b − a)³/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area bounded by the curve y = (x − 2)(3 − x) and the x-axis is",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/2",
+      "1/12"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ₐᵇ (x − a)(b − x) dx = (b − a)³/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area bounded by the curve y = (x + 1)(3 − x) and the x-axis is",
+    "options": [
+      "64/3",
+      "8",
+      "16/3",
+      "32/3"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ₐᵇ (x − a)(b − x) dx = (b − a)³/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area bounded by the curve y = x(6 − x) and the x-axis is",
+    "options": [
+      "72",
+      "18",
+      "37",
+      "36"
+    ],
+    "correctIndex": 3,
+    "explanation": "∫ₐᵇ (x − a)(b − x) dx = (b − a)³/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the smaller region cut from the circle x² + y² = 4 by the line x + y = 2 is",
+    "options": [
+      "π",
+      "2(π − 2)",
+      "2",
+      "(π − 2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Quarter disc minus right triangle: r²(π − 2)/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the smaller region cut from the circle x² + y² = 9 by the line x + y = 3 is",
+    "options": [
+      "(9/4)π",
+      "(9/2)(π − 2)",
+      "(9/4)(π − 2)",
+      "9/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Quarter disc minus right triangle: r²(π − 2)/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the smaller region cut from the circle x² + y² = 16 by the line x + y = 4 is",
+    "options": [
+      "4π",
+      "8(π − 2)",
+      "4(π − 2)",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Quarter disc minus right triangle: r²(π − 2)/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the smaller region cut from the circle x² + y² = 25 by the line x + y = 5 is",
+    "options": [
+      "(25/4)π",
+      "(25/2)(π − 2)",
+      "(25/4)(π − 2)",
+      "25/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Quarter disc minus right triangle: r²(π − 2)/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area enclosed by y = √x and y = x",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Meet at x = k²: ∫(√x − x/k) dx = k³/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area enclosed by y = √x and y = x/2",
+    "options": [
+      "8/3",
+      "4",
+      "16/3",
+      "4/3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Meet at x = k²: ∫(√x − x/k) dx = k³/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area enclosed by y = √x and y = x/3",
+    "options": [
+      "9",
+      "9/2",
+      "27/2",
+      "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meet at x = k²: ∫(√x − x/k) dx = k³/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the region bounded by the ellipse x²/4 + y²/1 = 1 in the first quadrant is",
+    "options": [
+      "2π",
+      "π",
+      "1",
+      "π/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "πab/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the region bounded by the ellipse x²/9 + y²/4 = 1 in the first quadrant is",
+    "options": [
+      "6π",
+      "3π",
+      "3",
+      "3π/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "πab/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the region bounded by the ellipse x²/16 + y²/9 = 1 in the first quadrant is",
+    "options": [
+      "3π",
+      "12π",
+      "6π",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "πab/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the region bounded by the ellipse x²/25 + y²/4 = 1 in the first quadrant is",
+    "options": [
+      "10π",
+      "5π/2",
+      "5π",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "πab/4."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area bounded by y = sin x and the x-axis between x = 0 and x = 2π is",
+    "options": [
+      "4",
+      "0",
+      "2",
+      "2π"
+    ],
+    "correctIndex": 0,
+    "explanation": "Area takes |sin x|; the signed integral 0 is the trap."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area between y = eˣ and y = 1 + x from x = 0 to x = 1 is",
+    "options": [
+      "e − 5/2",
+      "e − 3/2",
+      "e − 2",
+      "5/2 − e"
+    ],
+    "correctIndex": 0,
+    "explanation": "eˣ ≥ 1 + x; ∫(eˣ − 1 − x) dx."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area bounded by y = ln x, the y-axis, y = 0 and y = 1 is",
+    "options": [
+      "e − 1",
+      "1",
+      "e",
+      "e + 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "∫₀¹ eʸ dy."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The area bounded by y = |x − 2|, x = 0, x = 4 and the x-axis is ____.",
+    "answers": [
+      "4"
+    ],
+    "explanation": "Two triangles of area 2 each.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The area enclosed by |x| + |y| = 3 is ____.",
+    "answers": [
+      "18"
+    ],
+    "explanation": "Square with diagonals 6: d²/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of cos(tan⁻¹(3/4)) is",
+    "options": [
+      "3/5",
+      "4/5",
+      "4/3",
+      "5/4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Right triangle with sides 3, 4, 5."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of cos(tan⁻¹(5/12)) is",
+    "options": [
+      "5/13",
+      "12/5",
+      "13/12",
+      "12/13"
+    ],
+    "correctIndex": 3,
+    "explanation": "Right triangle with sides 5, 12, 13."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of sin(2 tan⁻¹(5/12)) is",
+    "options": [
+      "10/13",
+      "120/169",
+      "5/6",
+      "119/169"
+    ],
+    "correctIndex": 1,
+    "explanation": "sin 2θ = 2tan θ/(1 + tan²θ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of cos(tan⁻¹(8/15)) is",
+    "options": [
+      "8/17",
+      "15/8",
+      "15/17",
+      "17/15"
+    ],
+    "correctIndex": 2,
+    "explanation": "Right triangle with sides 8, 15, 17."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of sin(2 tan⁻¹(8/15)) is",
+    "options": [
+      "240/289",
+      "16/17",
+      "16/15",
+      "161/289"
+    ],
+    "correctIndex": 0,
+    "explanation": "sin 2θ = 2tan θ/(1 + tan²θ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of cos(tan⁻¹(7/24)) is",
+    "options": [
+      "7/25",
+      "24/7",
+      "24/25",
+      "25/24"
+    ],
+    "correctIndex": 2,
+    "explanation": "Right triangle with sides 7, 24, 25."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of sin(2 tan⁻¹(7/24)) is",
+    "options": [
+      "336/625",
+      "14/25",
+      "7/12",
+      "527/625"
+    ],
+    "correctIndex": 0,
+    "explanation": "sin 2θ = 2tan θ/(1 + tan²θ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "tan(2 tan⁻¹(1/2)) equals",
+    "options": [
+      "1",
+      "4/5",
+      "4/3",
+      "3/4"
+    ],
+    "correctIndex": 2,
+    "explanation": "tan 2θ = 2t/(1 − t²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "tan(2 tan⁻¹(2/3)) equals",
+    "options": [
+      "12/5",
+      "4/3",
+      "12/13",
+      "5/12"
+    ],
+    "correctIndex": 0,
+    "explanation": "tan 2θ = 2t/(1 − t²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "tan(2 tan⁻¹(1/5)) equals",
+    "options": [
+      "2/5",
+      "5/13",
+      "12/5",
+      "5/12"
+    ],
+    "correctIndex": 3,
+    "explanation": "tan 2θ = 2t/(1 − t²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If tan⁻¹x + tan⁻¹y + tan⁻¹z = π, then",
+    "options": [
+      "xy + yz + zx = 1",
+      "x + y + z = 0",
+      "xyz = 1",
+      "x + y + z = xyz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Numerator of tan(sum) is x + y + z − xyz = 0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If 3 sin⁻¹(2x/(1 + x²)) − 4 cos⁻¹((1 − x²)/(1 + x²)) + 2 tan⁻¹(2x/(1 − x²)) = π/3 for 0 < x < 1, then x equals",
+    "options": [
+      "√3",
+      "1",
+      "1/√3",
+      "1/3"
+    ],
+    "correctIndex": 2,
+    "explanation": "All three reduce to 2 tan⁻¹x: 6θ − 8θ + 4θ = π/3 → θ = π/6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The principal value of sin⁻¹(sin(2π/3)) + cos⁻¹(cos(4π/3)) is",
+    "options": [
+      "π",
+      "2π",
+      "4π/3",
+      "π/3"
+    ],
+    "correctIndex": 0,
+    "explanation": "π/3 + 2π/3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ⁿCᵣ + ⁿCᵣ₊₁ with n = 10, r = 3 equals",
+    "options": [
+      "330",
+      "420",
+      "165",
+      "495"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pascal: ⁿ⁺¹Cᵣ₊₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ⁿCᵣ + ⁿCᵣ₊₁ with n = 12, r = 4 equals",
+    "options": [
+      "1584",
+      "715",
+      "2002",
+      "1287"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pascal: ⁿ⁺¹Cᵣ₊₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ⁿCᵣ + ⁿCᵣ₊₁ with n = 15, r = 5 equals",
+    "options": [
+      "10010",
+      "4368",
+      "12376",
+      "8008"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pascal: ⁿ⁺¹Cᵣ₊₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ⁿCᵣ + ⁿCᵣ₊₁ with n = 9, r = 2 equals",
+    "options": [
+      "168",
+      "45",
+      "120",
+      "165"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pascal: ⁿ⁺¹Cᵣ₊₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The coefficient of the middle term in the expansion of (1 + x)^12 is ____.",
+    "answers": [
+      "924"
+    ],
+    "explanation": "Term T_{n+1} with coefficient ²ⁿCₙ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The coefficient of the middle term in the expansion of (1 + x)^14 is ____.",
+    "answers": [
+      "3432"
+    ],
+    "explanation": "Term T_{n+1} with coefficient ²ⁿCₙ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The coefficient of the middle term in the expansion of (1 + x)^16 is ____.",
+    "answers": [
+      "12870"
+    ],
+    "explanation": "Term T_{n+1} with coefficient ²ⁿCₙ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The coefficient of the middle term in the expansion of (1 + x)^20 is ____.",
+    "answers": [
+      "184756"
+    ],
+    "explanation": "Term T_{n+1} with coefficient ²ⁿCₙ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sum of the coefficients of the even powers of x in (1 + x)^5 is",
+    "options": [
+      "32",
+      "16",
+      "64",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": "Half of 2ⁿ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sum of the coefficients of the even powers of x in (1 + x)^6 is",
+    "options": [
+      "64",
+      "128",
+      "16",
+      "32"
+    ],
+    "correctIndex": 3,
+    "explanation": "Half of 2ⁿ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The remainder when 2^100 is divided by 7 is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "Write the base as (multiple ± 1) and expand.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The remainder when 3^50 is divided by 8 is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "Write the base as (multiple ± 1) and expand.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The remainder when 7^41 is divided by 48 is ____.",
+    "answers": [
+      "7"
+    ],
+    "explanation": "Write the base as (multiple ± 1) and expand.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The remainder when 5^99 is divided by 13 is ____.",
+    "answers": [
+      "8"
+    ],
+    "explanation": "Write the base as (multiple ± 1) and expand.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Length of the chord intercepted by the circle (x − 1)² + (y − 2)² = 25 on the line 3x + 4y + 4 = 0 is",
+    "options": [
+      "4",
+      "8",
+      "2√34",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "2√(r² − p²), p = distance of centre from the line."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Length of the chord intercepted by the circle x² + y² = 25 on the line x + y − 2 = 0 is",
+    "options": [
+      "2√23",
+      "√23",
+      "6√3",
+      "4√23"
+    ],
+    "correctIndex": 0,
+    "explanation": "2√(r² − p²), p = distance of centre from the line."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Length of the chord intercepted by the circle (x + 1)² + (y − 3)² = 16 on the line x − y = 0 is",
+    "options": [
+      "2√2",
+      "4√6",
+      "8√2",
+      "4√2"
+    ],
+    "correctIndex": 3,
+    "explanation": "2√(r² − p²), p = distance of centre from the line."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two circles of radii 3 and 4 have centres 5 apart. The length of their common chord is",
+    "options": [
+      "12/5",
+      "24/7",
+      "24/5",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Here r₁² + r₂² = d²: the circles are orthogonal and the half-chord is r₁r₂/d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two circles of radii 5 and 12 have centres 13 apart. The length of their common chord is",
+    "options": [
+      "120/13",
+      "60/13",
+      "120/17",
+      "13"
+    ],
+    "correctIndex": 0,
+    "explanation": "Here r₁² + r₂² = d²: the circles are orthogonal and the half-chord is r₁r₂/d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two circles of radii 6 and 8 have centres 10 apart. The length of their common chord is",
+    "options": [
+      "48/5",
+      "24/5",
+      "48/7",
+      "10"
+    ],
+    "correctIndex": 0,
+    "explanation": "Here r₁² + r₂² = d²: the circles are orthogonal and the half-chord is r₁r₂/d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two circles of radii 8 and 15 have centres 17 apart. The length of their common chord is",
+    "options": [
+      "120/17",
+      "240/23",
+      "240/17",
+      "17"
+    ],
+    "correctIndex": 2,
+    "explanation": "Here r₁² + r₂² = d²: the circles are orthogonal and the half-chord is r₁r₂/d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The power of the point (6, 7) with respect to x² + y² − 4x − 6y + 4 = 0 is ____.",
+    "answers": [
+      "23"
+    ],
+    "explanation": "S₁ = x₁² + y₁² + 2gx₁ + 2fy₁ + c.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The power of the point (4, 3) with respect to x² + y² + 2x − 4y − 4 = 0 is ____.",
+    "answers": [
+      "17"
+    ],
+    "explanation": "S₁ = x₁² + y₁² + 2gx₁ + 2fy₁ + c.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The power of the point (0, 5) with respect to x² + y² − 6x + 2y + 1 = 0 is ____.",
+    "answers": [
+      "36"
+    ],
+    "explanation": "S₁ = x₁² + y₁² + 2gx₁ + 2fy₁ + c.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The equation of the circle concentric with x² + y² − 4x + 6y − 3 = 0 and of double its area is",
+    "options": [
+      "x² + y² − 4x + 6y − 19 = 0",
+      "x² + y² − 4x + 6y − 35 = 0",
+      "x² + y² − 4x + 6y − 13 = 0",
+      "x² + y² − 8x + 12y − 3 = 0"
+    ],
+    "correctIndex": 0,
+    "explanation": "r² = 16 → 32 = 4 + 9 − c."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The locus of the centre of a circle that touches the x-axis and passes through (0, 2) is",
+    "options": [
+      "y² = 4(x − 1)",
+      "x² = 4y",
+      "x² = 4(y − 1)",
+      "x² + y² = 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "√(h² + (k − 2)²) = |k|."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Circles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The radical axis of x² + y² − 4x − 2y + 1 = 0 and x² + y² + 2x + 4y − 3 = 0 is",
+    "options": [
+      "x + y = 0",
+      "6x + 6y + 4 = 0",
+      "3x − 3y − 2 = 0",
+      "3x + 3y − 2 = 0"
+    ],
+    "correctIndex": 3,
+    "explanation": "S₁ − S₂ = −6x − 6y + 4 = 0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If y = e^{2x} sin 3x, then y″(0) equals",
+    "options": [
+      "6",
+      "21",
+      "12",
+      "−5"
+    ],
+    "correctIndex": 2,
+    "explanation": "y″ = e^{ax}[(a² − b²)sin bx + 2ab cos bx]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If y = e^{3x} sin x, then y″(0) equals",
+    "options": [
+      "3",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "y″ = e^{ax}[(a² − b²)sin bx + 2ab cos bx]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If y = e^{x} sin 4x, then y″(0) equals",
+    "options": [
+      "4",
+      "24",
+      "−15",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "y″ = e^{ax}[(a² − b²)sin bx + 2ab cos bx]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If y = e^{4x} sin 5x, then y″(0) equals",
+    "options": [
+      "20",
+      "65",
+      "40",
+      "−9"
+    ],
+    "correctIndex": 2,
+    "explanation": "y″ = e^{ax}[(a² − b²)sin bx + 2ab cos bx]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If y = x^3 ln x, then d^4y/dx^4 at x = 1 equals ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "Dⁿ⁺¹(xⁿ ln x) = n!/x.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If y = x^4 ln x, then d^5y/dx^5 at x = 1 equals ____.",
+    "answers": [
+      "24"
+    ],
+    "explanation": "Dⁿ⁺¹(xⁿ ln x) = n!/x.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If y = x^5 ln x, then d^6y/dx^6 at x = 1 equals ____.",
+    "answers": [
+      "120"
+    ],
+    "explanation": "Dⁿ⁺¹(xⁿ ln x) = n!/x.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If y = (xˣ)^2, then dy/dx at x = 1 equals",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "ln y = a x ln x → y′/y = a(1 + ln x)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If y = (xˣ)^3, then dy/dx at x = 1 equals",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "ln y = a x ln x → y′/y = a(1 + ln x)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If y = (xˣ)^5, then dy/dx at x = 1 equals",
+    "options": [
+      "1",
+      "6",
+      "5",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "ln y = a x ln x → y′/y = a(1 + ln x)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For x = 2 cos t, y = 3 sin t, dy/dx at t = π/4 is",
+    "options": [
+      "3/2",
+      "2/3",
+      "−2/3",
+      "−3/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "dy/dx = −(b/a) cot t."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For x = 2 cos t, y = 3 sin t, d²y/dx² at t = π/2 is",
+    "options": [
+      "3/4",
+      "−3/4",
+      "−3/2",
+      "3/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "d²y/dx² = −b/(a² sin³t)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For x = 3 cos t, y = 4 sin t, dy/dx at t = π/4 is",
+    "options": [
+      "4/3",
+      "3/4",
+      "−3/4",
+      "−4/3"
+    ],
+    "correctIndex": 3,
+    "explanation": "dy/dx = −(b/a) cot t."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For x = 3 cos t, y = 4 sin t, d²y/dx² at t = π/2 is",
+    "options": [
+      "4/9",
+      "−4/9",
+      "−4/3",
+      "4/3"
+    ],
+    "correctIndex": 1,
+    "explanation": "d²y/dx² = −b/(a² sin³t)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For x = 5 cos t, y = 12 sin t, dy/dx at t = π/4 is",
+    "options": [
+      "12/5",
+      "−12/5",
+      "5/12",
+      "−5/12"
+    ],
+    "correctIndex": 1,
+    "explanation": "dy/dx = −(b/a) cot t."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differentiation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For x = 5 cos t, y = 12 sin t, d²y/dx² at t = π/2 is",
+    "options": [
+      "12/25",
+      "−12/25",
+      "−12/5",
+      "12/5"
+    ],
+    "correctIndex": 1,
+    "explanation": "d²y/dx² = −b/(a² sin³t)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/(x² + 9) equals",
+    "options": [
+      "tan⁻¹(x/3) + C",
+      "3 tan⁻¹(x/3) + C",
+      "(1/3) tan⁻¹(3x) + C",
+      "(1/3) tan⁻¹(x/3) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "(1/a) tan⁻¹(x/a)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/(x² + 25) equals",
+    "options": [
+      "tan⁻¹(x/5) + C",
+      "5 tan⁻¹(x/5) + C",
+      "(1/5) tan⁻¹(x/5) + C",
+      "(1/5) tan⁻¹(5x) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "(1/a) tan⁻¹(x/a)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/(x² + 16) equals",
+    "options": [
+      "tan⁻¹(x/4) + C",
+      "4 tan⁻¹(x/4) + C",
+      "(1/4) tan⁻¹(4x) + C",
+      "(1/4) tan⁻¹(x/4) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "(1/a) tan⁻¹(x/a)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/((x − 1)(x − 2)) equals",
+    "options": [
+      "ln|(x − 2)/(x − 1)| + C",
+      "ln|(x − 1)/(x − 2)| + C",
+      "ln|(x − 1)(x − 2)| + C",
+      "(1/3) ln|(x − 2)/(x − 1)| + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Partial fractions."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/((x − 2)(x − 3)) equals",
+    "options": [
+      "ln|(x − 2)/(x − 3)| + C",
+      "ln|(x − 2)(x − 3)| + C",
+      "(1/5) ln|(x − 3)/(x − 2)| + C",
+      "ln|(x − 3)/(x − 2)| + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Partial fractions."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/((x − 1)(x − 3)) equals",
+    "options": [
+      "(1/2) ln|(x − 1)/(x − 3)| + C",
+      "ln|(x − 1)(x − 3)| + C",
+      "(1/2) ln|(x − 3)/(x − 1)| + C",
+      "(1/4) ln|(x − 3)/(x − 1)| + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Partial fractions."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/((x − 3)(x − 5)) equals",
+    "options": [
+      "(1/2) ln|(x − 3)/(x − 5)| + C",
+      "ln|(x − 3)(x − 5)| + C",
+      "(1/2) ln|(x − 5)/(x − 3)| + C",
+      "(1/8) ln|(x − 5)/(x − 3)| + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Partial fractions."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ e^{2x} sin x dx equals",
+    "options": [
+      "e^{2x}(2 sin x − cos x)/5 + C",
+      "e^{2x}(2 sin x + cos x)/5 + C",
+      "e^{2x}(sin x − 2 cos x)/5 + C",
+      "e^{2x}(2 sin x − cos x)/3 + C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard e^{ax} sin bx result."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ e^{3x} sin x dx equals",
+    "options": [
+      "e^{3x}(3 sin x + cos x)/10 + C",
+      "e^{3x}(sin x − 3 cos x)/10 + C",
+      "e^{3x}(3 sin x − cos x)/10 + C",
+      "e^{3x}(3 sin x − cos x)/8 + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard e^{ax} sin bx result."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ e^{4x} sin x dx equals",
+    "options": [
+      "e^{4x}(4 sin x + cos x)/17 + C",
+      "e^{4x}(sin x − 4 cos x)/17 + C",
+      "e^{4x}(4 sin x − cos x)/17 + C",
+      "e^{4x}(4 sin x − cos x)/15 + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard e^{ax} sin bx result."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ tan⁻¹x dx equals",
+    "options": [
+      "x tan⁻¹x + (1/2) ln(1 + x²) + C",
+      "1/(1 + x²) + C",
+      "x tan⁻¹x − ln(1 + x²) + C",
+      "x tan⁻¹x − (1/2) ln(1 + x²) + C"
+    ],
+    "correctIndex": 3,
+    "explanation": "By parts with 1 as second function."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ x/√(x² + 1) dx equals",
+    "options": [
+      "2√(x² + 1) + C",
+      "(1/2)√(x² + 1) + C",
+      "√(x² + 1) + C",
+      "ln(x + √(x² + 1)) + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "u = x² + 1."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/√(x² + 1) equals",
+    "options": [
+      "√(x² + 1) + C",
+      "sin⁻¹x + C",
+      "ln|x + √(x² + 1)| + C",
+      "ln|x − √(x² + 1)| + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard form."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ tan²x sec²x dx equals",
+    "options": [
+      "(sec³x)/3 + C",
+      "(tan³x)/3 + C",
+      "tan x − x + C",
+      "(tan²x)/2 + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "u = tan x."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Indefinite Integrals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "∫ dx/(x (ln x)²) equals",
+    "options": [
+      "ln(ln x) + C",
+      "−1/ln x + C",
+      "1/ln x + C",
+      "(ln x)³/3 + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "u = ln x."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A quantity grows as dN/dt = kN and becomes 2 times its initial value in 3 h. Time to become 8 times is",
+    "options": [
+      "9",
+      "12",
+      "24",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "N = N₀ k^{t/T}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A quantity grows as dN/dt = kN and becomes 3 times its initial value in 2 h. Time to become 27 times is",
+    "options": [
+      "18",
+      "6",
+      "54",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "N = N₀ k^{t/T}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A quantity grows as dN/dt = kN and becomes 2 times its initial value in 5 h. Time to become 8 times is",
+    "options": [
+      "20",
+      "40",
+      "10",
+      "15"
+    ],
+    "correctIndex": 3,
+    "explanation": "N = N₀ k^{t/T}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The general solution of dy/dx = (1 + y²) is",
+    "options": [
+      "y = tan(x) only",
+      "tan⁻¹y = x + C",
+      "y = x + x³/3 + C",
+      "ln(1 + y²) = x + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Separate variables."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The general solution of dy/dx = 2(1 + y²) is",
+    "options": [
+      "y = tan(2x) only",
+      "tan⁻¹y = x/2 + C",
+      "tan⁻¹y = 2x + C",
+      "ln(1 + y²) = 2x + C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Separate variables."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The general solution of dy/dx = 3(1 + y²) is",
+    "options": [
+      "y = tan(3x) only",
+      "tan⁻¹y = 3x + C",
+      "tan⁻¹y = x/3 + C",
+      "ln(1 + y²) = 3x + C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Separate variables."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If x dy/dx + y = x² and y(1) = 2, then y(2) equals",
+    "options": [
+      "13/3",
+      "8/3",
+      "13/6",
+      "19/6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Integrating factor x^1."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If x dy/dx + 2y = x² and y(1) = 3, then y(2) equals",
+    "options": [
+      "27/8",
+      "27/16",
+      "2",
+      "35/16"
+    ],
+    "correctIndex": 1,
+    "explanation": "Integrating factor x^2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If x dy/dx + 3y = x² and y(1) = 1, then y(2) equals",
+    "options": [
+      "9/10",
+      "9/5",
+      "8/5",
+      "7/5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Integrating factor x^3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The order of the differential equation of all parabolas with axis parallel to the y-axis is",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "y = ax² + bx + c has three constants."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The differential equation of the family y = A cos 2x + B sin 2x is",
+    "options": [
+      "y″ − 4y = 0",
+      "y″ + 2y = 0",
+      "y′ + 4y = 0",
+      "y″ + 4y = 0"
+    ],
+    "correctIndex": 3,
+    "explanation": "Differentiate twice."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The curve whose subnormal is constant (= a) at every point is",
+    "options": [
+      "a parabola",
+      "a circle",
+      "an ellipse",
+      "a straight line"
+    ],
+    "correctIndex": 0,
+    "explanation": "y dy/dx = a → y² = 2ax + C."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The integrating factor of (1 + x²) dy/dx + 2xy = 4x² is",
+    "options": [
+      "e^{x²}",
+      "1 + x²",
+      "2x",
+      "1/(1 + x²)"
+    ],
+    "correctIndex": 1,
+    "explanation": "P = 2x/(1 + x²): e^{∫P} = 1 + x²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the triangle with vertices (1, 0, 0), (0, 1, 0), (0, 0, 1) is",
+    "options": [
+      "√3",
+      "3/2",
+      "√3/4",
+      "√3/2"
+    ],
+    "correctIndex": 3,
+    "explanation": "½|AB × AC|."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the triangle with vertices (2, 0, 0), (0, 3, 0), (0, 0, 6) is",
+    "options": [
+      "3√14",
+      "6√14",
+      "252",
+      "3√14/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "½|AB × AC|."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Area of the triangle with vertices (1, 2, 3), (2, 3, 1), (3, 1, 2) is",
+    "options": [
+      "3√3/2",
+      "3√3",
+      "27/2",
+      "3√3/4"
+    ],
+    "correctIndex": 0,
+    "explanation": "½|AB × AC|."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Distance between (2, −1, 4) and (5, 3, 4) is",
+    "options": [
+      "25",
+      "5",
+      "7",
+      "5/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "√(Σ(Δx)²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Distance between (0, 0, 0) and (2, 3, 6) is",
+    "options": [
+      "7",
+      "49",
+      "11",
+      "7/2"
+    ],
+    "correctIndex": 0,
+    "explanation": "√(Σ(Δx)²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Distance between (−1, 2, 1) and (1, 4, 2) is",
+    "options": [
+      "9",
+      "5",
+      "3",
+      "3/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "√(Σ(Δx)²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The direction cosines of the line with direction ratios 1, 2, 2 are",
+    "options": [
+      "(1, 2, 2)",
+      "(1/5, 2/5, 2/5)",
+      "(1/3, 2/3, 2/3)",
+      "(1/9, 2/9, 2/9)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Divide by √(a² + b² + c²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The direction cosines of the line with direction ratios 2, 3, 6 are",
+    "options": [
+      "(2, 3, 6)",
+      "(2/11, 3/11, 6/11)",
+      "(2/49, 3/49, 6/49)",
+      "(2/7, 3/7, 6/7)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Divide by √(a² + b² + c²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The direction cosines of the line with direction ratios 1, −4, 8 are",
+    "options": [
+      "(1/9, −4/9, 8/9)",
+      "(1, −4, 8)",
+      "(1/13, −4/13, 8/13)",
+      "(1/81, −4/81, 8/81)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Divide by √(a² + b² + c²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The direction cosines of the line with direction ratios 4, 4, 7 are",
+    "options": [
+      "(4/9, 4/9, 7/9)",
+      "(4, 4, 7)",
+      "(4/15, 4/15, 7/15)",
+      "(4/81, 4/81, 7/81)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Divide by √(a² + b² + c²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The plane through (2, 1, −1) perpendicular to the line joining (1, 0, 2) and (3, 4, 1) is",
+    "options": [
+      "2x + 4y − z = 9",
+      "2x + 4y − z = 7",
+      "x + 2y − z = 5",
+      "2x + 4y + z = 7"
+    ],
+    "correctIndex": 0,
+    "explanation": "Normal (2, 4, −1): 4 + 4 + 1 = 9."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The lines (x − 1)/2 = (y − 2)/3 = (z − 3)/4 and (x − 2)/3 = (y − 4)/4 = (z − 5)/5 are",
+    "options": [
+      "intersecting",
+      "parallel",
+      "coincident",
+      "skew"
+    ],
+    "correctIndex": 3,
+    "explanation": "Directions not parallel and [a₂ − a₁, b₁, b₂] = 1 ≠ 0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The distance of the origin from the plane through (1, 1, 1) perpendicular to the vector (2, 2, 1) is",
+    "options": [
+      "5",
+      "5/9",
+      "5/3",
+      "√3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Plane 2x + 2y + z = 5: 5/3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The mean of 20 observations was found to be 10. Later it was found that one observation was recorded as 12 instead of 8. The correct mean is",
+    "options": [
+      "51/5",
+      "186/19",
+      "10",
+      "49/5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Correct total = old total − wrong + right."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The mean of 25 observations was found to be 40. Later it was found that one observation was recorded as 50 instead of 25. The correct mean is",
+    "options": [
+      "41",
+      "935/24",
+      "40",
+      "39"
+    ],
+    "correctIndex": 3,
+    "explanation": "Correct total = old total − wrong + right."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The mean of 10 observations was found to be 15. Later it was found that one observation was recorded as 20 instead of 10. The correct mean is",
+    "options": [
+      "16",
+      "14",
+      "125/9",
+      "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "Correct total = old total − wrong + right."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The mean of 40 observations was found to be 30. Later it was found that one observation was recorded as 45 instead of 15. The correct mean is",
+    "options": [
+      "117/4",
+      "123/4",
+      "380/13",
+      "30"
+    ],
+    "correctIndex": 0,
+    "explanation": "Correct total = old total − wrong + right."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two independent events have probabilities 1/2 and 1/3. The probability that exactly one occurs is",
+    "options": [
+      "5/6",
+      "1/3",
+      "1/2",
+      "3/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "P(A)P(B′) + P(A′)P(B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two independent events have probabilities 2/5 and 1/4. The probability that exactly one occurs is",
+    "options": [
+      "13/20",
+      "9/10",
+      "3/10",
+      "9/20"
+    ],
+    "correctIndex": 3,
+    "explanation": "P(A)P(B′) + P(A′)P(B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two independent events have probabilities 3/4 and 2/3. The probability that exactly one occurs is",
+    "options": [
+      "17/12",
+      "1/2",
+      "1/4",
+      "5/12"
+    ],
+    "correctIndex": 3,
+    "explanation": "P(A)P(B′) + P(A′)P(B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two independent events have probabilities 1/3 and 1/6. The probability that exactly one occurs is",
+    "options": [
+      "1/2",
+      "17/18",
+      "7/18",
+      "5/18"
+    ],
+    "correctIndex": 2,
+    "explanation": "P(A)P(B′) + P(A′)P(B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "3 letters are put at random into 3 addressed envelopes. The probability that no letter goes into its correct envelope is",
+    "options": [
+      "1/6",
+      "2/3",
+      "1/3",
+      "4/3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Count derangements Dₙ / n!."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "4 letters are put at random into 4 addressed envelopes. The probability that no letter goes into its correct envelope is",
+    "options": [
+      "3/8",
+      "1/24",
+      "3/4",
+      "5/8"
+    ],
+    "correctIndex": 0,
+    "explanation": "Count derangements Dₙ / n!."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "5 letters are put at random into 5 addressed envelopes. The probability that no letter goes into its correct envelope is",
+    "options": [
+      "1/120",
+      "4/5",
+      "19/30",
+      "11/30"
+    ],
+    "correctIndex": 3,
+    "explanation": "Count derangements Dₙ / n!."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a group of 100 students, 60 like tea, 45 like coffee and 25 like both. The number who like neither is",
+    "options": [
+      "80",
+      "35",
+      "21",
+      "20"
+    ],
+    "correctIndex": 3,
+    "explanation": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a group of 200 students, 120 like tea, 90 like coffee and 50 like both. The number who like neither is",
+    "options": [
+      "160",
+      "40",
+      "70",
+      "41"
+    ],
+    "correctIndex": 1,
+    "explanation": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a group of 60 students, 35 like tea, 30 like coffee and 12 like both. The number who like neither is",
+    "options": [
+      "53",
+      "23",
+      "18",
+      "7"
+    ],
+    "correctIndex": 3,
+    "explanation": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a group of 150 students, 80 like tea, 75 like coffee and 40 like both. The number who like neither is",
+    "options": [
+      "35",
+      "115",
+      "40",
+      "36"
+    ],
+    "correctIndex": 0,
+    "explanation": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of reflexive relations on a set with 3 elements is 2^k. The value of k is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "Diagonal pairs fixed; n² − n others free.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of reflexive relations on a set with 4 elements is 2^k. The value of k is ____.",
+    "answers": [
+      "12"
+    ],
+    "explanation": "Diagonal pairs fixed; n² − n others free.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of reflexive relations on a set with 5 elements is 2^k. The value of k is ____.",
+    "answers": [
+      "20"
+    ],
+    "explanation": "Diagonal pairs fixed; n² − n others free.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of onto functions from a set of 3 elements to a set of 2 elements is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "Inclusion–exclusion: Σ(−1)ᵏ ⁿCₖ (n − k)ᵐ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of onto functions from a set of 4 elements to a set of 3 elements is ____.",
+    "answers": [
+      "36"
+    ],
+    "explanation": "Inclusion–exclusion: Σ(−1)ᵏ ⁿCₖ (n − k)ᵐ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of onto functions from a set of 5 elements to a set of 3 elements is ____.",
+    "answers": [
+      "150"
+    ],
+    "explanation": "Inclusion–exclusion: Σ(−1)ᵏ ⁿCₖ (n − k)ᵐ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If f(x) = 2x + 3 and g(x) = x² + 1, then (f ∘ g)(2) − (g ∘ f)(0) equals",
+    "options": [
+      "45",
+      "13",
+      "3",
+      "25"
+    ],
+    "correctIndex": 2,
+    "explanation": "(f∘g)(x) = f(g(x))."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If f(x) = 3x + 5 and g(x) = x² + 1, then (f ∘ g)(2) − (g ∘ f)(0) equals",
+    "options": [
+      "114",
+      "−6",
+      "20",
+      "29"
+    ],
+    "correctIndex": 1,
+    "explanation": "(f∘g)(x) = f(g(x))."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If f(x) = x + 4 and g(x) = x² + 1, then (f ∘ g)(2) − (g ∘ f)(0) equals",
+    "options": [
+      "32",
+      "9",
+      "−8",
+      "13"
+    ],
+    "correctIndex": 2,
+    "explanation": "(f∘g)(x) = f(g(x))."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations and Functions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If f(x) = 4x + 1 and g(x) = x² + 1, then (f ∘ g)(2) − (g ∘ f)(0) equals",
+    "options": [
+      "77",
+      "21",
+      "19",
+      "43"
+    ],
+    "correctIndex": 2,
+    "explanation": "(f∘g)(x) = f(g(x))."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of (1 − i)^8 is",
+    "options": [
+      "−16",
+      "16",
+      "−32",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use polar form r^n (cos nθ + i sin nθ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of (√3 + i)^6 is",
+    "options": [
+      "−64",
+      "64",
+      "8",
+      "−63"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use polar form r^n (cos nθ + i sin nθ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of (1 + √3i)^6 is",
+    "options": [
+      "−64",
+      "64",
+      "−128",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": "Use polar form r^n (cos nθ + i sin nθ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "i + i² + i³ + … + i^18 equals",
+    "options": [
+      "0",
+      "1 + i",
+      "−1 − i",
+      "−1 + i"
+    ],
+    "correctIndex": 3,
+    "explanation": "Groups of four sum to 0; the leftover is i + i²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "i + i² + i³ + … + i^22 equals",
+    "options": [
+      "0",
+      "1 + i",
+      "−1 − i",
+      "−1 + i"
+    ],
+    "correctIndex": 3,
+    "explanation": "Groups of four sum to 0; the leftover is i + i²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "i + i² + i³ + … + i^26 equals",
+    "options": [
+      "−1 + i",
+      "0",
+      "1 + i",
+      "−1 − i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Groups of four sum to 0; the leftover is i + i²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "i + i² + i³ + … + i^30 equals",
+    "options": [
+      "0",
+      "1 + i",
+      "−1 + i",
+      "−1 − i"
+    ],
+    "correctIndex": 2,
+    "explanation": "Groups of four sum to 0; the leftover is i + i²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The roots of x² − 2x + 5 = 0 are",
+    "options": [
+      "1 ± 2i",
+      "−1 ± 2i",
+      "2 ± i",
+      "2 ± 2i"
+    ],
+    "correctIndex": 0,
+    "explanation": "x = [p ± √(p² − 4q)]/2 with a negative discriminant."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The roots of x² − 4x + 13 = 0 are",
+    "options": [
+      "−2 ± 3i",
+      "3 ± 2i",
+      "3 ± 3i",
+      "2 ± 3i"
+    ],
+    "correctIndex": 3,
+    "explanation": "x = [p ± √(p² − 4q)]/2 with a negative discriminant."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The roots of x² − 6x + 10 = 0 are",
+    "options": [
+      "−3 ± i",
+      "1 ± 3i",
+      "4 ± i",
+      "3 ± i"
+    ],
+    "correctIndex": 3,
+    "explanation": "x = [p ± √(p² − 4q)]/2 with a negative discriminant."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The roots of x² − 2x + 2 = 0 are",
+    "options": [
+      "−1 ± i",
+      "1 ± 2i",
+      "2 ± i",
+      "1 ± i"
+    ],
+    "correctIndex": 3,
+    "explanation": "x = [p ± √(p² − 4q)]/2 with a negative discriminant."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The roots of x² − 8x + 25 = 0 are",
+    "options": [
+      "−4 ± 3i",
+      "4 ± 3i",
+      "3 ± 4i",
+      "5 ± 3i"
+    ],
+    "correctIndex": 1,
+    "explanation": "x = [p ± √(p² − 4q)]/2 with a negative discriminant."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sum of the first 6 terms of the GP 2, 6, 18, … is",
+    "options": [
+      "242",
+      "364",
+      "486",
+      "728"
+    ],
+    "correctIndex": 3,
+    "explanation": "a(rⁿ − 1)/(r − 1)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sum of the first 8 terms of the GP 5, 10, 20, … is",
+    "options": [
+      "635",
+      "1275",
+      "425",
+      "640"
+    ],
+    "correctIndex": 1,
+    "explanation": "a(rⁿ − 1)/(r − 1)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sum of the first 5 terms of the GP 1, 4, 16, … is",
+    "options": [
+      "341",
+      "85",
+      "1023/5",
+      "256"
+    ],
+    "correctIndex": 0,
+    "explanation": "a(rⁿ − 1)/(r − 1)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sum of the first 7 terms of the GP 3, −6, 12, … is",
+    "options": [
+      "−63",
+      "387",
+      "192",
+      "129"
+    ],
+    "correctIndex": 3,
+    "explanation": "a(rⁿ − 1)/(r − 1)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If A and G are the arithmetic and geometric means of 4 and 9, then A − G equals",
+    "options": [
+      "13/2",
+      "6",
+      "1/2",
+      "5/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "A − G = (√b − √a)²/2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If A and G are the arithmetic and geometric means of 2 and 8, then A − G equals",
+    "options": [
+      "1",
+      "5",
+      "4",
+      "3"
+    ],
+    "correctIndex": 0,
+    "explanation": "A − G = (√b − √a)²/2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If A and G are the arithmetic and geometric means of 3 and 27, then A − G equals",
+    "options": [
+      "15",
+      "9",
+      "12",
+      "6"
+    ],
+    "correctIndex": 3,
+    "explanation": "A − G = (√b − √a)²/2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The sum 1² + 2² + … + 10² equals ____.",
+    "answers": [
+      "385"
+    ],
+    "explanation": "n(n + 1)(2n + 1)/6.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The sum 1² + 2² + … + 20² equals ____.",
+    "answers": [
+      "2870"
+    ],
+    "explanation": "n(n + 1)(2n + 1)/6.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The sum 1² + 2² + … + 15² equals ____.",
+    "answers": [
+      "1240"
+    ],
+    "explanation": "n(n + 1)(2n + 1)/6.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The sum 1³ + 2³ + … + 10³ equals ____.",
+    "answers": [
+      "3025"
+    ],
+    "explanation": "[n(n + 1)/2]².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The sum 1³ + 2³ + … + 8³ equals ____.",
+    "answers": [
+      "1296"
+    ],
+    "explanation": "[n(n + 1)/2]².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices and Determinants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For A = [2, 1], [3, 4], A² − kA + 5I = O. The value of k is",
+    "options": [
+      "5",
+      "−6",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cayley–Hamilton: A² − (tr A)A + |A|I = O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices and Determinants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For A = [1, −2], [3, 5], A² − kA + 11I = O. The value of k is",
+    "options": [
+      "11",
+      "6",
+      "−6",
+      "5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cayley–Hamilton: A² − (tr A)A + |A|I = O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices and Determinants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For A = [4, 3], [2, 1], A² − kA − 2I = O. The value of k is",
+    "options": [
+      "−2",
+      "−5",
+      "5",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cayley–Hamilton: A² − (tr A)A + |A|I = O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices and Determinants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For A = [3, −1], [2, 2], A² − kA + 8I = O. The value of k is",
+    "options": [
+      "8",
+      "−5",
+      "6",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cayley–Hamilton: A² − (tr A)A + |A|I = O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices and Determinants",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If A = [1, 2; 0, 1], then the (1, 2) entry of A^7 is ____.",
+    "answers": [
+      "14"
+    ],
+    "explanation": "Aⁿ = [1, nk; 0, 1].",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices and Determinants",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If A = [1, 3; 0, 1], then the (1, 2) entry of A^8 is ____.",
+    "answers": [
+      "24"
+    ],
+    "explanation": "Aⁿ = [1, nk; 0, 1].",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices and Determinants",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "If A = [1, 4; 0, 1], then the (1, 2) entry of A^9 is ____.",
+    "answers": [
+      "36"
+    ],
+    "explanation": "Aⁿ = [1, nk; 0, 1].",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of 3-digit numbers with distinct digits that can be formed from the digits 1 to 7 is ____.",
+    "answers": [
+      "210"
+    ],
+    "explanation": "ⁿPᵣ with n = 7.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of 2-digit numbers with distinct digits that can be formed from the digits 1 to 8 is ____.",
+    "answers": [
+      "56"
+    ],
+    "explanation": "ⁿPᵣ with n = 8.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of 3-digit numbers with distinct digits that can be formed from the digits 1 to 9 is ____.",
+    "answers": [
+      "504"
+    ],
+    "explanation": "ⁿPᵣ with n = 9.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of ways 5 people can sit around a round table is ____.",
+    "answers": [
+      "24"
+    ],
+    "explanation": "(n − 1)!.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of ways 6 people can sit around a round table is ____.",
+    "answers": [
+      "120"
+    ],
+    "explanation": "(n − 1)!.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of ways 7 people can sit around a round table is ____.",
+    "answers": [
+      "720"
+    ],
+    "explanation": "(n − 1)!.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The area of the triangle formed by the line x/3 + y/4 = 1 and the coordinate axes is",
+    "options": [
+      "12",
+      "7/2",
+      "6",
+      "3"
+    ],
+    "correctIndex": 2,
+    "explanation": "½ab."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The area of the triangle formed by the line x/5 + y/12 = 1 and the coordinate axes is",
+    "options": [
+      "60",
+      "17/2",
+      "15",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "½ab."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The area of the triangle formed by the line x/6 + y/8 = 1 and the coordinate axes is",
+    "options": [
+      "48",
+      "7",
+      "12",
+      "24"
+    ],
+    "correctIndex": 3,
+    "explanation": "½ab."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The area of the triangle formed by the line x/2 + y/5 = 1 and the coordinate axes is",
+    "options": [
+      "10",
+      "5",
+      "7/2",
+      "5/2"
+    ],
+    "correctIndex": 1,
+    "explanation": "½ab."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The tangent of the acute angle between lines with slopes 1 and 4 is",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "|(m₁ − m₂)/(1 + m₁m₂)|."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The tangent of the acute angle between lines with slopes 2 and −1 is",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "|(m₁ − m₂)/(1 + m₁m₂)|."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The tangent of the acute angle between lines with slopes 1/2 and 3 is",
+    "options": [
+      "5/2",
+      "5",
+      "1",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "|(m₁ − m₂)/(1 + m₁m₂)|."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The mean deviation about the mean of 10, 20, 30, 40, 50 is",
+    "options": [
+      "200",
+      "30",
+      "24",
+      "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "Σ|x − x̄|/n."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The mean deviation about the mean of 6, 8, 10, 12, 14, 16 is",
+    "options": [
+      "3",
+      "35/3",
+      "11",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Σ|x − x̄|/n."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The mean deviation about the mean of 1, 3, 5, 7, 9, 11, 13 is",
+    "options": [
+      "16",
+      "7",
+      "48/7",
+      "24/7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Σ|x − x̄|/n."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions and Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If tan θ = 5/12 and θ lies in the third quadrant, then sin θ + cos θ equals",
+    "options": [
+      "17/13",
+      "7/13",
+      "−17/13",
+      "−7/13"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both sin and cos negative in Q3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions and Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If tan θ = 8/15 and θ lies in the third quadrant, then sin θ + cos θ equals",
+    "options": [
+      "23/17",
+      "−23/17",
+      "7/17",
+      "−7/17"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both sin and cos negative in Q3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions and Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If tan θ = 7/24 and θ lies in the third quadrant, then sin θ + cos θ equals",
+    "options": [
+      "31/25",
+      "17/25",
+      "−17/25",
+      "−31/25"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both sin and cos negative in Q3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions and Equations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If tan θ = 3/4 and θ lies in the third quadrant, then sin θ + cos θ equals",
+    "options": [
+      "−7/5",
+      "7/5",
+      "1/5",
+      "−1/5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both sin and cos negative in Q3."
+  }
+]
