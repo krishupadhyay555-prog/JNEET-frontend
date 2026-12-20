@@ -27,7 +27,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useGoBack } from "../hooks/useGoBack.js";
 import { Link } from "react-router-dom";
-import { ArrowLeft, Palette, LogOut, Check, Trash2, AlertTriangle, Bot, ShieldCheck, KeyRound, Gem, Languages, FileDown, Brain } from "lucide-react";
+import { ArrowLeft, Palette, LogOut, Check, Trash2, AlertTriangle, Bot, ShieldCheck, KeyRound, Gem, Languages, Brain } from "lucide-react";
 import { PlanSettings } from "../components/settings/PlanSettings.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useTheme } from "../context/ThemeContext.jsx";
@@ -223,9 +223,6 @@ export default function Settings() {
           subtitle="Changing your password logs you out of every other device."
         >
           <ChangePasswordSettings />
-        </SectionCard>
-
-        <SectionCard icon={<FileDown size={14} className="text-violet-400" />} title="Your data" subtitle="Download a copy of everything we hold about you.">
         </SectionCard>
 
         {/* Danger zone */}
