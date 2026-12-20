@@ -38,7 +38,7 @@ const FAQ = [
   ["Which AI does the mentor use?", "The mentor's answers are generated with OpenAI's GPT models through the OpenAI API. We add our own teaching rules on top: hints before answers, NCERT first, exam tricks, and strict safety rules. We identify you to OpenAI only with an anonymous ID."],
   ["Can the AI be wrong?", "Yes — any AI can make mistakes. That's why the mentor shows its steps, our question bank is checked by code, and every question has a report button. For anything important, check with your NCERT book or teacher."],
   ["I'm under 18. Can I use it?", "Yes, if you are 13 or older. Mock tests, revision and notes work right away; the AI mentor switches on once a parent or guardian approves it by email. Paid plans for under-18 students are paid by a parent through a link you share."],
-  ["Is my data safe?", "We store your data securely, never sell it, show no ads, and you can download or delete your data any time in Settings. Read our Privacy Policy for details."],
+  ["Is my data safe?", "We store your data securely, never sell it, show no ads, and you can delete your account any time in Settings. Read our Privacy Policy for details."],
   ["Does a paid plan renew automatically?", "No. Plans are prepaid: 1 month, or an exam pass till your exam. When a pass ends you simply return to Free — no surprise charges."],
 ];
 
@@ -156,7 +156,7 @@ export default function Landing() {
         <div className="grid gap-4">
           {[
             [ShieldCheck, "Built for students, including under-18s", "Age check at sign-up. For students under 18, a parent approves the AI mentor by email and can withdraw approval any time."],
-            [Lock, "Your data is yours", "No ads, no selling data. Download or delete your data whenever you want from Settings."],
+            [Lock, "Your data is yours", "No ads, no selling data. Delete your account whenever you want from Settings."],
             [HeartHandshake, "A caring reply when it's hard", "If a message shows stress or distress, the mentor responds with care and points to free help lines like Tele-MANAS (14416)."],
           ].map(([icon, h, p]) => ({ icon, h, p })).map((it) => (
             <div key={it.h} className="bg-white rounded-2xl border border-[#E7E4DD] p-5 flex gap-4">

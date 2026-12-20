@@ -115,7 +115,7 @@ export default function About() {
           <ul className="list-disc pl-5 space-y-2">
             <li>Passwords are stored only as a one-way hash. We can&apos;t read them.</li>
             <li>No ads, and we never sell personal data. The few services we use (hosting, email, payments, captcha, AI) are listed in our <Link to="/privacy" className={link}>Privacy Policy</Link>.</li>
-            <li>You can download your data or delete your account at any time from Settings.</li>
+            <li>You can delete your account at any time from Settings.</li>
             <li>Students aged 13 and above can join. For students under 18, a parent or guardian approves the AI mentor by email and can withdraw that approval at any time.</li>
           </ul>
         </Block>
