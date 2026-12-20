@@ -36,7 +36,7 @@ import WebhookEvent from "../../models/WebhookEvent.js";
 import SeatCounter from "../../models/SeatCounter.js";
 import User from "../../models/User.js";
 import { env } from "../../config/env.js";
-import { getPlan, paymentsEnabled, TIER_RANK, dailyValue, publicCatalog } from "../../config/plans.js";
+import { getPlan, paymentsEnabled, paymentsMode, TIER_RANK, dailyValue, publicCatalog } from "../../config/plans.js";
 import { effectivePlan, planStatus } from "../../utils/plan.js";
 import * as rzp from "./razorpay.js";
 import { sendPaymentReceipt, sendAdminAlert } from "../emailService.js";
@@ -51,6 +51,25 @@ const DUPLICATE_WINDOW_MS = 30 * 60 * 1000;
 const RECONCILE_MIN_AGE_MS = 3 * 60 * 1000;
 const RECONCILE_MAX_AGE_MS = 3 * DAY_MS;
 const SEAT_HOLD_MS = 30 * 60 * 1000;     // an unpaid early-bird order keeps its seat this long
+// Founder rule (20 Dec 2026): a plan the student already has is locked; it can be
+// extended only in the last 7 days before it ends.
+export const EXTEND_WINDOW_DAYS = 7;
+
+/** One place that names the plan and says when it can be extended (UI + server use the same answer). */
+export function planView(user, now = new Date()) {
+  const plan = effectivePlan(user, now);
+  const onPass = plan === "pro" && Boolean(user?.planPassUntil) && new Date(user.planPassUntil).getTime() > now.getTime();
+  const exam = user?.planExam ?? user?.examMode ?? null;
+  const planName = plan === "free" ? "Free" : onPass ? `${exam ?? "Exam"} Pass` : cap(plan);
+  const end = plan !== "free" && user?.planExpiresAt ? new Date(user.planExpiresAt) : null;
+  const extendFrom = end ? new Date(end.getTime() - EXTEND_WINDOW_DAYS * DAY_MS) : null;
+  return { plan, planName, onPass, extendFrom, canExtend: Boolean(extendFrom) && now.getTime() >= extendFrom.getTime() };
+}
+
+/** Name a paid plan from its Payment row ("NEET Pass", not "Pro"). */
+function paidPlanName(doc) {
+  return doc.pass && doc.planAfter === "pro" ? `${doc.exam ?? "Exam"} Pass` : cap(doc.planAfter ?? doc.tier);
+}
 
 function ev(type, source, note = "") {
   return { at: new Date(), type, source, note: String(note).slice(0, 200) };
@@ -182,6 +201,17 @@ export async function startOrder(user, planId, { payer, code = null }) {
       `Your ${plan.label ?? "exam pass"} is already active till ${istDate(user.planPassUntil)}.`);
   }
   // Creator code (Exam Passes only): discount fixed here, never from the browser.
+  // Same plan already active → locked until the last EXTEND_WINDOW_DAYS days (an exam pass
+  // counts as Pro; Elite stays open as an upgrade; a pass is a separate product, above).
+  if (current !== "free" && plan.duration !== "pass" && TIER_RANK[current] === TIER_RANK[plan.tier]) {
+    const v = planView(user, now);
+    if (!v.canExtend) {
+      throw new BillingError(409, "EXTEND_TOO_EARLY", v.extendFrom
+        ? `Your ${v.planName} is active till ${istDate(user.planExpiresAt)}. You can extend your plan from ${istDate(v.extendFrom)}.`
+        : `Your ${v.planName} is already active.`);
+    }
+  }
+
   const { creator, error: codeError } = await resolveCreatorCode(code, base);
   if (codeError) throw new BillingError(codeError.status, codeError.code, codeError.message);
   const off = creator?.discount ?? 0;
@@ -258,7 +288,7 @@ export async function startOrder(user, planId, { payer, code = null }) {
   doc = await Payment.create({
     userId: user._id, payer, planId: plan.id, tier: plan.tier, days: plan.days,
     exam, pass: plan.duration === "pass", passEndsAt: plan.duration === "pass" ? new Date(plan.endsAt) : null,
-    amount: plan.amount, currency: "INR", orderId: order.id, seatHeld,
+    amount: plan.amount, currency: "INR", orderId: order.id, seatHeld, mode: paymentsMode(),
     listAmount, discount: listAmount - plan.amount,
     ...(creator ? { affiliateId: creator.id, affiliateCode: creator.code, commission: { percent: creator.percent } } : {}),
     events: [ev("order_created", payer, [seatHeld ? "early-bird seat held" : "", creator ? `creator code ${creator.code}` : ""].filter(Boolean).join("; "))],
@@ -318,7 +348,13 @@ export async function confirmCheckout({ orderId, paymentId, signature, userId })
   if (p.status !== "captured") {
     throw new BillingError(402, "NOT_CAPTURED", "The payment isn't complete yet. If money was deducted, it will be confirmed automatically within a few minutes.");
   }
-  const applied = await applyPaid(doc._id, { paymentId, method: p.method, email: p.email, source: "checkout" });
+  let applied = await applyPaid(doc._id, { paymentId, method: p.method, email: p.email, source: "checkout" });
+  // The webhook may be applying this same payment right now: wait a moment so the
+  // student sees the new plan instead of the old one.
+  for (let i = 0; i < 6 && applied && !applied.appliedAt; i += 1) {
+    await new Promise((r) => setTimeout(r, 500));
+    applied = await Payment.findById(doc._id);
+  }
   return result(applied);
 }
 
@@ -473,12 +509,22 @@ async function handleRefund(evt) {
   const doc = await Payment.findOne({ paymentId: refund.payment_id });
   if (!doc) return 200;
   if (doc.status === "refunded") return 200;
-  const full = Number(refund.amount) >= doc.amount;
+  const amt = Math.max(0, Number(refund.amount) || 0);
+  // refund.created and refund.processed both arrive for one refund: count each refund id once.
+  const counted = refund.id
+    ? await Payment.findOneAndUpdate({ _id: doc._id, refundIds: { $ne: refund.id } },
+      { $addToSet: { refundIds: refund.id }, $inc: { refundedAmount: amt } }, { returnDocument: "after" })
+    : null;
+  const now = counted ?? (await Payment.findById(doc._id));
+  if (!counted && refund.id) return 200; // this refund was already recorded
+  const full = (now.refundedAmount ?? amt) >= doc.amount;
 
-  await cancelCommission(doc._id, full ? "refunded" : "partly refunded");
   if (!full || !doc.appliedAt) {
-    await Payment.updateOne({ _id: doc._id }, { $set: { flag: "refund" }, $push: { events: ev("refund", "webhook", `${refund.id} ₹${refund.amount / 100}${full ? "" : " (partial)"}`) } });
-    alertFounder("Refund recorded", [`Order ${doc.orderId}: refund ${refund.id} of ₹${refund.amount / 100}.`, full ? "Plan had not been activated." : "Partial refund — the plan was left as it is."]);
+    if (full) await cancelCommission(doc._id, "refunded");
+    else await shrinkCommission(now);
+    await Payment.updateOne({ _id: doc._id }, { $set: { flag: "refund" }, $push: { events: ev("refund", "webhook", `${refund.id} ₹${amt / 100}${full ? "" : " (partial)"}`) } });
+    alertFounder("Refund recorded", [`Order ${doc.orderId}: refund ${refund.id} of ₹${amt / 100} (total refunded ₹${(now.refundedAmount ?? amt) / 100} of ₹${doc.amount / 100}).`,
+      full ? "Plan had not been activated." : "Partial refund — the plan was left as it is (founder rule)."]);
     return 200;
   }
 
@@ -492,6 +538,14 @@ async function handleRefund(evt) {
 
 // Atomically marks a payment refunded (true only for the caller that did
 // it) and gives back its early-bird seat, so refunded seats return to the 500.
+/** Partial refund: the creator earns only on what was kept. */
+async function shrinkCommission(doc) {
+  if (!doc?.affiliateId || doc.commission?.status !== "pending") return;
+  const kept = Math.max(0, doc.amount - (doc.refundedAmount ?? 0));
+  await Payment.updateOne({ _id: doc._id, "commission.status": "pending" },
+    { $set: { "commission.amount": Math.round((kept * (doc.commission.percent ?? 15)) / 100) } });
+}
+
 async function markRefunded(doc, flag, note) {
   const won = await Payment.findOneAndUpdate(
     { _id: doc._id, status: { $ne: "refunded" } },
@@ -524,6 +578,9 @@ async function takeBackPaid(doc) {
       if (doc.pass && doc.periodEnd && (doc.endBefore || doc.planBefore === "free")) {
         const base = doc.endBefore ? Math.max(new Date(doc.endBefore).getTime(), new Date(doc.appliedAt).getTime()) : new Date(doc.appliedAt).getTime();
         backMs = Math.max(0, new Date(doc.periodEnd).getTime() - base);
+        // Upgraded since (e.g. pass → Elite): those Pro days were converted by value, so take back the same value.
+        const paidTier = doc.planAfter ?? doc.tier;
+        if (paidTier !== current && dailyValue(current) > 0) backMs = backMs * (dailyValue(paidTier) / dailyValue(current));
       } else {
         backMs = (doc.amount / dailyValue(current)) * DAY_MS;
       }
@@ -608,7 +665,8 @@ async function sendReceipt(doc) {
     try {
       await sendPaymentReceipt(addr, {
         studentName: user.name,
-        planName: `${cap(doc.planAfter)}${plan ? ` · ${plan.months} month${plan.months > 1 ? "s" : ""}` : ""}`,
+        planName: doc.pass && doc.planAfter === "pro" ? paidPlanName(doc)
+          : `${paidPlanName(doc)}${plan && plan.duration !== "pass" ? ` · ${plan.months} month${plan.months > 1 ? "s" : ""}` : ""}`,
         amount: doc.amount,
         paymentId: doc.paymentId,
         orderId: doc.orderId,
@@ -624,22 +682,24 @@ async function sendReceipt(doc) {
 }
 
 function result(doc) {
-  return { status: doc.status, applied: Boolean(doc.appliedAt), plan: doc.planAfter, expiresAt: doc.periodEnd };
+  return { status: doc.status, applied: Boolean(doc.appliedAt), plan: doc.planAfter, planName: doc.appliedAt ? paidPlanName(doc) : null, expiresAt: doc.periodEnd };
 }
 
 // ── Status for the student ────────────────────────────────────────
 export async function billingSummary(user) {
   const history = await Payment.find({ userId: user._id, status: "paid" })
     .sort({ createdAt: -1 }).limit(20)
-    .select("planId tier amount paymentId paidAt periodEnd payer method appliedAt")
+    .select("planId tier amount paymentId paidAt periodEnd payer method appliedAt exam pass")
     .lean();
   return {
     ...planStatus(user),
+    ...planView(user),
     passUntil: user.planPassUntil ?? null,
     paymentsEnabled: paymentsEnabled(),
     history: history.map((h) => ({
       planId: h.planId, tier: h.tier, amount: h.amount, paymentId: h.paymentId,
       paidAt: h.paidAt, validTill: h.periodEnd, payer: h.payer, method: h.method, active: Boolean(h.appliedAt),
+      name: h.pass ? `${h.exam ?? "Exam"} Pass` : `${cap(h.tier)} · ${h.planId.endsWith("4m") ? "4 months" : "1 month"}`,
     })),
   };
 }
@@ -687,7 +747,7 @@ export async function describeForParent(user) {
   const first = (String(user.name ?? "").trim().split(/\s+/)[0] || "Student").slice(0, 30);
   const catalog = await catalogWithSeats();
   catalog.plans = catalog.plans.filter((p) => !p.exam || p.exam === user.examMode);
-  return { studentFirstName: first, examMode: user.examMode, ...planStatus(user), catalog };
+  return { studentFirstName: first, examMode: user.examMode, ...planStatus(user), ...planView(user), passUntil: user.planPassUntil ?? null, catalog };
 }
 
 // ── helpers ───────────────────────────────────────────────────────

@@ -35,7 +35,7 @@ export function PlanSettings() {
     <div className="space-y-3 text-xs">
       <div className="flex items-center justify-between">
         <span className="text-gray-600">Plan</span>
-        <span className="font-semibold">{NAMES[me.plan]}</span>
+        <span className="font-semibold">{me.planName ?? NAMES[me.plan]}</span>
       </div>
       {me.expiresAt && (
         <div className="flex items-center justify-between">
@@ -50,7 +50,7 @@ export function PlanSettings() {
         </div>
       )}
       <Link to="/plans" className="flex items-center justify-between rounded-xl border border-bg-border px-3 py-2.5 hover:bg-bg-hover transition">
-        <span className="font-medium">{inApp ? "Plan details" : me.plan === "free" ? "See Pro & Elite plans" : "Extend or upgrade · receipts"}</span>
+        <span className="font-medium">{inApp ? "Plan details" : me.plan === "free" ? "See Pro & Elite plans" : me.canExtend ? "Extend your plan · receipts" : "Plan details · receipts"}</span>
         <ChevronRight size={14} className="text-gray-600" />
       </Link>
     </div>

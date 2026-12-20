@@ -17,6 +17,7 @@
 //  Nothing else changed — same props, same behavior, same look.
 // ============================================================
 
+import { planFromUser } from "../utils/planState.js";
 import { useState, useRef, useEffect, useLayoutEffect } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
@@ -160,7 +161,7 @@ export function ProfileMenu() {
               <Gem size={15} className="text-gray-600" />
               {isAppShell() ? "Your plan" : "Plans"}
               <span className="ml-auto text-[10px] font-semibold uppercase tracking-wide text-violet-500">
-                {user?.plan && user.plan !== "free" ? user.plan : "free"}
+                {planFromUser(user).planName}
               </span>
             </button>
             {user?.isAdmin && (

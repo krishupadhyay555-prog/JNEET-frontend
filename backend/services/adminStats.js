@@ -10,6 +10,10 @@
 
 import User from "../models/User.js";
 import Payment from "../models/Payment.js";
+
+// Revenue = real (live-mode) payments only, net of partial refunds.
+const LIVE_PAID = { status: "paid", appliedAt: { $ne: null }, mode: { $ne: "test" } };
+const NET_PAISE = { $subtract: ["$amount", { $ifNull: ["$refundedAmount", 0] }] };
 import TestAttempt from "../models/TestAttempt.js";
 import Question from "../models/Question.js";
 import Chat from "../models/Chat.js";
@@ -81,24 +85,25 @@ export async function buildAdminStats(now = new Date()) {
   ]);
 
   const [
-    payTotals, pay30, payToday, payByPlan, payDaily, payStatus, flagged,
+    payTotals, pay30, payToday, payByPlan, payDaily, payStatus, testPaid, flagged,
   ] = await Promise.all([
-    Payment.aggregate([{ $match: { status: "paid", appliedAt: { $ne: null } } }, { $group: { _id: null, n: { $sum: 1 }, paise: { $sum: "$amount" }, buyers: { $addToSet: "$userId" } } }]),
-    Payment.aggregate([{ $match: { status: "paid", appliedAt: { $ne: null }, paidAt: { $gte: since(30) } } }, { $group: { _id: null, n: { $sum: 1 }, paise: { $sum: "$amount" } } }]),
+    Payment.aggregate([{ $match: { ...LIVE_PAID } }, { $group: { _id: null, n: { $sum: 1 }, paise: { $sum: NET_PAISE }, buyers: { $addToSet: "$userId" } } }]),
+    Payment.aggregate([{ $match: { ...LIVE_PAID, paidAt: { $gte: since(30) } } }, { $group: { _id: null, n: { $sum: 1 }, paise: { $sum: NET_PAISE } } }]),
     Payment.aggregate([
-      { $match: { status: "paid", appliedAt: { $ne: null }, paidAt: { $gte: since(2) } } },
-      { $project: { amount: 1, day: { $dateToString: { format: "%Y-%m-%d", date: "$paidAt", timezone: TZ } } } },
+      { $match: { ...LIVE_PAID, paidAt: { $gte: since(2) } } },
+      { $project: { amount: 1, refundedAmount: 1, day: { $dateToString: { format: "%Y-%m-%d", date: "$paidAt", timezone: TZ } } } },
       { $match: { day: todayKey } },
-      { $group: { _id: null, n: { $sum: 1 }, paise: { $sum: "$amount" } } },
+      { $group: { _id: null, n: { $sum: 1 }, paise: { $sum: NET_PAISE } } },
     ]),
-    Payment.aggregate([{ $match: { status: "paid", appliedAt: { $ne: null } } }, { $group: { _id: "$planId", n: { $sum: 1 }, paise: { $sum: "$amount" } } }]),
+    Payment.aggregate([{ $match: { ...LIVE_PAID } }, { $group: { _id: "$planId", n: { $sum: 1 }, paise: { $sum: NET_PAISE } } }]),
     Payment.aggregate([
-      { $match: { status: "paid", appliedAt: { $ne: null }, paidAt: { $gte: since(30) } } },
-      { $group: { _id: { $dateToString: { format: "%Y-%m-%d", date: "$paidAt", timezone: TZ } }, n: { $sum: 1 }, paise: { $sum: "$amount" } } },
+      { $match: { ...LIVE_PAID, paidAt: { $gte: since(30) } } },
+      { $group: { _id: { $dateToString: { format: "%Y-%m-%d", date: "$paidAt", timezone: TZ } }, n: { $sum: 1 }, paise: { $sum: NET_PAISE } } },
     ]),
     Payment.aggregate([{ $group: { _id: "$status", n: { $sum: 1 } } }]),
+    Payment.countDocuments({ status: "paid", mode: "test" }),
     Payment.find({ flag: { $ne: null } }).sort({ updatedAt: -1 }).limit(10)
-      .select("orderId paymentId planId amount flag status createdAt userId").lean(),
+      .select("orderId paymentId planId amount refundedAmount mode flag status createdAt userId").lean(),
   ]);
 
   const [
@@ -167,9 +172,11 @@ export async function buildAdminStats(now = new Date()) {
       today: { payments: payToday[0]?.n ?? 0, rupees: (payToday[0]?.paise ?? 0) / 100 },
       byPlan: payByPlan.map((r) => ({ planId: r._id, payments: r.n, rupees: r.paise / 100 })).sort((a, b) => b.rupees - a.rupees),
       statusCounts: countBy(payStatus),
+      testPayments: testPaid, // test-mode payments are left out of every revenue number above
       flagged: flagged.map((p) => ({
         orderId: p.orderId, paymentId: p.paymentId, planId: p.planId, rupees: p.amount / 100,
-        flag: p.flag, status: p.status, createdAt: p.createdAt,
+        flag: p.flag, status: p.status, createdAt: p.createdAt, mode: p.mode ?? null,
+        refundedRupees: (p.refundedAmount ?? 0) / 100,
       })),
     },
     daily: days.map((d) => ({

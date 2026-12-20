@@ -20,6 +20,8 @@ import { oneshotApi } from "../api/learnApi.js";
 import { useRecap } from "../hooks/useRecap.js";
 import { TodayPlan } from "../components/dashboard/TodayPlan.jsx";
 import { GrowthCoach } from "../components/dashboard/GrowthCoach.jsx";
+import { ExtendBanner } from "../components/payments/ExtendBanner.jsx";
+import { planFromUser } from "../utils/planState.js";
 import toast from "react-hot-toast";
 import {
   RefreshCw, ClipboardList, BarChart3, TrendingUp, StickyNote,
@@ -310,6 +312,7 @@ export default function Dashboard() {
             What do you want to study today? Let's start your {examMode} preparation.
           </p>
         </div>
+        <div className="mb-5 empty:hidden"><ExtendBanner {...planFromUser(user)} /></div>
 
         <div className="mb-5">
           <QuoteOfDay />

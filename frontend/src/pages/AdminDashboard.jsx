@@ -237,12 +237,13 @@ export default function AdminDashboard() {
                   ["Payments (all-time)", `${nf.format(s.revenue.allTime.payments)} by ${nf.format(s.revenue.allTime.buyers)} students`],
                   ...s.revenue.byPlan.map((p) => [`  ${p.planId.replace("_", " · ").replace("1m", "1 month").replace("4m", "4 months").replace("pass", "exam pass")}`, `${p.payments} · ${inr(p.rupees)}`]),
                   ["Orders not paid / failed / refunded", `${nf.format(s.revenue.statusCounts.created ?? 0)} / ${nf.format(s.revenue.statusCounts.failed ?? 0)} / ${nf.format(s.revenue.statusCounts.refunded ?? 0)}`],
+                  ...(s.revenue.testPayments ? [["Test-mode payments (not counted as revenue)", nf.format(s.revenue.testPayments)]] : []),
                 ]} />
                 {s.revenue.flagged.length > 0 && (
                   <div className="mt-3 rounded-xl border border-amber-500/30 bg-amber-500/10 p-3">
                     <p className="flex items-center gap-1.5 text-[12px] font-semibold text-tone-warn mb-1.5"><ShieldAlert size={13} /> Payments that need a look</p>
                     {s.revenue.flagged.map((f) => (
-                      <p key={f.orderId} className="text-[11.5px] text-fg-primary">{f.flag.replace(/_/g, " ")} · {f.planId} · {inr(f.rupees)} · {f.orderId} · {dt(f.createdAt)}</p>
+                      <p key={f.orderId} className="text-[11.5px] text-fg-primary">{f.mode === "test" ? "[TEST] " : ""}{f.flag.replace(/_/g, " ")} · {f.planId} · {inr(f.rupees)}{f.refundedRupees ? ` (₹${f.refundedRupees} refunded)` : ""} · {f.orderId} · {dt(f.createdAt)}</p>
                     ))}
                   </div>
                 )}
