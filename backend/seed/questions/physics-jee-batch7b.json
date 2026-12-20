@@ -1,0 +1,3441 @@
+[
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Force per metre between two long parallel wires 0.2 m apart carrying 10 A and 8 A is",
+    "options": [
+      "5.03 × 10⁻⁴ N m⁻¹",
+      "1.60 × 10⁻⁴ N m⁻¹",
+      "8.00 × 10⁻⁵ N m⁻¹",
+      "4.00 × 10⁻⁵ N m⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "μ₀I₁I₂/2πd."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An electron accelerated through 100 V enters a uniform field of 0.01 T at right angles. The radius of its path is",
+    "options": [
+      "2.38 mm",
+      "6.75 mm",
+      "3.37 mm",
+      "20.0 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "r = mv/eB with v = √(2eV/m)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An electron accelerated through 900 V enters a uniform field of 0.05 T at right angles. The radius of its path is",
+    "options": [
+      "1.43 mm",
+      "2.02 mm",
+      "4.05 mm",
+      "36.0 mm"
+    ],
+    "correctIndex": 1,
+    "explanation": "r = mv/eB with v = √(2eV/m)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cyclotron frequency of a proton in a 0.5 T field is",
+    "options": [
+      "7.62 × 10⁶ Hz",
+      "4.79 × 10⁷ Hz",
+      "3.81 × 10⁶ Hz",
+      "3.01 × 10⁸ Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f = qB/2πm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cyclotron frequency of a electron in a 1 T field is",
+    "options": [
+      "1.76 × 10¹¹ Hz",
+      "2.80 × 10¹⁰ Hz",
+      "1.40 × 10¹⁰ Hz",
+      "1.10 × 10¹² Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "f = qB/2πm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A wire bent into a semicircle of radius π cm carries 2 A. The field at its centre is n × 10⁻⁵ T. n equals ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "B = μ₀I/4R = (4π × 10⁻⁷ × 2)/(4 × π × 10⁻²) = 2 × 10⁻⁵ T.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A solenoid of 1000 turns per metre carries 2 A. The field inside is n × 10⁻⁴ π T. The value of n is ____.",
+    "answers": [
+      "8"
+    ],
+    "explanation": "B = μ₀nI = 4π × 10⁻⁷ × 2000 = 8π × 10⁻⁴.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Torque on a 50-turn coil of area 0.01 m² carrying 2 A in a 0.4 T field when its plane is parallel to the field is",
+    "options": [
+      "0.40 N m",
+      "0 N m",
+      "0.20 N m",
+      "0.0080 N m"
+    ],
+    "correctIndex": 0,
+    "explanation": "τ = NIAB sin 90°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A material has susceptibility 0.002. Its relative permeability is",
+    "options": [
+      "0.002000",
+      "0.9980",
+      "1.002",
+      "−0.9980"
+    ],
+    "correctIndex": 2,
+    "explanation": "μᵣ = 1 + χ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A material has susceptibility −0.0002. Its relative permeability is",
+    "options": [
+      "−2.000 × 10⁻⁴",
+      "1.000",
+      "0.9998",
+      "−1.000"
+    ],
+    "correctIndex": 2,
+    "explanation": "μᵣ = 1 + χ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A material has susceptibility 499. Its relative permeability is",
+    "options": [
+      "500",
+      "499",
+      "−498",
+      "498"
+    ],
+    "correctIndex": 0,
+    "explanation": "μᵣ = 1 + χ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bar magnet of moment 2.0 A m² in a 0.1 T field is turned from 0° to 90°. Work done is",
+    "options": [
+      "0.20 J",
+      "0.40 J",
+      "0 J",
+      "0.10 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "W = MB(cos 0° − cos 90°)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bar magnet of moment 5.0 A m² in a 0.1 T field is turned from 0° to 90°. Work done is",
+    "options": [
+      "1.0 J",
+      "0.50 J",
+      "0 J",
+      "0.25 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "W = MB(cos 0° − cos 90°)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which property is independent of temperature for a diamagnetic material?",
+    "options": [
+      "Its Curie constant",
+      "Its domain size",
+      "Its susceptibility",
+      "Its coercivity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Diamagnetism is temperature independent; Curie's law applies to paramagnets."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a paramagnetic sample, the magnetisation at 300 K is M. At 150 K under the same field it is",
+    "options": [
+      "2M",
+      "M/2",
+      "M",
+      "4M"
+    ],
+    "correctIndex": 0,
+    "explanation": "Curie's law: χ ∝ 1/T."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A material suitable for permanent magnets should have",
+    "options": [
+      "high retentivity and high coercivity",
+      "low retentivity and low coercivity",
+      "high retentivity and low coercivity",
+      "low hysteresis loss only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Must resist demagnetisation."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Material for transformer cores should have",
+    "options": [
+      "high coercivity",
+      "low coercivity and a thin hysteresis loop",
+      "high retentivity and large loop area",
+      "negative susceptibility"
+    ],
+    "correctIndex": 1,
+    "explanation": "Minimise hysteresis loss each cycle."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Above the Curie temperature a ferromagnet becomes",
+    "options": [
+      "diamagnetic",
+      "paramagnetic",
+      "superconducting",
+      "more strongly ferromagnetic"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thermal agitation destroys domain alignment."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The magnetic field on the axis of a short bar magnet at distance d is B. The field at the same distance on its equatorial line is B/n. n equals ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "Axial 2μ₀M/4πd³, equatorial μ₀M/4πd³.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A short bar magnet of moment 0.4 A m² — field on its axis 0.2 m away is",
+    "options": [
+      "5.00 × 10⁻⁶ T",
+      "1.00 × 10⁻⁵ T",
+      "2.00 × 10⁻⁶ T",
+      "100 T"
+    ],
+    "correctIndex": 1,
+    "explanation": "B = (μ₀/4π)(2M/d³)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 100-turn coil of area 0.02 m² has the normal field change from 0.5 T to 0.1 T in 0.2 s. The average induced emf is",
+    "options": [
+      "0.0400 V",
+      "2.00 V",
+      "4.00 V",
+      "0.160 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "ε = NΔΦ/Δt."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 50-turn coil of area 0.1 m² has the normal field change from 0.2 T to 0 T in 0.5 s. The average induced emf is",
+    "options": [
+      "2.00 V",
+      "0.0400 V",
+      "1.00 V",
+      "0.500 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "ε = NΔΦ/Δt."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 200-turn coil of area 0.01 m² has the normal field change from 1 T to 0.5 T in 0.1 s. The average induced emf is",
+    "options": [
+      "0.0500 V",
+      "5.00 V",
+      "10.0 V",
+      "0.100 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "ε = NΔΦ/Δt."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 1 m rod moves at 4 m s⁻¹ perpendicular to a 0.5 T field. Emf across its ends is",
+    "options": [
+      "1.00 V",
+      "4.00 V",
+      "2.00 V",
+      "0.125 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "ε = Blv."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 2 m rod moves at 10 m s⁻¹ perpendicular to a 0.2 T field. Emf across its ends is",
+    "options": [
+      "4.00 V",
+      "2.00 V",
+      "8.00 V",
+      "0.0400 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "ε = Blv."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 0.5 m rod moves at 6 m s⁻¹ perpendicular to a 1.0 T field. Emf across its ends is",
+    "options": [
+      "1.50 V",
+      "3.00 V",
+      "6.00 V",
+      "0.0833 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "ε = Blv."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 1 m rod rotates at 10 rad s⁻¹ about one end in a 0.2 T field parallel to the axis. Emf between its ends is",
+    "options": [
+      "2.00 V",
+      "1.00 V",
+      "0.500 V",
+      "4.00 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "ε = ½BωL²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 0.4 m rod rotates at 20 rad s⁻¹ about one end in a 0.5 T field parallel to the axis. Emf between its ends is",
+    "options": [
+      "1.60 V",
+      "0.800 V",
+      "0.400 V",
+      "3.20 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "ε = ½BωL²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy stored in an inductor of 0.2 H carrying 5 A is",
+    "options": [
+      "2.50 J",
+      "5.00 J",
+      "0.500 J",
+      "1.00 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "½LI²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy stored in an inductor of 0.5 H carrying 4 A is",
+    "options": [
+      "8.00 J",
+      "1.00 J",
+      "2.00 J",
+      "4.00 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "½LI²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy stored in an inductor of 2 H carrying 3 A is",
+    "options": [
+      "18.0 J",
+      "3.00 J",
+      "6.00 J",
+      "9.00 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "½LI²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an LR circuit (L = 2 H, R = 4 Ω) switched on at t = 0, the time for current to reach half its final value is",
+    "options": [
+      "0.500 s",
+      "1.00 s",
+      "0.347 s",
+      "0.151 s"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = I₀(1 − e^{−t/τ}) → t = τ ln 2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an LR circuit (L = 0.5 H, R = 10 Ω) switched on at t = 0, the time for current to reach half its final value is",
+    "options": [
+      "0.0500 s",
+      "0.100 s",
+      "0.0347 s",
+      "0.0151 s"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = I₀(1 − e^{−t/τ}) → t = τ ln 2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The mutual inductance of two coils is 0.5 H. If the current in one changes from 0 to 10 A in 0.1 s, the emf induced in the other (in V) is ____.",
+    "answers": [
+      "50"
+    ],
+    "explanation": "ε = M dI/dt.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The self-inductance of a solenoid becomes n times when the number of turns per unit length is tripled (same length and area). n equals ____.",
+    "answers": [
+      "9"
+    ],
+    "explanation": "L ∝ n².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A square loop of side 10 cm and resistance 0.5 Ω is pulled out of a 0.5 T field at 2 m s⁻¹. The current is",
+    "options": [
+      "0.10 A",
+      "0.020 A",
+      "0.20 A",
+      "0.40 A"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = Blv/R."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a series LCR circuit R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω. The power factor is",
+    "options": [
+      "0.200",
+      "0.800",
+      "0.600",
+      "0.318"
+    ],
+    "correctIndex": 2,
+    "explanation": "cos φ = R/Z."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a series LCR circuit R = 40 Ω, X_L = 50 Ω, X_C = 20 Ω. The power factor is",
+    "options": [
+      "0.364",
+      "0.600",
+      "0.596",
+      "0.800"
+    ],
+    "correctIndex": 3,
+    "explanation": "cos φ = R/Z."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resonant frequency of an LC circuit with L = 0.1 H and C = 1 × 10⁻⁵ F is",
+    "options": [
+      "159 Hz",
+      "1000 Hz",
+      "0.00628 Hz",
+      "318 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f₀ = 1/(2π√LC)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resonant frequency of an LC circuit with L = 0.002 H and C = 5 × 10⁻⁹ F is",
+    "options": [
+      "3.16 × 10⁵ Hz",
+      "1.99 × 10⁻⁵ Hz",
+      "1.01 × 10⁵ Hz",
+      "50329 Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "f₀ = 1/(2π√LC)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An AC circuit draws 5 A rms at 220 V rms with a phase difference of 37° (cos 37° = 0.8). Average power is",
+    "options": [
+      "1100 W",
+      "440 W",
+      "220 W",
+      "880 W"
+    ],
+    "correctIndex": 3,
+    "explanation": "P = V_rms I_rms cos φ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An AC circuit draws 2 A rms at 100 V rms with a phase difference of 53° (cos 53° = 0.6). Average power is",
+    "options": [
+      "120 W",
+      "200 W",
+      "60.0 W",
+      "80.0 W"
+    ],
+    "correctIndex": 0,
+    "explanation": "P = V_rms I_rms cos φ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An AC circuit draws 4 A rms at 200 V rms with a phase difference of 45°. Average power is",
+    "options": [
+      "800 W",
+      "283 W",
+      "566 W",
+      "234 W"
+    ],
+    "correctIndex": 2,
+    "explanation": "P = V_rms I_rms cos φ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ideal transformer with 100 primary and 500 secondary turns is fed 220 V. Output voltage is",
+    "options": [
+      "44.0 V",
+      "1.10 × 10⁵ V",
+      "220 V",
+      "1100 V"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vs/Vp = Ns/Np."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ideal transformer with 2000 primary and 100 secondary turns is fed 240 V. Output voltage is",
+    "options": [
+      "12.0 V",
+      "4800 V",
+      "24000 V",
+      "240 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vs/Vp = Ns/Np."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ideal transformer with 500 primary and 2500 secondary turns is fed 120 V. Output voltage is",
+    "options": [
+      "600 V",
+      "24.0 V",
+      "3.00 × 10⁵ V",
+      "120 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vs/Vp = Ns/Np."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The rms value of current i = 3 + 4 sin ωt (A) is √n A. The value of n is ____.",
+    "answers": [
+      "17"
+    ],
+    "explanation": "I² average = 9 + 16/2 = 17.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "At resonance in a series LCR circuit with R = 10 Ω and supply 200 V rms, the current (in A) is ____.",
+    "answers": [
+      "20"
+    ],
+    "explanation": "Z = R at resonance.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The quality factor of a series LCR circuit with L = 1 H, C = 1 μF and R = 100 Ω is",
+    "options": [
+      "100",
+      "10",
+      "1000",
+      "1.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Q = (1/R)√(L/C)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An EM wave in vacuum has peak electric field 30 V m⁻¹. Its peak magnetic field is",
+    "options": [
+      "1.00 × 10⁻⁷ T",
+      "9.00 × 10⁹ T",
+      "3.33 × 10⁻¹⁶ T",
+      "5.00 × 10⁻⁸ T"
+    ],
+    "correctIndex": 0,
+    "explanation": "B₀ = E₀/c."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An EM wave in vacuum has peak electric field 60 V m⁻¹. Its peak magnetic field is",
+    "options": [
+      "1.80 × 10¹⁰ T",
+      "6.67 × 10⁻¹⁶ T",
+      "1.00 × 10⁻⁷ T",
+      "2.00 × 10⁻⁷ T"
+    ],
+    "correctIndex": 3,
+    "explanation": "B₀ = E₀/c."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An EM wave in vacuum has peak electric field 120 V m⁻¹. Its peak magnetic field is",
+    "options": [
+      "4.00 × 10⁻⁷ T",
+      "3.60 × 10¹⁰ T",
+      "1.33 × 10⁻¹⁵ T",
+      "2.00 × 10⁻⁷ T"
+    ],
+    "correctIndex": 0,
+    "explanation": "B₀ = E₀/c."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sunlight of intensity 1000 W m⁻² falls normally on a perfectly absorbing surface. Radiation pressure is",
+    "options": [
+      "6.67 × 10⁻⁶ Pa",
+      "3.00 × 10¹¹ Pa",
+      "1.67 × 10⁻⁶ Pa",
+      "3.33 × 10⁻⁶ Pa"
+    ],
+    "correctIndex": 3,
+    "explanation": "P = I/c (absorber)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sunlight of intensity 1400 W m⁻² falls normally on a perfectly absorbing surface. Radiation pressure is",
+    "options": [
+      "9.33 × 10⁻⁶ Pa",
+      "4.20 × 10¹¹ Pa",
+      "4.67 × 10⁻⁶ Pa",
+      "2.33 × 10⁻⁶ Pa"
+    ],
+    "correctIndex": 2,
+    "explanation": "P = I/c (absorber)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which EM waves are used in LASIK eye surgery?",
+    "options": [
+      "Ultraviolet",
+      "Infrared",
+      "Microwaves",
+      "X-rays"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excimer lasers emit UV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The displacement current between capacitor plates equals",
+    "options": [
+      "μ₀ dΦ_B/dt",
+      "ε₀ dΦ_E/dt",
+      "ε₀ Φ_E",
+      "dQ/dt outside the wires only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Maxwell's correction to Ampère's law."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Average energy density of an EM wave with E₀ = 100 V m⁻¹ is",
+    "options": [
+      "8.85 × 10⁻⁸ J m⁻³",
+      "2.21 × 10⁻⁸ J m⁻³",
+      "4.42 × 10⁻¹⁰ J m⁻³",
+      "4.42 × 10⁻⁸ J m⁻³"
+    ],
+    "correctIndex": 3,
+    "explanation": "u = ½ε₀E₀² (electric + magnetic averaged)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An object is 30 cm in front of a convex lens of focal length 20 cm. The image distance from the lens is",
+    "options": [
+      "60.0 cm",
+      "12.0 cm",
+      "10.0 cm",
+      "120 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/v − 1/u = 1/f with sign convention."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An object is 10 cm in front of a convex lens of focal length 15 cm. The image distance from the lens is",
+    "options": [
+      "6.00 cm",
+      "5.00 cm",
+      "60.0 cm",
+      "30.0 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "1/v − 1/u = 1/f with sign convention."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An object is 30 cm in front of a concave lens of focal length 20 cm. The image distance from the lens is",
+    "options": [
+      "12.0 cm",
+      "60.0 cm",
+      "50.0 cm",
+      "24.0 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/v − 1/u = 1/f with sign convention."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An object is 25 cm in front of a convex lens of focal length 10 cm. The image distance from the lens is",
+    "options": [
+      "7.14 cm",
+      "15.0 cm",
+      "16.7 cm",
+      "33.3 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/v − 1/u = 1/f with sign convention."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An object is 10 cm in front of a concave mirror of focal length 15 cm. The magnification has magnitude",
+    "options": [
+      "0.333",
+      "2.00",
+      "3.00",
+      "3.50"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/v + 1/u = 1/f; m = −v/u."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An object is 30 cm in front of a concave mirror of focal length 20 cm. The magnification has magnitude",
+    "options": [
+      "0.500",
+      "2.00",
+      "3.00",
+      "2.50"
+    ],
+    "correctIndex": 1,
+    "explanation": "1/v + 1/u = 1/f; m = −v/u."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An object is 20 cm in front of a convex mirror of focal length 10 cm. The magnification has magnitude",
+    "options": [
+      "3.00",
+      "0.333",
+      "0.667",
+      "0.833"
+    ],
+    "correctIndex": 1,
+    "explanation": "1/v + 1/u = 1/f; m = −v/u."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A lens (μ = 1.5) has radii 20 cm and −20 cm. Its focal length is",
+    "options": [
+      "10.0 cm",
+      "20.0 cm",
+      "40.0 cm",
+      "6.67 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lens maker: 1/f = (μ − 1)(1/R₁ − 1/R₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A lens (μ = 1.6) has radii 30 cm and −60 cm. Its focal length is",
+    "options": [
+      "16.7 cm",
+      "66.7 cm",
+      "33.3 cm",
+      "12.5 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lens maker: 1/f = (μ − 1)(1/R₁ − 1/R₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A lens (μ = 1.5) has radii 15 cm and ∞ (plano-convex). Its focal length is",
+    "options": [
+      "15.0 cm",
+      "30.0 cm",
+      "60.0 cm",
+      "10.0 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lens maker: 1/f = (μ − 1)(1/R₁ − 1/R₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A prism of angle 60° gives minimum deviation 30°. Its refractive index is",
+    "options": [
+      "1.15",
+      "1.50",
+      "1.00",
+      "1.41"
+    ],
+    "correctIndex": 3,
+    "explanation": "μ = sin((A + δ)/2)/sin(A/2)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A prism of angle 60° gives minimum deviation 38°. Its refractive index is",
+    "options": [
+      "1.51",
+      "1.14",
+      "1.63",
+      "1.23"
+    ],
+    "correctIndex": 0,
+    "explanation": "μ = sin((A + δ)/2)/sin(A/2)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A prism of angle 60° gives minimum deviation 48°. Its refractive index is",
+    "options": [
+      "1.10",
+      "1.80",
+      "1.62",
+      "1.49"
+    ],
+    "correctIndex": 2,
+    "explanation": "μ = sin((A + δ)/2)/sin(A/2)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An astronomical telescope with objective 100 cm and eyepiece 5 cm, in normal adjustment, has magnifying power",
+    "options": [
+      "0.0500",
+      "500",
+      "20.0",
+      "21.0"
+    ],
+    "correctIndex": 2,
+    "explanation": "m = f₀/fₑ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An astronomical telescope with objective 150 cm and eyepiece 10 cm, in normal adjustment, has magnifying power",
+    "options": [
+      "0.0667",
+      "15.0",
+      "1500",
+      "16.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "m = f₀/fₑ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An astronomical telescope with objective 200 cm and eyepiece 4 cm, in normal adjustment, has magnifying power",
+    "options": [
+      "50.0",
+      "0.0200",
+      "800",
+      "51.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "m = f₀/fₑ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A fish 4 m below the surface of water (μ = 4/3) appears to an observer above to be at a depth (in m) of ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "Apparent depth = real/μ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Two thin lenses of power +5 D and −2 D are in contact. The focal length of the combination (in cm) rounded to an integer is ____.",
+    "answers": [
+      "33"
+    ],
+    "explanation": "P = 3 D → f = 33.3 cm.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Critical angle for glass (μ = 1.5) to air is",
+    "options": [
+      "26.4°",
+      "56.3°",
+      "48.2°",
+      "41.8°"
+    ],
+    "correctIndex": 3,
+    "explanation": "sin C = 1/μ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The minimum length of a plane mirror to see full image of a 1.8 m person is",
+    "options": [
+      "1.8 m",
+      "0.45 m",
+      "0.90 m",
+      "3.6 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "Half the height."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In YDSE with λ = 600 nm, slit separation 0.5 mm and screen at 1 m, the fringe width is",
+    "options": [
+      "0.600 mm",
+      "2.40 mm",
+      "1200 mm",
+      "1.20 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "β = λD/d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In YDSE with λ = 500 nm, slit separation 0.2 mm and screen at 1.5 m, the fringe width is",
+    "options": [
+      "1.88 mm",
+      "7.50 mm",
+      "3.75 mm",
+      "3750 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "β = λD/d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In YDSE with λ = 450 nm, slit separation 0.3 mm and screen at 2 m, the fringe width is",
+    "options": [
+      "1.50 mm",
+      "6.00 mm",
+      "3000 mm",
+      "3.00 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "β = λD/d."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Single slit of width 0.1 mm, light λ = 500 nm, screen at 1 m. Width of the central maximum is",
+    "options": [
+      "5.00 mm",
+      "10.00 mm",
+      "20.0 mm",
+      "2.50 mm"
+    ],
+    "correctIndex": 1,
+    "explanation": "2λD/a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Single slit of width 0.2 mm, light λ = 600 nm, screen at 1 m. Width of the central maximum is",
+    "options": [
+      "6.00 mm",
+      "3.00 mm",
+      "12.0 mm",
+      "1.50 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "2λD/a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Unpolarised light of intensity 100 W m⁻² passes two polarisers with axes at 60°. Emerging intensity is",
+    "options": [
+      "25.0 W m⁻²",
+      "12.5 W m⁻²",
+      "50.0 W m⁻²",
+      "37.5 W m⁻²"
+    ],
+    "correctIndex": 1,
+    "explanation": "I = (I₀/2) cos²θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Unpolarised light of intensity 64 W m⁻² passes two polarisers with axes at 30°. Emerging intensity is",
+    "options": [
+      "48.0 W m⁻²",
+      "32.0 W m⁻²",
+      "24.0 W m⁻²",
+      "8.00 W m⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = (I₀/2) cos²θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Unpolarised light of intensity 80 W m⁻² passes two polarisers with axes at 53° (cos 53° = 0.6). Emerging intensity is",
+    "options": [
+      "28.8 W m⁻²",
+      "14.4 W m⁻²",
+      "40.0 W m⁻²",
+      "25.6 W m⁻²"
+    ],
+    "correctIndex": 1,
+    "explanation": "I = (I₀/2) cos²θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Brewster angle for a surface of refractive index 1.5 is",
+    "options": [
+      "56.3°",
+      "41.8°",
+      "33.7°",
+      "48.2°"
+    ],
+    "correctIndex": 0,
+    "explanation": "tan θ_B = μ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Brewster angle for a surface of refractive index 1.73 is",
+    "options": [
+      "35.3°",
+      "30.0°",
+      "60.0°",
+      "54.7°"
+    ],
+    "correctIndex": 2,
+    "explanation": "tan θ_B = μ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Brewster angle for a surface of refractive index 1.33 is",
+    "options": [
+      "48.8°",
+      "53.1°",
+      "36.9°",
+      "41.2°"
+    ],
+    "correctIndex": 1,
+    "explanation": "tan θ_B = μ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "In YDSE the intensity at the central maximum is I₀. At a point where the path difference is λ/3, the intensity is I₀/n. n equals ____.",
+    "answers": [
+      "4"
+    ],
+    "explanation": "I = I₀cos²(φ/2), φ = 2π/3 → cos²60° = 1/4.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "If the YDSE apparatus is immersed in water (μ = 4/3), the fringe width becomes n/4 of its value in air. n equals ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "β ∝ λ → β/μ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "When one slit in YDSE is covered with a thin transparent sheet, the fringe pattern",
+    "options": [
+      "shifts away from the covered slit",
+      "shifts towards the covered slit with unchanged fringe width",
+      "disappears",
+      "narrows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Extra optical path (μ − 1)t on that side."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Light of 300 nm falls on a metal with work function 2.0 eV (hc = 1240 eV nm). Maximum KE of photoelectrons is",
+    "options": [
+      "4.13 eV",
+      "6.13 eV",
+      "2.00 eV",
+      "2.13 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "K_max = hc/λ − φ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Light of 400 nm falls on a metal with work function 1.8 eV (hc = 1240 eV nm). Maximum KE of photoelectrons is",
+    "options": [
+      "3.10 eV",
+      "4.90 eV",
+      "1.80 eV",
+      "1.30 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "K_max = hc/λ − φ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Light of 250 nm falls on a metal with work function 3.2 eV (hc = 1240 eV nm). Maximum KE of photoelectrons is",
+    "options": [
+      "4.96 eV",
+      "8.16 eV",
+      "3.20 eV",
+      "1.76 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "K_max = hc/λ − φ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of an electron accelerated through 100 V is",
+    "options": [
+      "0.0123 nm",
+      "1.23 nm",
+      "12.3 nm",
+      "0.123 nm"
+    ],
+    "correctIndex": 3,
+    "explanation": "λ = 1.227/√V nm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of an electron accelerated through 400 V is",
+    "options": [
+      "0.00307 nm",
+      "0.0614 nm",
+      "0.613 nm",
+      "24.5 nm"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ = 1.227/√V nm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of an electron accelerated through 900 V is",
+    "options": [
+      "0.00136 nm",
+      "0.409 nm",
+      "36.8 nm",
+      "0.0409 nm"
+    ],
+    "correctIndex": 3,
+    "explanation": "λ = 1.227/√V nm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two particles of mass ratio 1 : 4 have equal kinetic energy. Ratio of their de Broglie wavelengths λ₁ : λ₂ is",
+    "options": [
+      "4.00",
+      "0.500",
+      "2.00",
+      "16.0"
+    ],
+    "correctIndex": 2,
+    "explanation": "λ = h/√(2mK)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two particles of mass ratio 1 : 1836 have equal kinetic energy. Ratio of their de Broglie wavelengths λ₁ : λ₂ is",
+    "options": [
+      "42.8",
+      "1836",
+      "0.0233",
+      "3.37 × 10⁶"
+    ],
+    "correctIndex": 0,
+    "explanation": "λ = h/√(2mK)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The stopping potential for light of wavelength 248 nm on a metal of work function 3 eV is (hc = 1240 eV nm), in V, ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "5 − 3 = 2 V.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "If the frequency of incident light is doubled, the maximum KE of photoelectrons changes from 2 eV to 6 eV. The work function (in eV) is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "K₁ = hν − φ = 2, K₂ = 2hν − φ = 6 → hν = 4, φ = 2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of photons emitted per second by a 33 W source of wavelength 600 nm is",
+    "options": [
+      "8.33 × 10⁴⁰",
+      "1.09 × 10⁻¹⁷",
+      "1.67 × 10²⁶",
+      "1.00 × 10²⁰"
+    ],
+    "correctIndex": 3,
+    "explanation": "n = Pλ/hc."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy of the photon emitted when a hydrogen electron falls from n = 3 to n = 2 is",
+    "options": [
+      "1.51 eV",
+      "2.27 eV",
+      "4.91 eV",
+      "1.89 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "13.6(1/n₁² − 1/n₂²) eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy of the photon emitted when a hydrogen electron falls from n = 2 to n = 1 is",
+    "options": [
+      "3.40 eV",
+      "6.80 eV",
+      "10.2 eV",
+      "17.0 eV"
+    ],
+    "correctIndex": 2,
+    "explanation": "13.6(1/n₁² − 1/n₂²) eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy of the photon emitted when a hydrogen electron falls from n = 4 to n = 3 is",
+    "options": [
+      "0.850 eV",
+      "1.13 eV",
+      "0.661 eV",
+      "2.36 eV"
+    ],
+    "correctIndex": 2,
+    "explanation": "13.6(1/n₁² − 1/n₂²) eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy of the photon emitted when a hydrogen electron falls from n = 4 to n = 2 is",
+    "options": [
+      "2.55 eV",
+      "0.850 eV",
+      "3.40 eV",
+      "4.25 eV"
+    ],
+    "correctIndex": 0,
+    "explanation": "13.6(1/n₁² − 1/n₂²) eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionisation energy of a hydrogen-like ion with Z = 2 from level n = 1 is",
+    "options": [
+      "27.2 eV",
+      "13.6 eV",
+      "109 eV",
+      "54.4 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "E = 13.6 Z²/n² eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionisation energy of a hydrogen-like ion with Z = 3 from level n = 2 is",
+    "options": [
+      "10.2 eV",
+      "30.6 eV",
+      "3.40 eV",
+      "61.2 eV"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = 13.6 Z²/n² eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionisation energy of a hydrogen-like ion with Z = 2 from level n = 3 is",
+    "options": [
+      "3.02 eV",
+      "1.51 eV",
+      "12.1 eV",
+      "6.04 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "E = 13.6 Z²/n² eV."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of spectral lines possible when hydrogen electrons fall from n = 5 to the ground state is ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "n(n − 1)/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The ratio of the radius of the 3rd Bohr orbit to the 1st orbit in hydrogen is ____.",
+    "answers": [
+      "9"
+    ],
+    "explanation": "r ∝ n².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of the longest wavelengths of the Lyman and Balmer series is",
+    "options": [
+      "5.40",
+      "0.250",
+      "0.185",
+      "0.139"
+    ],
+    "correctIndex": 2,
+    "explanation": "λ ∝ 1/(1/n₁² − 1/n₂²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Rutherford's scattering, the number of α-particles scattered through θ varies as",
+    "options": [
+      "1/sin⁴(θ/2)",
+      "1/sin²(θ/2)",
+      "sin⁴(θ/2)",
+      "1/θ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rutherford formula."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The speed of the electron in the n-th Bohr orbit of hydrogen is proportional to",
+    "options": [
+      "n",
+      "n²",
+      "1/n",
+      "1/n²"
+    ],
+    "correctIndex": 2,
+    "explanation": "v = (2.18 × 10⁶/n) m s⁻¹."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Binding energy per nucleon of a nucleus with A = 4, Z = 2, atomic mass 4.0026 u (m_H = 1.00783 u, m_n = 1.00867 u, 1 u = 931.5 MeV) is",
+    "options": [
+      "7.08 MeV",
+      "28.3 MeV",
+      "14.2 MeV",
+      "0.00760 MeV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Δm × 931.5/A."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Binding energy per nucleon of a nucleus with A = 12, Z = 6, atomic mass 12.0 u (m_H = 1.00783 u, m_n = 1.00867 u, 1 u = 931.5 MeV) is",
+    "options": [
+      "7.68 MeV",
+      "92.2 MeV",
+      "15.4 MeV",
+      "0.00825 MeV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Δm × 931.5/A."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Binding energy per nucleon of a nucleus with A = 16, Z = 8, atomic mass 15.9949 u (m_H = 1.00783 u, m_n = 1.00867 u, 1 u = 931.5 MeV) is",
+    "options": [
+      "7.98 MeV",
+      "128 MeV",
+      "16.0 MeV",
+      "0.00857 MeV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Δm × 931.5/A."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of nuclear radii of nuclei with mass numbers 27 and 125 is",
+    "options": [
+      "0.216",
+      "0.465",
+      "0.360",
+      "0.600"
+    ],
+    "correctIndex": 3,
+    "explanation": "R ∝ A^{1/3}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of nuclear radii of nuclei with mass numbers 8 and 64 is",
+    "options": [
+      "0.500",
+      "0.125",
+      "0.354",
+      "0.250"
+    ],
+    "correctIndex": 0,
+    "explanation": "R ∝ A^{1/3}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of nuclear radii of nuclei with mass numbers 1 and 216 is",
+    "options": [
+      "0.00463",
+      "0.0680",
+      "0.167",
+      "0.0278"
+    ],
+    "correctIndex": 2,
+    "explanation": "R ∝ A^{1/3}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "Nuclear density is nearly independent of mass number because R ∝ A^{1/n}. n equals ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "Volume ∝ A.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "In a fission of ²³⁵U, 200 MeV is released. Number of fissions per second (in units of 10¹⁶) needed for 3.2 MW, rounded to an integer, is ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "3.2 × 10⁶/(200 × 1.6 × 10⁻¹³) = 10¹⁷.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy is released in fusion of light nuclei because",
+    "options": [
+      "mass number increases",
+      "neutrons are absorbed",
+      "binding energy per nucleon of the product is higher",
+      "Coulomb repulsion is absent"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rise on the BE/A curve."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Silicon (nᵢ = 1.5 × 10¹⁶ m⁻³) is doped with 1 × 10²¹ donors m⁻³. Hole concentration is",
+    "options": [
+      "1.5 × 10¹⁶ m⁻³",
+      "2.3 × 10¹¹ m⁻³",
+      "66667 m⁻³",
+      "2.3 × 10¹² m⁻³"
+    ],
+    "correctIndex": 1,
+    "explanation": "np = nᵢ²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Silicon (nᵢ = 2.0 × 10¹⁶ m⁻³) is doped with 5 × 10²² donors m⁻³. Hole concentration is",
+    "options": [
+      "8.0 × 10⁹ m⁻³",
+      "2.0 × 10¹⁶ m⁻³",
+      "2.5 × 10⁶ m⁻³",
+      "8.0 × 10¹⁰ m⁻³"
+    ],
+    "correctIndex": 0,
+    "explanation": "np = nᵢ²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Silicon (nᵢ = 1.0 × 10¹⁶ m⁻³) is doped with 1 × 10²⁰ donors m⁻³. Hole concentration is",
+    "options": [
+      "1.0 × 10¹⁶ m⁻³",
+      "1.0 × 10¹² m⁻³",
+      "10000 m⁻³",
+      "1.0 × 10¹³ m⁻³"
+    ],
+    "correctIndex": 1,
+    "explanation": "np = nᵢ²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Boolean output of a NAND gate with both inputs 1 is",
+    "options": [
+      "0",
+      "1",
+      "undefined",
+      "same as inputs"
+    ],
+    "correctIndex": 0,
+    "explanation": "NOT(1·1)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A NOR gate followed by a NOT gate acts as",
+    "options": [
+      "AND gate",
+      "OR gate",
+      "NAND gate",
+      "XOR gate"
+    ],
+    "correctIndex": 1,
+    "explanation": "NOT(NOR) = OR."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Both inputs of a NAND gate are tied together. The circuit acts as",
+    "options": [
+      "an AND gate",
+      "an OR gate",
+      "a NOT gate",
+      "a buffer"
+    ],
+    "correctIndex": 2,
+    "explanation": "NAND(A, A) = Ā."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In forward bias, the width of the depletion layer of a p–n junction",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite"
+    ],
+    "correctIndex": 1,
+    "explanation": "External field opposes the barrier field."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A Zener diode in a regulator circuit is operated in",
+    "options": [
+      "forward bias",
+      "reverse breakdown",
+      "reverse bias below breakdown",
+      "zero bias"
+    ],
+    "correctIndex": 1,
+    "explanation": "Voltage across it stays nearly constant beyond breakdown."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "LEDs are made from compound semiconductors rather than Si because",
+    "options": [
+      "Si is too expensive",
+      "Si and Ge are indirect band-gap materials",
+      "Si cannot be doped",
+      "Si has no band gap"
+    ],
+    "correctIndex": 1,
+    "explanation": "Radiative recombination needs a direct gap."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The output of the logic expression Y = (A + B)·C̄ for A = 1, B = 0, C = 0 is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "(1 + 0)·1 = 1.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "A photodiode responds to light of wavelength up to 1240 nm. Its band gap (in eV) is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "E = 1240/λ(nm).",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the experiment to find g with a simple pendulum, a graph of L versus T² is",
+    "options": [
+      "a parabola",
+      "a straight line of slope 4π²/g on L–T² axes",
+      "a hyperbola",
+      "a straight line through the origin with slope g/4π²"
+    ],
+    "correctIndex": 3,
+    "explanation": "L = (g/4π²)T²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a metre-bridge experiment, the end error is minimised by",
+    "options": [
+      "interchanging the known and unknown resistances and averaging",
+      "using a longer wire",
+      "increasing the cell voltage",
+      "using a galvanometer of lower resistance"
+    ],
+    "correctIndex": 0,
+    "explanation": "Swapping cancels end corrections."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the Searle's method for Young's modulus, the reference wire is used to",
+    "options": [
+      "double the load",
+      "measure the diameter",
+      "compensate for thermal expansion and sagging of the support",
+      "act as a shunt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both wires change equally with temperature."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "With real-is-positive magnitudes, the graph of 1/v against 1/u for a convex lens is a straight line with slope",
+    "options": [
+      "+1",
+      "−1",
+      "0",
+      "f"
+    ],
+    "correctIndex": 1,
+    "explanation": "1/u + 1/v = 1/f."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In determining the specific heat of a solid by mixtures, the main source of error is",
+    "options": [
+      "the mass of the stirrer only",
+      "heat loss to surroundings during transfer",
+      "the latent heat of water",
+      "the colour of the calorimeter only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Radiation/convection losses while transferring the hot solid."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "To measure the internal resistance of a cell, a potentiometer is preferred over a voltmeter because",
+    "options": [
+      "it has higher resolution only",
+      "it works on AC",
+      "it draws no current at balance",
+      "it has a lower range"
+    ],
+    "correctIndex": 2,
+    "explanation": "Null method gives the true emf."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The resistivity of a wire is found using a screw gauge for diameter. If the diameter has 1% error, the error contributed to resistivity is",
+    "options": [
+      "1%",
+      "2%",
+      "0.5%",
+      "4%"
+    ],
+    "correctIndex": 1,
+    "explanation": "ρ ∝ d²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the Vernier calliper, if the zero of the Vernier lies to the right of the main-scale zero when jaws are closed, the zero error is",
+    "options": [
+      "negative and must be subtracted",
+      "positive and must be subtracted",
+      "positive and must be added",
+      "zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reading is more than true value."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the experiment on the I–V characteristic of a p–n junction, the reverse current is of the order of",
+    "options": [
+      "amperes",
+      "milliamperes always",
+      "microamperes",
+      "picoamperes always"
+    ],
+    "correctIndex": 2,
+    "explanation": "Minority carriers only."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "When determining surface tension by capillary rise, the meniscus height should be measured",
+    "options": [
+      "to the top of the meniscus",
+      "to the bottom of the meniscus",
+      "to the tube's open end",
+      "from the water surface outside the tube only after drying"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard correction r/3 added for a hemispherical meniscus."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In finding the focal length of a concave mirror by the u–v method, when u = 2f the image is",
+    "options": [
+      "real, inverted and of the same size",
+      "virtual and erect",
+      "real and magnified",
+      "at infinity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Object at centre of curvature."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the meter-bridge experiment, the balance point should preferably be near the middle of the wire because",
+    "options": [
+      "the wire is thicker there",
+      "the galvanometer is more sensitive at ends",
+      "current is maximum there",
+      "the percentage error in the ratio is minimum there"
+    ],
+    "correctIndex": 3,
+    "explanation": "Relative error Δl/l + Δl/(100 − l) is least at 50 cm."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A body starts with 2 m s⁻¹ and accelerates uniformly at 4 m s⁻². The distance (in m) covered in the 5th second is ____.",
+    "answers": [
+      "20"
+    ],
+    "explanation": "sₙ = u + a(2n − 1)/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A body starts with 10 m s⁻¹ and accelerates uniformly at 2 m s⁻². The distance (in m) covered in the 8th second is ____.",
+    "answers": [
+      "25"
+    ],
+    "explanation": "sₙ = u + a(2n − 1)/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A body starts with 0 m s⁻¹ and accelerates uniformly at 6 m s⁻². The distance (in m) covered in the 4th second is ____.",
+    "answers": [
+      "21"
+    ],
+    "explanation": "sₙ = u + a(2n − 1)/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A constant force of 20 N acts on a 5 kg body at rest for 3 s. Its momentum (in kg m s⁻¹) is then ____.",
+    "answers": [
+      "60"
+    ],
+    "explanation": "Δp = FΔt.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A constant force of 6 N acts on a 2 kg body at rest for 4 s. Its momentum (in kg m s⁻¹) is then ____.",
+    "answers": [
+      "24"
+    ],
+    "explanation": "Δp = FΔt.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A constant force of 50 N acts on a 10 kg body at rest for 2 s. Its momentum (in kg m s⁻¹) is then ____.",
+    "answers": [
+      "100"
+    ],
+    "explanation": "Δp = FΔt.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The kinetic energy (in J) of a 2 kg body moving at 10 m s⁻¹ is ____.",
+    "answers": [
+      "100"
+    ],
+    "explanation": "½mv².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The kinetic energy (in J) of a 4 kg body moving at 5 m s⁻¹ is ____.",
+    "answers": [
+      "50"
+    ],
+    "explanation": "½mv².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The moment of inertia (in kg m²) of a uniform rod of mass 3 kg and length 2 m about its centre, multiplied by 12, is ____.",
+    "answers": [
+      "12"
+    ],
+    "explanation": "ML²/12 × 12.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The moment of inertia (in kg m²) of a uniform rod of mass 6 kg and length 1 m about its centre, multiplied by 12, is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "ML²/12 × 12.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The moment of inertia (in kg m²) of a uniform rod of mass 12 kg and length 3 m about its centre, multiplied by 12, is ____.",
+    "answers": [
+      "108"
+    ],
+    "explanation": "ML²/12 × 12.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Elastic energy density (in units of 10⁵ J m⁻³) in a wire with Y = 2 × 10¹¹ Pa under strain 0.001 is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "u = ½Y(strain)².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Elastic energy density (in units of 10⁵ J m⁻³) in a wire with Y = 1 × 10¹¹ Pa under strain 0.002 is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "u = ½Y(strain)².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A liquid drop of radius 1 mm splits into 1000 identical droplets. The surface energy increases by a factor of ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "Total area ∝ n^{1/3} for fixed volume.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "100 g of ice at −10 °C is converted to water at 0 °C. Heat needed (in cal) with c_ice = 0.5 cal g⁻¹ K⁻¹ and L = 80 cal g⁻¹ is ____.",
+    "answers": [
+      "8500"
+    ],
+    "explanation": "500 + 8000.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A metal sheet with a circular hole is heated. If α = 2 × 10⁻⁵ K⁻¹ and ΔT = 100 K, the percentage increase in the area of the hole, multiplied by 10, is ____.",
+    "answers": [
+      "4"
+    ],
+    "explanation": "Area expands like the metal: 2αΔT = 0.4%.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "One mole of an ideal monatomic gas is heated at constant volume from 300 K to 400 K. Increase in internal energy (in J), with R = 8 J mol⁻¹ K⁻¹, is ____.",
+    "answers": [
+      "1200"
+    ],
+    "explanation": "ΔU = nC_vΔT.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A heat engine takes 1000 J per cycle and has efficiency 40%. The heat rejected per cycle (in J) is ____.",
+    "answers": [
+      "600"
+    ],
+    "explanation": "Q₂ = Q₁(1 − η).",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The average kinetic energy per molecule of a gas at 27 °C is x × 10⁻²¹ J (k = 1.38 × 10⁻²³ J K⁻¹). The nearest integer to x is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "3kT/2 = 6.21 × 10⁻²¹ J.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "At what temperature (in K) will the rms speed of hydrogen equal that of oxygen at 320 K? ____.",
+    "answers": [
+      "20"
+    ],
+    "explanation": "T/M equal: 320/32 = T/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A mass of 1 kg on a spring of 400 N m⁻¹ is pulled 5 cm and released. Its maximum speed (in cm s⁻¹) is ____.",
+    "answers": [
+      "100"
+    ],
+    "explanation": "v = Aω = 0.05 × 20 m s⁻¹.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The fundamental of a closed pipe equals the first overtone of an open pipe. The ratio of the open pipe length to the closed pipe length is ____.",
+    "answers": [
+      "4"
+    ],
+    "explanation": "v/4L_c = 2v/2L_o → L_o = 4L_c.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "A wire under tension 100 N has fundamental 200 Hz. The tension (in N) needed for 400 Hz is ____.",
+    "answers": [
+      "400"
+    ],
+    "explanation": "f ∝ √T.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Two point charges 3 μC and −3 μC are 3 cm apart. The magnitude of the dipole moment is x × 10⁻⁸ C m. x equals ____.",
+    "answers": [
+      "9"
+    ],
+    "explanation": "p = qd = 9 × 10⁻⁸.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A parallel-plate capacitor of 10 μF is charged to 20 V. The energy stored (in mJ) is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "½CV² = ½ × 10⁻⁵ × 400 = 2 × 10⁻³ J.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Potential at the centre of a square of side √2 m with charges of 1 nC at each corner is (in V) ____.",
+    "answers": [
+      "36"
+    ],
+    "explanation": "Distance to centre 1 m: 4kq/r = 36 V.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Kirchhoff loop: a 12 V battery with internal resistance 1 Ω is connected to 2 Ω and 3 Ω in series. The current (in A) is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "I = 12/(1 + 2 + 3).",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Three 6 Ω resistors: two in parallel and that combination in series with the third. Equivalent resistance (in Ω) is ____.",
+    "answers": [
+      "9"
+    ],
+    "explanation": "3 + 6.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "type": "fill_blank",
+    "difficulty": "easy",
+    "questionText": "Heat (in kJ) produced by a 1 kW heater in 2 minutes is ____.",
+    "answers": [
+      "120"
+    ],
+    "explanation": "Pt.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A proton moves at 10⁶ m s⁻¹ perpendicular to a 1 T field. The magnetic force is x × 10⁻¹⁴ N. x equals ____.",
+    "answers": [
+      "16"
+    ],
+    "explanation": "F = qvB = 1.6 × 10⁻¹³ N.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A galvanometer of 100 Ω deflects fully at 1 mA. The resistance (in Ω) to be placed in series to read 10 V full scale is ____.",
+    "answers": [
+      "9900"
+    ],
+    "explanation": "R = V/I_g − G.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A coil of inductance 5 H carries a current falling uniformly from 4 A to 0 in 0.1 s. The induced emf (in V) is ____.",
+    "answers": [
+      "200"
+    ],
+    "explanation": "L dI/dt.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A 0.5 m conductor moves at 2 m s⁻¹ in a 0.4 T field perpendicular to both. The induced emf (in mV) is ____.",
+    "answers": [
+      "400"
+    ],
+    "explanation": "Blv = 0.4 V.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The peak voltage of 220 V rms mains, rounded to the nearest integer (in V), is ____.",
+    "answers": [
+      "311"
+    ],
+    "explanation": "V₀ = √2 V_rms.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The reactance (in Ω) of a 1/π H inductor at 50 Hz is ____.",
+    "answers": [
+      "100"
+    ],
+    "explanation": "X_L = 2πfL.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The wavelength (in m) of an FM radio wave of 100 MHz is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "λ = c/f.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "An EM wave has B₀ = 2 × 10⁻⁸ T in vacuum. Its E₀ (in V m⁻¹) is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "E₀ = cB₀.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A convex lens of focal length 20 cm forms a real image of the same size as the object. The object distance (in cm) is ____.",
+    "answers": [
+      "40"
+    ],
+    "explanation": "u = 2f.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The magnifying power of a simple microscope of focal length 5 cm, image at 25 cm, is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "m = 1 + D/f.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "In YDSE the 10th bright fringe is at 5 mm from the centre. The fringe width in mm, multiplied by 10, is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "y₁₀ = 10β → β = 0.5 mm.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "Light of wavelength 600 nm enters glass (μ = 1.5). Its wavelength (in nm) inside is ____.",
+    "answers": [
+      "400"
+    ],
+    "explanation": "λ/μ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The energy (in eV) of a photon of wavelength 620 nm (hc = 1240 eV nm) is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "1240/620.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The momentum of a photon of energy 3 eV is x × 10⁻²⁸ kg m s⁻¹ (c = 3 × 10⁸ m s⁻¹). x equals ____.",
+    "answers": [
+      "16"
+    ],
+    "explanation": "p = E/c = 1.6 × 10⁻²⁷.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The ground-state energy of He⁺ in eV (magnitude, nearest integer) is ____.",
+    "answers": [
+      "54"
+    ],
+    "explanation": "13.6 Z².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The ratio of speeds of an electron in the 1st and 3rd Bohr orbits of hydrogen is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "v ∝ 1/n.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The mass defect is 0.1 u. The energy equivalent, to the nearest MeV (1 u = 931.5 MeV), is ____.",
+    "answers": [
+      "93"
+    ],
+    "explanation": "0.1 × 931.5.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A nucleus of mass number 64 has radius 4.8 fm. The radius (in fm) of a nucleus with A = 27 is ____.",
+    "answers": [
+      "3.60"
+    ],
+    "explanation": "R ∝ A^{1/3}: 4.8 × 3/4.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A transistor amplifier has β = 100 and base current 20 μA. The collector current (in mA) is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "I_C = βI_B.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "In a half-wave rectifier with 60 Hz input, the number of output pulses per second is ____.",
+    "answers": [
+      "60"
+    ],
+    "explanation": "One pulse per cycle.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of significant figures in 3.0800 × 10⁻⁴ is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "All digits of the mantissa.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "If L = 2.331 cm and B = 2.1 cm, the area L × B with the correct significant figures has n digits. n equals ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "Least s.f. of inputs = 2 → 4.9 cm².",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A planet has the same density as the earth and twice its radius. Acceleration due to gravity on it is n times that on the earth. n equals ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "g ∝ ρR.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of the following is NOT produced by accelerating charges?",
+    "options": [
+      "Radio waves",
+      "X-rays",
+      "Sound waves",
+      "Visible light"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sound is mechanical."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Microwave ovens heat food mainly by",
+    "options": [
+      "making water molecules oscillate at their resonant rotation frequency",
+      "ionising food atoms",
+      "nuclear excitation",
+      "infrared reflection only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dielectric heating of polar molecules."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an EM wave travelling along +z with E along +x, the magnetic field is along",
+    "options": [
+      "−y",
+      "+y",
+      "+z",
+      "+x"
+    ],
+    "correctIndex": 1,
+    "explanation": "E × B is along propagation."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The ratio of the average electric to magnetic energy densities in an EM wave is",
+    "options": [
+      "c",
+      "1/c",
+      "c²",
+      "1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Shared equally."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The magnetic moment of a current loop is doubled if",
+    "options": [
+      "the radius is doubled at fixed current",
+      "the field is doubled",
+      "the number of turns is halved",
+      "the current is doubled at fixed area"
+    ],
+    "correctIndex": 3,
+    "explanation": "m = NIA."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gauss's law for magnetism states that",
+    "options": [
+      "magnetic charges exist",
+      "the net magnetic flux through any closed surface is zero",
+      "B is always conservative",
+      "flux equals μ₀I enclosed"
+    ],
+    "correctIndex": 1,
+    "explanation": "No monopoles."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bar magnet is cut into two equal pieces along its length (parallel to the axis). Each piece has",
+    "options": [
+      "half the pole strength and half the moment",
+      "the same moment",
+      "double the moment",
+      "half the length"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cross-section halves, length unchanged."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the photoelectric effect, the saturation current depends on",
+    "options": [
+      "the frequency only",
+      "the work function only",
+      "the stopping potential",
+      "the intensity of light"
+    ],
+    "correctIndex": 3,
+    "explanation": "More photons → more electrons."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Davisson–Germer experiment confirmed",
+    "options": [
+      "the particle nature of light",
+      "the wave nature of electrons",
+      "the quantisation of charge",
+      "the nuclear model"
+    ],
+    "correctIndex": 1,
+    "explanation": "Electron diffraction from nickel."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stopping potential versus frequency graphs for different metals are",
+    "options": [
+      "lines through the origin",
+      "parallel straight lines with slope h/e",
+      "curves",
+      "lines with slopes equal to the work functions"
+    ],
+    "correctIndex": 1,
+    "explanation": "eV₀ = hν − φ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Balmer series of hydrogen lies in the",
+    "options": [
+      "ultraviolet region only",
+      "visible region",
+      "infrared region",
+      "X-ray region"
+    ],
+    "correctIndex": 1,
+    "explanation": "Transitions to n = 2."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The binding energy per nucleon is maximum near",
+    "options": [
+      "A ≈ 4",
+      "A ≈ 238",
+      "A ≈ 12",
+      "A ≈ 56"
+    ],
+    "correctIndex": 3,
+    "explanation": "Iron peak."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Nuclear forces are",
+    "options": [
+      "long range and charge dependent",
+      "purely attractive at all distances",
+      "electromagnetic in origin",
+      "short range, charge independent and saturating"
+    ],
+    "correctIndex": 3,
+    "explanation": "Repulsive at very short distance too."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an n-type semiconductor at room temperature, the majority carriers and immobile ions are",
+    "options": [
+      "holes and negative ions",
+      "electrons and negative ions",
+      "holes and positive ions",
+      "electrons and positive donor ions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Donors give up electrons."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The truth table output 0, 1, 1, 0 for inputs 00, 01, 10, 11 corresponds to",
+    "options": [
+      "NOR gate",
+      "AND gate",
+      "XOR gate",
+      "NAND gate"
+    ],
+    "correctIndex": 2,
+    "explanation": "Output 1 when inputs differ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "As temperature rises, the resistivity of a pure semiconductor",
+    "options": [
+      "increases",
+      "remains constant",
+      "first increases then falls",
+      "decreases"
+    ],
+    "correctIndex": 3,
+    "explanation": "More carriers."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A thermometer reads 40° on scale X when Celsius reads 20° and 80° when Celsius reads 60°. Celsius 0° corresponds on scale X to",
+    "options": [
+      "0°",
+      "20°",
+      "−20°",
+      "40°"
+    ],
+    "correctIndex": 1,
+    "explanation": "X = C + 20."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Equal volumes of all gases at the same temperature and pressure contain",
+    "options": [
+      "equal numbers of molecules",
+      "equal masses",
+      "equal kinetic energies per molecule only",
+      "equal densities"
+    ],
+    "correctIndex": 0,
+    "explanation": "Avogadro."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "On the screen in YDSE with white light, the central fringe is",
+    "options": [
+      "white, with coloured fringes on either side",
+      "dark",
+      "red",
+      "violet"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zero path difference for all λ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Eddy currents are reduced in transformer cores by",
+    "options": [
+      "laminating the core",
+      "using a solid core",
+      "increasing frequency",
+      "using copper cores"
+    ],
+    "correctIndex": 0,
+    "explanation": "Insulated laminations break loops."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The dimensions of Planck's constant are the same as those of",
+    "options": [
+      "energy",
+      "angular momentum",
+      "power",
+      "linear momentum"
+    ],
+    "correctIndex": 1,
+    "explanation": "ML²T⁻¹."
+  }
+]

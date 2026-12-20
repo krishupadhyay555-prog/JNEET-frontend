@@ -1,0 +1,2952 @@
+[
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "10 g of A (M = 2) reacts with 64 g of B (M = 32) as 2A + B → P. Moles of P formed are",
+    "options": [
+      "2.00 mol",
+      "2.50 mol",
+      "7.00 mol",
+      "1.00 mol"
+    ],
+    "correctIndex": 0,
+    "explanation": "Find the limiting reagent first."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "4 g of A (M = 2) reacts with 16 g of B (M = 32) as 2A + B → P. Moles of P formed are",
+    "options": [
+      "1.00 mol",
+      "2.50 mol",
+      "0.250 mol",
+      "0.500 mol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Find the limiting reagent first."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "24 g of A (M = 12) reacts with 32 g of B (M = 32) as A + B → P. Moles of P formed are",
+    "options": [
+      "2.00 mol",
+      "3.00 mol",
+      "1.00 mol",
+      "0.500 mol"
+    ],
+    "correctIndex": 2,
+    "explanation": "Find the limiting reagent first."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 98% (w/w) solution of a solute of molar mass 98 has density 1.84 g mL⁻¹. Its molarity is",
+    "options": [
+      "10.0 M",
+      "1.00 M",
+      "33.9 M",
+      "18.4 M"
+    ],
+    "correctIndex": 3,
+    "explanation": "M = (w% × d × 10)/M_solute."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 36% (w/w) solution of a solute of molar mass 36.5 has density 1.18 g mL⁻¹. Its molarity is",
+    "options": [
+      "9.86 M",
+      "0.986 M",
+      "11.6 M",
+      "13.7 M"
+    ],
+    "correctIndex": 2,
+    "explanation": "M = (w% × d × 10)/M_solute."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 70% (w/w) solution of a solute of molar mass 63 has density 1.4 g mL⁻¹. Its molarity is",
+    "options": [
+      "11.1 M",
+      "15.6 M",
+      "1.11 M",
+      "21.8 M"
+    ],
+    "correctIndex": 1,
+    "explanation": "M = (w% × d × 10)/M_solute."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "18 g of a solute (M = 180) dissolved in 500 g of water. The molality is",
+    "options": [
+      "0.200 mol kg⁻¹",
+      "2.00 × 10⁻⁴ mol kg⁻¹",
+      "0.100 mol kg⁻¹",
+      "0.0500 mol kg⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "m = n/kg solvent."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "6 g of a solute (M = 60) dissolved in 250 g of water. The molality is",
+    "options": [
+      "4.00 × 10⁻⁴ mol kg⁻¹",
+      "0.400 mol kg⁻¹",
+      "0.100 mol kg⁻¹",
+      "0.0250 mol kg⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "m = n/kg solvent."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "4 g of a solute (M = 40) dissolved in 200 g of water. The molality is",
+    "options": [
+      "5.00 × 10⁻⁴ mol kg⁻¹",
+      "0.100 mol kg⁻¹",
+      "0.500 mol kg⁻¹",
+      "0.0200 mol kg⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "m = n/kg solvent."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Volume (in mL) of 0.1 M H₂SO₄ needed to neutralise 20 mL of 0.2 M NaOH is ____.",
+    "answers": [
+      "20"
+    ],
+    "explanation": "n(H⁺) = n(OH⁻): 0.2V = 4 mmol.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Number of oxygen atoms in 0.5 mol of CO₂ is x × 10²³ (N_A = 6 × 10²³). x equals ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "1 mol O atoms.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Mass (in g) of CaCO₃ needed to produce 11.2 L of CO₂ at STP (22.4 L mol⁻¹) is ____.",
+    "answers": [
+      "50"
+    ],
+    "explanation": "0.5 mol × 100.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A hydrocarbon has 80% C by mass. The number of H atoms per C atom in its empirical formula is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "C : H = 80/12 : 20/1 = 6.67 : 20 = 1 : 3.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "Equivalent mass of KMnO₄ (M = 158) in acidic medium is ____.",
+    "answers": [
+      "31.60"
+    ],
+    "explanation": "n-factor 5.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wavelength of the photon emitted in the H-atom transition n = 3 → n = 2 (R_H = 1.097 × 10⁷ m⁻¹) is",
+    "options": [
+      "656 nm",
+      "547 nm",
+      "1313 nm",
+      "328 nm"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/λ = R(1/n₂² − 1/n₁²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wavelength of the photon emitted in the H-atom transition n = 4 → n = 2 (R_H = 1.097 × 10⁷ m⁻¹) is",
+    "options": [
+      "365 nm",
+      "972 nm",
+      "243 nm",
+      "486 nm"
+    ],
+    "correctIndex": 3,
+    "explanation": "1/λ = R(1/n₂² − 1/n₁²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wavelength of the photon emitted in the H-atom transition n = 2 → n = 1 (R_H = 1.097 × 10⁷ m⁻¹) is",
+    "options": [
+      "182 nm",
+      "243 nm",
+      "122 nm",
+      "60.8 nm"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/λ = R(1/n₂² − 1/n₁²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wavelength of the photon emitted in the H-atom transition n = 5 → n = 3 (R_H = 1.097 × 10⁷ m⁻¹) is",
+    "options": [
+      "684 nm",
+      "2564 nm",
+      "1282 nm",
+      "641 nm"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/λ = R(1/n₂² − 1/n₁²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of a particle of mass 9.10 × 10⁻³¹ kg at 1 × 10⁶ m s⁻¹ (h = 6.626 × 10⁻³⁴ J s) is",
+    "options": [
+      "6.03 × 10⁻⁴⁹ nm",
+      "0.728 nm",
+      "7.28 × 10⁻⁷ nm",
+      "7.28 nm"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ = h/mv."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of a particle of mass 9.10 × 10⁻³¹ kg at 2 × 10⁶ m s⁻¹ (h = 6.626 × 10⁻³⁴ J s) is",
+    "options": [
+      "1.21 × 10⁻⁴⁸ nm",
+      "1.82 × 10⁻⁷ nm",
+      "3.64 nm",
+      "0.364 nm"
+    ],
+    "correctIndex": 3,
+    "explanation": "λ = h/mv."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of a particle of mass 1.67 × 10⁻²⁷ kg at 1000 m s⁻¹ (h = 6.626 × 10⁻³⁴ J s) is",
+    "options": [
+      "1.11 × 10⁻⁴⁸ nm",
+      "0.397 nm",
+      "3.97 × 10⁻⁴ nm",
+      "3.97 nm"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ = h/mv."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of radial nodes in an orbital with n = 4, l = 2 is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "n − l − 1.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of radial nodes in an orbital with n = 4, l = 0 is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "n − l − 1.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Spin-only magnetic moment of Fe³⁺ (Z = 26) is",
+    "options": [
+      "5.92 BM",
+      "5.48 BM",
+      "5.00 BM",
+      "6.93 BM"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 unpaired electrons: √(n(n + 2)) BM."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Spin-only magnetic moment of Mn²⁺ (Z = 25) is",
+    "options": [
+      "5.48 BM",
+      "5.00 BM",
+      "6.93 BM",
+      "5.92 BM"
+    ],
+    "correctIndex": 3,
+    "explanation": "5 unpaired electrons: √(n(n + 2)) BM."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Spin-only magnetic moment of Cu²⁺ (Z = 29) is",
+    "options": [
+      "1.41 BM",
+      "1.73 BM",
+      "1.00 BM",
+      "2.83 BM"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 unpaired electrons: √(n(n + 2)) BM."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Spin-only magnetic moment of Cr³⁺ (Z = 24) is",
+    "options": [
+      "3.46 BM",
+      "3.87 BM",
+      "3.00 BM",
+      "4.90 BM"
+    ],
+    "correctIndex": 1,
+    "explanation": "3 unpaired electrons: √(n(n + 2)) BM."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The maximum number of electrons with n = 3 and mₛ = +½ is ____.",
+    "answers": [
+      "9"
+    ],
+    "explanation": "n² orbitals, one +½ electron each.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of angular nodes in a 4f orbital is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "l = 3.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of electrons in Cr (Z = 24) with l = 0 is ____.",
+    "answers": [
+      "7"
+    ],
+    "explanation": "1s² 2s² 3s² 4s¹.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a reaction ΔH = −100 kJ mol⁻¹ and ΔS = −200 J K⁻¹ mol⁻¹. ΔG at 300 K is",
+    "options": [
+      "59900 kJ mol⁻¹",
+      "−40.0 kJ mol⁻¹",
+      "−160 kJ mol⁻¹",
+      "−170 kJ mol⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "ΔG = ΔH − TΔS (convert ΔS to kJ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a reaction ΔH = 40 kJ mol⁻¹ and ΔS = 100 J K⁻¹ mol⁻¹. ΔG at 500 K is",
+    "options": [
+      "−49960 kJ mol⁻¹",
+      "90.0 kJ mol⁻¹",
+      "80.0 kJ mol⁻¹",
+      "−10.0 kJ mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔG = ΔH − TΔS (convert ΔS to kJ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a reaction ΔH = −50 kJ mol⁻¹ and ΔS = 50 J K⁻¹ mol⁻¹. ΔG at 298 K is",
+    "options": [
+      "−14950 kJ mol⁻¹",
+      "−35.1 kJ mol⁻¹",
+      "64.9 kJ mol⁻¹",
+      "−64.9 kJ mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔG = ΔH − TΔS (convert ΔS to kJ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a reaction ΔH = 20 kJ mol⁻¹ and ΔS = −30 J K⁻¹ mol⁻¹. ΔG at 400 K is",
+    "options": [
+      "32.0 kJ mol⁻¹",
+      "12020 kJ mol⁻¹",
+      "8.00 kJ mol⁻¹",
+      "−38.0 kJ mol⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔG = ΔH − TΔS (convert ΔS to kJ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Above what temperature is a reaction with ΔH = +30 kJ mol⁻¹ and ΔS = +100 J K⁻¹ mol⁻¹ spontaneous?",
+    "options": [
+      "3.33 K",
+      "0.300 K",
+      "30.0 K",
+      "300 K"
+    ],
+    "correctIndex": 3,
+    "explanation": "T > ΔH/ΔS."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Above what temperature is a reaction with ΔH = +44 kJ mol⁻¹ and ΔS = +118 J K⁻¹ mol⁻¹ spontaneous?",
+    "options": [
+      "2.68 K",
+      "0.373 K",
+      "37.3 K",
+      "373 K"
+    ],
+    "correctIndex": 3,
+    "explanation": "T > ΔH/ΔS."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Above what temperature is a reaction with ΔH = +6 kJ mol⁻¹ and ΔS = +22 J K⁻¹ mol⁻¹ spontaneous?",
+    "options": [
+      "3.67 K",
+      "0.273 K",
+      "27.3 K",
+      "273 K"
+    ],
+    "correctIndex": 3,
+    "explanation": "T > ΔH/ΔS."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a gaseous reaction Δn_g = 1, ΔU = −100 kJ mol⁻¹ at 300 K. ΔH is",
+    "options": [
+      "−102 kJ mol⁻¹",
+      "2394 kJ mol⁻¹",
+      "−100 kJ mol⁻¹",
+      "−97.5 kJ mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔH = ΔU + Δn_g RT."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a gaseous reaction Δn_g = −2, ΔU = −50 kJ mol⁻¹ at 298 K. ΔH is",
+    "options": [
+      "−45.0 kJ mol⁻¹",
+      "−5005 kJ mol⁻¹",
+      "−55.0 kJ mol⁻¹",
+      "−50.0 kJ mol⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔH = ΔU + Δn_g RT."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a gaseous reaction Δn_g = 2, ΔU = 20 kJ mol⁻¹ at 400 K. ΔH is",
+    "options": [
+      "26.7 kJ mol⁻¹",
+      "13.3 kJ mol⁻¹",
+      "6671 kJ mol⁻¹",
+      "20.0 kJ mol⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔH = ΔU + Δn_g RT."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Standard Gibbs energy change of a reaction at 298 K is −5.7 kJ mol⁻¹. The equilibrium constant is about",
+    "options": [
+      "200",
+      "1.00",
+      "0.10",
+      "10.0"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔG° = −2.303RT log K."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Standard Gibbs energy change of a reaction at 298 K is 5.7 kJ mol⁻¹. The equilibrium constant is about",
+    "options": [
+      "0.0050",
+      "−1.00",
+      "10.0",
+      "0.10"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔG° = −2.303RT log K."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Using bond enthalpies (kJ mol⁻¹) H–H 436, Cl–Cl 242, H–Cl 431, the magnitude of ΔH (in kJ) for H₂ + Cl₂ → 2HCl is ____.",
+    "answers": [
+      "184"
+    ],
+    "explanation": "436 + 242 − 862 = −184.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Work done (in J, magnitude) when 1 mol of an ideal gas expands against a constant 1 bar from 10 L to 20 L (1 L bar = 100 J) is ____.",
+    "answers": [
+      "1000"
+    ],
+    "explanation": "PΔV = 10 L bar.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "ΔfH of CO₂ and H₂O(l) are −393 and −286 kJ mol⁻¹; ΔcH of CH₄ is −890 kJ mol⁻¹. The magnitude of ΔfH of CH₄ (in kJ mol⁻¹) is ____.",
+    "answers": [
+      "75"
+    ],
+    "explanation": "−393 − 572 + 890 = −75.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.1 M weak monoprotic acid (Ka = 1.8 × 10⁻⁵) is",
+    "options": [
+      "5.74",
+      "1.00",
+      "2.87",
+      "1.87"
+    ],
+    "correctIndex": 2,
+    "explanation": "[H⁺] = √(Ka C)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.01 M weak monoprotic acid (Ka = 1.0 × 10⁻⁵) is",
+    "options": [
+      "7.00",
+      "3.50",
+      "2.00",
+      "1.50"
+    ],
+    "correctIndex": 1,
+    "explanation": "[H⁺] = √(Ka C)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.2 M weak monoprotic acid (Ka = 4.0 × 10⁻⁶) is",
+    "options": [
+      "6.10",
+      "0.699",
+      "3.05",
+      "2.35"
+    ],
+    "correctIndex": 2,
+    "explanation": "[H⁺] = √(Ka C)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.05 M weak monoprotic acid (Ka = 2.0 × 10⁻⁵) is",
+    "options": [
+      "6.00",
+      "1.30",
+      "1.70",
+      "3.00"
+    ],
+    "correctIndex": 3,
+    "explanation": "[H⁺] = √(Ka C)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A buffer has 0.15 M acid and 0.1 M conjugate base (pKa = 4.74). Its pH is",
+    "options": [
+      "4.92",
+      "4.56",
+      "4.74",
+      "5.74"
+    ],
+    "correctIndex": 1,
+    "explanation": "Henderson: pH = pKa + log([A⁻]/[HA])."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A buffer has 0.1 M acid and 0.2 M conjugate base (pKa = 4.74). Its pH is",
+    "options": [
+      "4.44",
+      "4.74",
+      "5.44",
+      "5.04"
+    ],
+    "correctIndex": 3,
+    "explanation": "Henderson: pH = pKa + log([A⁻]/[HA])."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A buffer has 0.2 M acid and 0.05 M conjugate base (pKa = 4.76). Its pH is",
+    "options": [
+      "5.36",
+      "4.76",
+      "4.16",
+      "6.06"
+    ],
+    "correctIndex": 2,
+    "explanation": "Henderson: pH = pKa + log([A⁻]/[HA])."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A buffer has 0.3 M acid and 0.1 M conjugate base (pKa = 9.25). Its pH is",
+    "options": [
+      "9.73",
+      "8.77",
+      "9.25",
+      "10.2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Henderson: pH = pKa + log([A⁻]/[HA])."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Solubility of a sparingly soluble salt AB₂ with Ksp = 4.0 × 10⁻¹² is",
+    "options": [
+      "2.00 × 10⁻⁶ mol L⁻¹",
+      "2.00 × 10⁻¹² mol L⁻¹",
+      "2.00 × 10⁻⁴ mol L⁻¹",
+      "1.00 × 10⁻⁴ mol L⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "AB: s = √Ksp; AB₂: s = (Ksp/4)^{1/3}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Solubility of a sparingly soluble salt AB with Ksp = 1.6 × 10⁻⁹ is",
+    "options": [
+      "7.37 × 10⁻⁴ mol L⁻¹",
+      "4.00 × 10⁻⁵ mol L⁻¹",
+      "8.00 × 10⁻¹⁰ mol L⁻¹",
+      "8.00 × 10⁻⁵ mol L⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "AB: s = √Ksp; AB₂: s = (Ksp/4)^{1/3}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Solubility of a sparingly soluble salt AB₂ with Ksp = 2.7 × 10⁻¹⁵ is",
+    "options": [
+      "5.20 × 10⁻⁸ mol L⁻¹",
+      "1.35 × 10⁻¹⁵ mol L⁻¹",
+      "8.77 × 10⁻⁶ mol L⁻¹",
+      "1.75 × 10⁻⁵ mol L⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "AB: s = √Ksp; AB₂: s = (Ksp/4)^{1/3}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kc = 4 for a gaseous equilibrium with Δn = 1 at 300 K. Kp (R = 0.0821 L atm K⁻¹ mol⁻¹) is",
+    "options": [
+      "98.5",
+      "0.162",
+      "9977",
+      "4.00"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kp = Kc(RT)^{Δn}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kc = 0.5 for a gaseous equilibrium with Δn = −1 at 500 K. Kp (R = 0.0821 L atm K⁻¹ mol⁻¹) is",
+    "options": [
+      "20.5",
+      "1.20 × 10⁻⁴",
+      "0.0122",
+      "0.500"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kp = Kc(RT)^{Δn}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kc = 10 for a gaseous equilibrium with Δn = 2 at 400 K. Kp (R = 0.0821 L atm K⁻¹ mol⁻¹) is",
+    "options": [
+      "10785",
+      "0.00927",
+      "1.11 × 10⁸",
+      "10.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kp = Kc(RT)^{Δn}."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "type": "fill_blank",
+    "difficulty": "easy",
+    "questionText": "pH of 10⁻³ M NaOH at 25 °C is ____.",
+    "answers": [
+      "11"
+    ],
+    "explanation": "pOH = 3.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "For PCl₅ ⇌ PCl₃ + Cl₂ starting with 1 mol PCl₅ in 1 L, 50% dissociates. Kc ×100 equals ____.",
+    "answers": [
+      "50"
+    ],
+    "explanation": "Kc = 0.5 × 0.5/0.5 = 0.5.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Degree of dissociation (in %) of 0.1 M acetic acid with Ka = 1 × 10⁻⁵ is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "α = √(Ka/C) = 0.01.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The pH of a solution obtained by mixing 50 mL of 0.2 M HCl and 50 mL of 0.1 M NaOH is (nearest integer) ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "Excess H⁺ 5 mmol in 100 mL → 0.05 M → pH 1.3.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Hydrolysis: pH of 0.1 M CH₃COONa (Ka = 10⁻⁵) at 25 °C is ____.",
+    "answers": [
+      "9"
+    ],
+    "explanation": "pH = 7 + ½(pKa + log C) = 7 + ½(5 − 1).",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell has E° = 1.1 V, n = 2 and reaction quotient Q = 0.01 at 298 K. E_cell is",
+    "options": [
+      "1.16 V",
+      "1.04 V",
+      "1.24 V",
+      "1.10 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nernst: E = E° − (0.0591/n) log Q."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell has E° = 0.46 V, n = 2 and reaction quotient Q = 100 at 298 K. E_cell is",
+    "options": [
+      "0.519 V",
+      "0.324 V",
+      "0.460 V",
+      "0.401 V"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nernst: E = E° − (0.0591/n) log Q."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell has E° = 0.78 V, n = 1 and reaction quotient Q = 10 at 298 K. E_cell is",
+    "options": [
+      "0.839 V",
+      "0.721 V",
+      "0.644 V",
+      "0.780 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nernst: E = E° − (0.0591/n) log Q."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell has E° = 1.5 V, n = 3 and reaction quotient Q = 0.001 at 298 K. E_cell is",
+    "options": [
+      "1.44 V",
+      "1.64 V",
+      "1.50 V",
+      "1.56 V"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nernst: E = E° − (0.0591/n) log Q."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ΔG° for a cell reaction with n = 2 and E° = 1.1 V is",
+    "options": [
+      "212 kJ mol⁻¹",
+      "−212 kJ mol⁻¹",
+      "−106 kJ mol⁻¹",
+      "−2.12 × 10⁵ kJ mol⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "ΔG° = −nFE°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ΔG° for a cell reaction with n = 1 and E° = 0.3 V is",
+    "options": [
+      "28.9 kJ mol⁻¹",
+      "−57.9 kJ mol⁻¹",
+      "−28950 kJ mol⁻¹",
+      "−28.9 kJ mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔG° = −nFE°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ΔG° for a cell reaction with n = 2 and E° = 0.59 V is",
+    "options": [
+      "114 kJ mol⁻¹",
+      "−56.9 kJ mol⁻¹",
+      "−1.14 × 10⁵ kJ mol⁻¹",
+      "−114 kJ mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔG° = −nFE°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A current of 2 A for 965 s deposits a metal (M = 63.5, charge +2). Mass deposited is",
+    "options": [
+      "1.27 g",
+      "0.318 g",
+      "0.635 g",
+      "0.0100 g"
+    ],
+    "correctIndex": 2,
+    "explanation": "m = ItM/(zF)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A current of 5 A for 1930 s deposits a metal (M = 108, charge +1). Mass deposited is",
+    "options": [
+      "21.6 g",
+      "5.40 g",
+      "0.100 g",
+      "10.8 g"
+    ],
+    "correctIndex": 3,
+    "explanation": "m = ItM/(zF)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A current of 3 A for 3600 s deposits a metal (M = 27, charge +3). Mass deposited is",
+    "options": [
+      "2.01 g",
+      "0.504 g",
+      "1.01 g",
+      "0.0373 g"
+    ],
+    "correctIndex": 2,
+    "explanation": "m = ItM/(zF)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Conductivity of a 0.1 M solution is 0.0141 S cm⁻¹. Its molar conductivity is",
+    "options": [
+      "0.141 S cm² mol⁻¹",
+      "141 S cm² mol⁻¹",
+      "1.41 S cm² mol⁻¹",
+      "14.1 S cm² mol⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "Λm = κ × 1000/C (S cm² mol⁻¹)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Conductivity of a 0.02 M solution is 0.00249 S cm⁻¹. Its molar conductivity is",
+    "options": [
+      "125 S cm² mol⁻¹",
+      "0.124 S cm² mol⁻¹",
+      "0.0498 S cm² mol⁻¹",
+      "12.4 S cm² mol⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "Λm = κ × 1000/C (S cm² mol⁻¹)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Conductivity of a 0.01 M solution is 0.0013 S cm⁻¹. Its molar conductivity is",
+    "options": [
+      "0.130 S cm² mol⁻¹",
+      "0.0130 S cm² mol⁻¹",
+      "130 S cm² mol⁻¹",
+      "13.0 S cm² mol⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "Λm = κ × 1000/C (S cm² mol⁻¹)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The oxidation state of Cr in K₂Cr₂O₇ is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "2 + 2x − 14 = 0.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of electrons transferred when MnO₄⁻ is reduced to Mn²⁺ is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "+7 → +2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "In the balanced equation for Cr₂O₇²⁻ + Fe²⁺ + H⁺ → Cr³⁺ + Fe³⁺ + H₂O, the coefficient of Fe²⁺ is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "6 electrons accepted by Cr₂O₇²⁻.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "Faradays needed to deposit 1 mol of Al from Al³⁺ are ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "3 e⁻ per Al.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Depression in freezing point when 6 g of a non-electrolyte (M = 60) dissolves in 500 g of solvent (Kf = 1.86 K kg mol⁻¹) is",
+    "options": [
+      "0.372 K",
+      "0.186 K",
+      "0.744 K",
+      "3.72 × 10⁻⁴ K"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔTf = Kf m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Depression in freezing point when 18 g of a non-electrolyte (M = 180) dissolves in 200 g of solvent (Kf = 1.86 K kg mol⁻¹) is",
+    "options": [
+      "0.186 K",
+      "1.86 K",
+      "9.30 × 10⁻⁴ K",
+      "0.930 K"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔTf = Kf m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Depression in freezing point when 12.8 g of a non-electrolyte (M = 128) dissolves in 100 g of solvent (Kf = 5.12 K kg mol⁻¹) is",
+    "options": [
+      "0.512 K",
+      "10.2 K",
+      "5.12 K",
+      "0.00512 K"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔTf = Kf m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solute with van't Hoff factor 2 forms a 0.1 m aqueous solution (Kb = 0.52 K kg mol⁻¹). Elevation of boiling point is",
+    "options": [
+      "0.0520 K",
+      "0.0260 K",
+      "0.104 K",
+      "0.208 K"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔTb = iKb m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solute with van't Hoff factor 3 forms a 0.2 m aqueous solution (Kb = 0.52 K kg mol⁻¹). Elevation of boiling point is",
+    "options": [
+      "0.104 K",
+      "0.312 K",
+      "0.0347 K",
+      "0.624 K"
+    ],
+    "correctIndex": 1,
+    "explanation": "ΔTb = iKb m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solute with van't Hoff factor 1.8 forms a 0.5 m aqueous solution (Kb = 0.52 K kg mol⁻¹). Elevation of boiling point is",
+    "options": [
+      "0.468 K",
+      "0.260 K",
+      "0.144 K",
+      "0.936 K"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔTb = iKb m."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Osmotic pressure of a 0.1 M solution at 300 K with i = 1 (R = 0.0821 L atm K⁻¹ mol⁻¹) is",
+    "options": [
+      "249 atm",
+      "2.46 atm",
+      "0.222 atm",
+      "4.93 atm"
+    ],
+    "correctIndex": 1,
+    "explanation": "π = iCRT."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Osmotic pressure of a 0.05 M solution at 310 K with i = 2 (R = 0.0821 L atm K⁻¹ mol⁻¹) is",
+    "options": [
+      "0.636 atm",
+      "2.55 atm",
+      "0.152 atm",
+      "5.09 atm"
+    ],
+    "correctIndex": 1,
+    "explanation": "π = iCRT."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Osmotic pressure of a 0.2 M solution at 298 K with i = 1 (R = 0.0821 L atm K⁻¹ mol⁻¹) is",
+    "options": [
+      "4.89 atm",
+      "496 atm",
+      "0.411 atm",
+      "9.79 atm"
+    ],
+    "correctIndex": 0,
+    "explanation": "π = iCRT."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two liquids A (p° = 100 mm Hg) and B (p° = 60 mm Hg) form an ideal solution with x_A = 0.4. Mole fraction of A in the vapour is",
+    "options": [
+      "0.400",
+      "0.789",
+      "0.625",
+      "0.526"
+    ],
+    "correctIndex": 3,
+    "explanation": "y_A = p_A/P_total."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two liquids A (p° = 80 mm Hg) and B (p° = 20 mm Hg) form an ideal solution with x_A = 0.25. Mole fraction of A in the vapour is",
+    "options": [
+      "0.250",
+      "0.571",
+      "1.71",
+      "0.800"
+    ],
+    "correctIndex": 1,
+    "explanation": "y_A = p_A/P_total."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two liquids A (p° = 150 mm Hg) and B (p° = 50 mm Hg) form an ideal solution with x_A = 0.6. Mole fraction of A in the vapour is",
+    "options": [
+      "0.600",
+      "0.818",
+      "0.545",
+      "0.750"
+    ],
+    "correctIndex": 1,
+    "explanation": "y_A = p_A/P_total."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The van't Hoff factor for K₄[Fe(CN)₆] assuming complete dissociation is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "4K⁺ + [Fe(CN)₆]⁴⁻.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Relative lowering of vapour pressure of a solution with mole fraction of solute 0.02, multiplied by 100, is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "Raoult: Δp/p° = x_solute.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Acetic acid dimerises 100% in benzene. Its van't Hoff factor, multiplied by 10, is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "i = 1/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A first-order reaction has k = 0.0693 min⁻¹. Time for 50% completion is",
+    "options": [
+      "10.0 min",
+      "14.4 min",
+      "0.0480 min",
+      "33.2 min"
+    ],
+    "correctIndex": 0,
+    "explanation": "t₁/₂ = 0.693/k."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A first-order reaction has k = 0.0231 min⁻¹. Time for 50% completion is",
+    "options": [
+      "43.3 min",
+      "0.0160 min",
+      "99.7 min",
+      "30.0 min"
+    ],
+    "correctIndex": 3,
+    "explanation": "t₁/₂ = 0.693/k."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A first-order reaction has k = 0.01386 min⁻¹. Time for 50% completion is",
+    "options": [
+      "72.2 min",
+      "0.00960 min",
+      "166 min",
+      "50.0 min"
+    ],
+    "correctIndex": 3,
+    "explanation": "t₁/₂ = 0.693/k."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Time for 75% completion of a first-order reaction with k = 0.0693 min⁻¹ is",
+    "options": [
+      "10.8 min",
+      "20.0 min",
+      "10.0 min",
+      "4.15 min"
+    ],
+    "correctIndex": 1,
+    "explanation": "t = (2.303/k) log(a/(a − x))."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Time for 90% completion of a first-order reaction with k = 0.0461 min⁻¹ is",
+    "options": [
+      "50.0 min",
+      "19.5 min",
+      "15.0 min",
+      "2.29 min"
+    ],
+    "correctIndex": 0,
+    "explanation": "t = (2.303/k) log(a/(a − x))."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rate constant becomes 2 times when temperature rises from 300 K to 310 K. Activation energy is",
+    "options": [
+      "123 kJ mol⁻¹",
+      "53.6 kJ mol⁻¹",
+      "23.3 kJ mol⁻¹",
+      "26.8 kJ mol⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "log(k₂/k₁) = (Ea/2.303R)(1/T₁ − 1/T₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rate constant becomes 4 times when temperature rises from 300 K to 320 K. Activation energy is",
+    "options": [
+      "127 kJ mol⁻¹",
+      "55.3 kJ mol⁻¹",
+      "24.0 kJ mol⁻¹",
+      "27.7 kJ mol⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "log(k₂/k₁) = (Ea/2.303R)(1/T₁ − 1/T₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rate constant becomes 3 times when temperature rises from 298 K to 308 K. Activation energy is",
+    "options": [
+      "83.8 kJ mol⁻¹",
+      "193 kJ mol⁻¹",
+      "36.4 kJ mol⁻¹",
+      "41.9 kJ mol⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "log(k₂/k₁) = (Ea/2.303R)(1/T₁ − 1/T₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A zero-order reaction has [A]₀ = 0.8 M and k = 0.02 M s⁻¹. Its half-life is",
+    "options": [
+      "20.0 s",
+      "34.6 s",
+      "40.0 s",
+      "0.0500 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "t₁/₂ = [A]₀/2k."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A zero-order reaction has [A]₀ = 1.0 M and k = 0.05 M s⁻¹. Its half-life is",
+    "options": [
+      "10.0 s",
+      "13.9 s",
+      "20.0 s",
+      "0.100 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "t₁/₂ = [A]₀/2k."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A zero-order reaction has [A]₀ = 0.5 M and k = 0.01 M s⁻¹. Its half-life is",
+    "options": [
+      "69.3 s",
+      "50.0 s",
+      "25.0 s",
+      "0.0400 s"
+    ],
+    "correctIndex": 2,
+    "explanation": "t₁/₂ = [A]₀/2k."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "For a first-order reaction, the time for 99.9% completion is n times its half-life (nearest integer). n equals ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "log 1000 × 2.303/0.693 ≈ 9.97.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Doubling [A] increases the rate 8 times. The order with respect to A is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "2ⁿ = 8.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "For 2A → B, rate of disappearance of A is 0.4 M s⁻¹. Rate of formation of B (in M s⁻¹, ×10) is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "−½ d[A]/dt = d[B]/dt.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The unit of the rate constant of a reaction is mol⁻² L² s⁻¹. Its order is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "(mol L⁻¹)^{1−n} s⁻¹.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Bond order of O₂²⁻ by MO theory is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "(10 − 8)/2 with 18 electrons → (10 − 8)/2 = 1.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of lone pairs on the central atom of XeF₄ is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "8 valence e⁻, 4 used in bonds → 2 lone pairs.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "Number of σ bonds in CH₂=CH–C≡N is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "3 C–H + C=C σ + C–C σ + C≡N σ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Number of 90° F–S–F angles in SF₆ is ____.",
+    "answers": [
+      "12"
+    ],
+    "explanation": "Each of 6 F has 4 cis neighbours: 6 × 4/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of species among O₂, O₂⁺, O₂⁻, N₂, N₂⁺, C₂, B₂ that are paramagnetic is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "O₂, O₂⁺, O₂⁻, N₂⁺, B₂; N₂ and C₂ are diamagnetic.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The atomic number of the element in period 5, group 14 is ____.",
+    "answers": [
+      "50"
+    ],
+    "explanation": "Sn.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "The number of elements in the 4th period of the periodic table is ____.",
+    "answers": [
+      "18"
+    ],
+    "explanation": "K to Kr.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The correct order of electron gain enthalpy (most negative first) is",
+    "options": [
+      "F > Cl > Br > I",
+      "Cl > F > Br > I",
+      "Cl > Br > F > I",
+      "I > Br > Cl > F"
+    ],
+    "correctIndex": 1,
+    "explanation": "F is small, so added-electron repulsion makes its value less negative than Cl."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the largest ionic radius?",
+    "options": [
+      "N³⁻",
+      "O²⁻",
+      "F⁻",
+      "Na⁺"
+    ],
+    "correctIndex": 0,
+    "explanation": "Isoelectronic: radius falls as nuclear charge rises."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The element with the highest electronegativity on the Pauling scale is",
+    "options": [
+      "O",
+      "Cl",
+      "N",
+      "F"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pauling value 4.0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Diagonal relationship is shown by",
+    "options": [
+      "Li and Na",
+      "Be and Mg",
+      "Li and Mg",
+      "B and Al"
+    ],
+    "correctIndex": 2,
+    "explanation": "Similar charge/radius ratio across the diagonal."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The atomic radius of Ga is slightly less than that of Al because of",
+    "options": [
+      "lanthanoid contraction",
+      "inert pair effect",
+      "higher electronegativity of Al",
+      "poor shielding by the 3d electrons"
+    ],
+    "correctIndex": 3,
+    "explanation": "3d¹⁰ electrons shield poorly."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The correct order of metallic character is",
+    "options": [
+      "B > Al > Mg > K",
+      "Mg > K > Al > B",
+      "K > Mg > Al > B",
+      "Al > Mg > B > K"
+    ],
+    "correctIndex": 2,
+    "explanation": "Decreases across a period, increases down a group."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An element with electronic configuration [Ar] 3d¹⁰ 4s² 4p³ lies in",
+    "options": [
+      "period 4, group 5",
+      "period 3, group 15",
+      "period 4, group 13",
+      "period 4, group 15"
+    ],
+    "correctIndex": 3,
+    "explanation": "Valence 4s²4p³."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ionisation enthalpy of Be is greater than that of B.\nStatement II: Ionisation enthalpy of N is greater than that of O.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "2s² is stable; half-filled 2p³ is extra stable."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Oxygen has a more negative electron gain enthalpy than sulfur.\nStatement II: Noble gases have large positive electron gain enthalpies.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Small O has strong repulsion; noble gases have closed shells."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The first ionisation enthalpy of Mg is higher than that of Al.\nReason (R): Al loses an electron from a 3p orbital that is better shielded and higher in energy.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 3p electron is easier to remove than the 3s² pair."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the element with its group-wise property\nList I: (A) Cs  (B) F  (C) Cl  (D) He\nList II: (i) most negative electron gain enthalpy  (ii) highest first ionisation enthalpy  (iii) lowest ionisation enthalpy among stable elements  (iv) highest electronegativity\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iii, B-iv, C-ii, D-i",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iii, C-ii, D-iv"
+    ],
+    "correctIndex": 0,
+    "explanation": "Periodic trends."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The hybridisation and shape of SF₄ are",
+    "options": [
+      "sp³, tetrahedral",
+      "sp³d², square planar",
+      "dsp², square planar",
+      "sp³d, see-saw"
+    ],
+    "correctIndex": 3,
+    "explanation": "4 bp + 1 lp."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which molecule has zero dipole moment?",
+    "options": [
+      "NF₃",
+      "NH₃",
+      "H₂O",
+      "BF₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trigonal planar symmetry cancels bond dipoles."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The dipole moment of NH₃ is greater than that of NF₃ because",
+    "options": [
+      "in NH₃ the lone-pair moment adds to the bond moments",
+      "N–F bonds are less polar",
+      "NF₃ is planar",
+      "NH₃ has hydrogen bonds"
+    ],
+    "correctIndex": 0,
+    "explanation": "In NF₃ the bond moments oppose the lone-pair moment."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which species has the highest bond order?",
+    "options": [
+      "NO",
+      "O₂",
+      "NO⁺",
+      "O₂⁻"
+    ],
+    "correctIndex": 2,
+    "explanation": "NO⁺ is isoelectronic with N₂: bond order 3."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is diamagnetic?",
+    "options": [
+      "C₂",
+      "O₂",
+      "B₂",
+      "NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "C₂ has all electrons paired in MO filling."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The correct order of bond angle is",
+    "options": [
+      "NH₃ > H₂O > H₂S",
+      "H₂O > NH₃ > H₂S",
+      "H₂S > H₂O > NH₃",
+      "NH₃ > H₂S > H₂O"
+    ],
+    "correctIndex": 0,
+    "explanation": "lp–lp repulsion and lower electronegativity of S reduce angles."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has a planar structure?",
+    "options": [
+      "XeF₄",
+      "SF₄",
+      "CH₄",
+      "NH₄⁺"
+    ],
+    "correctIndex": 0,
+    "explanation": "Square planar (sp³d²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The hybridisation of I in I₃⁻ is",
+    "options": [
+      "sp³d",
+      "sp³",
+      "sp²",
+      "sp³d²"
+    ],
+    "correctIndex": 0,
+    "explanation": "2 bp + 3 lp: linear."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hydrogen bonding is responsible for the higher boiling point of",
+    "options": [
+      "H₂S than H₂Se",
+      "CH₄ than SiH₄",
+      "H₂O than H₂S",
+      "HCl than HBr"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strong O–H···O bonds."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the maximum covalent character (Fajans)?",
+    "options": [
+      "NaCl",
+      "MgCl₂",
+      "KCl",
+      "AlCl₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "Small, highly charged cation polarises the anion."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "o-Nitrophenol is more volatile than p-nitrophenol because of",
+    "options": [
+      "higher molar mass of the ortho isomer",
+      "intermolecular H-bonding in the ortho isomer",
+      "intramolecular hydrogen bonding in the ortho isomer",
+      "resonance in the para isomer only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chelation prevents association."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The species with an odd number of electrons is",
+    "options": [
+      "N₂O",
+      "CO₂",
+      "NO₂",
+      "O₃"
+    ],
+    "correctIndex": 2,
+    "explanation": "23 valence-shell electrons."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In PCl₅, the axial P–Cl bonds are",
+    "options": [
+      "shorter than equatorial bonds",
+      "equal to equatorial bonds",
+      "absent",
+      "longer than equatorial bonds"
+    ],
+    "correctIndex": 3,
+    "explanation": "Axial bonds suffer more repulsion."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: All C–O bonds in carbonate ion are of equal length.\nStatement II: The formal charge on each O in CO₃²⁻ is −2/3 on average.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Resonance makes them equivalent; −2 shared over 3 O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In SO₂ the S–O bonds are of different lengths.\nStatement II: O₃ is a bent molecule.\nChoose the correct answer.",
+    "options": [
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resonance equalises S–O bonds; O₃ is bent with lone pair on central O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The bond angle in H₂O is less than the tetrahedral angle.\nReason (R): Lone pair–lone pair repulsion is greater than bond pair–bond pair repulsion.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Two lone pairs compress the H–O–H angle to 104.5°."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): He₂ does not exist.\nReason (R): Its bond order is zero.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Equal bonding and antibonding electrons."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of the following species are linear?\n(A) CO₂\n(B) BeCl₂\n(C) I₃⁻\n(D) SO₂\n(E) H₂O",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "SO₂ and H₂O are bent."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the species with hybridisation\nList I: (A) XeF₂  (B) XeF₆  (C) SF₆  (D) BF₃\nList II: (i) sp³d³  (ii) sp²  (iii) sp³d  (iv) sp³d²\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iii, C-i, D-iv",
+      "A-iii, B-ii, C-iv, D-i",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-iv, B-ii, C-i, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "VSEPR counting."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Boric acid is a",
+    "options": [
+      "weak monobasic Lewis acid",
+      "strong tribasic protic acid",
+      "weak tribasic protic acid",
+      "strong Lewis base"
+    ],
+    "correctIndex": 0,
+    "explanation": "B(OH)₃ + H₂O → [B(OH)₄]⁻ + H⁺."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The structure of diborane contains",
+    "options": [
+      "four bridging hydrogens",
+      "a B–B bond",
+      "two 3-centre-2-electron B–H–B bridges",
+      "six terminal hydrogens"
+    ],
+    "correctIndex": 2,
+    "explanation": "4 terminal and 2 bridging H."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The inert pair effect is most pronounced in",
+    "options": [
+      "B",
+      "Al",
+      "Ga",
+      "Tl"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stability of +1 rises down group 13."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is the strongest reducing agent?",
+    "options": [
+      "HF",
+      "HCl",
+      "HBr",
+      "HI"
+    ],
+    "correctIndex": 3,
+    "explanation": "Weakest H–X bond."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The basicity of H₃PO₃ is",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "One P–H bond; two P–OH groups."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The number of P–O–P bonds in P₄O₁₀ is",
+    "options": [
+      "4",
+      "10",
+      "6",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each edge of the P₄ tetrahedron is bridged by O."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "On heating, NH₄NO₂ gives",
+    "options": [
+      "N₂O and H₂O",
+      "NH₃ and HNO₂",
+      "NO and H₂O",
+      "N₂ and H₂O"
+    ],
+    "correctIndex": 3,
+    "explanation": "Laboratory preparation of N₂."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which oxide of nitrogen is a coloured paramagnetic gas?",
+    "options": [
+      "N₂O",
+      "N₂O₅",
+      "NO₂",
+      "N₂O₃ (solid)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Odd-electron brown gas."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The shape of XeO₃ is",
+    "options": [
+      "trigonal pyramidal",
+      "trigonal planar",
+      "T-shaped",
+      "tetrahedral"
+    ],
+    "correctIndex": 0,
+    "explanation": "3 bp + 1 lp."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which halogen oxidises water to O₂?",
+    "options": [
+      "Cl₂",
+      "Br₂",
+      "F₂",
+      "I₂"
+    ],
+    "correctIndex": 2,
+    "explanation": "2F₂ + 2H₂O → 4HF + O₂."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of the following does NOT exist?",
+    "options": [
+      "PCl₅",
+      "PH₅",
+      "SbCl₅",
+      "BiCl₃"
+    ],
+    "correctIndex": 1,
+    "explanation": "P–H bonds too weak / d-orbital contraction does not occur with H."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The oxoacid of sulfur containing an S–S bond is",
+    "options": [
+      "H₂S₂O₇",
+      "H₂S₂O₃",
+      "H₂S₂O₈",
+      "H₂SO₅"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thiosulfuric acid."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bleaching action of chlorine is due to",
+    "options": [
+      "reduction",
+      "hydrolysis",
+      "dehydration",
+      "oxidation in the presence of moisture"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cl₂ + H₂O → HCl + [O]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which interhalogen has a square pyramidal shape?",
+    "options": [
+      "BrF₅",
+      "ClF₃",
+      "IF₇",
+      "ICl"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 bp + 1 lp."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Silicones are made by hydrolysis of",
+    "options": [
+      "silica",
+      "silicon carbide",
+      "silane only",
+      "alkyl-substituted chlorosilanes"
+    ],
+    "correctIndex": 3,
+    "explanation": "R₂SiCl₂ → R₂Si(OH)₂ → chains."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The correct order of thermal stability of hydrides is",
+    "options": [
+      "NH₃ > PH₃ > AsH₃ > SbH₃",
+      "SbH₃ > AsH₃ > PH₃ > NH₃",
+      "PH₃ > NH₃ > AsH₃ > SbH₃",
+      "AsH₃ > PH₃ > NH₃ > SbH₃"
+    ],
+    "correctIndex": 0,
+    "explanation": "E–H bond weakens down the group."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which noble gas forms the most compounds?",
+    "options": [
+      "He",
+      "Ne",
+      "Xe",
+      "Ar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lowest ionisation enthalpy among stable noble gases."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Concentrated H₂SO₄ cannot be used to dry",
+    "options": [
+      "SO₂",
+      "Cl₂",
+      "CO₂",
+      "NH₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "Basic ammonia reacts."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the laboratory, ozone acts as",
+    "options": [
+      "a strong oxidising agent",
+      "a reducing agent",
+      "a dehydrating agent",
+      "a Lewis base only"
+    ],
+    "correctIndex": 0,
+    "explanation": "O₃ → O₂ + [O]."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Nitrogen does not form pentahalides.\nStatement II: Bond enthalpy of N–N single bond is less than that of P–P.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "No d orbitals; lone-pair repulsion weakens N–N."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: H₃PO₂ is a good reducing agent.\nStatement II: It is a tribasic acid.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two P–H bonds; monobasic."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Fluorine shows only −1 oxidation state.\nReason (R): Fluorine is the most electronegative element and has no d orbitals.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "It cannot expand its octet or show positive states."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Bi(V) is a strong oxidising agent.\nReason (R): The +3 state becomes more stable than +5 down group 15 due to the inert pair effect.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bi(V) readily goes to Bi(III)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): SF₆ is not easily hydrolysed.\nReason (R): Sulfur in SF₆ is sterically protected by six fluorine atoms.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kinetic inertness."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which statements about group 16 are correct?\n(A) O₂ is paramagnetic\n(B) H₂O has the highest boiling point among group-16 hydrides\n(C) Acidic character of hydrides increases from H₂O to H₂Te\n(D) Thermal stability of hydrides increases down the group\n(E) Sulfur shows only −2 state",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stability falls down the group; S shows up to +6."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the compound with its use or property\nList I: (A) XeF₂  (B) ClF₃  (C) Silicones  (D) H₂SO₄\nList II: (i) water repellent  (ii) linear molecule  (iii) dehydrating agent  (iv) fluorinating agent\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-iii, D-i",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-i, B-ii, C-iv, D-iii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Descriptive chemistry."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which ion is colourless?",
+    "options": [
+      "Ti³⁺",
+      "V³⁺",
+      "Sc³⁺",
+      "Cr³⁺"
+    ],
+    "correctIndex": 2,
+    "explanation": "d⁰ configuration."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The most stable oxidation state of Mn in its compounds is",
+    "options": [
+      "+7",
+      "+4",
+      "+2",
+      "+6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mn²⁺ is d⁵ half-filled."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which shows the highest oxidation state among 3d metals?",
+    "options": [
+      "Cr",
+      "Fe",
+      "Mn",
+      "V"
+    ],
+    "correctIndex": 2,
+    "explanation": "+7 in MnO₄⁻."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lanthanoid contraction is due to",
+    "options": [
+      "imperfect shielding by 4f electrons",
+      "increase in shielding by 4f electrons",
+      "decrease in nuclear charge",
+      "relativistic expansion"
+    ],
+    "correctIndex": 0,
+    "explanation": "4f electrons shield poorly."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "As a result of lanthanoid contraction, Zr and Hf have",
+    "options": [
+      "very different radii",
+      "different valencies",
+      "different crystal structures always",
+      "nearly identical radii"
+    ],
+    "correctIndex": 3,
+    "explanation": "4d and 5d radii become similar."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Acidified K₂Cr₂O₇ turns green when it oxidises",
+    "options": [
+      "Fe³⁺ to Fe⁴⁺",
+      "Cl⁻ only in absence of acid",
+      "CO₂",
+      "SO₂ to sulfate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cr(VI) → Cr³⁺ (green)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "KMnO₄ in neutral or faintly alkaline medium is reduced to",
+    "options": [
+      "Mn²⁺",
+      "MnO₄²⁻",
+      "MnO₂",
+      "Mn₂O₃"
+    ],
+    "correctIndex": 2,
+    "explanation": "3-electron change."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The colour of transition-metal ions is mainly due to",
+    "options": [
+      "s–p transitions",
+      "nuclear transitions",
+      "d–d transitions",
+      "presence of unpaired s electrons"
+    ],
+    "correctIndex": 2,
+    "explanation": "Crystal-field splitting in visible range."
+  }
+]
