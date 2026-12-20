@@ -2297,23 +2297,6 @@
  {
   "examMode": "JEE",
   "subject": "Mathematics",
-  "chapter": "Three Dimensional Geometry",
-  "difficulty": "easy",
-  "level": "main",
-  "type": "mcq",
-  "questionText": "Distance between points (1,2,3) and (4,6,3) is:",
-  "options": [
-   "4",
-   "3",
-   "5",
-   "6"
-  ],
-  "correctIndex": 2,
-  "explanation": "Distance=√(3²+4²+0²)=5."
- },
- {
-  "examMode": "JEE",
-  "subject": "Mathematics",
   "chapter": "Probability",
   "difficulty": "easy",
   "level": "main",
@@ -2599,23 +2582,6 @@
   ],
   "correctIndex": 2,
   "explanation": "ε=Blv=2×0.5×4=4 V."
- },
- {
-  "examMode": "JEE",
-  "subject": "Physics",
-  "chapter": "Alternating Current",
-  "difficulty": "easy",
-  "level": "main",
-  "type": "mcq",
-  "questionText": "At resonance in a series RLC circuit, impedance equals:",
-  "options": [
-   "XL",
-   "XC",
-   "R",
-   "XL+XC"
-  ],
-  "correctIndex": 2,
-  "explanation": "At resonance XL=XC, net reactance is zero and Z=R."
  },
  {
   "examMode": "JEE",
@@ -3215,23 +3181,6 @@
  {
   "examMode": "JEE",
   "subject": "Chemistry",
-  "chapter": "Biomolecules",
-  "difficulty": "easy",
-  "level": "main",
-  "type": "mcq",
-  "questionText": "A peptide bond is chemically a:",
-  "options": [
-   "glycosidic linkage",
-   "amide linkage",
-   "ester linkage",
-   "phosphodiester linkage"
-  ],
-  "correctIndex": 1,
-  "explanation": "Peptide bond is the –CO–NH– amide linkage between amino acids."
- },
- {
-  "examMode": "JEE",
-  "subject": "Chemistry",
   "chapter": "Surface Chemistry",
   "difficulty": "easy",
   "level": "main",
@@ -3738,23 +3687,6 @@
   ],
   "correctIndex": 0,
   "explanation": "Mean=2; variance=[1+1+1+1]/4=1; SD=1."
- },
- {
-  "examMode": "JEE",
-  "subject": "Mathematics",
-  "chapter": "Trigonometric Functions and Equations",
-  "difficulty": "easy",
-  "level": "main",
-  "type": "mcq",
-  "questionText": "If tanθ=3/4 and θ is acute, sin2θ is:",
-  "options": [
-   "7/25",
-   "4/5",
-   "24/25",
-   "3/5"
-  ],
-  "correctIndex": 2,
-  "explanation": "sin2θ=2tanθ/(1+tan²θ)= (3/2)/(25/16)=24/25."
  },
  {
   "examMode": "JEE",
