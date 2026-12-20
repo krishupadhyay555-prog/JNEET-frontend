@@ -270,6 +270,7 @@ export default function Plans() {
                     const listPrice = p.current ?? p.amount;
                     const price = listPrice - (creator?.discount ?? 0);
                     const early = p.early && p.early.seatsLeft > 0;
+                    const owned = Boolean(me.passUntil) && new Date(me.passUntil).getTime() >= new Date(p.endsAt).getTime() - 864e5;
                     return (
                       <div key={p.id} className={`glass-panel rounded-2xl p-4 flex flex-col ${mine ? "ring-1 ring-teal-600/50" : "opacity-70"}`}>
                         <p className="font-semibold text-sm">{p.label}</p>
@@ -280,7 +281,9 @@ export default function Plans() {
                         <p className="text-[11px] text-gray-600">Valid till {istDate(p.endsAt)} · ≈ {rupees(Math.round(price / Math.max(1, p.months)))}/month</p>
                         {early && <p className="text-[11px] font-semibold text-teal-700 mt-1">Early-bird price · {p.early.seatsLeft} of {p.early.seats} seats left</p>}
                         {mine ? (
-                          me.canPayDirectly ? (
+                          owned ? (
+                            <p className="mt-3 w-full text-xs font-semibold py-2.5 rounded-xl bg-teal-600/15 text-teal-700 text-center">Pass active till {istDate(me.passUntil)}</p>
+                          ) : me.canPayDirectly ? (
                             <button onClick={() => buy(p)} disabled={!catalog.enabled || Boolean(busy) || me.plan === "elite"}
                               className="mt-3 w-full text-xs font-semibold py-2.5 rounded-xl bg-teal-600 text-white hover:bg-teal-700 disabled:opacity-50 transition flex items-center justify-center gap-2">
                               {busy === p.id ? <><Spinner size={13} /> {confirming ? "Confirming…" : "Opening…"}</> : me.plan === "elite" ? "Elite already active" : `Get the pass · ${rupees(price)}`}
