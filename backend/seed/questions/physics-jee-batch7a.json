@@ -1,0 +1,3593 @@
+[
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For Q = a^2 b^3 / c^1, the percentage errors in a, b and c are 1%, 2% and 3%. The maximum percentage error in Q is",
+    "options": [
+      "6.0%",
+      "5.0%",
+      "5.5%",
+      "11%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Relative errors add, each weighted by the power."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For Q = a^3 b^2 / c^2, the percentage errors in a, b and c are 2%, 1% and 1%. The maximum percentage error in Q is",
+    "options": [
+      "10%",
+      "4.0%",
+      "6.0%",
+      "5.0%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Relative errors add, each weighted by the power."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For Q = a^1 b^4 / c^2, the percentage errors in a, b and c are 0.5%, 1% and 2%. The maximum percentage error in Q is",
+    "options": [
+      "3.5%",
+      "0.50%",
+      "4.2%",
+      "8.5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Relative errors add, each weighted by the power."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For Q = a^2 b^1 / c^3, the percentage errors in a, b and c are 1.5%, 2% and 1%. The maximum percentage error in Q is",
+    "options": [
+      "4.5%",
+      "8.0%",
+      "2.0%",
+      "4.0%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Relative errors add, each weighted by the power."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a Vernier calliper, 20 Vernier divisions coincide with 19 main-scale divisions of 1 mm. The least count is",
+    "options": [
+      "0.050 mm",
+      "0.95 mm",
+      "0.50 mm",
+      "0.0050 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "LC = 1 MSD − 1 VSD."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a Vernier calliper, 25 Vernier divisions coincide with 24 main-scale divisions of 0.5 mm. The least count is",
+    "options": [
+      "0.48 mm",
+      "0.020 mm",
+      "0.20 mm",
+      "0.0020 mm"
+    ],
+    "correctIndex": 1,
+    "explanation": "LC = 1 MSD − 1 VSD."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a Vernier calliper, 50 Vernier divisions coincide with 49 main-scale divisions of 0.5 mm. The least count is",
+    "options": [
+      "0.49 mm",
+      "0.10 mm",
+      "0.010 mm",
+      "0.0010 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "LC = 1 MSD − 1 VSD."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A screw gauge has pitch 0.5 mm and 50 circular divisions. With zero error +0.03 mm, a reading of 3 MSD and 35 CSD gives a corrected diameter of",
+    "options": [
+      "1.82 mm",
+      "1.88 mm",
+      "1.85 mm",
+      "1.79 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reading = MSR + CSR × LC; corrected = reading − zero error."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A screw gauge has pitch 1.0 mm and 100 circular divisions. With zero error −0.02 mm, a reading of 3 MSD and 35 CSD gives a corrected diameter of",
+    "options": [
+      "3.33 mm",
+      "3.35 mm",
+      "3.39 mm",
+      "3.37 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reading = MSR + CSR × LC; corrected = reading − zero error."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A screw gauge has pitch 0.5 mm and 100 circular divisions. With zero error +0.01 mm, a reading of 3 MSD and 35 CSD gives a corrected diameter of",
+    "options": [
+      "1.69 mm",
+      "1.68 mm",
+      "1.67 mm",
+      "1.66 mm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Reading = MSR + CSR × LC; corrected = reading − zero error."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "If force F, velocity v and time T are taken as fundamental units, the dimension of mass is [F^a v^b T^c]. The value of a + b + c is ____.",
+    "answers": [
+      "1"
+    ],
+    "explanation": "M = F T v⁻¹: a = 1, b = −1, c = 1.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The number of significant figures in 0.007020 is ____.",
+    "answers": [
+      "4"
+    ],
+    "explanation": "Leading zeros don't count; the trailing zero after 2 does.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The time period of a pendulum is measured as 2.00 s with an error of 0.02 s and its length 1.00 m with error 1 mm. The percentage error in g is",
+    "options": [
+      "1.1%",
+      "2.1%",
+      "2.2%",
+      "0.60%"
+    ],
+    "correctIndex": 1,
+    "explanation": "g ∝ L/T²: 0.1% + 2(1%)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A projectile is launched at 20 m s⁻¹ at 30° to the horizontal. The ratio of its range to maximum height is",
+    "options": [
+      "0.144",
+      "3.46",
+      "6.93",
+      "8.00"
+    ],
+    "correctIndex": 2,
+    "explanation": "R/H = 4 cot θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A projectile is launched at 30 m s⁻¹ at 45° to the horizontal. The ratio of its range to maximum height is",
+    "options": [
+      "0.250",
+      "2.00",
+      "4.00",
+      "5.66"
+    ],
+    "correctIndex": 2,
+    "explanation": "R/H = 4 cot θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A projectile is launched at 40 m s⁻¹ at 60° to the horizontal. The ratio of its range to maximum height is",
+    "options": [
+      "0.433",
+      "1.15",
+      "2.31",
+      "4.62"
+    ],
+    "correctIndex": 2,
+    "explanation": "R/H = 4 cot θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A projectile is launched at 50 m s⁻¹ at 53° to the horizontal (take sin 53° = 0.8). The ratio of its range to maximum height is",
+    "options": [
+      "3.00",
+      "0.333",
+      "1.50",
+      "5.00"
+    ],
+    "correctIndex": 0,
+    "explanation": "R/H = 4 cot θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A swimmer can swim at 4 m s⁻¹ in still water; the river flows at 3 m s⁻¹ and is 100 m wide. To reach the point directly opposite, he takes",
+    "options": [
+      "25.0 s",
+      "20.0 s",
+      "100 s",
+      "37.8 s"
+    ],
+    "correctIndex": 3,
+    "explanation": "Resultant across = √(v² − u²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A swimmer can swim at 5 m s⁻¹ in still water; the river flows at 3 m s⁻¹ and is 120 m wide. To reach the point directly opposite, he takes",
+    "options": [
+      "24.0 s",
+      "30.0 s",
+      "20.6 s",
+      "60.0 s"
+    ],
+    "correctIndex": 1,
+    "explanation": "Resultant across = √(v² − u²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A swimmer can swim at 10 m s⁻¹ in still water; the river flows at 6 m s⁻¹ and is 200 m wide. To reach the point directly opposite, he takes",
+    "options": [
+      "25.0 s",
+      "20.0 s",
+      "17.1 s",
+      "50.0 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resultant across = √(v² − u²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A swimmer can swim at 13 m s⁻¹ in still water; the river flows at 5 m s⁻¹ and is 60 m wide. To reach the point directly opposite, he takes",
+    "options": [
+      "4.62 s",
+      "5.00 s",
+      "4.31 s",
+      "7.50 s"
+    ],
+    "correctIndex": 1,
+    "explanation": "Resultant across = √(v² − u²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle moves along x with x = 3t² − 2t³ (SI). Its maximum velocity in the positive direction is",
+    "options": [
+      "4.50 m s⁻¹",
+      "3.00 m s⁻¹",
+      "2.25 m s⁻¹",
+      "1.50 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "a = 2a₀ − 6b₀t = 0 at t = a₀/3b₀; v = a₀²/3b₀."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle moves along x with x = 2t² − 5t³ (SI). Its maximum velocity in the positive direction is",
+    "options": [
+      "0.267 m s⁻¹",
+      "0.800 m s⁻¹",
+      "0.533 m s⁻¹",
+      "0.400 m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "a = 2a₀ − 6b₀t = 0 at t = a₀/3b₀; v = a₀²/3b₀."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle moves along x with x = 4t² − 1t³ (SI). Its maximum velocity in the positive direction is",
+    "options": [
+      "16.0 m s⁻¹",
+      "10.7 m s⁻¹",
+      "8.00 m s⁻¹",
+      "5.33 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "a = 2a₀ − 6b₀t = 0 at t = a₀/3b₀; v = a₀²/3b₀."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A ball dropped from rest covers in the last second of its fall a distance equal to the distance covered in the first 3 s. The total time of fall (in s) is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "½g(2t − 1) = ½g·9 → t = 5 s.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A car accelerates from rest at 2 m s⁻² for 10 s and then retards to rest at 4 m s⁻². The total distance (in m) is ____.",
+    "answers": [
+      "150"
+    ],
+    "explanation": "Speed 20 m s⁻¹: 100 m + 400/8 = 50 m.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Rain falls vertically at 6 m s⁻¹ and a cyclist moves at 8 m s⁻¹. The speed of rain relative to the cyclist (in m s⁻¹) is ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "√(36 + 64).",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle moves in a circle of radius 2 m with speed increasing at 3 m s⁻². When its speed is 4 m s⁻¹, its net acceleration is",
+    "options": [
+      "8.54 m s⁻²",
+      "3.00 m s⁻²",
+      "8.00 m s⁻²",
+      "11.0 m s⁻²"
+    ],
+    "correctIndex": 0,
+    "explanation": "aₜ = 3, a_c = v²/r = 8: √(9 + 64)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Masses 3 kg and 2 kg hang over a light frictionless pulley (Atwood machine). The tension in the string is",
+    "options": [
+      "30.0 N",
+      "10.0 N",
+      "24.0 N",
+      "12.0 N"
+    ],
+    "correctIndex": 2,
+    "explanation": "T = 2m₁m₂g/(m₁ + m₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Masses 5 kg and 3 kg hang over a light frictionless pulley (Atwood machine). The tension in the string is",
+    "options": [
+      "50.0 N",
+      "20.0 N",
+      "37.5 N",
+      "18.8 N"
+    ],
+    "correctIndex": 2,
+    "explanation": "T = 2m₁m₂g/(m₁ + m₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Masses 4 kg and 1 kg hang over a light frictionless pulley (Atwood machine). The tension in the string is",
+    "options": [
+      "16.0 N",
+      "40.0 N",
+      "30.0 N",
+      "8.00 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "T = 2m₁m₂g/(m₁ + m₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Masses 6 kg and 4 kg hang over a light frictionless pulley (Atwood machine). The tension in the string is",
+    "options": [
+      "60.0 N",
+      "20.0 N",
+      "48.0 N",
+      "24.0 N"
+    ],
+    "correctIndex": 2,
+    "explanation": "T = 2m₁m₂g/(m₁ + m₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A block slides down a rough incline of angle 30° (μ = 0.2). Its acceleration is",
+    "options": [
+      "5.00 m s⁻²",
+      "6.73 m s⁻²",
+      "3.27 m s⁻²",
+      "1.73 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "a = g(sin θ − μ cos θ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A block slides down a rough incline of angle 37° (μ = 0.5, sin 37° = 0.6). Its acceleration is",
+    "options": [
+      "6.00 m s⁻²",
+      "10.0 m s⁻²",
+      "2.00 m s⁻²",
+      "4.00 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "a = g(sin θ − μ cos θ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A block slides down a rough incline of angle 45° (μ = 0.3). Its acceleration is",
+    "options": [
+      "4.95 m s⁻²",
+      "7.07 m s⁻²",
+      "9.19 m s⁻²",
+      "2.12 m s⁻²"
+    ],
+    "correctIndex": 0,
+    "explanation": "a = g(sin θ − μ cos θ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A block slides down a rough incline of angle 53° (μ = 0.25, sin 53° = 0.8). Its acceleration is",
+    "options": [
+      "8.00 m s⁻²",
+      "9.50 m s⁻²",
+      "6.50 m s⁻²",
+      "1.50 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "a = g(sin θ − μ cos θ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The maximum speed with which a car can take a flat circular turn of radius 50 m when μ = 0.5 is",
+    "options": [
+      "250 m s⁻¹",
+      "22.4 m s⁻¹",
+      "5.00 m s⁻¹",
+      "15.8 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "mv²/r = μmg."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The maximum speed with which a car can take a flat circular turn of radius 80 m when μ = 0.4 is",
+    "options": [
+      "320 m s⁻¹",
+      "28.3 m s⁻¹",
+      "5.66 m s⁻¹",
+      "17.9 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "mv²/r = μmg."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The banking angle for a road of radius 100 m designed for 20 m s⁻¹ (no friction needed) is",
+    "options": [
+      "68.2°",
+      "24.6°",
+      "10.9°",
+      "21.8°"
+    ],
+    "correctIndex": 3,
+    "explanation": "tan θ = v²/rg."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The banking angle for a road of radius 50 m designed for 10 m s⁻¹ (no friction needed) is",
+    "options": [
+      "11.3°",
+      "78.7°",
+      "12.5°",
+      "5.65°"
+    ],
+    "correctIndex": 0,
+    "explanation": "tan θ = v²/rg."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The banking angle for a road of radius 200 m designed for 30 m s⁻¹ (no friction needed) is",
+    "options": [
+      "65.8°",
+      "27.7°",
+      "24.2°",
+      "12.1°"
+    ],
+    "correctIndex": 2,
+    "explanation": "tan θ = v²/rg."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A 2 kg block on a smooth table is pulled by a string over a pulley at the edge, attached to a hanging 3 kg mass. The acceleration (in m s⁻²) is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "a = 3g/(2 + 3).",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A man of mass 60 kg stands in a lift accelerating downward at 2 m s⁻². The scale reading (in N) is ____.",
+    "answers": [
+      "480"
+    ],
+    "explanation": "N = m(g − a).",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A bullet of 20 g moving at 500 m s⁻¹ is stopped in 0.01 s by a block. The average force (in N) is ____.",
+    "answers": [
+      "1000"
+    ],
+    "explanation": "F = mv/t = 0.02 × 500/0.01.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 4 kg block on a rough floor (μs = 0.5, μk = 0.4) is pushed with 15 N horizontally. The friction force is",
+    "options": [
+      "15 N",
+      "20 N",
+      "16 N",
+      "0 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "Limiting static friction 20 N > 15 N, so friction balances the push."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 2 kg body falls from rest through 20 m and reaches the ground at 15 m s⁻¹. Work done by air resistance has magnitude",
+    "options": [
+      "175 J",
+      "400 J",
+      "225 J",
+      "625 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "mgh − ½mv²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 5 kg body falls from rest through 10 m and reaches the ground at 12 m s⁻¹. Work done by air resistance has magnitude",
+    "options": [
+      "500 J",
+      "360 J",
+      "860 J",
+      "140 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "mgh − ½mv²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 1 kg body falls from rest through 45 m and reaches the ground at 25 m s⁻¹. Work done by air resistance has magnitude",
+    "options": [
+      "450 J",
+      "138 J",
+      "312 J",
+      "762 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "mgh − ½mv²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work needed to stretch a spring (k = 200 N m⁻¹) from 0.1 m to 0.2 m extension is",
+    "options": [
+      "3.00 J",
+      "1.00 J",
+      "20.0 J",
+      "4.00 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "½k(x₂² − x₁²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work needed to stretch a spring (k = 400 N m⁻¹) from 0.05 m to 0.15 m extension is",
+    "options": [
+      "2.00 J",
+      "4.00 J",
+      "40.0 J",
+      "4.50 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "½k(x₂² − x₁²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work needed to stretch a spring (k = 100 N m⁻¹) from 0.2 m to 0.3 m extension is",
+    "options": [
+      "2.50 J",
+      "0.500 J",
+      "10.00 J",
+      "4.50 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "½k(x₂² − x₁²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 2 kg ball moving at 3 m s⁻¹ collides head-on elastically with an identical ball at rest. KE of the first ball after collision is",
+    "options": [
+      "9.0 J",
+      "0 J",
+      "4.5 J",
+      "2.2 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "Velocities exchange in a 1-D elastic collision of equal masses."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 2 kg mass moving at 10 m s⁻¹ sticks to a 3 kg mass at rest. The kinetic energy lost is",
+    "options": [
+      "100 J",
+      "40.0 J",
+      "60.0 J",
+      "30.0 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loss = ½ μ u², μ = m₁m₂/(m₁ + m₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 1 kg mass moving at 5 m s⁻¹ sticks to a 4 kg mass at rest. The kinetic energy lost is",
+    "options": [
+      "12.5 J",
+      "2.50 J",
+      "5.00 J",
+      "10.0 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loss = ½ μ u², μ = m₁m₂/(m₁ + m₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 3 kg mass moving at 8 m s⁻¹ sticks to a 1 kg mass at rest. The kinetic energy lost is",
+    "options": [
+      "96.0 J",
+      "72.0 J",
+      "24.0 J",
+      "12.0 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loss = ½ μ u², μ = m₁m₂/(m₁ + m₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "A pump lifts 600 kg of water to a height of 20 m in 1 minute. The power (in W) is ____.",
+    "answers": [
+      "2000"
+    ],
+    "explanation": "mgh/t.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A block released from rest on a frictionless track enters a vertical loop of radius R. The minimum release height for it to complete the loop is kR/2. The value of k is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "v² at top = gR → h = 2R + R/2 = 5R/2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle under F = (3x² − 2x) N moves from x = 1 m to x = 3 m. The work done is",
+    "options": [
+      "18 J",
+      "21 J",
+      "26 J",
+      "20 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "W = [x³ − x²]₁³ = 18 − 0."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The coefficient of restitution is 0.5. A ball dropped from 8 m reaches after the first bounce a height of",
+    "options": [
+      "2.0 m",
+      "4.0 m",
+      "1.0 m",
+      "6.0 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "h′ = e²h."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The moment of inertia of a ring of mass 2 kg and radius 0.5 m about a tangent parallel to a diameter (in its plane) is",
+    "options": [
+      "0.250 kg m²",
+      "0.500 kg m²",
+      "1.00 kg m²",
+      "0.750 kg m²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parallel axes: I_d + MR² (diameter MI: ring ½MR², disc ¼MR²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The moment of inertia of a disc of mass 4 kg and radius 0.2 m about a tangent parallel to a diameter (in its plane) is",
+    "options": [
+      "0.0400 kg m²",
+      "0.160 kg m²",
+      "0.240 kg m²",
+      "0.200 kg m²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parallel axes: I_d + MR² (diameter MI: ring ½MR², disc ¼MR²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The moment of inertia of a solid sphere of mass 5 kg and radius 0.1 m about a tangent parallel to a diameter is",
+    "options": [
+      "0.0200 kg m²",
+      "0.0700 kg m²",
+      "0.0500 kg m²",
+      "0.120 kg m²"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parallel axes: I_d + MR² (diameter MI: ring ½MR², disc ¼MR²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The moment of inertia of a hollow sphere of mass 3 kg and radius 0.3 m about a tangent parallel to a diameter is",
+    "options": [
+      "0.180 kg m²",
+      "0.270 kg m²",
+      "0.720 kg m²",
+      "0.450 kg m²"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parallel axes: I_d + MR² (diameter MI: ring ½MR², disc ¼MR²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A ring rolls without slipping down an incline of 30°. Its acceleration is",
+    "options": [
+      "5.00 m s⁻²",
+      "1.67 m s⁻²",
+      "2.50 m s⁻²",
+      "2.00 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "a = g sin θ/(1 + k²/R²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A disc rolls without slipping down an incline of 30°. Its acceleration is",
+    "options": [
+      "5.00 m s⁻²",
+      "3.33 m s⁻²",
+      "2.50 m s⁻²",
+      "1.67 m s⁻²"
+    ],
+    "correctIndex": 1,
+    "explanation": "a = g sin θ/(1 + k²/R²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solid sphere rolls without slipping down an incline of 30°. Its acceleration is",
+    "options": [
+      "5.00 m s⁻²",
+      "2.50 m s⁻²",
+      "3.57 m s⁻²",
+      "1.43 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "a = g sin θ/(1 + k²/R²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A hollow sphere rolls without slipping down an incline of 30°. Its acceleration is",
+    "options": [
+      "5.00 m s⁻²",
+      "2.50 m s⁻²",
+      "2.00 m s⁻²",
+      "3.00 m s⁻²"
+    ],
+    "correctIndex": 3,
+    "explanation": "a = g sin θ/(1 + k²/R²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A disc (I = 2 kg m²) spinning at 10 rad s⁻¹ is joined coaxially by a non-rotating disc of I = 3 kg m². Fractional loss of KE is",
+    "options": [
+      "0.600",
+      "0.400",
+      "0.300",
+      "0.840"
+    ],
+    "correctIndex": 0,
+    "explanation": "KE_f/KE_i = I₁/(I₁ + I₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A disc (I = 4 kg m²) spinning at 6 rad s⁻¹ is joined coaxially by a non-rotating disc of I = 2 kg m². Fractional loss of KE is",
+    "options": [
+      "0.667",
+      "0.333",
+      "0.167",
+      "0.556"
+    ],
+    "correctIndex": 1,
+    "explanation": "KE_f/KE_i = I₁/(I₁ + I₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A disc (I = 5 kg m²) spinning at 12 rad s⁻¹ is joined coaxially by a non-rotating disc of I = 1 kg m². Fractional loss of KE is",
+    "options": [
+      "0.833",
+      "0.0833",
+      "0.167",
+      "0.306"
+    ],
+    "correctIndex": 2,
+    "explanation": "KE_f/KE_i = I₁/(I₁ + I₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A rod of length 3 m and mass 2 kg is hinged at one end. Its moment of inertia about the hinge (in kg m²) is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "ML²/3.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A solid sphere rolls without slipping. The percentage of its kinetic energy that is rotational is (round to integer) ____.",
+    "answers": [
+      "29"
+    ],
+    "explanation": "Rot/total = (2/5)/(7/5) = 2/7 ≈ 29%.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wheel accelerates uniformly from rest to 120 rpm in 4 s. Number of revolutions in this time is",
+    "options": [
+      "8.0",
+      "2.0",
+      "4.0",
+      "16"
+    ],
+    "correctIndex": 2,
+    "explanation": "Average 60 rpm = 1 rev s⁻¹ × 4 s."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Centre of mass of a uniform semicircular ring of radius 0.3 m lies from the centre at",
+    "options": [
+      "0.191 m",
+      "0.127 m",
+      "0.150 m",
+      "0.0955 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "2R/π."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of g at a depth equal to half the radius of the earth (g₀ = 9.8 m s⁻²) is",
+    "options": [
+      "2.45 m s⁻²",
+      "4.36 m s⁻²",
+      "4.90 m s⁻²",
+      "14.7 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "g_d = g(1 − d/R)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of g at a depth equal to one-fourth of the radius of the earth (g₀ = 9.8 m s⁻²) is",
+    "options": [
+      "5.51 m s⁻²",
+      "6.27 m s⁻²",
+      "12.2 m s⁻²",
+      "7.35 m s⁻²"
+    ],
+    "correctIndex": 3,
+    "explanation": "g_d = g(1 − d/R)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A body weighs 72 N on the surface. Its weight at a height equal to 1R above the surface is",
+    "options": [
+      "36.0 N",
+      "72.0 N",
+      "8.00 N",
+      "18.0 N"
+    ],
+    "correctIndex": 3,
+    "explanation": "W ∝ 1/(R + h)²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A body weighs 72 N on the surface. Its weight at a height equal to 2R above the surface is",
+    "options": [
+      "8.00 N",
+      "24.0 N",
+      "18.0 N",
+      "4.50 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "W ∝ 1/(R + h)²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A body weighs 72 N on the surface. Its weight at a height equal to 3R above the surface is",
+    "options": [
+      "4.50 N",
+      "18.0 N",
+      "8.00 N",
+      "2.88 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "W ∝ 1/(R + h)²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two satellites orbit at radii in the ratio 1 : 4. The ratio of their periods T₁ : T₂ is",
+    "options": [
+      "0.250",
+      "0.0625",
+      "0.500",
+      "0.125"
+    ],
+    "correctIndex": 3,
+    "explanation": "T² ∝ r³."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two satellites orbit at radii in the ratio 1 : 9. The ratio of their periods T₁ : T₂ is",
+    "options": [
+      "0.0370",
+      "0.111",
+      "0.0123",
+      "0.333"
+    ],
+    "correctIndex": 0,
+    "explanation": "T² ∝ r³."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two satellites orbit at radii in the ratio 4 : 9. The ratio of their periods T₁ : T₂ is",
+    "options": [
+      "0.444",
+      "0.198",
+      "0.296",
+      "0.667"
+    ],
+    "correctIndex": 2,
+    "explanation": "T² ∝ r³."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The escape speed from a planet is 12 km s⁻¹. The escape speed (in km s⁻¹) from a planet with twice the radius and the same density is ____.",
+    "answers": [
+      "24"
+    ],
+    "explanation": "vₑ ∝ R√ρ.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A satellite orbits close to the earth's surface. The ratio of escape speed to orbital speed, squared, is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "vₑ = √2 v₀.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy required to move a 100 kg satellite from an orbit of radius 2R to 3R (R = 6400 km, g = 10 m s⁻²) is",
+    "options": [
+      "1.07 × 10⁹ J",
+      "5.33 × 10⁸ J",
+      "2.13 × 10⁹ J",
+      "8.89 × 10⁸ J"
+    ],
+    "correctIndex": 1,
+    "explanation": "ΔE = (GMm/2)(1/r₁ − 1/r₂) = (mgR²/2)(1/2R − 1/3R)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gravitational potential energy of a system of three 1 kg masses at the corners of an equilateral triangle of side 1 m is",
+    "options": [
+      "−6.67 × 10⁻¹¹ J",
+      "−2.00 × 10⁻¹⁰ J",
+      "2.00 × 10⁻¹⁰ J",
+      "−4.00 × 10⁻¹⁰ J"
+    ],
+    "correctIndex": 1,
+    "explanation": "Three pairs, each −Gm²/a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of length 2 m and cross-section 1 × 10⁻⁶ m² (Y = 2 × 10¹¹ Pa) is pulled by 100 N. Its extension is",
+    "options": [
+      "5.00 × 10⁻⁴ m",
+      "0.00100 m",
+      "0.00200 m",
+      "1.00 × 10⁻⁹ m"
+    ],
+    "correctIndex": 1,
+    "explanation": "ΔL = FL/AY."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of length 1.5 m and cross-section 2 × 10⁻⁶ m² (Y = 1 × 10¹¹ Pa) is pulled by 200 N. Its extension is",
+    "options": [
+      "0.00100 m",
+      "0.00300 m",
+      "0.00150 m",
+      "3.00 × 10⁻⁹ m"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔL = FL/AY."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Excess pressure inside a soap bubble of radius 1 mm (surface tension 0.072 N m⁻¹) is",
+    "options": [
+      "144 Pa",
+      "576 Pa",
+      "288 Pa",
+      "72.0 Pa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Two surfaces: 4T/r."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Excess pressure inside a soap bubble of radius 2 mm (surface tension 0.05 N m⁻¹) is",
+    "options": [
+      "50.0 Pa",
+      "100 Pa",
+      "200 Pa",
+      "25.0 Pa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two surfaces: 4T/r."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Excess pressure inside a soap bubble of radius 0.5 mm (surface tension 0.072 N m⁻¹) is",
+    "options": [
+      "288 Pa",
+      "1152 Pa",
+      "144 Pa",
+      "576 Pa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Two surfaces: 4T/r."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Water flows through a horizontal pipe; cross-section changes from 4 cm² to 1 cm². Speed at the wide part is 2 m s⁻¹. Pressure difference between the parts is",
+    "options": [
+      "32000 Pa",
+      "30000 Pa",
+      "34000 Pa",
+      "18000 Pa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Continuity then Bernoulli."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Water flows through a horizontal pipe; cross-section changes from 10 cm² to 2 cm². Speed at the wide part is 1 m s⁻¹. Pressure difference between the parts is",
+    "options": [
+      "12500 Pa",
+      "13000 Pa",
+      "12000 Pa",
+      "8000 Pa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Continuity then Bernoulli."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Water flows through a horizontal pipe; cross-section changes from 6 cm² to 2 cm². Speed at the wide part is 3 m s⁻¹. Pressure difference between the parts is",
+    "options": [
+      "40500 Pa",
+      "36000 Pa",
+      "45000 Pa",
+      "18000 Pa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Continuity then Bernoulli."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A sphere of radius 1 mm and density 8000 kg m⁻³ falls in a liquid of density 1000 kg m⁻³ and viscosity 1.0 Pa s. Terminal speed is",
+    "options": [
+      "0.0178 m s⁻¹",
+      "0.0156 m s⁻¹",
+      "0.0700 m s⁻¹",
+      "0.00778 m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "v = 2r²(ρ − σ)g/9η."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A sphere of radius 2 mm and density 3000 kg m⁻³ falls in a liquid of density 1000 kg m⁻³ and viscosity 0.5 Pa s. Terminal speed is",
+    "options": [
+      "0.0533 m s⁻¹",
+      "0.160 m s⁻¹",
+      "0.0178 m s⁻¹",
+      "0.0356 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = 2r²(ρ − σ)g/9η."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A sphere of radius 0.5 mm and density 7000 kg m⁻³ falls in a liquid of density 1000 kg m⁻³ and viscosity 0.2 Pa s. Terminal speed is",
+    "options": [
+      "0.0194 m s⁻¹",
+      "0.0750 m s⁻¹",
+      "0.0167 m s⁻¹",
+      "0.00833 m s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "v = 2r²(ρ − σ)g/9η."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Eight identical water drops each with terminal velocity 2 cm s⁻¹ coalesce. The new terminal velocity (in cm s⁻¹) is ____.",
+    "answers": [
+      "8"
+    ],
+    "explanation": "R = 2r, v ∝ r² → 4 × 2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A cube of wood floats in water with 60% of its volume submerged. Its density (in kg m⁻³) is ____.",
+    "answers": [
+      "600"
+    ],
+    "explanation": "ρ = 0.6 × 1000.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Water rises 3 cm in a capillary. In a tube of half the radius on a planet where g is one-sixth of the earth's value, it would rise by",
+    "options": [
+      "6.0 cm",
+      "18 cm",
+      "9.0 cm",
+      "36 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "h ∝ 1/(rg)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "100 g of water at 80 °C is mixed with 200 g of water at 20 °C (no losses). Final temperature is",
+    "options": [
+      "50.0 °C",
+      "60.0 °C",
+      "40.0 °C",
+      "45.0 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heat lost = heat gained."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "50 g of water at 90 °C is mixed with 150 g of water at 10 °C (no losses). Final temperature is",
+    "options": [
+      "30.0 °C",
+      "50.0 °C",
+      "70.0 °C",
+      "35.0 °C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heat lost = heat gained."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "300 g of water at 60 °C is mixed with 100 g of water at 0 °C (no losses). Final temperature is",
+    "options": [
+      "30.0 °C",
+      "15.0 °C",
+      "45.0 °C",
+      "50.0 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heat lost = heat gained."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "20 g of ice at 0 °C is added to 100 g of water at 50 °C (L = 80 cal g⁻¹). Final temperature is",
+    "options": [
+      "41.7 °C",
+      "34.0 °C",
+      "42.5 °C",
+      "28.3 °C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Melt ice first, then mix the 0 °C water."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "50 g of ice at 0 °C is added to 200 g of water at 40 °C (L = 80 cal g⁻¹). Final temperature is",
+    "options": [
+      "32.0 °C",
+      "20.0 °C",
+      "26.7 °C",
+      "16.0 °C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Melt ice first, then mix the 0 °C water."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "10 g of ice at 0 °C is added to 100 g of water at 30 °C (L = 80 cal g⁻¹). Final temperature is",
+    "options": [
+      "27.3 °C",
+      "20.0 °C",
+      "22.0 °C",
+      "24.4 °C"
+    ],
+    "correctIndex": 1,
+    "explanation": "Melt ice first, then mix the 0 °C water."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A rod of length 2 m (α = 1.2 × 10⁻⁵ K⁻¹) is heated through 50 K. Its expansion is",
+    "options": [
+      "2.40 mm",
+      "3.60 mm",
+      "0.120 mm",
+      "1.20 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔL = LαΔT (answer in mm)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A rod of length 5 m (α = 2.4 × 10⁻⁵ K⁻¹) is heated through 40 K. Its expansion is",
+    "options": [
+      "4.80 mm",
+      "9.60 mm",
+      "14.4 mm",
+      "0.480 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔL = LαΔT (answer in mm)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A rod of length 1 m (α = 1.7 × 10⁻⁵ K⁻¹) is heated through 100 K. Its expansion is",
+    "options": [
+      "3.40 mm",
+      "5.10 mm",
+      "0.170 mm",
+      "1.70 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔL = LαΔT (answer in mm)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Two rods of the same length and area with conductivities K and 3K are joined in series. The effective conductivity is nK; the value of 2n is ____.",
+    "answers": [
+      "3"
+    ],
+    "explanation": "K_eff = 2K₁K₂/(K₁ + K₂) = 1.5K.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "type": "fill_blank",
+    "difficulty": "moderate",
+    "questionText": "A black body at 727 °C radiates power P. At 1727 °C it radiates nP. The value of n is ____.",
+    "answers": [
+      "16"
+    ],
+    "explanation": "(2000/1000)⁴.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wien's constant is 2.9 × 10⁻³ m K. The peak wavelength from a body at 2900 K is",
+    "options": [
+      "1.0 × 10⁻⁷ m",
+      "1.0 × 10⁻⁶ m",
+      "2.9 × 10⁻⁶ m",
+      "1.0 × 10⁻⁵ m"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ_m = b/T."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A body cools from 80 °C to 60 °C in 10 min in surroundings at 20 °C. By Newton's law (average form), it cools from 60 °C to 40 °C in",
+    "options": [
+      "10.0 min",
+      "16.7 min",
+      "20.0 min",
+      "15.0 min"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rate ∝ (T_avg − T₀): 20/10 ∝ 50, 20/t ∝ 30."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done by 1 mol of an ideal gas expanding isothermally at 300 K from 1 L to 2 L is",
+    "options": [
+      "4988 J",
+      "751 J",
+      "8.31 J",
+      "1729 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "W = nRT ln(V₂/V₁)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done by 1 mol of an ideal gas expanding isothermally at 400 K from 2 L to 6 L is",
+    "options": [
+      "9977 J",
+      "3654 J",
+      "1587 J",
+      "33.3 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "W = nRT ln(V₂/V₁)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done by 1 mol of an ideal gas expanding isothermally at 500 K from 1 L to 4 L is",
+    "options": [
+      "16628 J",
+      "2503 J",
+      "24.9 J",
+      "5763 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "W = nRT ln(V₂/V₁)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The efficiency of a Carnot engine working between 500 K and 300 K is",
+    "options": [
+      "60.0%",
+      "40.0%",
+      "66.7%",
+      "20.0%"
+    ],
+    "correctIndex": 1,
+    "explanation": "η = 1 − T₂/T₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The efficiency of a Carnot engine working between 600 K and 400 K is",
+    "options": [
+      "33.3%",
+      "66.7%",
+      "50.0%",
+      "16.7%"
+    ],
+    "correctIndex": 0,
+    "explanation": "η = 1 − T₂/T₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The efficiency of a Carnot engine working between 800 K and 200 K is",
+    "options": [
+      "25.0%",
+      "300%",
+      "37.5%",
+      "75.0%"
+    ],
+    "correctIndex": 3,
+    "explanation": "η = 1 − T₂/T₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The efficiency of a Carnot engine working between 400 K and 300 K is",
+    "options": [
+      "75.0%",
+      "33.3%",
+      "25.0%",
+      "12.5%"
+    ],
+    "correctIndex": 2,
+    "explanation": "η = 1 − T₂/T₁."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "COP of a Carnot refrigerator between 250 K (cold) and 300 K (hot) is",
+    "options": [
+      "6.00",
+      "0.167",
+      "5.00",
+      "0.833"
+    ],
+    "correctIndex": 2,
+    "explanation": "β = T_c/(T_h − T_c)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "COP of a Carnot refrigerator between 270 K (cold) and 300 K (hot) is",
+    "options": [
+      "10.0",
+      "0.100",
+      "9.00",
+      "0.900"
+    ],
+    "correctIndex": 2,
+    "explanation": "β = T_c/(T_h − T_c)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "COP of a Carnot refrigerator between 260 K (cold) and 310 K (hot) is",
+    "options": [
+      "6.20",
+      "0.161",
+      "0.839",
+      "5.20"
+    ],
+    "correctIndex": 3,
+    "explanation": "β = T_c/(T_h − T_c)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A gas (γ = 1.40) is compressed adiabatically to 1/2 of its volume. The pressure increases by a factor of",
+    "options": [
+      "2.00",
+      "1.32",
+      "2.80",
+      "2.64"
+    ],
+    "correctIndex": 3,
+    "explanation": "PVᵞ = const."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A gas (γ = 1.67) is compressed adiabatically to 1/8 of its volume. The pressure increases by a factor of",
+    "options": [
+      "32.0",
+      "8.00",
+      "4.00",
+      "13.3"
+    ],
+    "correctIndex": 0,
+    "explanation": "PVᵞ = const."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A gas (γ = 1.40) is compressed adiabatically to 1/32 of its volume. The pressure increases by a factor of",
+    "options": [
+      "32.0",
+      "4.00",
+      "128",
+      "44.8"
+    ],
+    "correctIndex": 2,
+    "explanation": "PVᵞ = const."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "In a cyclic process, a gas absorbs 500 J and rejects 300 J. The net work done (in J) is ____.",
+    "answers": [
+      "200"
+    ],
+    "explanation": "ΔU = 0 in a cycle.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "2 mol of a monatomic gas are heated at constant pressure by 10 K (R = 8.3 J mol⁻¹ K⁻¹). The heat supplied (in J) is ____.",
+    "answers": [
+      "415"
+    ],
+    "explanation": "Q = nC_pΔT = 2 × (5/2)(8.3) × 10.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a diatomic gas at constant pressure, the fraction of heat used to increase internal energy is",
+    "options": [
+      "0.286",
+      "0.600",
+      "1.40",
+      "0.714"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔU/Q = Cv/Cp = 5/7."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The rms speed of a gas at 300 K is v. At 1200 K it is",
+    "options": [
+      "4.00 v",
+      "2.00 v",
+      "0.500 v",
+      "16.0 v"
+    ],
+    "correctIndex": 1,
+    "explanation": "v_rms ∝ √T (answer in units of v)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The rms speed of a gas at 400 K is v. At 900 K it is",
+    "options": [
+      "1.50 v",
+      "2.25 v",
+      "0.667 v",
+      "5.06 v"
+    ],
+    "correctIndex": 0,
+    "explanation": "v_rms ∝ √T (answer in units of v)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of rms speeds of two gases of molar masses 2 and 32 at the same temperature is",
+    "options": [
+      "4.00",
+      "16.0",
+      "0.250",
+      "256"
+    ],
+    "correctIndex": 0,
+    "explanation": "v_rms ∝ 1/√M."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of rms speeds of two gases of molar masses 4 and 16 at the same temperature is",
+    "options": [
+      "2.00",
+      "4.00",
+      "0.500",
+      "16.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "v_rms ∝ 1/√M."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of rms speeds of two gases of molar masses 28 and 44 at the same temperature is",
+    "options": [
+      "1.57",
+      "0.798",
+      "1.25",
+      "2.47"
+    ],
+    "correctIndex": 2,
+    "explanation": "v_rms ∝ 1/√M."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Degrees of freedom of a rigid non-linear triatomic molecule at room temperature is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "3 translational + 3 rotational.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A mixture of 1 mol of He and 1 mol of O₂ (rigid). Its molar heat capacity at constant volume is nR/2; the value of n is ____.",
+    "answers": [
+      "4"
+    ],
+    "explanation": "(3/2 + 5/2)/2 = 2R → n = 4.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "γ for a mixture of 2 mol of a monatomic gas and 3 mol of a diatomic gas is",
+    "options": [
+      "1.53",
+      "1.50",
+      "1.40",
+      "1.48"
+    ],
+    "correctIndex": 3,
+    "explanation": "γ = ΣnCp/ΣnCv."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "At constant temperature, the mean free path of gas molecules doubles when the pressure is",
+    "options": [
+      "doubled",
+      "made four times",
+      "halved",
+      "reduced to one-fourth"
+    ],
+    "correctIndex": 2,
+    "explanation": "λ = kT/(√2 πd²P) ∝ 1/P at fixed T."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In SHM of amplitude 10 cm, the ratio of kinetic to potential energy at displacement 6 cm is",
+    "options": [
+      "1.78",
+      "0.562",
+      "0.667",
+      "2.78"
+    ],
+    "correctIndex": 0,
+    "explanation": "KE ∝ A² − x², PE ∝ x²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In SHM of amplitude 13 cm, the ratio of kinetic to potential energy at displacement 5 cm is",
+    "options": [
+      "0.174",
+      "5.76",
+      "1.60",
+      "6.76"
+    ],
+    "correctIndex": 1,
+    "explanation": "KE ∝ A² − x², PE ∝ x²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Springs of 100 and 300 N m⁻¹ are joined in series and carry a 1 kg mass. The period is",
+    "options": [
+      "0.314 s",
+      "0.726 s",
+      "0.628 s",
+      "1.45 s"
+    ],
+    "correctIndex": 1,
+    "explanation": "k_s = k₁k₂/(k₁ + k₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Springs of 200 and 200 N m⁻¹ are joined in series and carry a 2 kg mass. The period is",
+    "options": [
+      "0.444 s",
+      "0.628 s",
+      "1.78 s",
+      "0.889 s"
+    ],
+    "correctIndex": 3,
+    "explanation": "k_s = k₁k₂/(k₁ + k₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A simple pendulum of length 1 m hangs in a lift accelerating upward at 2.5 m s⁻². Its period is",
+    "options": [
+      "1.99 s",
+      "2.29 s",
+      "1.62 s",
+      "1.78 s"
+    ],
+    "correctIndex": 3,
+    "explanation": "g_eff = g + a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A simple pendulum of length 2 m hangs in a lift accelerating upward at 5 m s⁻². Its period is",
+    "options": [
+      "2.29 s",
+      "2.81 s",
+      "3.97 s",
+      "1.99 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "g_eff = g + a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A simple pendulum of length 0.5 m hangs in a lift accelerating upward at 4 m s⁻². Its period is",
+    "options": [
+      "1.19 s",
+      "1.40 s",
+      "1.81 s",
+      "1.05 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "g_eff = g + a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A particle in SHM has maximum speed 10 cm s⁻¹ and maximum acceleration 50 cm s⁻². Its amplitude (in cm) is ____.",
+    "answers": [
+      "2"
+    ],
+    "explanation": "v_m = Aω, a_m = Aω² → ω = 5, A = 2.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The length of a seconds pendulum is increased by 21%. The percentage increase in its period is ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "T ∝ √L: √1.21 = 1.1.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "x = 3 sin ωt + 4 cos ωt describes SHM of amplitude",
+    "options": [
+      "7.0 units",
+      "1.0 units",
+      "3.5 units",
+      "5.0 units"
+    ],
+    "correctIndex": 3,
+    "explanation": "√(3² + 4²)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An open pipe of length 1 m (v = 340 m s⁻¹). Frequency of its second harmonic is",
+    "options": [
+      "340 Hz",
+      "170 Hz",
+      "255 Hz",
+      "680 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "Open pipe: f_n = nv/2L."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An open pipe of length 0.5 m (v = 330 m s⁻¹). Frequency of its fundamental is",
+    "options": [
+      "165 Hz",
+      "1320 Hz",
+      "660 Hz",
+      "330 Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Open pipe: f_n = nv/2L."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An open pipe of length 0.85 m (v = 340 m s⁻¹). Frequency of its third harmonic is",
+    "options": [
+      "300 Hz",
+      "500 Hz",
+      "1200 Hz",
+      "600 Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Open pipe: f_n = nv/2L."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A pipe closed at one end has length 0.5 m (v = 340 m s⁻¹). Its first overtone frequency is",
+    "options": [
+      "340 Hz",
+      "510 Hz",
+      "170 Hz",
+      "680 Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Closed pipe: odd harmonics; first overtone = 3v/4L."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A pipe closed at one end has length 0.85 m (v = 340 m s⁻¹). Its first overtone frequency is",
+    "options": [
+      "200 Hz",
+      "100 Hz",
+      "400 Hz",
+      "300 Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Closed pipe: odd harmonics; first overtone = 3v/4L."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A pipe closed at one end has length 0.25 m (v = 320 m s⁻¹). Its first overtone frequency is",
+    "options": [
+      "640 Hz",
+      "320 Hz",
+      "960 Hz",
+      "1280 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Closed pipe: odd harmonics; first overtone = 3v/4L."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A string of length 1 m, linear density 0.01 kg m⁻¹ and tension 100 N. Its fundamental frequency is",
+    "options": [
+      "100 Hz",
+      "25.0 Hz",
+      "50.0 Hz",
+      "0.500 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "f = (1/2L)√(T/μ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A string of length 0.5 m, linear density 0.004 kg m⁻¹ and tension 64 N. Its fundamental frequency is",
+    "options": [
+      "126 Hz",
+      "253 Hz",
+      "63.2 Hz",
+      "0.506 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f = (1/2L)√(T/μ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A string of length 1.5 m, linear density 0.1 kg m⁻¹ and tension 90 N. Its fundamental frequency is",
+    "options": [
+      "10.0 Hz",
+      "20.0 Hz",
+      "5.00 Hz",
+      "1.00 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f = (1/2L)√(T/μ)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A source of 500 Hz moves towards a stationary observer at 34 m s⁻¹ (v = 340 m s⁻¹). The observed frequency is",
+    "options": [
+      "550 Hz",
+      "556 Hz",
+      "455 Hz",
+      "450 Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "f′ = f v/(v − v_s)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A source of 640 Hz moves towards a stationary observer at 20 m s⁻¹ (v = 340 m s⁻¹). The observed frequency is",
+    "options": [
+      "678 Hz",
+      "604 Hz",
+      "602 Hz",
+      "680 Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "f′ = f v/(v − v_s)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Two tuning forks produce 4 beats s⁻¹. One has frequency 256 Hz; loading the other with wax reduces beats to 2. The other's original frequency (in Hz) is ____.",
+    "answers": [
+      "260"
+    ],
+    "explanation": "Loading lowers its frequency and beats drop, so it was above 256.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The intensity ratio of two waves is 9 : 1. The ratio of maximum to minimum intensity on superposition is n : 1; n equals ____.",
+    "answers": [
+      "4"
+    ],
+    "explanation": "Amplitudes 3 : 1 → (4/2)² = 4.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "y = 0.02 sin(30t − 4x) (SI). The wave speed is",
+    "options": [
+      "0.133 m s⁻¹",
+      "120 m s⁻¹",
+      "0.600 m s⁻¹",
+      "7.50 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = ω/k."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Charges 2 μC and 8 μC are 0.3 m apart. The point between them where the field is zero is at a distance from the 2 μC charge of",
+    "options": [
+      "6.00 cm",
+      "10.0 cm",
+      "20.0 cm",
+      "15.0 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "√q₁/x = √q₂/(r − x) for like charges."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Charges 1 μC and 4 μC are 0.6 m apart. The point between them where the field is zero is at a distance from the 1 μC charge of",
+    "options": [
+      "12.0 cm",
+      "20.0 cm",
+      "40.0 cm",
+      "30.0 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "√q₁/x = √q₂/(r − x) for like charges."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Charges 3 μC and 12 μC are 0.9 m apart. The point between them where the field is zero is at a distance from the 3 μC charge of",
+    "options": [
+      "18.0 cm",
+      "60.0 cm",
+      "30.0 cm",
+      "45.0 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "√q₁/x = √q₂/(r − x) for like charges."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Charges 4 μC and 9 μC are 1.0 m apart. The point between them where the field is zero is at a distance from the 4 μC charge of",
+    "options": [
+      "30.8 cm",
+      "60.0 cm",
+      "50.0 cm",
+      "40.0 cm"
+    ],
+    "correctIndex": 3,
+    "explanation": "√q₁/x = √q₂/(r − x) for like charges."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Capacitors of 2 μF and 3 μF in series across 10 V. Charge on each is",
+    "options": [
+      "50.0 μC",
+      "12.0 μC",
+      "20.0 μC",
+      "6.00 μC"
+    ],
+    "correctIndex": 1,
+    "explanation": "Q = C_s V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Capacitors of 4 μF and 6 μF in series across 12 V. Charge on each is",
+    "options": [
+      "28.8 μC",
+      "120 μC",
+      "48.0 μC",
+      "14.4 μC"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q = C_s V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Capacitors of 1 μF and 2 μF in series across 30 V. Charge on each is",
+    "options": [
+      "20.0 μC",
+      "90.0 μC",
+      "30.0 μC",
+      "10.0 μC"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q = C_s V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Capacitors of 3 μF and 6 μF in series across 9 V. Charge on each is",
+    "options": [
+      "18.0 μC",
+      "81.0 μC",
+      "27.0 μC",
+      "9.00 μC"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q = C_s V."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 2 μF capacitor at 100 V is connected to a 3 μF capacitor at 0 V (like plates joined). Energy lost (in μJ) is",
+    "options": [
+      "10000 μJ",
+      "6000 μJ",
+      "4000 μJ",
+      "12000 μJ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ΔU = C₁C₂(V₁ − V₂)²/2(C₁ + C₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 4 μF capacitor at 50 V is connected to a 1 μF capacitor at 0 V (like plates joined). Energy lost (in μJ) is",
+    "options": [
+      "5000 μJ",
+      "1000 μJ",
+      "4000 μJ",
+      "2000 μJ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ΔU = C₁C₂(V₁ − V₂)²/2(C₁ + C₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 5 μF capacitor at 20 V is connected to a 5 μF capacitor at 10 V (like plates joined). Energy lost (in μJ) is",
+    "options": [
+      "125 μJ",
+      "1000 μJ",
+      "1125 μJ",
+      "250 μJ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔU = C₁C₂(V₁ − V₂)²/2(C₁ + C₂)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A slab of dielectric constant 2 and thickness half of the gap is inserted in a parallel-plate capacitor of capacitance C₀. The new capacitance is",
+    "options": [
+      "2.00 C₀",
+      "1.33 C₀",
+      "1.50 C₀",
+      "1.00 C₀"
+    ],
+    "correctIndex": 1,
+    "explanation": "C = ε₀A/(d − t + t/K)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A slab of dielectric constant 4 and thickness half of the gap is inserted in a parallel-plate capacitor of capacitance C₀. The new capacitance is",
+    "options": [
+      "4.00 C₀",
+      "1.60 C₀",
+      "2.50 C₀",
+      "2.00 C₀"
+    ],
+    "correctIndex": 1,
+    "explanation": "C = ε₀A/(d − t + t/K)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A slab of dielectric constant 3 and thickness one-third of the gap is inserted in a parallel-plate capacitor of capacitance C₀. The new capacitance is",
+    "options": [
+      "1.29 C₀",
+      "3.00 C₀",
+      "1.67 C₀",
+      "1.00 C₀"
+    ],
+    "correctIndex": 0,
+    "explanation": "C = ε₀A/(d − t + t/K)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Three equal charges of 1 × 10⁻⁶ C sit at the corners of an equilateral triangle of side 0.1 m. Work done to assemble them is",
+    "options": [
+      "0.0900 J",
+      "0.180 J",
+      "0.270 J",
+      "2.70 × 10⁵ J"
+    ],
+    "correctIndex": 2,
+    "explanation": "Three pairs: 3kq²/a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Three equal charges of 2 × 10⁻⁶ C sit at the corners of an equilateral triangle of side 0.3 m. Work done to assemble them is",
+    "options": [
+      "0.120 J",
+      "0.360 J",
+      "0.240 J",
+      "1.80 × 10⁵ J"
+    ],
+    "correctIndex": 1,
+    "explanation": "Three pairs: 3kq²/a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Three equal charges of 5 × 10⁻⁹ C sit at the corners of an equilateral triangle of side 0.05 m. Work done to assemble them is",
+    "options": [
+      "4.50 × 10⁻⁶ J",
+      "9.00 × 10⁻⁶ J",
+      "1.35 × 10⁻⁵ J",
+      "2700 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "Three pairs: 3kq²/a."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric field just outside a charged conductor with surface density 8.85 × 10⁻⁶ C m⁻² is",
+    "options": [
+      "5.00 × 10⁵ N C⁻¹",
+      "7.83 × 10⁻¹⁷ N C⁻¹",
+      "1.00 × 10⁶ N C⁻¹",
+      "2.00 × 10⁶ N C⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "E = σ/ε₀ (conductor)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric field just outside a charged conductor with surface density 1.77 × 10⁻⁵ C m⁻² is",
+    "options": [
+      "1.00 × 10⁶ N C⁻¹",
+      "2.00 × 10⁶ N C⁻¹",
+      "1.57 × 10⁻¹⁶ N C⁻¹",
+      "4.00 × 10⁶ N C⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = σ/ε₀ (conductor)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A charge q is placed at the centre of a cube. The flux through one face is q/(nε₀). The value of n is ____.",
+    "answers": [
+      "6"
+    ],
+    "explanation": "Total q/ε₀ shared by 6 faces.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "64 identical drops each at potential 2 V combine into one big drop. Its potential (in V) is ____.",
+    "answers": [
+      "32"
+    ],
+    "explanation": "V ∝ n^{2/3}: 2 × 16.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "A 4 μF capacitor charged to 50 V is connected across an uncharged 1 μF capacitor. The final common potential (in V) is ____.",
+    "answers": [
+      "40"
+    ],
+    "explanation": "Q = 200 μC shared over 5 μF.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Work done (in J) to move a 2 μC charge between two points on an equipotential surface at 100 V is ____.",
+    "answers": [
+      "0"
+    ],
+    "explanation": "No potential difference.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A dipole of moment 2 × 10⁻⁸ C m is in a field of 10⁴ N C⁻¹ at 30° to it. The torque is",
+    "options": [
+      "2.0 × 10⁻⁴ N m",
+      "1.0 × 10⁻⁴ N m",
+      "1.7 × 10⁻⁴ N m",
+      "1.0 × 10⁻⁸ N m"
+    ],
+    "correctIndex": 1,
+    "explanation": "τ = pE sin θ."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell of emf 12 V and internal resistance 1 Ω drives current through 5 Ω. The terminal voltage is",
+    "options": [
+      "10.0 V",
+      "12.0 V",
+      "2.00 V",
+      "14.0 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "V = E − Ir."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell of emf 6 V and internal resistance 0.5 Ω drives current through 2.5 Ω. The terminal voltage is",
+    "options": [
+      "6.00 V",
+      "1.00 V",
+      "5.00 V",
+      "7.00 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "V = E − Ir."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell of emf 9 V and internal resistance 2 Ω drives current through 7 Ω. The terminal voltage is",
+    "options": [
+      "9.00 V",
+      "2.00 V",
+      "7.00 V",
+      "11.0 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "V = E − Ir."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell of emf 10 V and internal resistance 1 Ω drives current through 4 Ω. The terminal voltage is",
+    "options": [
+      "8.00 V",
+      "10.0 V",
+      "2.00 V",
+      "12.0 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "V = E − Ir."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of resistance 10 Ω is stretched to 5 times its length (volume constant). Its new resistance is",
+    "options": [
+      "250 Ω",
+      "50.0 Ω",
+      "2.00 Ω",
+      "1250 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "R ∝ l² at constant volume."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of resistance 12 Ω is stretched to 4 times its length (volume constant). Its new resistance is",
+    "options": [
+      "192 Ω",
+      "48.0 Ω",
+      "3.00 Ω",
+      "768 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "R ∝ l² at constant volume."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of resistance 9 Ω is stretched to 3 times its length (volume constant). Its new resistance is",
+    "options": [
+      "27.0 Ω",
+      "81.0 Ω",
+      "3.00 Ω",
+      "243 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "R ∝ l² at constant volume."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of 12 Ω is cut into 4 equal parts which are joined in parallel. The equivalent resistance is",
+    "options": [
+      "3.00 Ω",
+      "0.750 Ω",
+      "48.0 Ω",
+      "0.188 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each part R/n; n in parallel → R/n²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of 16 Ω is cut into 2 equal parts which are joined in parallel. The equivalent resistance is",
+    "options": [
+      "4.00 Ω",
+      "8.00 Ω",
+      "32.0 Ω",
+      "2.00 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each part R/n; n in parallel → R/n²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire of 9 Ω is cut into 3 equal parts which are joined in parallel. The equivalent resistance is",
+    "options": [
+      "3.00 Ω",
+      "27.0 Ω",
+      "0.333 Ω",
+      "1.00 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each part R/n; n in parallel → R/n²."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a metre bridge, balance is at 40 cm with an unknown X in the left gap and 10 Ω in the right. X equals",
+    "options": [
+      "15.0 Ω",
+      "4.00 Ω",
+      "6.00 Ω",
+      "6.67 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "X/R = l/(100 − l)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a metre bridge, balance is at 30 cm with an unknown X in the left gap and 21 Ω in the right. X equals",
+    "options": [
+      "9.00 Ω",
+      "49.0 Ω",
+      "6.30 Ω",
+      "14.7 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "X/R = l/(100 − l)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a metre bridge, balance is at 55 cm with an unknown X in the left gap and 9 Ω in the right. X equals",
+    "options": [
+      "7.36 Ω",
+      "4.95 Ω",
+      "11.0 Ω",
+      "4.05 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "X/R = l/(100 − l)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a potentiometer, cells balance at 60 cm and 40 cm. If the first has emf 1.5 V, the second has emf",
+    "options": [
+      "1.00 V",
+      "2.25 V",
+      "0.500 V",
+      "0.600 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "E ∝ balancing length."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a potentiometer, cells balance at 75 cm and 50 cm. If the first has emf 1.2 V, the second has emf",
+    "options": [
+      "1.80 V",
+      "0.400 V",
+      "0.800 V",
+      "0.600 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "E ∝ balancing length."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a potentiometer, cells balance at 80 cm and 64 cm. If the first has emf 2 V, the second has emf",
+    "options": [
+      "2.50 V",
+      "0.400 V",
+      "1.60 V",
+      "1.28 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "E ∝ balancing length."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell balances at 60 cm on open circuit and at 50 cm when shunted with 10 Ω. Its internal resistance is",
+    "options": [
+      "1.67 Ω",
+      "2.00 Ω",
+      "8.33 Ω",
+      "2.20 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "r = R(l₁ − l₂)/l₂."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell balances at 75 cm on open circuit and at 60 cm when shunted with 10 Ω. Its internal resistance is",
+    "options": [
+      "2.00 Ω",
+      "8.00 Ω",
+      "2.50 Ω",
+      "2.25 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "r = R(l₁ − l₂)/l₂."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell balances at 80 cm on open circuit and at 70 cm when shunted with 10 Ω. Its internal resistance is",
+    "options": [
+      "1.25 Ω",
+      "8.75 Ω",
+      "1.43 Ω",
+      "2.14 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "r = R(l₁ − l₂)/l₂."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A galvanometer of resistance 20 Ω gives full deflection at 5 mA. The shunt to convert it into an ammeter of range 1 A is",
+    "options": [
+      "3.98 × 10⁶ mΩ",
+      "200 mΩ",
+      "9950 mΩ",
+      "101 mΩ"
+    ],
+    "correctIndex": 3,
+    "explanation": "S = I_gG/(I − I_g)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A galvanometer of resistance 50 Ω gives full deflection at 10 mA. The shunt to convert it into an ammeter of range 5 A is",
+    "options": [
+      "100 mΩ",
+      "2.50 × 10⁷ mΩ",
+      "200 mΩ",
+      "9980 mΩ"
+    ],
+    "correctIndex": 0,
+    "explanation": "S = I_gG/(I − I_g)."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The series resistance to convert a galvanometer (50 Ω, full scale 2 mA) into a voltmeter of range 10 V is",
+    "options": [
+      "5000 Ω",
+      "5050 Ω",
+      "250 Ω",
+      "4950 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "R = V/I_g − G."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The series resistance to convert a galvanometer (100 Ω, full scale 1 mA) into a voltmeter of range 5 V is",
+    "options": [
+      "5000 Ω",
+      "5100 Ω",
+      "500 Ω",
+      "4900 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "R = V/I_g − G."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The series resistance to convert a galvanometer (20 Ω, full scale 5 mA) into a voltmeter of range 50 V is",
+    "options": [
+      "9980 Ω",
+      "10000 Ω",
+      "10020 Ω",
+      "200 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "R = V/I_g − G."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Two bulbs rated 100 W, 220 V and 60 W, 220 V are connected in series to 220 V. The ratio of power in the 60 W bulb to that in the 100 W bulb, multiplied by 3, is ____.",
+    "answers": [
+      "5"
+    ],
+    "explanation": "Series: P ∝ R ∝ 1/P_rated → 100/60 = 5/3.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "Twelve identical 2 Ω wires form the edges of a cube. The resistance (in Ω) between diagonally opposite corners multiplied by 6 is ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "R = 5r/6 = 5/3 Ω → ×6 = 10.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "type": "fill_blank",
+    "difficulty": "tough",
+    "questionText": "The drift speed of electrons in a copper wire carrying 1.6 A, area 1 mm², n = 10²⁹ m⁻³, is x × 10⁻⁵ m s⁻¹. x equals ____.",
+    "answers": [
+      "10"
+    ],
+    "explanation": "v = I/(neA) = 1.6/(10²⁹ × 1.6 × 10⁻¹⁹ × 10⁻⁶) = 10⁻⁴.",
+    "level": "main"
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The colour code brown–black–orange–gold gives a resistance of",
+    "options": [
+      "10000 Ω",
+      "1000 Ω",
+      "1.0 × 10⁵ Ω",
+      "100 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "1, 0, ×10³ → 10 kΩ ± 5%."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Field at the centre of a 50-turn circular coil of radius 0.1 m carrying 2 A is",
+    "options": [
+      "6.28 × 10⁻⁴ T",
+      "2.00 × 10⁻⁴ T",
+      "0.00126 T",
+      "1.26 × 10⁻⁵ T"
+    ],
+    "correctIndex": 0,
+    "explanation": "B = μ₀NI/2R."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Field at the centre of a 100-turn circular coil of radius 0.2 m carrying 5 A is",
+    "options": [
+      "5.00 × 10⁻⁴ T",
+      "0.00157 T",
+      "0.00314 T",
+      "1.57 × 10⁻⁵ T"
+    ],
+    "correctIndex": 1,
+    "explanation": "B = μ₀NI/2R."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Field at the centre of a 20-turn circular coil of radius 0.05 m carrying 1 A is",
+    "options": [
+      "8.00 × 10⁻⁵ T",
+      "2.51 × 10⁻⁴ T",
+      "5.03 × 10⁻⁴ T",
+      "1.26 × 10⁻⁵ T"
+    ],
+    "correctIndex": 1,
+    "explanation": "B = μ₀NI/2R."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Force per metre between two long parallel wires 0.1 m apart carrying 5 A and 10 A is",
+    "options": [
+      "1.00 × 10⁻⁴ N m⁻¹",
+      "6.28 × 10⁻⁴ N m⁻¹",
+      "2.00 × 10⁻⁴ N m⁻¹",
+      "5.00 × 10⁻⁵ N m⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "μ₀I₁I₂/2πd."
+  },
+  {
+    "examMode": "JEE",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Force per metre between two long parallel wires 0.05 m apart carrying 2 A and 3 A is",
+    "options": [
+      "1.51 × 10⁻⁴ N m⁻¹",
+      "4.80 × 10⁻⁵ N m⁻¹",
+      "2.40 × 10⁻⁵ N m⁻¹",
+      "1.20 × 10⁻⁵ N m⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "μ₀I₁I₂/2πd."
+  }
+]
