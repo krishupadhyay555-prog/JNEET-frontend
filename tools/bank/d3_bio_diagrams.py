@@ -219,6 +219,13 @@ if __name__ == "__main__":
     drop = {i for f, i in rem if f == os.path.basename(JSON_OUT)}
     print("audit dropped", len(drop))
     rows = [r for i, r in enumerate(rows) if i not in drop]
+    norm = lambda t: re.sub(r"\s+", "", t.lower()).replace("−", "-")
+    have = {(q["examMode"], norm(q["questionText"])) for f, qs in files.items() if f != os.path.basename(JSON_OUT) for q in qs}
+    out = []
+    for r in rows:                                    # same text elsewhere in the bank (seed test) → skip
+        k = (r["examMode"], norm(r["questionText"]))
+        if k not in have: have.add(k); out.append(r)
+    rows = out
     os.makedirs(SVG_DIR, exist_ok=True)
     for fid in {q["imageUrl"].rsplit("/", 1)[1][:-4] for q in rows}:
         with open(os.path.join(SVG_DIR, fid + ".svg"), "w") as fh:

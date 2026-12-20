@@ -308,42 +308,6 @@
  {
   "examMode": "NEET",
   "subject": "Biology",
-  "chapter": "Principles of Inheritance and Variation",
-  "difficulty": "tough",
-  "level": "main",
-  "type": "mcq",
-  "questionText": "Using the Punnett square for TtYY × Ttyy (T tall > t dwarf; Y yellow > y green; genes assort independently), the fraction of tall plants with yellow seeds is:",
-  "options": [
-   "3/4",
-   "3/8",
-   "9/16",
-   "1/4"
-  ],
-  "correctIndex": 0,
-  "explanation": "Count boxes: 12 of 16 offspring are tall plants with yellow seeds → 3/4.",
-  "imageUrl": "/diagrams/bank/ae961f03b633.svg"
- },
- {
-  "examMode": "NEET",
-  "subject": "Biology",
-  "chapter": "Principles of Inheritance and Variation",
-  "difficulty": "tough",
-  "level": "main",
-  "type": "mcq",
-  "questionText": "Using the Punnett square for TTYy × ttYy (T tall > t dwarf; Y yellow > y green; genes assort independently), the fraction of tall plants with yellow seeds is:",
-  "options": [
-   "3/4",
-   "3/8",
-   "9/16",
-   "1/4"
-  ],
-  "correctIndex": 0,
-  "explanation": "Count boxes: 12 of 16 offspring are tall plants with yellow seeds → 3/4.",
-  "imageUrl": "/diagrams/bank/97b1666d4822.svg"
- },
- {
-  "examMode": "NEET",
-  "subject": "Biology",
   "chapter": "Ecosystem",
   "difficulty": "moderate",
   "level": "main",
