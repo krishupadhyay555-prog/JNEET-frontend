@@ -326,7 +326,8 @@ describe("plan expiry and limits", () => {
     await User.updateOne({ email: body.email }, { plan: "elite", planExpiresAt: new Date(Date.now() + 380 * DAY) });
     const far = await c.post("/api/payments/order").send({ planId: "elite_1m" });
     expect(far.status).toBe(409);
-    expect(far.body.code).toBe("TOO_FAR_AHEAD");
+    // 20 Dec rule: the same plan is locked until its last 7 days (the 400-day cap stays as a backstop)
+    expect(far.body.code).toBe("EXTEND_TOO_EARLY");
   });
 });
 
@@ -374,6 +375,8 @@ describe("hardening: one order, one charge", () => {
     const { c } = await signedInClient();
     const o1 = await c.post("/api/payments/order").send({ planId: "pro_1m" });
     await c.post("/api/payments/verify").send(payOrder(o1.body.orderId));
+    // inside the 7-day extend window (20 Dec rule), so a second Pro month is allowed
+    await User.updateOne({}, { planExpiresAt: new Date(Date.now() + 5 * DAY) });
     const o2 = await c.post("/api/payments/order").send({ planId: "pro_1m" });
     expect(o2.body.orderId).not.toBe(o1.body.orderId);   // first one is finished, so a new order
     await c.post("/api/payments/verify").send(payOrder(o2.body.orderId));
@@ -381,7 +384,7 @@ describe("hardening: one order, one charge", () => {
     expect(d2.flag).toBe("possible_duplicate");
     expect(mailbox.alerts.some((a) => /duplicate/i.test(a.subject))).toBe(true);
     const u = await User.findOne({}).lean();
-    expect((new Date(u.planExpiresAt) - Date.now()) / DAY).toBeGreaterThan(59.9); // both months given
+    expect((new Date(u.planExpiresAt) - Date.now()) / DAY).toBeGreaterThan(34.9); // both payments honoured
   });
 
   it("each order keeps an audit trail", async () => {
@@ -720,5 +723,127 @@ describe("audit 28 Nov: AI monthly cap with a pass", () => {
     expect(capFor({ plan: "elite", planPass: true })).toBe(100);
     expect(capFor({ plan: "pro" })).toBe(50);
     expect(capFor({ plan: "free" })).toBe(10);
+  });
+});
+
+
+// ── 20 Dec 2026 payments audit: extend window, pass naming, refunds, test mode ──
+describe("20 Dec audit: same plan locked until its last 7 days", () => {
+  const setPlan = (email, set) => User.updateOne({ email }, set);
+
+  it("Pro with 20 days left: no extend (409 EXTEND_TOO_EARLY), /me says when it opens", async () => {
+    const { c, body } = await signedInClient();
+    const end = new Date(Date.now() + 20 * DAY);
+    await setPlan(body.email, { plan: "pro", planExpiresAt: end });
+    const r = await c.post("/api/payments/order").send({ planId: "pro_1m" });
+    expect(r.status).toBe(409);
+    expect(r.body.code).toBe("EXTEND_TOO_EARLY");
+    expect(r.body.error).toMatch(/You can extend your plan from/);
+    const me = (await c.get("/api/payments/me")).body;
+    expect(me).toMatchObject({ plan: "pro", planName: "Pro", canExtend: false });
+    expect(new Date(me.extendFrom).getTime()).toBe(end.getTime() - 7 * DAY);
+    expect(await Payment.countDocuments({})).toBe(0);
+    // Elite is still an upgrade
+    expect((await c.post("/api/payments/order").send({ planId: "elite_1m" })).status).toBe(201);
+  });
+
+  it("Pro with 5 days left: extend allowed, days added on top", async () => {
+    const { c, body } = await signedInClient();
+    const end = new Date(Date.now() + 5 * DAY);
+    await setPlan(body.email, { plan: "pro", planExpiresAt: end });
+    expect((await c.get("/api/payments/me")).body.canExtend).toBe(true);
+    const o = await c.post("/api/payments/order").send({ planId: "pro_1m" });
+    expect(o.status).toBe(201);
+    await c.post("/api/payments/verify").send(payOrder(o.body.orderId));
+    const u = await User.findOne({ email: body.email }).lean();
+    expect(Math.round((new Date(u.planExpiresAt) - end) / DAY)).toBe(30);
+  });
+
+  it("NEET Pass active: no Pro (named 'NEET Pass'), Elite upgrade OK; parent link follows the same rule", async () => {
+    const { c, body } = await signedInClient();
+    const o = await c.post("/api/payments/order").send({ planId: "neet_pass" });
+    const v = await c.post("/api/payments/verify").send(payOrder(o.body.orderId));
+    expect(v.body.planName).toBe("NEET Pass");
+    expect(mailbox.receipts.at(-1).planName).toBe("NEET Pass");
+    const me = (await c.get("/api/payments/me")).body;
+    expect(me).toMatchObject({ plan: "pro", planName: "NEET Pass", onPass: true, canExtend: false });
+    expect(me.history[0].name).toBe("NEET Pass");
+    const pro = await c.post("/api/payments/order").send({ planId: "pro_1m" });
+    expect(pro.status).toBe(409);
+    expect(pro.body.code).toBe("EXTEND_TOO_EARLY");
+    expect(pro.body.error).toMatch(/NEET Pass/);
+    expect((await c.post("/api/payments/order").send({ planId: "elite_1m" })).status).toBe(201);
+
+    const token = (await c.post("/api/payments/parent-link")).body.url.split("/pay/")[1];
+    const parent = client();
+    const info = (await parent.get(`/api/payments/parent/${token}`)).body;
+    expect(info).toMatchObject({ planName: "NEET Pass", canExtend: false });
+    expect(info.passUntil).toBeTruthy();
+    const po = await parent.post(`/api/payments/parent/${token}/order`).send({ planId: "pro_1m", isParent: true });
+    expect(po.status).toBe(409);
+    expect(po.body.code).toBe("EXTEND_TOO_EARLY");
+  });
+
+  it("each payment saves the key mode (test vs live)", async () => {
+    const { c } = await signedInClient();
+    const o = await c.post("/api/payments/order").send({ planId: "pro_1m" });
+    expect((await Payment.findOne({ orderId: o.body.orderId }).lean()).mode).toBe("test");
+  });
+});
+
+describe("20 Dec audit: refunds", () => {
+  const refundRaw = (event, id, paymentId, amount) =>
+    JSON.stringify({ event, payload: { refund: { entity: { id, payment_id: paymentId, amount } } } });
+
+  it("partial refund keeps the plan and is counted once (created + processed); partials adding up to full remove it", async () => {
+    const { c } = await signedInClient();
+    const o = await c.post("/api/payments/order").send({ planId: "pro_1m" });
+    const paid = payOrder(o.body.orderId);
+    await c.post("/api/payments/verify").send(paid);
+    for (const ev of ["refund.created", "refund.processed"]) {
+      expect((await sendWebhook(client(), refundRaw(ev, "rfnd_P1", paid.paymentId, 9900))).status).toBe(200);
+    }
+    let d = await Payment.findOne({ orderId: o.body.orderId }).lean();
+    expect(d.refundedAmount).toBe(9900);
+    expect(d.status).toBe("paid");
+    expect(effectivePlan(await User.findOne({}).lean())).toBe("pro");
+    await sendWebhook(client(), refundRaw("refund.processed", "rfnd_P2", paid.paymentId, 10000));
+    d = await Payment.findOne({ orderId: o.body.orderId }).lean();
+    expect(d.status).toBe("refunded");
+    expect(effectivePlan(await User.findOne({}).lean())).toBe("free");
+  });
+
+  it("refunding a pass after an Elite upgrade takes back the pass's value, not raw days", async () => {
+    const { c, body } = await signedInClient();
+    const o1 = await c.post("/api/payments/order").send({ planId: "neet_pass" });
+    const p1 = payOrder(o1.body.orderId);
+    await c.post("/api/payments/verify").send(p1);
+    const o2 = await c.post("/api/payments/order").send({ planId: "elite_1m" });
+    await c.post("/api/payments/verify").send(payOrder(o2.body.orderId));
+    const before = await User.findOne({ email: body.email }).lean();
+    const pass = await Payment.findOne({ orderId: o1.body.orderId }).lean();
+    await sendWebhook(client(), refundRaw("refund.processed", "rfnd_E1", p1.paymentId, pass.amount));
+    const after = await User.findOne({ email: body.email }).lean();
+    const removed = (new Date(before.planExpiresAt) - new Date(after.planExpiresAt ?? Date.now())) / DAY;
+    const passDays = (new Date(pass.periodEnd) - new Date(pass.appliedAt)) / DAY;
+    expect(after.plan).toBe("elite");                        // the Elite month bought on top stays
+    expect(removed).toBeLessThan(passDays * 0.6);             // converted at Elite value (≈199/349)
+    expect(removed).toBeGreaterThan(passDays * 0.5);
+    expect(after.planPassUntil ?? null).toBeNull();
+  });
+});
+
+describe("20 Dec audit: admin revenue leaves out test-mode payments", () => {
+  it("test payments are counted apart and never as revenue; partial refunds are netted", async () => {
+    const { buildAdminStats } = await import("../services/adminStats.js");
+    const { c } = await signedInClient();
+    const o = await c.post("/api/payments/order").send({ planId: "pro_1m" });
+    await c.post("/api/payments/verify").send(payOrder(o.body.orderId));
+    let s = await buildAdminStats();
+    expect(s.revenue.allTime.rupees).toBe(0);
+    expect(s.revenue.testPayments).toBe(1);
+    await Payment.updateOne({ orderId: o.body.orderId }, { mode: "live", refundedAmount: 4900 });
+    s = await buildAdminStats();
+    expect(s.revenue.allTime.rupees).toBe(150);
   });
 });

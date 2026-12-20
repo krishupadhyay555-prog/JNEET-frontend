@@ -19,6 +19,7 @@ import { isAppShell } from "../utils/appShell.js";
 import { loadCheckout, openCheckout, rupees, istDate } from "../utils/razorpay.js";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
 import { CreatorCodeField } from "../components/payments/CreatorCodeField.jsx";
+import { ExtendBanner } from "../components/payments/ExtendBanner.jsx";
 
 const TIER_META = {
   free:  { name: "Free",  icon: Leaf,  tone: "text-emerald-600 bg-emerald-500/10" },
@@ -41,10 +42,10 @@ export function CurrentPlanBanner({ me }) {
     <div className="glass-panel rounded-2xl p-4 flex items-center gap-3">
       <span className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${meta.tone}`}><Icon size={18} /></span>
       <div className="flex-1 min-w-0">
-        <p className="text-sm font-semibold">Current plan: {meta.name}</p>
+        <p className="text-sm font-semibold">Current plan: {me.planName ?? meta.name}</p>
         <p className="text-[11px] text-gray-600 mt-0.5">
           {me.plan === "free"
-            ? (me.lapsedAt ? `Your last pass ended on ${istDate(me.lapsedAt)}.` : "Free forever — no card needed.")
+            ? (me.lapsedAt ? `Your last plan ended on ${istDate(me.lapsedAt)}.` : "Free forever — no card needed.")
             : me.expiresAt
               ? `Active till ${istDate(me.expiresAt)} · ${daysLeft} day${daysLeft === 1 ? "" : "s"} left · no auto-renew`
               : "Active (no end date)"}
@@ -114,9 +115,10 @@ export default function Plans() {
       setConfirming(true);
       const before = { plan: me.plan, expiresAt: me.expiresAt };
       try {
-        await paymentApi.verify(paid);
-        const m = await loadMe();
-        setSuccess(m);
+        const { data: v } = await paymentApi.verify(paid);
+        const m = v.applied ? await loadMe() : await waitForPlan(before.plan, before.expiresAt);
+        if (m) setSuccess(m);
+        else toast("Payment received — we're confirming it. Your plan will turn on by itself within 5 minutes, and a receipt will be emailed.", { duration: 9000 });
       } catch (err) {
         const m = await waitForPlan(before.plan, before.expiresAt);
         if (m) setSuccess(m);
@@ -175,7 +177,7 @@ export default function Plans() {
         ) : success ? (
           <div className="glass-panel rounded-2xl p-6 text-center animate-fade-up">
             <div className="mx-auto mb-3 w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center"><Check size={24} /></div>
-            <h1 className="text-lg font-bold mb-1">{TIER_META[success.plan]?.name} is active!</h1>
+            <h1 className="text-lg font-bold mb-1">{success.planName ?? TIER_META[success.plan]?.name} is active!</h1>
             <p className="text-xs text-gray-600 leading-relaxed">
               Valid till <strong>{istDate(success.expiresAt)}</strong>. Your receipt has been emailed.
               You now get more AI doubts every day — let's get studying.
@@ -195,6 +197,7 @@ export default function Plans() {
             </div>
 
             <CurrentPlanBanner me={me} />
+            <ExtendBanner plan={me.plan} expiresAt={me.expiresAt} canExtend={me.canExtend} link={false} />
 
             {catalog.enabled && catalog.mode === "test" && (
               <div className="rounded-2xl border border-sky-500/30 bg-sky-500/10 px-4 py-3 text-xs text-fg-primary flex gap-2">
@@ -237,7 +240,13 @@ export default function Plans() {
                       ))}
                     </ul>
                     {plan && (
-                      me.canPayDirectly ? (
+                      isCurrent && !me.canExtend ? (
+                        <p className="mt-4 w-full text-[11px] font-medium py-2.5 px-2 rounded-xl bg-emerald-500/10 text-emerald-700 text-center leading-snug">
+                          {me.expiresAt
+                            ? <>Active till {istDate(me.expiresAt)} · you can extend your plan from {istDate(me.extendFrom)}</>
+                            : "Active"}
+                        </p>
+                      ) : me.canPayDirectly ? (
                         <button
                           onClick={() => buy(plan)}
                           disabled={!catalog.enabled || Boolean(busy) || lowerThanCurrent}
@@ -245,7 +254,7 @@ export default function Plans() {
                         >
                           {busy === plan.id ? <><Spinner size={13} /> {confirming ? "Confirming…" : "Opening…"}</>
                             : lowerThanCurrent ? `${TIER_META[me.plan].name} already active`
-                            : isCurrent ? `Extend ${meta.name} · ${rupees(plan.amount)}`
+                            : isCurrent ? `Extend your plan · ${rupees(plan.amount)}`
                             : `Get ${meta.name} · ${rupees(plan.amount)}`}
                         </button>
                       ) : (
@@ -299,7 +308,7 @@ export default function Plans() {
 
             {me.plan === "pro" && (
               <p className="text-[11px] text-gray-600 text-center">
-                Moving from Pro to Elite? Your unused Pro days are converted into Elite days by value — nothing is wasted.
+                {me.onPass ? "Moving from your pass to Elite? Your unused pass days" : "Moving from Pro to Elite? Your unused Pro days"} are converted into Elite days by value — nothing is wasted.
               </p>
             )}
 
@@ -340,7 +349,7 @@ export default function Plans() {
                 <ul className="divide-y divide-bg-border">
                   {me.history.map((h) => (
                     <li key={h.paymentId} className="py-2 flex items-center justify-between text-xs">
-                      <span>{TIER_META[h.tier]?.name} · {h.planId.endsWith("_pass") ? "Exam pass" : h.planId.endsWith("4m") ? "4 months" : "1 month"}<span className="block text-[10px] text-gray-600">{istDate(h.paidAt)} · {h.paymentId}{h.payer === "parent" ? " · paid by parent" : ""}</span></span>
+                      <span>{h.name ?? `${TIER_META[h.tier]?.name} · ${h.planId.endsWith("4m") ? "4 months" : "1 month"}`}<span className="block text-[10px] text-gray-600">{istDate(h.paidAt)} · {h.paymentId}{h.payer === "parent" ? " · paid by parent" : ""}</span></span>
                       <span className="font-semibold">{rupees(h.amount)}</span>
                     </li>
                   ))}

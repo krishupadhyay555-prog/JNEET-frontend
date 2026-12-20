@@ -37,6 +37,9 @@ const paymentSchema = new mongoose.Schema(
     payerEmail:{ type: String, default: null },        // from Razorpay, for the receipt
     source:    { type: String, enum: ["checkout", "webhook", "reconcile", null], default: null },
     supersededAt: { type: Date, default: null },       // student opened a different plan afterwards
+    mode:      { type: String, enum: ["live", "test", null], default: null }, // Razorpay key mode when the order was made
+    refundIds: { type: [String], default: undefined },   // each Razorpay refund counted once
+    refundedAmount: { type: Number, default: 0 },         // paise refunded so far (partial refunds keep the plan)
     flag:      { type: String, enum: ["possible_duplicate", "superseded_paid", "refund", "mismatch", "dispute", "early_seat_over", null], default: null },
     seatHeld:  { type: Boolean, default: false },      // holds one early-bird seat (SeatCounter)
     // Creator (affiliate) code — Exam Passes only. Discount decided on the
