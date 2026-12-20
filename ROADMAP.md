@@ -35,6 +35,8 @@
 
 - **AI safety switch (19 Dec 2026):** 3 ways AI stops — `/admin → AI switch → Pause AI` (instant, preferred), auto spike guard (set `AI_HOURLY_BUDGET_INR=150` on Render; last hour above it → paused 60 min + email), and `AI_PAUSED=1` on Render (backup). Plus OpenAI project hard limit.
 
+- **Diagram questions in the bank (19 Dec 2026):** batch 1 = 213 Physics questions × NEET+JEE (426 rows) with code-drawn SVG figures (`tools/bank/d1_diagrams.py` → `frontend/public/diagrams/bank/`): circuits, capacitors, lens, mirror, v–t graphs, inclined plane. Every answer recomputed independently; audit_bank 0 new duplicates. Next: Chemistry structures, Biology figures.
+
 ## 0.5 Live status — what is actually on the website (check every session)
 
 > **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. PRs #93–#97 opened (audit, chat tip, notes & bookmarks, admin preview, rank predictor) — each based on main, no shared files.
