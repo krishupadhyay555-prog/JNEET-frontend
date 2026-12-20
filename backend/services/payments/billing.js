@@ -175,6 +175,12 @@ export async function startOrder(user, planId, { payer, code = null }) {
     throw new BillingError(409, "HIGHER_PLAN_ACTIVE",
       `${cap(current)} is already active${till}. You can buy ${cap(plan.tier)} after it ends.`);
   }
+  // Same exam pass already owned: a second one would only add days after the exam.
+  if (plan.duration === "pass" && user.planPassUntil
+      && new Date(user.planPassUntil).getTime() >= new Date(plan.endsAt).getTime() - DAY_MS) {
+    throw new BillingError(409, "PASS_ACTIVE",
+      `Your ${plan.label ?? "exam pass"} is already active till ${istDate(user.planPassUntil)}.`);
+  }
   // Creator code (Exam Passes only): discount fixed here, never from the browser.
   const { creator, error: codeError } = await resolveCreatorCode(code, base);
   if (codeError) throw new BillingError(codeError.status, codeError.code, codeError.message);
@@ -629,6 +635,7 @@ export async function billingSummary(user) {
     .lean();
   return {
     ...planStatus(user),
+    passUntil: user.planPassUntil ?? null,
     paymentsEnabled: paymentsEnabled(),
     history: history.map((h) => ({
       planId: h.planId, tier: h.tier, amount: h.amount, paymentId: h.paymentId,
