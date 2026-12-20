@@ -160,7 +160,7 @@ export function ProfileMenu() {
               <Gem size={15} className="text-gray-600" />
               {isAppShell() ? "Your plan" : "Plans"}
               <span className="ml-auto text-[10px] font-semibold uppercase tracking-wide text-violet-500">
-                {user?.plan && user.plan !== "free" ? user.plan : "free"}
+                {user?.planPass ? `${user.planExam ?? "Exam"} pass` : (user?.plan && user.plan !== "free" ? user.plan : "free")}
               </span>
             </button>
             {user?.isAdmin && (

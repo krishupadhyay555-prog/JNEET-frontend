@@ -19,6 +19,7 @@ import { isAppShell } from "../utils/appShell.js";
 import { loadCheckout, openCheckout, rupees, istDate } from "../utils/razorpay.js";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
 import { CreatorCodeField } from "../components/payments/CreatorCodeField.jsx";
+import { planName, passActive } from "../utils/planName.js";
 
 const TIER_META = {
   free:  { name: "Free",  icon: Leaf,  tone: "text-emerald-600 bg-emerald-500/10" },
@@ -34,6 +35,7 @@ function errorText(err, fallback) {
 
 export function CurrentPlanBanner({ me }) {
   const meta = TIER_META[me.plan] ?? TIER_META.free;
+  const onPass = passActive(me);
   const Icon = meta.icon;
   const [now] = useState(() => Date.now());
   const daysLeft = me.expiresAt ? Math.max(0, Math.ceil((new Date(me.expiresAt) - now) / 86400000)) : null;
@@ -41,10 +43,12 @@ export function CurrentPlanBanner({ me }) {
     <div className="glass-panel rounded-2xl p-4 flex items-center gap-3">
       <span className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${meta.tone}`}><Icon size={18} /></span>
       <div className="flex-1 min-w-0">
-        <p className="text-sm font-semibold">Current plan: {meta.name}</p>
+        <p className="text-sm font-semibold">Current plan: {planName(me)}</p>
         <p className="text-[11px] text-gray-600 mt-0.5">
           {me.plan === "free"
             ? (me.lapsedAt ? `Your last pass ended on ${istDate(me.lapsedAt)}.` : "Free forever — no card needed.")
+            : onPass
+              ? `Everything in Pro + deep test analysis · till ${istDate(me.passUntil)} · ${daysLeft} day${daysLeft === 1 ? "" : "s"} left`
             : me.expiresAt
               ? `Active till ${istDate(me.expiresAt)} · ${daysLeft} day${daysLeft === 1 ? "" : "s"} left · no auto-renew`
               : "Active (no end date)"}
@@ -215,14 +219,16 @@ export default function Plans() {
                 const meta = TIER_META[tier];
                 const Icon = meta.icon;
                 const plan = tier === "free" ? null : plansFor(tier);
+                const onPass = passActive(me);
                 const isCurrent = me.plan === tier;
+                const inPass = onPass && tier === "pro";
                 const lowerThanCurrent = RANK[tier] < RANK[me.plan];
                 return (
                   <div key={tier} className={`glass-panel rounded-2xl p-4 flex flex-col ${tier === "pro" ? "ring-1 ring-violet-600/40" : ""}`}>
                     <div className="flex items-center gap-2 mb-2">
                       <span className={`w-8 h-8 rounded-lg flex items-center justify-center ${meta.tone}`}><Icon size={15} /></span>
                       <span className="font-semibold text-sm">{meta.name}</span>
-                      {isCurrent && <span className="ml-auto text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600">Current</span>}
+                      {isCurrent && <span className="ml-auto text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600">{inPass ? "In your pass" : "Current"}</span>}
                     </div>
                     <p className="text-2xl font-bold">
                       {plan ? rupees(plan.amount) : "₹0"}
@@ -237,7 +243,9 @@ export default function Plans() {
                       ))}
                     </ul>
                     {plan && (
-                      me.canPayDirectly ? (
+                      inPass ? (
+                        <p className="mt-4 w-full text-xs font-semibold py-2.5 rounded-xl bg-violet-600/10 text-violet-600 text-center">Included in your {planName(me)}</p>
+                      ) : me.canPayDirectly ? (
                         <button
                           onClick={() => buy(plan)}
                           disabled={!catalog.enabled || Boolean(busy) || lowerThanCurrent}
@@ -249,7 +257,7 @@ export default function Plans() {
                             : `Get ${meta.name} · ${rupees(plan.amount)}`}
                         </button>
                       ) : (
-                        <p className="mt-4 text-[11px] text-center text-gray-600">Parent se pay karwao ↓</p>
+                        <p className="mt-4 text-[11px] text-center text-gray-600">Ask a parent to pay ↓</p>
                       )
                     )}
                   </div>

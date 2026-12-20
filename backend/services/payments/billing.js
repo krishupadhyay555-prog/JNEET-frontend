@@ -175,6 +175,13 @@ export async function startOrder(user, planId, { payer, code = null }) {
     throw new BillingError(409, "HIGHER_PLAN_ACTIVE",
       `${cap(current)} is already active${till}. You can buy ${cap(plan.tier)} after it ends.`);
   }
+  // An active exam pass already has everything in Pro: a 1-month Pro would
+  // only add paid days after the exam. (Elite is still an upgrade.)
+  if (plan.tier === "pro" && plan.duration !== "pass" && user.planPassUntil
+      && new Date(user.planPassUntil).getTime() > now.getTime() && current === "pro") {
+    throw new BillingError(409, "PASS_COVERS_PRO",
+      `Your exam pass already includes everything in Pro, till ${istDate(user.planPassUntil)}.`);
+  }
   // Same exam pass already owned: a second one would only add days after the exam.
   if (plan.duration === "pass" && user.planPassUntil
       && new Date(user.planPassUntil).getTime() >= new Date(plan.endsAt).getTime() - DAY_MS) {
@@ -636,6 +643,7 @@ export async function billingSummary(user) {
   return {
     ...planStatus(user),
     passUntil: user.planPassUntil ?? null,
+    passExam: user.planExam ?? null,
     paymentsEnabled: paymentsEnabled(),
     history: history.map((h) => ({
       planId: h.planId, tier: h.tier, amount: h.amount, paymentId: h.paymentId,

@@ -11,8 +11,8 @@ import { paymentApi } from "../../api/paymentApi.js";
 import { Spinner } from "../ui/Spinner.jsx";
 import { isAppShell } from "../../utils/appShell.js";
 import { rupees, istDate } from "../../utils/razorpay.js";
+import { planName } from "../../utils/planName.js";
 
-const NAMES = { free: "Free", pro: "Pro", elite: "Elite" };
 
 export function PlanSettings() {
   const [me, setMe] = useState(null);
@@ -35,7 +35,7 @@ export function PlanSettings() {
     <div className="space-y-3 text-xs">
       <div className="flex items-center justify-between">
         <span className="text-gray-600">Plan</span>
-        <span className="font-semibold">{NAMES[me.plan]}</span>
+        <span className="font-semibold">{planName(me)}</span>
       </div>
       {me.expiresAt && (
         <div className="flex items-center justify-between">

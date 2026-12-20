@@ -499,7 +499,7 @@ describe("exam passes, exam lock and fair-use cap", () => {
     expect(sw.body.code).toBe("PLAN_EXAM_LOCKED")
   })
 
-  it("won't sell the same exam pass twice", async () => {
+  it("won't sell the same exam pass twice, or Pro on top of a pass (Elite is fine)", async () => {
     const { c } = await signedInClient({ examMode: "JEE" })
     const order = await c.post("/api/payments/order").send({ planId: "jee_pass" })
     await c.post("/api/payments/verify").send(payOrder(order.body.orderId))
@@ -507,6 +507,13 @@ describe("exam passes, exam lock and fair-use cap", () => {
     const again = await c.post("/api/payments/order").send({ planId: "jee_pass" })
     expect(again.status).toBe(409)
     expect(again.body.code).toBe("PASS_ACTIVE")
+    const me = (await c.get("/api/payments/me")).body
+    expect(me.passExam).toBe("JEE")
+    const pro = await c.post("/api/payments/order").send({ planId: "pro_1m" })
+    expect(pro.status).toBe(409)
+    expect(pro.body.code).toBe("PASS_COVERS_PRO")
+    const elite = await c.post("/api/payments/order").send({ planId: "elite_1m" })
+    expect(elite.status).toBe(201)
   })
 
   it("a NEET account can't buy the JEE pass", async () => {
