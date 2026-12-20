@@ -1,0 +1,4609 @@
+[
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In bacteria, 23S rRNA acts as",
+    "options": [
+      "mRNA",
+      "tRNA",
+      "a ribozyme catalysing peptide bond formation",
+      "a repressor"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ribosome's enzyme is RNA."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "UTRs in mRNA are",
+    "options": [
+      "coding regions",
+      "untranslated regions at 5′ and 3′ ends required for efficient translation",
+      "introns",
+      "start codons"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present before start codon and after stop codon."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Human Genome Project was launched in",
+    "options": [
+      "1953",
+      "1990 and completed in 2003",
+      "2010",
+      "1985"
+    ],
+    "correctIndex": 1,
+    "explanation": "Estimated cost about 3 billion US dollars."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The human genome contains about",
+    "options": [
+      "3 × 10⁹ bp",
+      "3 × 10⁶ bp",
+      "3 × 10¹² bp",
+      "30,000 bp"
+    ],
+    "correctIndex": 0,
+    "explanation": "Average gene size 3000 bases; largest is dystrophin at 2.4 million bases."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Less than what percentage of the human genome codes for proteins?",
+    "options": [
+      "20%",
+      "2%",
+      "50%",
+      "90%"
+    ],
+    "correctIndex": 1,
+    "explanation": "Repeated sequences make a large portion."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Single nucleotide polymorphisms (SNPs) in humans number about",
+    "options": [
+      "1.4 million",
+      "1400",
+      "14 billion",
+      "140"
+    ],
+    "correctIndex": 0,
+    "explanation": "Identified locations of single base differences."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "DNA fingerprinting was initially developed by",
+    "options": [
+      "Watson",
+      "Alec Jeffreys",
+      "Khorana",
+      "Meselson"
+    ],
+    "correctIndex": 1,
+    "explanation": "He used satellite DNA (VNTR) as probe."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In DNA fingerprinting, separated DNA fragments are transferred to nylon or nitrocellulose membranes by",
+    "options": [
+      "PCR",
+      "cloning",
+      "blotting",
+      "electroporation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Then hybridised with labelled VNTR probe."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The two chains of DNA are held together by",
+    "options": [
+      "hydrogen bonds between bases",
+      "peptide bonds",
+      "ionic bonds",
+      "disulphide bonds"
+    ],
+    "correctIndex": 0,
+    "explanation": "A=T two bonds, G≡C three bonds."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In the lac operon, lactose is the inducer.\nStatement II: In the absence of inducer, the repressor binds the operator and prevents transcription.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Negative regulation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The genetic code is nearly universal.\nStatement II: UUU codes for phenylalanine in bacteria as well as in humans.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Some exceptions exist in mitochondria and some protozoans."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Both strands of DNA are copied during transcription.\nStatement II: RNA is made in the 5′→3′ direction.\nChoose the correct answer.",
+    "options": [
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only one strand (template) is transcribed."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Translation stops when a ribosome reaches a stop codon.\nReason (R): A release factor binds to the stop codon, terminating translation.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Then the polypeptide is released."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The two strands of DNA are antiparallel.\nReason (R): Phosphodiester backbone of one strand runs 5′→3′ while the other runs 3′→5′.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "That is what antiparallel means."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are part of the lac operon?\n(A) lac z\n(B) lac y\n(C) lac a\n(D) Operator\n(E) rho factor",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rho factor is for transcription termination."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these were salient features of the Human Genome Project findings?\n(A) The human genome has about 3 billion bp\n(B) Chromosome 1 has most genes\n(C) Y has fewest genes\n(D) Less than 2% codes for proteins\n(E) All genes are of equal size",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gene sizes vary greatly."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the scientist with the discovery.\nList I: (A) Meselson and Stahl  (B) Hershey and Chase  (C) Frederick Griffith  (D) Jacob and Monod\nList II: (i) DNA is genetic material in phages  (ii) lac operon  (iii) semiconservative replication  (iv) transformation in Streptococcus pneumoniae\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-iv, D-ii",
+      "A-ii, B-iv, C-iii, D-i",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-i, B-iv, C-ii, D-iii"
+    ],
+    "correctIndex": 0,
+    "explanation": "Classic experiments."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the enzyme with its role.\nList I: (A) DNA polymerase  (B) DNA ligase  (C) Helicase  (D) RNA polymerase\nList II: (i) synthesis of new DNA strand  (ii) joins Okazaki fragments  (iii) transcription  (iv) unwinds DNA\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iii, D-iv",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iii, C-iv, D-ii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Molecular enzymes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "According to the Big Bang theory, the universe is about",
+    "options": [
+      "20 billion years old",
+      "4.5 billion years old",
+      "2 million years old",
+      "500 million years old"
+    ],
+    "correctIndex": 0,
+    "explanation": "Earth formed about 4.5 billion years ago."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Life appeared on Earth about",
+    "options": [
+      "1 million years ago",
+      "10,000 years ago",
+      "20 billion years ago",
+      "500 million years after its formation, around 4 billion years ago"
+    ],
+    "correctIndex": 3,
+    "explanation": "Non-cellular forms appeared first."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The theory of spontaneous generation was disproved by",
+    "options": [
+      "Louis Pasteur",
+      "Oparin",
+      "Miller",
+      "Darwin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pasteur used pre-sterilised flasks."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Oparin–Haldane hypothesis proposes that",
+    "options": [
+      "life came from outer space",
+      "the first life came from pre-existing non-living organic molecules",
+      "life arose spontaneously from decaying matter",
+      "life was created at once"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chemical evolution."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Darwin's theory is based on",
+    "options": [
+      "inheritance of acquired characters",
+      "saltation only",
+      "branching descent and natural selection",
+      "genetic drift only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alfred Wallace reached similar conclusions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Embryological support for evolution was proposed by",
+    "options": [
+      "Karl Ernst von Baer",
+      "Darwin",
+      "Lamarck",
+      "Ernst Haeckel"
+    ],
+    "correctIndex": 3,
+    "explanation": "Von Baer disapproved it: embryos never pass through adult stages of other animals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hearts of vertebrates and brains of vertebrates are examples of",
+    "options": [
+      "analogy",
+      "vestigial organs",
+      "convergent evolution",
+      "homology"
+    ],
+    "correctIndex": 3,
+    "explanation": "Common ancestry."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Eyes of octopus and of mammals are",
+    "options": [
+      "homologous structures",
+      "vestigial",
+      "atavistic",
+      "analogous structures"
+    ],
+    "correctIndex": 3,
+    "explanation": "Convergent evolution."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sweet potato (root) and potato (stem) are",
+    "options": [
+      "homologous organs",
+      "vestigial organs",
+      "divergent",
+      "analogous organs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Similar function, different origin."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Excessive use of herbicides and pesticides has resulted in",
+    "options": [
+      "extinction of all pests",
+      "no change",
+      "selection of resistant varieties in a short time",
+      "slowing of evolution"
+    ],
+    "correctIndex": 2,
+    "explanation": "Evolution by anthropogenic action."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Placental wolf and Tasmanian wolf (marsupial) illustrate",
+    "options": [
+      "divergent evolution",
+      "adaptive radiation only within placentals",
+      "convergent evolution",
+      "homology"
+    ],
+    "correctIndex": 2,
+    "explanation": "Similar habitats select similar forms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "According to de Vries, evolution is caused by",
+    "options": [
+      "small continuous variations",
+      "use and disuse",
+      "natural selection only",
+      "mutation (saltation)"
+    ],
+    "correctIndex": 3,
+    "explanation": "He worked on evening primrose."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Factors affecting Hardy–Weinberg equilibrium include",
+    "options": [
+      "gene migration, genetic drift, mutation, genetic recombination and natural selection",
+      "random mating only",
+      "large population size",
+      "no mutation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Five factors."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stabilising selection results in",
+    "options": [
+      "shift to one extreme",
+      "more individuals acquiring mean character value",
+      "two peaks",
+      "no change in variance"
+    ],
+    "correctIndex": 1,
+    "explanation": "Directional: shift; disruptive: two peaks."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "About 2000 million years ago, the first cellular forms appeared; the first non-cellular forms of life could have originated about",
+    "options": [
+      "3 billion years ago",
+      "1 million years ago",
+      "500 years ago",
+      "10 billion years ago"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT timeline."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Jawless fish probably evolved around",
+    "options": [
+      "350 mya",
+      "50 mya",
+      "2000 mya",
+      "20 mya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fish with stout fins (lobefins) evolved into first amphibians."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The first amphibians that lived on both land and water evolved from",
+    "options": [
+      "cyclostomes",
+      "lobefins",
+      "sharks",
+      "reptiles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coelacanth was a lobefin found in 1938."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dinosaurs suddenly disappeared from the Earth about",
+    "options": [
+      "65 mya",
+      "200 mya",
+      "10 mya",
+      "1 mya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reasons are uncertain."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dryopithecus and Ramapithecus existed about",
+    "options": [
+      "2 mya",
+      "15 mya",
+      "100 mya",
+      "10,000 years ago"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ramapithecus more man-like."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Homo habilis had a brain capacity of",
+    "options": [
+      "900 cc",
+      "650–800 cc",
+      "1400 cc",
+      "400 cc"
+    ],
+    "correctIndex": 1,
+    "explanation": "Probably did not eat meat."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Neanderthal man, with brain size 1400 cc, lived in",
+    "options": [
+      "Africa 2 mya",
+      "near east and central Asian countries between 1,00,000–40,000 years back",
+      "Java",
+      "Australia"
+    ],
+    "correctIndex": 1,
+    "explanation": "They used hides and buried the dead."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pre-historic cave art developed about",
+    "options": [
+      "2 million years ago",
+      "500 years ago",
+      "18,000 years ago",
+      "75,000 years ago"
+    ],
+    "correctIndex": 2,
+    "explanation": "Agriculture came around 10,000 years ago."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The concept of natural selection was proposed by",
+    "options": [
+      "Lamarck",
+      "de Vries",
+      "Hardy",
+      "Charles Darwin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Darwin also explained branching descent."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Fossils are remains of hard parts of life-forms found in rocks.\nStatement II: Rocks form sediments, and a cross-section shows sediment layers indicating the long history of the Earth.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paleontological evidence."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Lamarck said that evolution of life forms occurred, driven by use and disuse of organs.\nStatement II: Lamarck's theory is the currently accepted theory of evolution.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lamarck's theory is not accepted now."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Industrial melanism illustrates natural selection.\nReason (R): In polluted areas, dark-winged moths survived better as they were camouflaged on soot-covered trees.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Predators picked out light moths."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Anatomical similarity of forelimbs of whales, bats, cheetah and humans indicates common ancestry.\nReason (R): These forelimbs perform the same function.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true",
+      "A is true but R is false"
+    ],
+    "correctIndex": 3,
+    "explanation": "They perform different functions; same structure points to homology."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are examples of homologous organs?\n(A) Forelimbs of whale and bat\n(B) Hearts of vertebrates\n(C) Thorns of Bougainvillea and tendrils of Cucurbita\n(D) Wings of butterfly and bird\n(E) Eyes of octopus and mammals",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Butterfly/bird wings and octopus/mammal eyes are analogous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these existed as hominids in the human lineage?\n(A) Australopithecines\n(B) Homo habilis\n(C) Homo erectus\n(D) Neanderthal man\n(E) Dryopithecus as a hominid",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dryopithecus was ape-like."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the scientist with the contribution.\nList I: (A) Louis Pasteur  (B) Oparin and Haldane  (C) S.L. Miller  (D) Hugo de Vries\nList II: (i) mutation theory  (ii) synthesised amino acids in the lab  (iii) disproved spontaneous generation  (iv) chemical origin of life\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-iv, C-ii, D-i",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iv, B-i, C-ii, D-iii"
+    ],
+    "correctIndex": 0,
+    "explanation": "Origin of life and evolution."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the hominid with its feature.\nList I: (A) Homo habilis  (B) Homo erectus  (C) Neanderthal man  (D) Ramapithecus\nList II: (i) brain 1400 cc, buried their dead  (ii) more man-like, about 15 mya  (iii) brain 650–800 cc  (iv) brain about 900 cc\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-iii, C-ii, D-i",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-iii, B-iv, C-ii, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT account of human evolution."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hippocrates and Indian Ayurveda believed health was a state of",
+    "options": [
+      "body and mind with a balance of certain 'humors'",
+      "absence of all microbes",
+      "presence of good bacteria",
+      "high blood pressure"
+    ],
+    "correctIndex": 0,
+    "explanation": "William Harvey later demonstrated blood circulation, disproving 'good humor' hypothesis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Salmonella typhi generally enters the small intestine through",
+    "options": [
+      "mosquito bites",
+      "air droplets",
+      "skin cuts",
+      "food and water contamination and migrates to other organs through blood"
+    ],
+    "correctIndex": 3,
+    "explanation": "Typhoid causes sustained high fever."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In severe cases of pneumonia, the lips and fingernails may turn",
+    "options": [
+      "red",
+      "yellow",
+      "gray to bluish",
+      "white"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alveoli fill with fluid, causing respiratory problems."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Common cold is caused by",
+    "options": [
+      "Streptococcus",
+      "rhinoviruses infecting the nose and respiratory passage but not lungs",
+      "Plasmodium",
+      "Salmonella"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lasts 3–7 days."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Plasmodium enters the human body as",
+    "options": [
+      "gametocytes",
+      "merozoites through food",
+      "sporozoites through the bite of an infected female Anopheles",
+      "cysts through water"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sporozoites multiply in the liver first."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The chills and high fever recurring every three to four days in malaria are due to",
+    "options": [
+      "multiplication in liver",
+      "release of haemozoin when RBCs rupture",
+      "entry of sporozoites",
+      "gametocyte formation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Haemozoin is a toxic substance."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The sexual stages (gametocytes) of Plasmodium develop in",
+    "options": [
+      "the red blood cells of the human",
+      "the mosquito's salivary glands",
+      "the human liver",
+      "the mosquito's stomach wall only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fertilisation occurs in the mosquito's intestine."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Amoebiasis (amoebic dysentery) is caused by",
+    "options": [
+      "Ascaris",
+      "Entamoeba histolytica in the large intestine",
+      "Wuchereria",
+      "Plasmodium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Houseflies act as mechanical carriers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Eggs of Ascaris are excreted along with faeces of infected persons and enter a new host through",
+    "options": [
+      "mosquito bites",
+      "air",
+      "skin",
+      "contaminated water, vegetables and fruits"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ascariasis can cause internal bleeding and blockage of intestinal passage."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wuchereria (filarial worms) cause",
+    "options": [
+      "slow chronic inflammation of the lymphatic vessels of the lower limbs",
+      "blockage of intestine",
+      "malaria",
+      "ringworm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transmitted by female mosquito vectors."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ringworm is caused by fungi of the genera",
+    "options": [
+      "Microsporum, Trichophyton and Epidermophyton",
+      "Plasmodium and Entamoeba",
+      "Ascaris and Wuchereria",
+      "Salmonella and Streptococcus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Appear as dry, scaly lesions; heat and moisture help growth."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Innate immunity is",
+    "options": [
+      "specific and acquired",
+      "developed after vaccination only",
+      "developed only after infection",
+      "non-specific and present at the time of birth"
+    ],
+    "correctIndex": 3,
+    "explanation": "Physical, physiological, cellular and cytokine barriers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Acid in the stomach, saliva in the mouth and tears from eyes are",
+    "options": [
+      "physical barriers",
+      "cellular barriers",
+      "cytokine barriers",
+      "physiological barriers"
+    ],
+    "correctIndex": 3,
+    "explanation": "They prevent microbial growth."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The primary immune response is",
+    "options": [
+      "of very high intensity",
+      "absent",
+      "identical to the secondary response",
+      "of low intensity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Secondary (anamnestic) response is highly intensified due to memory."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The antibody-mediated immune response is called",
+    "options": [
+      "humoral immune response",
+      "cell-mediated immunity",
+      "innate immunity",
+      "autoimmunity"
+    ],
+    "correctIndex": 0,
+    "explanation": "Antibodies are in the blood."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Graft rejection is due to",
+    "options": [
+      "humoral immunity only",
+      "innate immunity only",
+      "allergy",
+      "cell-mediated immunity by T-lymphocytes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tissue matching and blood group matching are essential before transplantation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "When ready-made antibodies are directly given, it is called",
+    "options": [
+      "active immunisation",
+      "innate immunity",
+      "autoimmunity",
+      "passive immunisation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anti-tetanus serum and anti-venom are examples."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hepatitis B vaccine produced from yeast is an example of",
+    "options": [
+      "recombinant DNA technology for vaccine production",
+      "live attenuated vaccine",
+      "passive immunisation",
+      "an anti-toxin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Allows large-scale production."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Exaggerated response of the immune system to certain antigens is",
+    "options": [
+      "autoimmunity",
+      "immunodeficiency",
+      "vaccination",
+      "allergy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Antibodies of IgE type are produced."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Drugs used to quickly reduce symptoms of allergy are",
+    "options": [
+      "antibiotics",
+      "vaccines",
+      "antihistamine, adrenalin and steroids",
+      "insulin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Allergy is due to release of histamine and serotonin from mast cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rheumatoid arthritis is an example of",
+    "options": [
+      "allergy",
+      "infectious disease",
+      "autoimmune disease",
+      "immunodeficiency"
+    ],
+    "correctIndex": 2,
+    "explanation": "Immune system attacks self cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Peyer's patches of the small intestine and tonsils are examples of",
+    "options": [
+      "primary lymphoid organs",
+      "endocrine glands",
+      "mucosa-associated lymphoid tissue (MALT)",
+      "exocrine glands"
+    ],
+    "correctIndex": 2,
+    "explanation": "MALT forms about 50% of lymphoid tissue in the human body."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "AIDS was first reported in",
+    "options": [
+      "1951",
+      "1981",
+      "2001",
+      "1991"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acquired Immuno Deficiency Syndrome."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "HIV belongs to the group of",
+    "options": [
+      "DNA viruses",
+      "bacteria",
+      "retroviruses with RNA genome",
+      "protozoans"
+    ],
+    "correctIndex": 2,
+    "explanation": "Viral DNA is produced by reverse transcriptase."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "There is always a time-lag between HIV infection and appearance of AIDS symptoms which may vary from",
+    "options": [
+      "a few hours",
+      "exactly 1 day",
+      "a few months to many years (usually 5–10 years)",
+      "100 years"
+    ],
+    "correctIndex": 2,
+    "explanation": "Patient becomes immune-deficient."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ELISA is a widely used diagnostic test for",
+    "options": [
+      "typhoid",
+      "AIDS",
+      "malaria",
+      "cancer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Widal test is used for typhoid."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Transformation of normal cells into cancerous neoplastic cells may be induced by",
+    "options": [
+      "only viruses",
+      "only diet",
+      "only age",
+      "physical, chemical or biological agents (carcinogens)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ionising radiations like X-rays and gamma rays, non-ionising UV, and chemicals in tobacco smoke."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cancer-causing viruses are called",
+    "options": [
+      "bacteriophages",
+      "retroviruses only",
+      "oncogenic viruses with viral oncogenes",
+      "plasmids"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cellular oncogenes (proto-oncogenes) can also cause cancer when activated."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Alpha-interferon is used in cancer treatment to",
+    "options": [
+      "kill all dividing cells",
+      "stop angiogenesis directly",
+      "prevent metastasis surgically",
+      "activate the immune system and help destroy the tumour"
+    ],
+    "correctIndex": 3,
+    "explanation": "Biological response modifiers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Opioids like heroin bind to specific opioid receptors in",
+    "options": [
+      "the heart",
+      "the CNS and gastrointestinal tract",
+      "the lungs",
+      "the kidney"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heroin (smack) is a depressant."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heroin is chemically",
+    "options": [
+      "diacetylmorphine, obtained by acetylation of morphine",
+      "an alkaloid from coca",
+      "a cannabinoid",
+      "a barbiturate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Morphine from latex of poppy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cannabinoids are obtained from the inflorescences of",
+    "options": [
+      "Cannabis sativa",
+      "Papaver somniferum",
+      "Erythroxylum coca",
+      "Atropa belladonna"
+    ],
+    "correctIndex": 0,
+    "explanation": "Marijuana, hashish, charas and ganja."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Coca alkaloid (cocaine) has a potent stimulating action on the CNS, producing",
+    "options": [
+      "sleep",
+      "sedation only",
+      "a sense of euphoria and increased energy",
+      "hallucination only always"
+    ],
+    "correctIndex": 2,
+    "explanation": "Excessive dosage causes hallucinations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Smoking increases carbon monoxide content in blood, which",
+    "options": [
+      "increases O₂ transport",
+      "reduces haem-bound O₂",
+      "lowers blood pressure",
+      "cures cancer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tobacco also has nicotine that stimulates adrenal gland."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The test used to confirm typhoid is",
+    "options": [
+      "Widal test",
+      "ELISA",
+      "PCR only",
+      "Western blot"
+    ],
+    "correctIndex": 0,
+    "explanation": "Widal confirms typhoid fever."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Interferons protect non-infected cells from viral infection.\nStatement II: Interferons are a type of antibody.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "They are glycoproteins of the cytokine barrier."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Benign tumours remain confined to their original location.\nStatement II: Malignant tumours show metastasis.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cells sloughed from tumours reach distant sites through blood."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The bone marrow and thymus are secondary lymphoid organs.\nStatement II: Spleen and lymph nodes are secondary lymphoid organs.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bone marrow and thymus are primary."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Vaccination generates memory B and T cells.\nReason (R): On subsequent exposure, the memory cells recognise the pathogen quickly.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Basis of vaccination."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Antibiotics are effective against AIDS.\nReason (R): HIV is a virus.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true",
+      "A is true but R is false"
+    ],
+    "correctIndex": 2,
+    "explanation": "Antibiotics do not act on viruses; anti-retroviral drugs prolong life."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following diseases spread through contaminated food and water?\n(A) Typhoid\n(B) Amoebiasis\n(C) Ascariasis\n(D) Malaria\n(E) Filariasis",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malaria and filariasis are mosquito-borne."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are physical or physiological barriers of innate immunity?\n(A) Skin\n(B) Mucus coating of respiratory tract\n(C) Acid in stomach\n(D) Tears\n(E) Interferons",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Interferons are cytokine barriers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the disease with its causative organism.\nList I: (A) Amoebiasis  (B) Ascariasis  (C) Filariasis  (D) Ringworm\nList II: (i) Entamoeba histolytica  (ii) Trichophyton  (iii) Ascaris  (iv) Wuchereria\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iii, C-iv, D-ii",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-iv, B-i, C-iii, D-ii",
+      "A-iii, B-i, C-iv, D-ii"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT pathogens."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the drug with its source.\nList I: (A) Morphine  (B) Cocaine  (C) Marijuana  (D) Heroin\nList II: (i) Erythroxylum coca  (ii) acetylation of morphine  (iii) Papaver somniferum  (iv) Cannabis sativa\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-iv, C-ii, D-i",
+      "A-ii, B-iii, C-i, D-iv",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-iii, B-i, C-iv, D-ii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Drugs and their sources."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lactic acid bacteria in milk",
+    "options": [
+      "coagulate and partially digest milk proteins",
+      "convert lactose to ethanol",
+      "produce methane",
+      "fix nitrogen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Small amounts of curd added as starter or inoculum."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The dough used for making bread is fermented using",
+    "options": [
+      "Lactobacillus",
+      "Propionibacterium",
+      "baker's yeast (Saccharomyces cerevisiae)",
+      "Penicillium"
+    ],
+    "correctIndex": 2,
+    "explanation": "CO₂ makes the dough rise."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Toddy is made by fermenting",
+    "options": [
+      "sap from palms",
+      "milk",
+      "rice",
+      "barley"
+    ],
+    "correctIndex": 0,
+    "explanation": "A traditional drink of southern India."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wine and beer are produced",
+    "options": [
+      "with distillation",
+      "by bacteria only",
+      "by fungi only",
+      "without distillation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Whisky, brandy and rum are distilled."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Penicillin was discovered by Alexander Fleming while working on",
+    "options": [
+      "E. coli",
+      "Staphylococcus",
+      "Streptococcus",
+      "Salmonella"
+    ],
+    "correctIndex": 1,
+    "explanation": "He noted a mould inhibited bacterial growth."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Citric acid is produced by",
+    "options": [
+      "Acetobacter aceti",
+      "Aspergillus niger",
+      "Clostridium butylicum",
+      "Lactobacillus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Acetobacter: acetic acid; Clostridium: butyric acid."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Butyric acid is produced commercially by",
+    "options": [
+      "Aspergillus niger",
+      "Acetobacter aceti",
+      "Saccharomyces",
+      "Clostridium butylicum"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT examples of organic acids."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lipases are used in",
+    "options": [
+      "clarifying juices",
+      "making cheese holes",
+      "detergent formulations to remove oily stains from laundry",
+      "lowering blood cholesterol"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pectinases and proteases clarify juices."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Streptokinase produced by Streptococcus and genetically modified is used as",
+    "options": [
+      "a clot buster to remove clots from blood vessels of patients with myocardial infarction",
+      "an immunosuppressant",
+      "a cholesterol-lowering agent",
+      "an antibiotic against fungi"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT bioactive molecule."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Statins produced by Monascus purpureus",
+    "options": [
+      "dissolve blood clots",
+      "suppress immunity",
+      "kill bacteria",
+      "lower blood cholesterol by competitively inhibiting an enzyme of cholesterol synthesis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bioactive molecules."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Primary treatment of sewage involves",
+    "options": [
+      "aerobic microbial digestion",
+      "physical removal of particles by sequential filtration and sedimentation",
+      "anaerobic digestion only",
+      "chlorination only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Settled solids form primary sludge."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The primary effluent in secondary treatment is passed into large aeration tanks where",
+    "options": [
+      "aerobic microbes grow vigorously into flocs",
+      "anaerobic bacteria form biogas",
+      "it is filtered",
+      "it is chlorinated"
+    ],
+    "correctIndex": 0,
+    "explanation": "Consumes organic matter reducing BOD."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "BOD refers to",
+    "options": [
+      "biological oxidation of minerals",
+      "the amount of oxygen consumed if all organic matter in one litre of water were oxidised by bacteria",
+      "dissolved nitrogen",
+      "bacterial count"
+    ],
+    "correctIndex": 1,
+    "explanation": "Greater BOD means more polluting."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The activated sludge from secondary treatment is pumped into",
+    "options": [
+      "anaerobic sludge digesters",
+      "aeration tanks only",
+      "rivers",
+      "primary settling tanks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anaerobic bacteria produce biogas."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Ministry of Environment and Forests initiated the Ganga Action Plan and Yamuna Action Plan to",
+    "options": [
+      "build dams",
+      "save major rivers from pollution",
+      "promote fishing",
+      "increase irrigation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Many sewage treatment plants were proposed."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Biogas technology in India was developed mainly due to efforts of",
+    "options": [
+      "IARI and KVIC",
+      "NBRI",
+      "CDRI",
+      "ICMR"
+    ],
+    "correctIndex": 0,
+    "explanation": "Indian Agricultural Research Institute and Khadi and Village Industries Commission."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bacillus thuringiensis is used to control",
+    "options": [
+      "butterfly caterpillars",
+      "fungal diseases",
+      "nematodes",
+      "weeds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dried spores are mixed with water and sprayed on plants."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Trichoderma species are",
+    "options": [
+      "nitrogen fixers",
+      "insect viruses",
+      "bacteria producing Bt toxin",
+      "free-living fungi effective biocontrol agents against several plant pathogens"
+    ],
+    "correctIndex": 3,
+    "explanation": "Common in root ecosystems."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ladybird and dragonflies are useful to get rid of",
+    "options": [
+      "bollworms",
+      "rats",
+      "aphids and mosquitoes respectively",
+      "weeds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Biological control."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mycorrhizal fungi such as Glomus",
+    "options": [
+      "fix nitrogen",
+      "produce methane",
+      "kill insects",
+      "absorb phosphorus from soil and pass it to the plant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Also give resistance to root pathogens and tolerance to salinity and drought."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cyanobacteria are important biofertilisers in",
+    "options": [
+      "deserts",
+      "apple orchards",
+      "tea gardens",
+      "paddy fields"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anabaena, Nostoc, Oscillatoria fix nitrogen and add organic matter."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Swiss cheese is ripened using",
+    "options": [
+      "Propionibacterium sharmanii",
+      "Penicillium",
+      "Lactobacillus",
+      "Aspergillus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Large holes due to CO₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Microbes are present in air, water, soil and inside our bodies.\nStatement II: All microbes are pathogenic.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Many microbes are useful to humans."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Methanobacterium is found in the rumen of cattle.\nStatement II: Cellulose digestion in cattle is helped by these bacteria.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hence cattle dung is rich in methanogens."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Small amounts of curd added to fresh milk convert it into curd.\nReason (R): Curd contains millions of lactic acid bacteria that act as inoculum.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "LAB multiply at suitable temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Antibiotics have reduced deaths due to diseases like plague and whooping cough.\nReason (R): Antibiotics are chemicals produced by some microbes that kill or retard the growth of disease-causing microbes.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Penicillin was the first."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are produced by fungi?\n(A) Penicillin\n(B) Citric acid (Aspergillus niger)\n(C) Cyclosporin A (Trichoderma polysporum)\n(D) Statins (Monascus purpureus)\n(E) Streptokinase",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Streptokinase is from the bacterium Streptococcus."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are biocontrol agents?\n(A) Bacillus thuringiensis\n(B) Trichoderma\n(C) Nucleopolyhedrovirus\n(D) Rhizobium\n(E) Azospirillum",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rhizobium and Azospirillum are biofertilisers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the microbe with its product.\nList I: (A) Aspergillus niger  (B) Acetobacter aceti  (C) Clostridium butylicum  (D) Lactobacillus\nList II: (i) acetic acid  (ii) citric acid  (iii) lactic acid  (iv) butyric acid\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-iii, D-i",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-i, B-iv, C-iii, D-ii",
+      "A-ii, B-iv, C-i, D-iii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Organic acids."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the microbe with its use.\nList I: (A) Saccharomyces cerevisiae  (B) Propionibacterium sharmanii  (C) Monascus purpureus  (D) Trichoderma polysporum\nList II: (i) Swiss cheese  (ii) statins  (iii) bread and ethanol  (iv) cyclosporin A\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iii, C-iv, D-i",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-iii, B-i, C-ii, D-iv"
+    ],
+    "correctIndex": 3,
+    "explanation": "Industrial products."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The European Federation of Biotechnology defines biotechnology as",
+    "options": [
+      "integration of natural science and organisms, cells, parts and molecular analogues for products and services",
+      "only genetic engineering",
+      "only fermentation",
+      "only cloning"
+    ],
+    "correctIndex": 0,
+    "explanation": "EFB definition."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The first recombinant DNA was constructed by linking an antibiotic resistance gene with a native plasmid of",
+    "options": [
+      "Salmonella typhimurium",
+      "E. coli",
+      "Agrobacterium",
+      "Thermus aquaticus"
+    ],
+    "correctIndex": 0,
+    "explanation": "By Stanley Cohen and Herbert Boyer in 1972."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The two core techniques of modern biotechnology are",
+    "options": [
+      "PCR and ELISA",
+      "genetic engineering and bioprocess engineering",
+      "fermentation and brewing",
+      "tissue culture and grafting"
+    ],
+    "correctIndex": 1,
+    "explanation": "Maintaining sterile conditions is essential."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The first restriction endonuclease isolated, Hind II, always cuts DNA at a particular point by recognising a specific sequence of",
+    "options": [
+      "four base pairs",
+      "six base pairs",
+      "eight base pairs",
+      "two base pairs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Recognition sequence."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In EcoRI, the letters 'Eco' come from",
+    "options": [
+      "genus Eco",
+      "enzyme code",
+      "Escherichia coli",
+      "the RY13 strain"
+    ],
+    "correctIndex": 2,
+    "explanation": "'R' refers to strain RY13; 'I' to the order of isolation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sticky ends are useful because they",
+    "options": [
+      "are blunt",
+      "prevent ligation",
+      "form hydrogen bonds with complementary cut counterparts",
+      "cannot pair"
+    ],
+    "correctIndex": 2,
+    "explanation": "DNA ligase joins them."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Restriction endonucleases cut DNA",
+    "options": [
+      "only at ends",
+      "at specific points within the strand by recognising palindromic sequences",
+      "randomly",
+      "only RNA"
+    ],
+    "correctIndex": 1,
+    "explanation": "Exonucleases remove nucleotides from ends."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In gel electrophoresis, separated DNA fragments are visualised by staining with",
+    "options": [
+      "iodine",
+      "Coomassie blue only",
+      "ethidium bromide under UV radiation",
+      "methylene blue in daylight"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bright orange bands are seen."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cutting out the separated DNA bands from agarose gel and extracting DNA is called",
+    "options": [
+      "elution",
+      "ligation",
+      "transformation",
+      "annealing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Purified fragments are used for constructing rDNA."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The 'ori' in a vector",
+    "options": [
+      "is the antibiotic resistance gene",
+      "is a restriction site",
+      "codes for proteins",
+      "is the sequence where replication starts and controls copy number of linked DNA"
+    ],
+    "correctIndex": 3,
+    "explanation": "Needed for replication in host."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Insertional inactivation in pBR322 at the tetʳ gene is detected by",
+    "options": [
+      "growing on both",
+      "growing on neither",
+      "transformants growing on ampicillin but not on tetracycline",
+      "blue colour"
+    ],
+    "correctIndex": 2,
+    "explanation": "Recombinants lose tetracycline resistance."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In blue-white selection, recombinant colonies are",
+    "options": [
+      "blue",
+      "red",
+      "green",
+      "white due to insertional inactivation of β-galactosidase"
+    ],
+    "correctIndex": 3,
+    "explanation": "Non-recombinants give blue colonies with chromogenic substrate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Ti plasmid of Agrobacterium tumefaciens has been modified into",
+    "options": [
+      "a pathogenic vector",
+      "a cloning vector that no longer causes tumours",
+      "an RNA virus",
+      "a restriction enzyme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Delivers genes of interest into plants."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Retroviruses in animals have been disarmed to be used as",
+    "options": [
+      "vectors to deliver desirable genes into animal cells",
+      "antibiotics",
+      "vaccines only",
+      "restriction enzymes"
+    ],
+    "correctIndex": 0,
+    "explanation": "They can transform normal cells into cancerous ones in nature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "To make bacterial cells competent to take up DNA, they are treated with",
+    "options": [
+      "sodium chloride",
+      "ethanol",
+      "lysozyme only",
+      "a specific concentration of divalent cation like calcium"
+    ],
+    "correctIndex": 3,
+    "explanation": "Followed by heat shock (42 °C) and ice."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In microinjection, recombinant DNA is",
+    "options": [
+      "directly injected into the nucleus of an animal cell",
+      "carried by Agrobacterium",
+      "shot with gold particles",
+      "taken up after Ca²⁺ treatment"
+    ],
+    "correctIndex": 0,
+    "explanation": "Biolistics is used for plants."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "To isolate DNA from plant cells, the cell wall is broken by",
+    "options": [
+      "lysozyme",
+      "cellulase",
+      "chitinase",
+      "ribonuclease"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lysozyme for bacteria; chitinase for fungus."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Purified DNA precipitates as fine threads on addition of",
+    "options": [
+      "warm water",
+      "protease",
+      "salt only",
+      "chilled ethanol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spooling of DNA threads."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In PCR, the step in which two sets of primers bind to complementary regions of the DNA is",
+    "options": [
+      "annealing",
+      "denaturation",
+      "extension",
+      "ligation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Then extension by thermostable polymerase."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In PCR, the template DNA is denatured at",
+    "options": [
+      "low temperature only",
+      "room temperature",
+      "high temperature",
+      "below 0 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Separates the two strands."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stirred-tank bioreactors usually have",
+    "options": [
+      "a cylindrical vessel with curved base to mix contents, and a stirrer",
+      "a flat open tray",
+      "no agitator",
+      "only a filter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Provide optimal growth conditions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bioreactor includes",
+    "options": [
+      "only a heater",
+      "only a filter",
+      "only light",
+      "agitator system, oxygen delivery, foam control, temperature and pH control, and sampling ports"
+    ],
+    "correctIndex": 3,
+    "explanation": "Optimal conditions for desired product."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The enzyme that joins DNA fragments is",
+    "options": [
+      "DNA ligase",
+      "DNA polymerase",
+      "restriction endonuclease",
+      "helicase"
+    ],
+    "correctIndex": 0,
+    "explanation": "Molecular glue."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Restriction enzymes belong to a larger class of enzymes called nucleases.\nStatement II: Exonucleases make cuts at specific positions within the DNA.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Endonucleases cut within DNA; exonucleases remove nucleotides from ends."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Bacteria are the most commonly used hosts for recombinant DNA.\nStatement II: Recombinant DNA can be introduced into hosts in several ways.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transformation, microinjection, biolistics, disarmed pathogen vectors."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): DNA cannot pass through cell membranes easily.\nReason (R): DNA is a hydrophilic molecule.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hence cells must be made competent."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Agarose gel acts as a sieve in electrophoresis.\nReason (R): Smaller DNA fragments move farther than larger ones.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sieving effect."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are features required in a cloning vector?\n(A) Origin of replication\n(B) Selectable marker\n(C) Cloning sites\n(D) Single recognition site for the enzyme used\n(E) Many sites for the same enzyme",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiple sites complicate cloning."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are used for breaking cell walls to isolate DNA?\n(A) Lysozyme (bacteria)\n(B) Cellulase (plant cells)\n(C) Chitinase (fungus)\n(D) Ribonuclease\n(E) Protease",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "RNase and protease remove RNA and proteins."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the enzyme with its use in rDNA technology.\nList I: (A) Restriction endonuclease  (B) DNA ligase  (C) Taq polymerase  (D) Lysozyme\nList II: (i) joining DNA fragments  (ii) PCR amplification  (iii) cutting DNA at specific sites  (iv) breaking bacterial cell wall\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iv, B-ii, C-iii, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tools of rDNA technology."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles and Processes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the gene-transfer method with its host.\nList I: (A) Microinjection  (B) Biolistics  (C) Ca²⁺ treatment with heat shock  (D) Disarmed retrovirus\nList II: (i) plant cells  (ii) bacteria  (iii) animal cells in culture  (iv) nucleus of an animal cell\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-i, D-iii",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-i, B-iv, C-ii, D-iii",
+      "A-ii, B-i, C-iii, D-iv"
+    ],
+    "correctIndex": 1,
+    "explanation": "Methods to introduce rDNA."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Genetically modified plants are useful because they",
+    "options": [
+      "always give higher yield without inputs",
+      "are always disease-free",
+      "are more tolerant to abiotic stresses, reduce pesticide use, reduce post-harvest losses and enhance mineral use efficiency",
+      "need no water"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT advantages."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bt toxin genes are",
+    "options": [
+      "coding for ATP synthase",
+      "antibiotic resistance genes",
+      "cry genes coding for crystal proteins",
+      "viral genes"
+    ],
+    "correctIndex": 2,
+    "explanation": "cryIAc and cryIIAb control cotton bollworms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bt toxin kills insects by",
+    "options": [
+      "blocking respiration",
+      "paralysing nerves",
+      "binding to the surface of midgut epithelial cells, creating pores that cause swelling and lysis",
+      "dissolving the cuticle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Activated toxin in alkaline gut pH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Meloidogyne incognita infects the roots of",
+    "options": [
+      "tobacco plants",
+      "cotton",
+      "rice",
+      "maize"
+    ],
+    "correctIndex": 0,
+    "explanation": "RNAi was used to make transgenic tobacco resistant."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In RNAi, silencing occurs by",
+    "options": [
+      "removing DNA",
+      "adding toxin",
+      "dsRNA that binds and prevents translation of a specific mRNA",
+      "blocking ribosomes nonspecifically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Natural defence in eukaryotes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Insulin consists of two short polypeptide chains A and B linked by",
+    "options": [
+      "disulphide bridges",
+      "peptide bonds",
+      "hydrogen bonds only",
+      "ionic bonds"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pro-insulin has an extra C-peptide."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In 1983, Eli Lilly prepared two DNA sequences corresponding to A and B chains of human insulin and introduced them into",
+    "options": [
+      "yeast",
+      "plasmids of E. coli",
+      "Agrobacterium",
+      "sheep"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chains were combined by disulphide bonds."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ADA deficiency can be cured in some children by",
+    "options": [
+      "antibiotics",
+      "bone marrow transplantation or enzyme replacement therapy",
+      "vaccines",
+      "insulin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gene therapy is another option."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a permanent cure of ADA deficiency, the gene isolated from marrow cells producing ADA is introduced into",
+    "options": [
+      "adult liver",
+      "cells at early embryonic stages",
+      "red blood cells",
+      "muscle cells"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT note on gene therapy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "PCR in molecular diagnosis helps to detect",
+    "options": [
+      "antibodies only",
+      "very low concentrations of pathogens by amplifying their nucleic acid",
+      "glucose",
+      "proteins only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Useful in suspected AIDS and cancer cases."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A single-stranded DNA or RNA tagged with a radioactive molecule used to detect a complementary sequence is",
+    "options": [
+      "a primer only for PCR",
+      "a vector",
+      "a plasmid",
+      "a probe"
+    ],
+    "correctIndex": 3,
+    "explanation": "Autoradiography detects the clone."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Transgenic animals were developed to study",
+    "options": [
+      "only meat production",
+      "only milk quantity",
+      "normal physiology and development, disease, biological products, vaccine safety and chemical safety",
+      "only wool"
+    ],
+    "correctIndex": 2,
+    "explanation": "Over 95% of transgenic animals are mice."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "α-1-antitrypsin produced from transgenic animals is used to treat",
+    "options": [
+      "emphysema",
+      "phenylketonuria",
+      "diabetes",
+      "cystic fibrosis"
+    ],
+    "correctIndex": 0,
+    "explanation": "A human protein."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Indian government set up GEAC to",
+    "options": [
+      "issue patents",
+      "sell seeds",
+      "make decisions on validity of GM research and safety of introducing GM organisms for public services",
+      "ban all GM crops"
+    ],
+    "correctIndex": 2,
+    "explanation": "Genetic Engineering Approval Committee."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Biopiracy refers to",
+    "options": [
+      "conservation of biodiversity",
+      "genetic engineering in labs",
+      "legal patenting with compensation",
+      "use of bio-resources by multinational companies without proper authorisation or compensation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Example: Basmati rice patent controversy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A patent on Basmati rice was granted in 1997 to",
+    "options": [
+      "an Indian company",
+      "the Government of India",
+      "a European university",
+      "an American company"
+    ],
+    "correctIndex": 3,
+    "explanation": "Basmati has 27 documented varieties in India."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Golden rice is enriched with",
+    "options": [
+      "vitamin C",
+      "vitamin A (β-carotene)",
+      "iron only",
+      "protein only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Developed to fight vitamin A deficiency."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Cry proteins are toxic to all organisms including humans.\nStatement II: Bt toxin exists as an inactive protoxin in bacteria.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cry proteins are insect-specific and inactive in the bacterium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The Indian Parliament cleared the second amendment of the Indian Patents Bill to address patent terms and emergency provisions.\nStatement II: Biopatents are granted only for products, never for processes.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Patents can cover biological entities and products derived from them, including processes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): ELISA is used for early detection of infection.\nReason (R): ELISA detects the presence of antigens or antibodies synthesised against the pathogen.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Antigen–antibody interaction."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Transgenic models exist for many human diseases.\nReason (R): Transgenic models help investigation of new treatments for diseases such as cancer, cystic fibrosis, rheumatoid arthritis and Alzheimer's.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "They are used to study disease mechanisms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are applications of biotechnology in medicine?\n(A) Recombinant insulin\n(B) Gene therapy\n(C) Molecular diagnosis\n(D) Transgenic models of disease\n(E) Organic farming",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Organic farming is not medical biotechnology."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these crops/plants are mentioned as GM examples in NCERT?\n(A) Bt cotton\n(B) Golden rice\n(C) Transgenic tobacco resistant to nematodes\n(D) Basmati rice (biopiracy)\n(E) Neem patent (biopiracy)",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Basmati and neem relate to biopiracy, not GM."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the term with the meaning.\nList I: (A) GEAC  (B) Biopiracy  (C) RNAi  (D) Gene therapy\nList II: (i) use of bio-resources without compensation  (ii) approval of GM research and organisms  (iii) silencing of specific mRNA  (iv) correcting a gene defect\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-iii, D-i",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-i, B-iii, C-iv, D-ii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Applications and ethics."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the product with its use.\nList I: (A) Bt cotton  (B) Golden rice  (C) α-1-antitrypsin  (D) Recombinant insulin\nList II: (i) emphysema  (ii) resistance to bollworms  (iii) diabetes  (iv) vitamin A\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iii, C-ii, D-iv",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-iv, B-ii, C-i, D-iii",
+      "A-ii, B-iv, C-i, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Biotech products."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The major biomes of India include",
+    "options": [
+      "only tundra",
+      "only coniferous forest",
+      "tropical rain forest, deciduous forest, desert and sea coast",
+      "only grassland"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT map of biomes in India."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Very few organisms can tolerate temperatures exceeding 100 °C; an exception is",
+    "options": [
+      "thermophilic archaebacteria in hot springs and deep-sea hydrothermal vents",
+      "mangoes",
+      "snow leopards",
+      "tuna"
+    ],
+    "correctIndex": 0,
+    "explanation": "Temperatures exceed 100 °C at some vents."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Salinity in the sea is about",
+    "options": [
+      "30–35 parts per thousand",
+      "5 ppt",
+      "100 ppt",
+      "0.5 ppt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Some hypersaline lagoons exceed 100 ppt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Organisms which maintain a constant internal environment are",
+    "options": [
+      "regulators",
+      "conformers",
+      "partial regulators",
+      "migrators"
+    ],
+    "correctIndex": 0,
+    "explanation": "Birds and mammals regulate body temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Small animals like shrews and hummingbirds are rarely found in polar regions because",
+    "options": [
+      "they cannot fly there",
+      "they have larger surface area relative to volume and lose heat fast",
+      "they lack fur",
+      "they hibernate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thermoregulation is energetically expensive for them."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bears in winter and snails/fish in summer escape stressful conditions by",
+    "options": [
+      "migration",
+      "diapause",
+      "regulation",
+      "hibernation and aestivation respectively"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zooplankton enter diapause."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "At high altitudes, the body compensates for low O₂ by",
+    "options": [
+      "decreasing RBCs",
+      "increasing RBC production, decreasing binding affinity of Hb and increasing breathing rate",
+      "stopping breathing",
+      "increasing O₂ affinity"
+    ],
+    "correctIndex": 1,
+    "explanation": "Altitude sickness symptoms include nausea, fatigue and heart palpitations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Desert plants have special photosynthetic pathway (CAM) that",
+    "options": [
+      "keeps stomata open during day",
+      "stops photosynthesis",
+      "uses only C₄ path",
+      "enables stomata to remain closed during day"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reduces water loss."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Opuntia has leaves reduced to spines and photosynthesis is done by",
+    "options": [
+      "roots",
+      "flattened stems",
+      "flowers",
+      "seeds"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adaptation to desert."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Population density is measured by",
+    "options": [
+      "only counting all individuals",
+      "biomass or percent cover in some cases",
+      "only pugmarks",
+      "only satellite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Counting may be impossible in large populations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The tiger census in national parks is often based on",
+    "options": [
+      "direct sighting only",
+      "DNA only",
+      "satellite imaging",
+      "pug marks and faecal pellets"
+    ],
+    "correctIndex": 3,
+    "explanation": "Indirect estimates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Immigration is",
+    "options": [
+      "individuals leaving",
+      "births",
+      "deaths",
+      "the number of individuals of the same species that have come into the habitat from elsewhere"
+    ],
+    "correctIndex": 3,
+    "explanation": "Emigration is the opposite."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In exponential growth with unlimited resources, the population curve is",
+    "options": [
+      "S-shaped",
+      "inverted",
+      "flat",
+      "J-shaped"
+    ],
+    "correctIndex": 3,
+    "explanation": "dN/dt = rN."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The r value for the Norway rat is",
+    "options": [
+      "0.12",
+      "0.0205",
+      "0.015",
+      "1.5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flour beetle 0.12; human population in India 1981 was 0.0205."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A population growing in a habitat with limited resources shows",
+    "options": [
+      "indefinite J-shaped growth",
+      "initially a lag phase, then acceleration, deceleration and finally an asymptote at K",
+      "no growth",
+      "only decline"
+    ],
+    "correctIndex": 1,
+    "explanation": "Logistic (Verhulst–Pearl) growth."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pacific salmon fish and bamboo",
+    "options": [
+      "breed many times",
+      "breed only once in their lifetime",
+      "do not breed",
+      "breed every month"
+    ],
+    "correctIndex": 1,
+    "explanation": "Most birds and mammals breed many times."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Abingdon tortoise in Galapagos became extinct within a decade after",
+    "options": [
+      "lions arrived",
+      "climate warming",
+      "goats were introduced on the island",
+      "volcanic eruption"
+    ],
+    "correctIndex": 2,
+    "explanation": "Goats were greater browsers — competition."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resource partitioning among warblers (MacArthur) shows that",
+    "options": [
+      "competition always eliminates species",
+      "predators coexist",
+      "closely related species avoid competition by foraging differently",
+      "parasitism is common"
+    ],
+    "correctIndex": 2,
+    "explanation": "Five warbler species on the same tree."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The prickly pear cactus introduced into Australia was brought under control by",
+    "options": [
+      "burning",
+      "herbicides only",
+      "goats",
+      "introducing a cactus-feeding predator (a moth)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Biological control."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Monarch butterfly is highly distasteful to its predator because",
+    "options": [
+      "of its bright colour",
+      "of its large size",
+      "it acquires a special chemical during caterpillar stage by feeding on a poisonous weed",
+      "of mimicry only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chemical defence."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Calotropis growing in abandoned fields is not browsed by cattle because",
+    "options": [
+      "it has spines",
+      "it produces highly poisonous cardiac glycosides",
+      "it grows underground",
+      "it has no leaves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plant defence against herbivores."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The female wasp and fig tree show",
+    "options": [
+      "parasitism",
+      "amensalism",
+      "competition",
+      "mutualism in which the wasp pollinates and uses the fruit for oviposition"
+    ],
+    "correctIndex": 3,
+    "explanation": "Species-specific partnership."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Mediterranean orchid Ophrys employs",
+    "options": [
+      "brood parasitism",
+      "mutualism with fungi",
+      "sexual deceit, a petal resembling the female bee",
+      "parasitism"
+    ],
+    "correctIndex": 2,
+    "explanation": "Male bee pseudocopulates and pollinates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An interaction where both species benefit is called",
+    "options": [
+      "mutualism",
+      "parasitism",
+      "predation",
+      "amensalism"
+    ],
+    "correctIndex": 0,
+    "explanation": "E.g., lichens."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ectoparasites like lice on humans feed on the external surface of the host.\nStatement II: The cuscuta is a parasitic plant commonly growing on hedge plants.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cuscuta lacks chlorophyll and leaves."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Barnacles growing on the back of a whale is an example of commensalism.\nStatement II: Clownfish living among sea anemone tentacles is an example of mutualism.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT gives it as commensalism."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The population of a species decreases when deaths and emigration exceed births and immigration.\nReason (R): Natality and immigration add to population density, while mortality and emigration reduce it.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nₜ₊₁ = Nₜ + [(B + I) − (D + E)]."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Mammals from colder climates generally have shorter ears and limbs.\nReason (R): This minimises heat loss (Allen's rule).\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adaptation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are population attributes?\n(A) Natality\n(B) Mortality\n(C) Sex ratio\n(D) Age distribution\n(E) Species richness",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Species richness is a community attribute."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are examples of commensalism (NCERT)?\n(A) Orchid on mango branch\n(B) Barnacles on whale\n(C) Cattle egret with grazing cattle\n(D) Clownfish with sea anemone\n(E) Lichen",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lichen is mutualism."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the interaction with its sign.\nList I: (A) Mutualism  (B) Commensalism  (C) Amensalism  (D) Competition\nList II: (i) + / 0  (ii) − / −  (iii) + / +  (iv) − / 0\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-iv, C-ii, D-i",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-iii, B-i, C-iv, D-ii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Population interactions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the organism with its adaptation.\nList I: (A) Kangaroo rat  (B) Opuntia  (C) Desert plants  (D) Seals\nList II: (i) thick layer of fat (blubber)  (ii) metabolic water from fat  (iii) phylloclade photosynthesis  (iv) CAM pathway\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iii, B-ii, C-iv, D-i",
+      "A-i, B-iii, C-ii, D-iv"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT adaptations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stratification in a forest refers to",
+    "options": [
+      "vertical distribution of different species at different levels",
+      "horizontal spread of trees",
+      "seasonal change",
+      "soil types"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trees top, shrubs second, herbs and grasses bottom."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Primary productivity is expressed in terms of",
+    "options": [
+      "number of species",
+      "kg of animals only",
+      "litres of water",
+      "weight (g m⁻²) or energy (kcal m⁻²)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rate is expressed as g m⁻² yr⁻¹."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The annual net primary productivity of the whole biosphere is approximately",
+    "options": [
+      "55 billion tons",
+      "170 billion tons of organic matter (dry weight)",
+      "1 billion tons",
+      "1700 billion tons"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oceans contribute only about 55 billion tons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Warm and moist environment favours",
+    "options": [
+      "decomposition",
+      "humus formation only",
+      "leaching only",
+      "slower breakdown"
+    ],
+    "correctIndex": 0,
+    "explanation": "Low temperature and anaerobiosis inhibit decomposition."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Humus",
+    "options": [
+      "is highly resistant to microbial action and decomposes at an extremely slow rate",
+      "decomposes fastest",
+      "is acidic gas",
+      "is inorganic"
+    ],
+    "correctIndex": 0,
+    "explanation": "It is a reservoir of nutrients."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The first trophic level in a grazing food chain consists of",
+    "options": [
+      "herbivores",
+      "producers",
+      "carnivores",
+      "decomposers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Energy flows unidirectionally."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Each trophic level has a certain mass of living material at a particular time called",
+    "options": [
+      "productivity",
+      "standing crop",
+      "GPP",
+      "energy flow"
+    ],
+    "correctIndex": 1,
+    "explanation": "Measured as biomass or number per unit area."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The number of trophic levels in a food chain is limited because",
+    "options": [
+      "species are few",
+      "energy decreases at each successive level (10% law)",
+      "decomposers eat everything",
+      "sunlight is excess"
+    ],
+    "correctIndex": 1,
+    "explanation": "Limited energy cannot support more levels."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In most ecosystems, all the pyramids — number, energy and biomass — are",
+    "options": [
+      "inverted",
+      "spindle-shaped",
+      "absent",
+      "upright"
+    ],
+    "correctIndex": 3,
+    "explanation": "Exceptions exist for numbers and biomass."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A pyramid of numbers is inverted in",
+    "options": [
+      "a grassland",
+      "a tree ecosystem with many insects on one tree",
+      "a pond for energy",
+      "any ecosystem for energy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tree supports many herbivorous insects."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pyramids do not take into account",
+    "options": [
+      "producers",
+      "the same species belonging to two or more trophic levels and saprophytes",
+      "herbivores",
+      "biomass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Limitations of ecological pyramids."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The process of succession on rock or bare area is",
+    "options": [
+      "secondary succession",
+      "hydrarch only",
+      "primary succession",
+      "climax"
+    ],
+    "correctIndex": 2,
+    "explanation": "Secondary occurs in areas that lost all living organisms but have soil."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In hydrarch succession, the pioneer species are",
+    "options": [
+      "lichens",
+      "grasses",
+      "phytoplanktons",
+      "trees"
+    ],
+    "correctIndex": 2,
+    "explanation": "Followed by free-floating angiosperms, rooted hydrophytes, sedges, grasses, trees."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "All successions, whether in water or land, proceed to",
+    "options": [
+      "xeric climax",
+      "hydric climax",
+      "no climax",
+      "a similar climax community — the mesic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Xerarch and hydrarch both lead to medium water conditions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In secondary succession, the species that invade depend on",
+    "options": [
+      "only lichens",
+      "the condition of soil, availability of water, environment and seeds or propagules present",
+      "only phytoplankton",
+      "none"
+    ],
+    "correctIndex": 1,
+    "explanation": "It is faster than primary succession."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Detritivores like earthworms break down detritus into smaller particles in the process called",
+    "options": [
+      "fragmentation",
+      "leaching",
+      "catabolism",
+      "mineralisation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Then bacterial and fungal enzymes act (catabolism)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The amount of nutrients such as C, N, P, Ca present in the soil at any given time is the",
+    "options": [
+      "standing crop",
+      "productivity",
+      "biomass",
+      "standing state"
+    ],
+    "correctIndex": 3,
+    "explanation": "Varies by ecosystem and season."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The reservoir for the gaseous type of nutrient cycle exists in",
+    "options": [
+      "the Earth's crust only",
+      "the atmosphere",
+      "the ocean floor only",
+      "living organisms only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sedimentary cycle reservoirs are in the crust."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The ultimate source of energy for almost all ecosystems is",
+    "options": [
+      "the soil",
+      "water",
+      "the sun",
+      "decomposers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Except deep-sea hydrothermal ecosystems."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Decomposition is largely an oxygen-requiring process.\nStatement II: Decomposition rate is controlled by chemical composition of detritus and climatic factors.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lignin and chitin slow decomposition; nitrogen and sugars speed it."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Energy flow in an ecosystem is unidirectional.\nStatement II: Nutrient flow in an ecosystem is unidirectional.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nutrients cycle."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): In a grassland, the pyramid of numbers is upright.\nReason (R): Producers in a grassland are more numerous than herbivores and carnivores.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Numbers decrease up the levels."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Secondary succession is faster than primary succession.\nReason (R): In secondary succession, soil is already present.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "No need to form soil."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are steps of decomposition?\n(A) Fragmentation\n(B) Leaching\n(C) Catabolism\n(D) Humification\n(E) Mineralisation",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "All five are steps."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these have a gaseous nutrient cycle?\n(A) Carbon\n(B) Nitrogen\n(C) Phosphorus\n(D) Sulphur\n(E) Calcium",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT: carbon and nitrogen are gaseous; phosphorus, sulphur sedimentary."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the ecological term with its meaning.\nList I: (A) Standing crop  (B) GPP  (C) NPP  (D) Secondary productivity\nList II: (i) GPP minus respiration losses  (ii) mass of living material at a trophic level at a time  (iii) rate of formation of new organic matter by consumers  (iv) rate of production of organic matter in photosynthesis\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iv, C-ii, D-iii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-i, C-iv, D-ii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Productivity terms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the pioneer with the habitat.\nList I: (A) Lichens  (B) Phytoplanktons  (C) Grasses  (D) Shrubs\nList II: (i) water  (ii) before forest climax  (iii) bare rock  (iv) later stage of xerarch\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-iv, D-ii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-i, C-ii, D-iv"
+    ],
+    "correctIndex": 0,
+    "explanation": "Succession sequence."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The number of species of plants and animals recorded so far globally is slightly more than",
+    "options": [
+      "15 million",
+      "150,000",
+      "50 million",
+      "1.5 million"
+    ],
+    "correctIndex": 3,
+    "explanation": "Robert May estimated about 7 million."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Robert May's global estimate of species diversity is about",
+    "options": [
+      "1.5 million",
+      "7 million",
+      "50 million",
+      "100 million"
+    ],
+    "correctIndex": 1,
+    "explanation": "Placed by ecologists using statistics."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "India has more than how many genetically different strains of rice?",
+    "options": [
+      "50,000",
+      "500",
+      "5,000",
+      "1,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also 1,000 varieties of mango."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rauwolfia vomitoria in Himalayan ranges shows genetic variation in potency and concentration of",
+    "options": [
+      "morphine",
+      "reserpine",
+      "quinine",
+      "nicotine"
+    ],
+    "correctIndex": 1,
+    "explanation": "Genetic diversity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Western Ghats have a greater amphibian species diversity than",
+    "options": [
+      "Kerala",
+      "Amazon",
+      "the Eastern Ghats",
+      "Sundarbans"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ecological diversity at species level."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "More than 70% of all recorded species are",
+    "options": [
+      "plants",
+      "fungi",
+      "bacteria",
+      "animals"
+    ],
+    "correctIndex": 3,
+    "explanation": "Among animals, insects are the most species-rich group."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "India has only 2.4% of the world's land area, but its share of global species diversity is about",
+    "options": [
+      "2.4%",
+      "8.1%",
+      "25%",
+      "50%"
+    ],
+    "correctIndex": 1,
+    "explanation": "One of 12 mega diversity countries."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Tropical latitudes have more species because",
+    "options": [
+      "they have remained relatively undisturbed for millions of years, are less seasonal and receive more solar energy",
+      "they are colder",
+      "they have fewer resources",
+      "they are younger"
+    ],
+    "correctIndex": 0,
+    "explanation": "Several hypotheses."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Colombia, near the equator, has nearly how many species of birds?",
+    "options": [
+      "105",
+      "14,000",
+      "1,400",
+      "56"
+    ],
+    "correctIndex": 2,
+    "explanation": "New York at 41°N has about 105 species; Greenland at 71°N 56."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Amazonian rain forest is estimated to harbour more than",
+    "options": [
+      "40,000 species of plants",
+      "400 plant species",
+      "4 million plant species",
+      "4,000 plant species"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also 3,000 fishes, 1,300 birds, 427 mammals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Communities with more species tend to be",
+    "options": [
+      "less stable",
+      "more stable than those with fewer species",
+      "equally unstable",
+      "always extinct"
+    ],
+    "correctIndex": 1,
+    "explanation": "David Tilman's long-term ecosystem experiments."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "IUCN Red List (2004) documents extinction of how many species in the last 500 years?",
+    "options": [
+      "784",
+      "7,840",
+      "78",
+      "78,400"
+    ],
+    "correctIndex": 0,
+    "explanation": "Including 338 vertebrates, 359 invertebrates, 87 plants."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Recent extinctions include",
+    "options": [
+      "tigers in India",
+      "elephants in Africa",
+      "blue whale",
+      "dodo (Mauritius), quagga (Africa), thylacine (Australia), Steller's sea cow (Russia)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Three subspecies of tiger (Bali, Javan, Caspian) also extinct."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Currently the species extinction rates are estimated to be",
+    "options": [
+      "10 times slower",
+      "100 to 1,000 times faster than in pre-human times",
+      "equal to past",
+      "2 times faster"
+    ],
+    "correctIndex": 1,
+    "explanation": "Humans are primarily responsible."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Over-exploitation has driven to extinction",
+    "options": [
+      "dodo only",
+      "Steller's sea cow and passenger pigeon",
+      "Bali tiger only",
+      "Nile perch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Greed for natural resources."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The tropical rain forests once covered more than 14% of land surface and now cover",
+    "options": [
+      "50%",
+      "14%",
+      "0.5%",
+      "no more than 6%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Amazon is being cut for soybean and grazing."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Water hyacinth (Eichhornia) introduced in India",
+    "options": [
+      "improved fishing",
+      "became extinct",
+      "clogged waterways threatening native species",
+      "added oxygen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Invasive alien species."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Illegal introduction of African catfish Clarias gariepinus for aquaculture",
+    "options": [
+      "improves biodiversity",
+      "has no effect",
+      "poses threat to indigenous catfishes in Indian rivers",
+      "controls weeds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alien species invasion."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "India has how many biodiversity hotspots (with part of its region) out of 34 global hotspots?",
+    "options": [
+      "34",
+      "1",
+      "3",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "Western Ghats–Sri Lanka, Indo-Burma, Himalaya."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Biodiversity hotspots cover less than 2% of Earth's land area but can reduce mass extinctions by about",
+    "options": [
+      "30%",
+      "2%",
+      "90%",
+      "10%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Strict protection is suggested."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "India has how many biosphere reserves, national parks and wildlife sanctuaries as per NCERT?",
+    "options": [
+      "90 biosphere reserves, 14 national parks",
+      "448 national parks",
+      "14 biosphere reserves, 90 national parks and 448 wildlife sanctuaries",
+      "3 biosphere reserves"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT figures."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sacred groves in Khasi and Jaintia hills are in",
+    "options": [
+      "Meghalaya",
+      "Rajasthan",
+      "Karnataka",
+      "Madhya Pradesh"
+    ],
+    "correctIndex": 0,
+    "explanation": "Others: Aravalli (Rajasthan), Western Ghats (Karnataka, Maharashtra), Sarguja, Chanda, Bastar (MP)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gametes of threatened species can be preserved in viable and fertile condition for long periods using",
+    "options": [
+      "herbaria",
+      "cryopreservation",
+      "zoos",
+      "sacred groves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ex situ conservation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Earth Summit held in Rio de Janeiro in 1992 called upon all nations to",
+    "options": [
+      "ban all GM crops",
+      "take measures for conservation of biodiversity and sustainable utilisation of its benefits",
+      "stop hunting",
+      "build zoos"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 2002 World Summit was in Johannesburg."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Conservation of a species in its natural habitat is called",
+    "options": [
+      "in situ conservation",
+      "ex situ conservation",
+      "cryopreservation",
+      "tissue culture"
+    ],
+    "correctIndex": 0,
+    "explanation": "National parks and sanctuaries."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Genetic diversity helps a population adapt to changing environment.\nStatement II: Biodiversity is the same at all levels of biological organisation.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diversity exists at genetic, species and ecological levels."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Narrowly utilitarian arguments include economic benefits like food, firewood, fibre and medicines.\nStatement II: Ethical arguments hold that every species has an intrinsic value.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reasons to conserve biodiversity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Communities with more species tend to be more stable.\nReason (R): Such communities show less year-to-year variation in total biomass (Tilman).\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stability is linked to species richness."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Amazon rain forest is called the 'lungs of the planet'.\nReason (R): Amazon rain forest produces about 20% of the total oxygen in Earth's atmosphere.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hence the name."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are ex situ conservation methods?\n(A) Zoological parks\n(B) Botanical gardens\n(C) Seed banks\n(D) Cryopreservation\n(E) Biosphere reserves",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Biosphere reserves are in situ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are recently extinct animals mentioned in NCERT?\n(A) Dodo\n(B) Quagga\n(C) Thylacine\n(D) Steller's sea cow\n(E) Snow leopard",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Snow leopard is not extinct."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the extinct animal with its region.\nList I: (A) Dodo  (B) Quagga  (C) Thylacine  (D) Steller's sea cow\nList II: (i) Russia  (ii) Mauritius  (iii) Australia  (iv) Africa\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-iv, C-iii, D-i",
+      "A-iv, B-ii, C-iii, D-i",
+      "A-i, B-iii, C-iv, D-ii"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT examples."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the sacred grove region with state.\nList I: (A) Khasi and Jaintia hills  (B) Aravalli hills  (C) Western Ghats region  (D) Sarguja, Chanda and Bastar\nList II: (i) Rajasthan  (ii) Meghalaya  (iii) Karnataka and Maharashtra  (iv) Madhya Pradesh\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-ii, D-iv",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-ii, B-iv, C-iii, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT sacred grove examples."
+  }
+]

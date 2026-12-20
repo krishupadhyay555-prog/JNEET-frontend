@@ -1,0 +1,4626 @@
+[
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of the following is a defining feature of life forms with no exception?",
+    "options": [
+      "Growth by cell division",
+      "Reproduction",
+      "Cellular organisation together with metabolism and consciousness",
+      "Increase in mass"
+    ],
+    "correctIndex": 2,
+    "explanation": "Growth and reproduction are not defining because mules, worker bees and non-living crystals are exceptions; metabolism and the ability to sense surroundings are defining."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Increase in body mass is a defining property of",
+    "options": [
+      "only unicellular organisms",
+      "only multicellular organisms",
+      "neither living nor non-living things exclusively, since it occurs in both",
+      "only plants"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT: mountains, boulders and sand mounds also grow by accumulation of material, so increase in mass cannot define life."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In unicellular organisms, growth and reproduction are",
+    "options": [
+      "entirely unrelated processes",
+      "restricted to sexual phases",
+      "absent in the dormant state only",
+      "synonymous, as an increase in number of cells is reproduction"
+    ],
+    "correctIndex": 3,
+    "explanation": "For unicellular organisms, cell division is both growth and reproduction."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is the correct descending order of taxonomic categories?",
+    "options": [
+      "Kingdom → Class → Division → Family → Order → Genus → Species",
+      "Kingdom → Order → Class → Family → Division → Genus → Species",
+      "Kingdom → Division → Order → Class → Family → Genus → Species",
+      "Kingdom → Division → Class → Order → Family → Genus → Species"
+    ],
+    "correctIndex": 3,
+    "explanation": "Division is used for plants and phylum for animals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The term 'phylum' is used for animals while the equivalent term for plants is",
+    "options": [
+      "class",
+      "order",
+      "division",
+      "family"
+    ],
+    "correctIndex": 2,
+    "explanation": "Plant classification uses division in place of phylum."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the name 'Homo sapiens', which statement is correct?",
+    "options": [
+      "'Homo' is the generic name and 'sapiens' is the specific epithet",
+      "'Homo' is the specific epithet and 'sapiens' is the genus",
+      "Both words begin with capital letters",
+      "The name is written in Greek"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first word is the genus (capital), the second the species (small letter); both are underlined separately when handwritten."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Biological names, when handwritten, are",
+    "options": [
+      "underlined separately",
+      "written in capital letters",
+      "enclosed in brackets",
+      "underlined together as one unit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each word is underlined separately to show its Latin origin."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which taxonomic aid contains information on the plants of a particular area?",
+    "options": [
+      "Monograph",
+      "Manual",
+      "Flora",
+      "Catalogue only of animals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flora gives an account of habitat and distribution of plants of an area; a monograph covers one taxon."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Systematics, as used by Linnaeus, refers to",
+    "options": [
+      "only the naming of organisms",
+      "only the description of external features",
+      "the storage of specimens",
+      "the arrangement of organisms and their evolutionary relationships"
+    ],
+    "correctIndex": 3,
+    "explanation": "Linnaeus used Systema Naturae; systematics takes into account evolutionary relationships."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Keys used for identification are based on",
+    "options": [
+      "contrasting characters in pairs called couplets",
+      "a single character only",
+      "geographic distribution",
+      "DNA sequences only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each statement in a key is a lead; a pair of leads is a couplet."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which pair of family names and orders is correctly matched?",
+    "options": [
+      "Felidae — order Primata",
+      "Felidae and Canidae — order Carnivora",
+      "Hominidae — order Carnivora",
+      "Canidae — order Primata"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cats (Felidae) and dogs (Canidae) are placed in Carnivora; man (Hominidae) in Primata."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Man belongs to which class and order?",
+    "options": [
+      "Mammalia and Carnivora",
+      "Reptilia and Primata",
+      "Mammalia and Primata",
+      "Aves and Primata"
+    ],
+    "correctIndex": 2,
+    "explanation": "Homo sapiens: genus Homo, family Hominidae, order Primata, class Mammalia, phylum Chordata."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mango belongs to the order",
+    "options": [
+      "Poales",
+      "Sapindales",
+      "Polymoniales",
+      "Diptera"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mangifera indica: family Anacardiaceae, order Sapindales."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wheat belongs to which family and order?",
+    "options": [
+      "Anacardiaceae; Sapindales",
+      "Solanaceae; Polymoniales",
+      "Muscidae; Diptera",
+      "Poaceae; Poales"
+    ],
+    "correctIndex": 3,
+    "explanation": "Triticum aestivum: family Poaceae, order Poales, class Monocotyledonae."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Housefly is placed in the order",
+    "options": [
+      "Diptera",
+      "Primata",
+      "Poales",
+      "Coleoptera"
+    ],
+    "correctIndex": 0,
+    "explanation": "Musca domestica: family Muscidae, order Diptera, class Insecta, phylum Arthropoda."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The basic unit of classification is",
+    "options": [
+      "genus",
+      "family",
+      "species",
+      "variety"
+    ],
+    "correctIndex": 2,
+    "explanation": "Species is the lowest and basic taxonomic category."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The study of identification, nomenclature and classification is called",
+    "options": [
+      "ecology",
+      "taxonomy",
+      "anatomy",
+      "embryology"
+    ],
+    "correctIndex": 1,
+    "explanation": "Taxonomy covers characterisation, identification, nomenclature and classification."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Herbaria serve mainly as",
+    "options": [
+      "places where living plants are grown",
+      "collections of preserved animals",
+      "quick referral systems for taxonomic studies",
+      "gene banks of seeds"
+    ],
+    "correctIndex": 2,
+    "explanation": "Herbarium sheets carry label information and help in identification."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Indian Botanical Garden is located at",
+    "options": [
+      "Kew",
+      "Lucknow",
+      "Ooty",
+      "Howrah"
+    ],
+    "correctIndex": 3,
+    "explanation": "Famous gardens: Kew (England), Indian Botanical Garden Howrah, National Botanical Research Institute Lucknow."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Zoological parks are places where",
+    "options": [
+      "dried plant specimens are stored",
+      "wild animals are kept in protected environments near their natural habitats",
+      "only extinct animals are displayed",
+      "seeds are frozen"
+    ],
+    "correctIndex": 1,
+    "explanation": "They let us learn about food habits and behaviour of animals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Taxonomic categories show hierarchical arrangement in which each rank represents a unit of classification.\nStatement II: The number of common characters increases as we go from species to kingdom.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Common characters decrease as we move up the hierarchy; species share the most."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Living organisms are self-replicating, evolving and self-regulating interactive systems.\nStatement II: Metabolism is never observed in a cell-free system.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT: metabolic reactions can be demonstrated outside the body in cell-free systems; they are not living things but are living reactions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: All plants, animals, fungi and microbes exhibit metabolism.\nStatement II: Non-living objects show metabolism.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "No non-living object exhibits metabolism."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Growth cannot be taken as a defining property of living organisms.\nReason (R): Non-living things such as mountains also grow by accumulation of material on their surface.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Growth of non-living objects is from outside; since it occurs in both, it does not define life."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Reproduction is not an all-inclusive characteristic of living organisms.\nReason (R): Mules, sterile worker bees and infertile human couples do not reproduce.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hence reproduction cannot be a defining property."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Panthera leo and Panthera tigris are placed in the same genus.\nReason (R): Lion and tiger share many common characters.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Genus is a group of related species with more characters in common."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are true about binomial nomenclature?\n(A) Names are in Latin or Latinised\n(B) The first word denotes the genus\n(C) The specific epithet starts with a small letter\n(D) Both words begin with capital letters\n(E) The author's name is written first",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "The author's name, if written, comes after the specific epithet in abbreviated form."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are taxonomical aids?\n(A) Herbarium\n(B) Museum\n(C) Botanical garden\n(D) Key\n(E) Gene therapy",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aids help in identification and classification."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the organism with its order.\nList I: (A) Man  (B) Housefly  (C) Mango  (D) Wheat\nList II: (i) Poales  (ii) Sapindales  (iii) Primata  (iv) Diptera\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-iii, C-ii, D-i",
+      "A-iv, B-ii, C-i, D-iii",
+      "A-i, B-iv, C-ii, D-iii",
+      "A-iii, B-iv, C-ii, D-i"
+    ],
+    "correctIndex": 3,
+    "explanation": "From the NCERT table of taxonomic categories."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the taxonomic aid with its feature.\nList I: (A) Flora  (B) Monograph  (C) Manual  (D) Key\nList II: (i) information on any one taxon  (ii) plants of a given area  (iii) information for identification of species of an area  (iv) contrasting couplets\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iv, C-ii, D-iii",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-iii, B-iv, C-ii, D-i",
+      "A-ii, B-i, C-iii, D-iv"
+    ],
+    "correctIndex": 3,
+    "explanation": "Standard NCERT descriptions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Consciousness in humans is the ability to",
+    "options": [
+      "only reproduce",
+      "only grow",
+      "only metabolise",
+      "sense the surroundings and respond to stimuli, along with self-consciousness"
+    ],
+    "correctIndex": 3,
+    "explanation": "Humans alone are aware of themselves (self-consciousness)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which statement about the ICBN and ICZN is correct?",
+    "options": [
+      "Both deal only with animals",
+      "ICBN names bacteria and ICZN names plants",
+      "They provide codes for naming plants and animals respectively",
+      "They are keys used for identification"
+    ],
+    "correctIndex": 2,
+    "explanation": "International Code for Botanical Nomenclature and International Code of Zoological Nomenclature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which statement about the term 'taxon' is correct?",
+    "options": [
+      "Taxon refers only to species",
+      "Each unit or category of classification represents a taxon",
+      "Taxon is the same as rank only for plants",
+      "Taxon refers to a herbarium sheet"
+    ],
+    "correctIndex": 1,
+    "explanation": "A taxon is a group at any rank, e.g., Mammalia, Felidae."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two-kingdom classification failed mainly because it did not distinguish",
+    "options": [
+      "plants from animals",
+      "fungi from bacteria by cell wall",
+      "vascular from non-vascular plants",
+      "prokaryotes from eukaryotes and unicellular from multicellular organisms"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bacteria, fungi and photosynthetic organisms were all put under plants."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Whittaker's five-kingdom classification used which criteria?",
+    "options": [
+      "Only mode of nutrition",
+      "Cell structure, body organisation, mode of nutrition, reproduction and phylogenetic relationships",
+      "Only presence of chlorophyll",
+      "Only cell wall composition"
+    ],
+    "correctIndex": 1,
+    "explanation": "Whittaker (1969)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which kingdom includes organisms with both prokaryotic cell structure and diverse modes of nutrition?",
+    "options": [
+      "Protista",
+      "Monera",
+      "Fungi",
+      "Plantae"
+    ],
+    "correctIndex": 1,
+    "explanation": "Monera are prokaryotes; some are autotrophs, many heterotrophs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Spiral-shaped bacteria are called",
+    "options": [
+      "bacilli",
+      "spirilla",
+      "cocci",
+      "vibrio only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shapes: coccus (spherical), bacillus (rod), vibrium (comma), spirillum (spiral)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heterocysts in Nostoc and Anabaena are specialised for",
+    "options": [
+      "photosynthesis only",
+      "spore formation",
+      "locomotion",
+      "nitrogen fixation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Many cyanobacteria fix atmospheric nitrogen in heterocysts."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Chemosynthetic autotrophic bacteria obtain energy by",
+    "options": [
+      "trapping sunlight",
+      "oxidising inorganic substances like nitrates, nitrites and ammonia",
+      "parasitising animals",
+      "fermenting sugars only"
+    ],
+    "correctIndex": 1,
+    "explanation": "They play a role in recycling N, P, Fe and S."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mycoplasma is unique because it",
+    "options": [
+      "has a chitin cell wall",
+      "is a eukaryote",
+      "lacks a cell wall and can survive without oxygen",
+      "is a virus with DNA"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mycoplasma is the smallest living cell known; many are pathogenic."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bacteria reproduce mainly by",
+    "options": [
+      "budding only",
+      "sexual fusion only",
+      "conidia only",
+      "fission"
+    ],
+    "correctIndex": 3,
+    "explanation": "Under unfavourable conditions they form spores; a primitive DNA transfer also occurs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dinoflagellates appear red in 'red tides' because of",
+    "options": [
+      "presence of only chlorophyll b",
+      "rapid multiplication of Gonyaulax and similar forms",
+      "presence of haemoglobin",
+      "absence of pigments"
+    ],
+    "correctIndex": 1,
+    "explanation": "Toxins released may kill fish."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Diatomaceous earth is formed from",
+    "options": [
+      "calcium shells of foraminifera",
+      "chitin of fungi",
+      "silica cell walls of diatoms",
+      "cellulose of algae"
+    ],
+    "correctIndex": 2,
+    "explanation": "Diatoms are chief producers in oceans; their walls are indestructible."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Protozoans such as Paramoecium belong to which group?",
+    "options": [
+      "Ciliated protozoans",
+      "Flagellated protozoans",
+      "Amoeboid protozoans",
+      "Sporozoans"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ciliates have cilia and a gullet; Trypanosoma is flagellated; Plasmodium is a sporozoan."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Plasmodium, the malarial parasite, is a",
+    "options": [
+      "ciliate",
+      "flagellate",
+      "amoeboid protozoan",
+      "sporozoan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sporozoans have an infectious spore-like stage."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sleeping sickness is caused by",
+    "options": [
+      "Plasmodium",
+      "Entamoeba",
+      "Paramoecium",
+      "Trypanosoma, a flagellated protozoan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trypanosoma is transmitted by the tsetse fly."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In fungi, the stage in which two haploid nuclei are present in one cell is called",
+    "options": [
+      "diploid phase",
+      "dikaryophase",
+      "haplophase",
+      "gametophyte only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plasmogamy may be followed by a dikaryotic stage before karyogamy (in ascomycetes and basidiomycetes)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is the correct sequence in sexual reproduction of fungi?",
+    "options": [
+      "Karyogamy → plasmogamy → meiosis",
+      "Meiosis → plasmogamy → karyogamy",
+      "Plasmogamy → meiosis → karyogamy",
+      "Plasmogamy → karyogamy → meiosis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fusion of cytoplasm, then nuclei, then meiosis in the zygote gives haploid spores."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ascospores are produced",
+    "options": [
+      "exogenously on basidia",
+      "in sporangia of Rhizopus",
+      "endogenously in sac-like asci",
+      "as conidia on conidiophores"
+    ],
+    "correctIndex": 2,
+    "explanation": "Asci are arranged in ascocarps in ascomycetes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Neurospora, used extensively in biochemical and genetic work, belongs to",
+    "options": [
+      "Phycomycetes",
+      "Basidiomycetes",
+      "Deuteromycetes",
+      "Ascomycetes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Neurospora is a sac fungus."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mushrooms and bracket fungi belong to",
+    "options": [
+      "Ascomycetes",
+      "Basidiomycetes",
+      "Phycomycetes",
+      "Deuteromycetes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Basidiocarps bear basidiospores."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Members of Phycomycetes such as Albugo grow in",
+    "options": [
+      "aquatic habitats, decaying wood or as obligate parasites on plants",
+      "only dung",
+      "only salty water",
+      "only animal tissues"
+    ],
+    "correctIndex": 0,
+    "explanation": "Albugo is a parasite on mustard."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lichens are associations between",
+    "options": [
+      "fungi and roots of higher plants",
+      "bacteria and algae",
+      "algae and fungi",
+      "fungi and animals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Algae (phycobiont) make food; fungi (mycobiont) provide shelter and water."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lichens are good indicators of",
+    "options": [
+      "soil fertility only",
+      "water hardness",
+      "radiation",
+      "air pollution, as they do not grow in polluted areas"
+    ],
+    "correctIndex": 3,
+    "explanation": "They are very sensitive to SO₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Viruses are",
+    "options": [
+      "living cells with metabolism",
+      "prokaryotes with ribosomes",
+      "fungi without walls",
+      "nucleoproteins with infectious genetic material, inert outside the host"
+    ],
+    "correctIndex": 3,
+    "explanation": "They take over the host machinery."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Who discovered that the infectious agent of tobacco mosaic disease could pass through bacteria-proof filters?",
+    "options": [
+      "W.M. Stanley",
+      "M.W. Beijerinck",
+      "Dmitri Ivanowsky",
+      "T.O. Diener"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ivanowsky (1892); Beijerinck called it 'contagium vivum fluidum'; Stanley crystallised the virus."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "'Contagium vivum fluidum' was the term used by",
+    "options": [
+      "Ivanowsky",
+      "Stanley",
+      "M.W. Beijerinck",
+      "Diener"
+    ],
+    "correctIndex": 2,
+    "explanation": "Beijerinck (1898) showed the extract of infected plants caused infection."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The protein coat of a virus is called",
+    "options": [
+      "capsid, made of capsomeres",
+      "capsule",
+      "envelope of lipids only",
+      "glycocalyx"
+    ],
+    "correctIndex": 0,
+    "explanation": "Capsomeres are arranged in helical or polyhedral geometric forms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In general, viruses that infect plants have",
+    "options": [
+      "double-stranded DNA always",
+      "both DNA and RNA",
+      "only proteins",
+      "single-stranded RNA"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bacteriophages usually have double-stranded DNA."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Prions are",
+    "options": [
+      "free RNA molecules",
+      "DNA viruses",
+      "abnormally folded proteins that cause diseases like BSE and CJD",
+      "bacteria without walls"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prions are infectious proteins of size similar to viruses."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Euglena has a protein-rich pellicle and two flagella.\nStatement II: Euglena is a member of Chrysophytes.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Euglena is a euglenoid; chrysophytes include diatoms and desmids."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Archaebacteria have a different cell wall structure from eubacteria.\nStatement II: Archaebacteria live only in moderate environments.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "They live in extreme habitats — salty areas, hot springs and marshes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Saprophytic fungi absorb soluble organic matter from dead substrates.\nStatement II: Fungi are always unicellular.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Except yeasts, fungi are filamentous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Viruses are not included in Whittaker's five kingdoms.\nReason (R): Viruses are not truly living organisms if living means having a cellular structure.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Viruses are acellular."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Cyanobacteria can form blooms in polluted water bodies.\nReason (R): Cyanobacteria are heterotrophic organisms.\nChoose the correct answer.",
+    "options": [
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cyanobacteria are photosynthetic autotrophs; blooms occur in nutrient-rich water."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are deuteromycetes?\n(A) Alternaria\n(B) Colletotrichum\n(C) Trichoderma\n(D) Agaricus\n(E) Neurospora",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Agaricus is a basidiomycete; Neurospora an ascomycete."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these diseases are caused by viruses?\n(A) Mumps\n(B) Smallpox\n(C) Herpes\n(D) Influenza\n(E) Citrus canker",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Citrus canker is bacterial."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the fungus with its class.\nList I: (A) Rhizopus  (B) Claviceps  (C) Puccinia  (D) Alternaria\nList II: (i) Deuteromycetes  (ii) Basidiomycetes  (iii) Ascomycetes  (iv) Phycomycetes\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-iv, D-i",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iv, B-iii, C-ii, D-i",
+      "A-iv, B-ii, C-i, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT examples."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the protozoan group with an example.\nList I: (A) Amoeboid  (B) Flagellated  (C) Ciliated  (D) Sporozoans\nList II: (i) Plasmodium  (ii) Paramoecium  (iii) Amoeba  (iv) Trypanosoma\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-iii, C-ii, D-i",
+      "A-iii, B-ii, C-iv, D-i",
+      "A-iii, B-iv, C-ii, D-i",
+      "A-iv, B-i, C-ii, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT examples of protozoans."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Yeast differs from most other fungi in being",
+    "options": [
+      "unicellular",
+      "photosynthetic",
+      "prokaryotic",
+      "without a cell wall"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yeast (Saccharomyces) is unicellular."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which feature is common to all members of Kingdom Plantae?",
+    "options": [
+      "Presence of chlorophyll-containing eukaryotic cells",
+      "Absence of a cell wall",
+      "Heterotrophic nutrition only",
+      "Prokaryotic cells"
+    ],
+    "correctIndex": 0,
+    "explanation": "Some members such as Cuscuta are partially heterotrophic, but plants are eukaryotic chlorophyll-containing organisms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which algae have chlorophyll a and d with phycoerythrin as major pigments?",
+    "options": [
+      "Chlorophyceae",
+      "Phaeophyceae",
+      "Bacillariophyceae",
+      "Rhodophyceae"
+    ],
+    "correctIndex": 3,
+    "explanation": "Red algae have chlorophyll a, d and phycoerythrin."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stored food in brown algae is",
+    "options": [
+      "floridean starch",
+      "starch",
+      "laminarin or mannitol",
+      "glycogen"
+    ],
+    "correctIndex": 2,
+    "explanation": "Phaeophyceae store laminarin and mannitol; red algae store floridean starch."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cell wall of brown algae has",
+    "options": [
+      "chitin",
+      "cellulose with a gelatinous coating of algin",
+      "peptidoglycan",
+      "cellulose and silica only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Algin is used commercially."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Flagella in Phaeophyceae are",
+    "options": [
+      "two, unequal and laterally attached",
+      "absent",
+      "2–8, equal and apical",
+      "one only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chlorophyceae: 2–8 equal apical flagella; Rhodophyceae: none."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Carrageen is obtained from",
+    "options": [
+      "red algae",
+      "brown algae",
+      "green algae",
+      "blue-green algae"
+    ],
+    "correctIndex": 0,
+    "explanation": "Carrageen and agar come from red algae."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Chlorella and Spirulina are used as",
+    "options": [
+      "sources of algin",
+      "sources of agar",
+      "protein-rich food supplements, even by space travellers",
+      "biofertilisers only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both are unicellular algae rich in proteins."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Isogamous sexual reproduction with flagellated gametes is seen in",
+    "options": [
+      "Chlamydomonas",
+      "Spirogyra",
+      "Volvox",
+      "Fucus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spirogyra is isogamous but with non-flagellated gametes; Volvox and Fucus are oogamous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bryophytes are called amphibians of the plant kingdom because they",
+    "options": [
+      "have both aquatic and terrestrial stages in the sporophyte",
+      "have no vascular tissue",
+      "live in soil but depend on water for sexual reproduction",
+      "grow in salt water"
+    ],
+    "correctIndex": 2,
+    "explanation": "Water is needed for antherozoids to reach archegonia."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In liverworts, asexual reproduction occurs by",
+    "options": [
+      "gemmae formed in gemma cups",
+      "spores only",
+      "fragmentation of the sporophyte",
+      "zoospores"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gemmae are green, multicellular asexual buds."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The main plant body of a moss is",
+    "options": [
+      "a haploid gametophyte",
+      "a diploid sporophyte",
+      "a triploid endosperm",
+      "a protonema only"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sporophyte (foot, seta, capsule) depends on the gametophyte."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In mosses, spores are formed by meiosis in the",
+    "options": [
+      "protonema",
+      "leafy stage",
+      "rhizoids",
+      "capsule"
+    ],
+    "correctIndex": 3,
+    "explanation": "The capsule contains spores formed after meiosis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pteridophytes are found mostly in",
+    "options": [
+      "deserts",
+      "cool, damp, shady places",
+      "marine habitats only",
+      "high salinity soils"
+    ],
+    "correctIndex": 1,
+    "explanation": "Some flourish in sandy soil too."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In pteridophytes, the gametophyte is called",
+    "options": [
+      "protonema",
+      "sporophyll",
+      "prothallus",
+      "strobilus"
+    ],
+    "correctIndex": 2,
+    "explanation": "The small multicellular free-living prothallus needs cool, damp places."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sporophylls in Selaginella and Equisetum form compact structures called",
+    "options": [
+      "sori",
+      "gemmae",
+      "capsules",
+      "strobili or cones"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sporangia are borne on leaf-like sporophylls."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Psilotum belongs to the class",
+    "options": [
+      "Psilopsida",
+      "Lycopsida",
+      "Sphenopsida",
+      "Pteropsida"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lycopsida: Selaginella, Lycopodium; Sphenopsida: Equisetum; Pteropsida: Dryopteris, Pteris, Adiantum."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Coralloid roots in Cycas are associated with",
+    "options": [
+      "mycorrhizal fungi",
+      "Rhizobium",
+      "N₂-fixing cyanobacteria",
+      "nematodes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pinus has mycorrhiza."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Pinus, the male and female cones are",
+    "options": [
+      "borne on the same tree",
+      "borne on different trees",
+      "absent",
+      "only male"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cycas is dioecious; Pinus monoecious."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which life cycle is shown by Ectocarpus, Polysiphonia and kelps?",
+    "options": [
+      "Haplontic",
+      "Diplontic",
+      "Diplo-haplontic with dominant gametophyte only",
+      "Haplo-diplontic"
+    ],
+    "correctIndex": 3,
+    "explanation": "These algae alternate between multicellular gametophyte and sporophyte."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Volvox and Ulothrix show which pattern?",
+    "options": [
+      "Diplontic",
+      "Haplo-diplontic",
+      "Haploid sporophyte",
+      "Haplontic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Their dominant phase is haploid gametophyte; the zygote is the only diploid stage."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of these is a monocotyledonous angiosperm?",
+    "options": [
+      "Pea",
+      "Maize",
+      "Mango",
+      "Cotton"
+    ],
+    "correctIndex": 1,
+    "explanation": "Monocots have one cotyledon."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pollen grains of gymnosperms are carried to",
+    "options": [
+      "stigma by insects",
+      "the ovary by water",
+      "anthers",
+      "the micropyle of ovules by air currents"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pollen tube carries male gametes to archegonia."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Sphagnum is used as packing material for trans-shipment of living material.\nStatement II: Sphagnum has very low water-holding capacity.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sphagnum peat has high water-holding capacity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In bryophytes, the sporophyte is not free-living but attached to the gametophyte.\nStatement II: Bryophytes have true roots, stem and leaves.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "They have root-like, stem-like and leaf-like structures only."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In angiosperms, the female gametophyte is called embryo sac.\nStatement II: Each embryo sac has a three-celled egg apparatus.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Egg apparatus: one egg and two synergids."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Heterospory is considered a precursor to the seed habit.\nReason (R): In heterosporous pteridophytes, female gametophytes are retained on the parent sporophyte for variable periods.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "This development of zygote inside the gametophyte is a step towards seeds."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Red algae can occur at great depths in oceans.\nReason (R): Phycoerythrin absorbs light that penetrates deep water.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Red algae occur in shallow and deep waters with little light."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are pteridophytes?\n(A) Equisetum\n(B) Salvinia\n(C) Adiantum\n(D) Marchantia\n(E) Ginkgo",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Marchantia is a liverwort; Ginkgo a gymnosperm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are gymnosperms?\n(A) Cycas\n(B) Pinus\n(C) Ginkgo\n(D) Sphagnum\n(E) Selaginella",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sphagnum is a moss; Selaginella a pteridophyte."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the alga with its class.\nList I: (A) Volvox  (B) Dictyota  (C) Porphyra  (D) Nostoc\nList II: (i) Chlorophyceae  (ii) Cyanobacteria (Monera)  (iii) Phaeophyceae  (iv) Rhodophyceae\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-i, C-iii, D-ii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-iii, B-i, C-ii, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT examples of algae; Nostoc is a cyanobacterium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the plant with its group.\nList I: (A) Funaria  (B) Marchantia  (C) Dryopteris  (D) Cycas\nList II: (i) moss  (ii) fern  (iii) liverwort  (iv) gymnosperm\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iv, C-iii, D-i",
+      "A-iv, B-iii, C-ii, D-i",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-i, B-ii, C-iv, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard examples."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which algae have chlorophyll a and b and store starch in pyrenoids?",
+    "options": [
+      "Phaeophyceae",
+      "Rhodophyceae",
+      "Chlorophyceae",
+      "Cyanobacteria"
+    ],
+    "correctIndex": 2,
+    "explanation": "Green algae have pyrenoids with protein besides starch."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which level of organisation is shown by sponges?",
+    "options": [
+      "Tissue level",
+      "Cellular level",
+      "Organ level",
+      "Organ-system level"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cells are loose aggregates in sponges."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Coelenterates show which level of organisation?",
+    "options": [
+      "Cellular level",
+      "Tissue level",
+      "Organ level",
+      "Organ-system level"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cells performing the same function form tissues."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Animals in which the body cavity is lined by mesoderm are",
+    "options": [
+      "pseudocoelomates",
+      "coelomates",
+      "acoelomates",
+      "diploblastic"
+    ],
+    "correctIndex": 1,
+    "explanation": "E.g., annelids, molluscs, arthropods, echinoderms, hemichordates and chordates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pseudocoelom is found in",
+    "options": [
+      "Platyhelminthes",
+      "Aschelminthes",
+      "Annelida",
+      "Arthropoda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mesoderm is present as scattered pouches between ectoderm and endoderm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Metamerism is first seen in",
+    "options": [
+      "Platyhelminthes",
+      "Annelida",
+      "Arthropoda",
+      "Mollusca"
+    ],
+    "correctIndex": 1,
+    "explanation": "True segmentation (metamerism) is seen in earthworm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Choanocytes (collar cells) line the",
+    "options": [
+      "gastrovascular cavity of Hydra",
+      "coelom of earthworm",
+      "mantle cavity of molluscs",
+      "spongocoel and canals of sponges"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water enters through ostia and leaves via osculum."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sponges reproduce asexually by",
+    "options": [
+      "budding only",
+      "fragmentation and sexually by gametes, with indirect development",
+      "binary fission only",
+      "spores"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sponges are hermaphrodite; development has a larval stage."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ctenophores are commonly known as",
+    "options": [
+      "sea walnuts or comb jellies",
+      "sea anemones",
+      "sea pens",
+      "jelly fish"
+    ],
+    "correctIndex": 0,
+    "explanation": "They have eight external rows of ciliated comb plates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Flame cells in flatworms help in",
+    "options": [
+      "respiration",
+      "digestion",
+      "osmoregulation and excretion",
+      "locomotion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Platyhelminthes are acoelomate and bilateral."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Planaria shows high",
+    "options": [
+      "metamerism",
+      "coelom",
+      "regeneration capacity",
+      "water vascular system"
+    ],
+    "correctIndex": 2,
+    "explanation": "Planaria is a free-living flatworm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aschelminthes are",
+    "options": [
+      "dioecious, with females often longer than males",
+      "hermaphrodite",
+      "asexual only",
+      "without a digestive tract"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sexual dimorphism is often seen."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Nereis differs from earthworm in being",
+    "options": [
+      "hermaphrodite",
+      "dioecious",
+      "terrestrial",
+      "acoelomate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Earthworm and leech are monoecious; Nereis is dioecious."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Locomotion in earthworm is aided by",
+    "options": [
+      "flagella",
+      "parapodia",
+      "tube feet",
+      "longitudinal and circular muscles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nereis uses parapodia for swimming."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is a living fossil arthropod?",
+    "options": [
+      "Laccifer",
+      "Limulus (king crab)",
+      "Bombyx",
+      "Locusta"
+    ],
+    "correctIndex": 1,
+    "explanation": "Limulus is a living fossil."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gregarious pest among the following is",
+    "options": [
+      "Apis",
+      "Locusta",
+      "Bombyx",
+      "Laccifer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Locust is a gregarious pest."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Feather-like gills are found in the mantle cavity of",
+    "options": [
+      "annelids",
+      "arthropods",
+      "echinoderms",
+      "molluscs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ctenidia are feather-like."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which mollusc is called the devil fish?",
+    "options": [
+      "Pila",
+      "Octopus",
+      "Sepia",
+      "Loligo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sepia is cuttlefish; Loligo squid."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Adult echinoderms show",
+    "options": [
+      "radial symmetry, while larvae are bilaterally symmetrical",
+      "bilateral symmetry throughout",
+      "no symmetry",
+      "biradial symmetry only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Echinoderms are spiny-skinned, marine animals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is a non-chordate feature?",
+    "options": [
+      "Notochord absent",
+      "Dorsal hollow nerve cord",
+      "Pharyngeal gill slits present",
+      "Post-anal tail present"
+    ],
+    "correctIndex": 0,
+    "explanation": "The other three are chordate features."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In chordates, the heart is",
+    "options": [
+      "dorsal",
+      "ventral",
+      "absent",
+      "lateral"
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-chordates with hearts have them dorsal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Urochordata, the notochord is present",
+    "options": [
+      "from head to tail throughout life",
+      "only in the larval tail",
+      "only in the head",
+      "throughout life only in the trunk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cephalochordates have it from head to tail."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of these is a jawless vertebrate?",
+    "options": [
+      "Scoliodon",
+      "Myxine",
+      "Labeo",
+      "Hippocampus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cyclostomes (Petromyzon, Myxine) lack jaws."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Air bladder that regulates buoyancy is present in",
+    "options": [
+      "cartilaginous fishes",
+      "cyclostomes",
+      "bony fishes",
+      "amphibians"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chondrichthyes lack an air bladder and must swim constantly."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric organ is present in",
+    "options": [
+      "Trygon",
+      "Pristis",
+      "Carcharodon",
+      "Torpedo"
+    ],
+    "correctIndex": 3,
+    "explanation": "Torpedo has electric organs; Trygon has a poison sting."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Amphibian skin is",
+    "options": [
+      "dry with epidermal scales",
+      "covered by feathers",
+      "moist without scales",
+      "covered by hair"
+    ],
+    "correctIndex": 2,
+    "explanation": "Frogs breathe through skin too."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which reptile has a four-chambered heart?",
+    "options": [
+      "Calotes",
+      "Chelone",
+      "Naja",
+      "Crocodile"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reptiles otherwise have a three-chambered heart."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Birds have",
+    "options": [
+      "three-chambered heart",
+      "moist skin",
+      "external ears",
+      "pneumatic bones and air sacs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Birds are homoiothermous with four-chambered heart."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which mammal lays eggs?",
+    "options": [
+      "Macropus",
+      "Pteropus",
+      "Balaenoptera",
+      "Ornithorhynchus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Platypus is oviparous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which mammal is a flying mammal?",
+    "options": [
+      "Macropus",
+      "Pteropus",
+      "Delphinus",
+      "Equus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pteropus (flying fox)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: All triploblastic animals are coelomates.\nStatement II: All coelomates are triploblastic.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Platyhelminthes are triploblastic acoelomates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In arthropods the circulatory system is open.\nStatement II: Arthropods are the largest phylum of Animalia.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Over two-thirds of named species are arthropods."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Hemichordates were earlier considered a subphylum of chordates.\nStatement II: Hemichordates have a proboscis gland as an excretory organ.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Now placed as a separate phylum under non-chordates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Sharks have to swim constantly to avoid sinking.\nReason (R): Cartilaginous fishes lack an air bladder.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without buoyancy control they would sink."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Birds are homoiothermous.\nReason (R): Birds have an open circulatory system.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Birds have a closed system with a four-chambered heart."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are cnidarians?\n(A) Physalia\n(B) Adamsia\n(C) Pennatula\n(D) Meandrina\n(E) Pleurobrachia",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pleurobrachia is a ctenophore."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are molluscs?\n(A) Pila\n(B) Pinctada\n(C) Aplysia\n(D) Dentalium\n(E) Asterias",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Asterias is an echinoderm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the animal with its common name.\nList I: (A) Pteropus  (B) Hippocampus  (C) Exocoetus  (D) Ornithorhynchus\nList II: (i) flying fish  (ii) sea horse  (iii) platypus  (iv) flying fox\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-i, D-iii",
+      "A-ii, B-iii, C-i, D-iv",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-iv, B-iii, C-ii, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT examples."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the phylum with its feature.\nList I: (A) Porifera  (B) Cnidaria  (C) Ctenophora  (D) Echinodermata\nList II: (i) comb plates  (ii) cnidoblasts  (iii) water vascular system  (iv) canal system\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-i, C-iii, D-ii",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iv, B-ii, C-i, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Diagnostic features."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Adventitious roots arise from",
+    "options": [
+      "the radicle only",
+      "parts of the plant other than the radicle",
+      "the primary root only",
+      "seeds"
+    ],
+    "correctIndex": 1,
+    "explanation": "Examples: grass, Monstera, banyan."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Fibrous root system is found in",
+    "options": [
+      "mustard",
+      "carrot",
+      "turnip",
+      "wheat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Monocots like wheat have fibrous roots."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The root cap protects the",
+    "options": [
+      "tender apex of the root",
+      "region of elongation",
+      "root hairs",
+      "xylem"
+    ],
+    "correctIndex": 0,
+    "explanation": "Root cap is a thimble-like structure."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Root hairs arise from the",
+    "options": [
+      "region of maturation",
+      "root cap",
+      "meristematic region",
+      "region of elongation"
+    ],
+    "correctIndex": 0,
+    "explanation": "They absorb water and minerals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Prop roots are found in",
+    "options": [
+      "maize",
+      "banyan",
+      "Rhizophora",
+      "sweet potato"
+    ],
+    "correctIndex": 1,
+    "explanation": "Maize and sugarcane have stilt roots."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stem tendrils that help in climbing develop from",
+    "options": [
+      "leaf tips",
+      "stipules",
+      "axillary buds",
+      "roots"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gourds, cucumber, watermelon and grapevine."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Thorns of Citrus and Bougainvillea are modified",
+    "options": [
+      "leaves",
+      "roots",
+      "axillary buds (stems)",
+      "stipules"
+    ],
+    "correctIndex": 2,
+    "explanation": "They protect plants from browsing animals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Underground stem of Colocasia is a",
+    "options": [
+      "rhizome",
+      "tuber",
+      "corm",
+      "bulb"
+    ],
+    "correctIndex": 2,
+    "explanation": "Potato: tuber; ginger, turmeric: rhizome; onion: bulb."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Runners and stolons are",
+    "options": [
+      "sub-aerial stems that help in vegetative propagation",
+      "underground roots",
+      "modified leaves",
+      "reproductive organs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Grass and strawberry spread by runners."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Offsets are found in",
+    "options": [
+      "jasmine",
+      "Pistia and Eichhornia",
+      "mint",
+      "grass"
+    ],
+    "correctIndex": 1,
+    "explanation": "Offsets are one-internode-long lateral branches in aquatic plants."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In pinnately compound leaves, the leaflets are present on the",
+    "options": [
+      "petiole tip directly",
+      "rachis",
+      "stipule",
+      "axillary bud"
+    ],
+    "correctIndex": 1,
+    "explanation": "Neem is pinnately compound; silk cotton is palmately compound."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Whorled phyllotaxy is seen in",
+    "options": [
+      "china rose",
+      "Alstonia",
+      "Calotropis",
+      "guava"
+    ],
+    "correctIndex": 1,
+    "explanation": "China rose: alternate; Calotropis and guava: opposite."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Leaves of pea are modified into",
+    "options": [
+      "spines",
+      "tendrils",
+      "storage organs",
+      "phyllodes"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Australian Acacia, petioles become phyllodes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Australian Acacia, the leaves are small and short-lived and the petioles become",
+    "options": [
+      "tendrils",
+      "spines",
+      "expanded, green phyllodes",
+      "storage organs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Phyllodes synthesise food."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Racemose inflorescence has",
+    "options": [
+      "a terminal flower limiting growth",
+      "flowers in basipetal order",
+      "a single flower",
+      "the main axis continuing to grow, with flowers in acropetal order"
+    ],
+    "correctIndex": 3,
+    "explanation": "In cymose inflorescence, the main axis ends in a flower."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Zygomorphic flowers can be divided into two similar halves",
+    "options": [
+      "only in one vertical plane",
+      "in any radial plane",
+      "in no plane",
+      "in two planes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pea, gulmohur, bean and Cassia are zygomorphic."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Perigynous flowers have the ovary",
+    "options": [
+      "superior",
+      "inferior",
+      "absent",
+      "half inferior"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plum, rose and peach are perigynous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Twisted aestivation is found in",
+    "options": [
+      "Calotropis",
+      "cotton and lady's finger",
+      "Cassia",
+      "pea"
+    ],
+    "correctIndex": 1,
+    "explanation": "Valvate: Calotropis; imbricate: Cassia, gulmohur; vexillary: pea, bean."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Epiphyllous stamens are attached to the",
+    "options": [
+      "perianth",
+      "petals",
+      "carpels",
+      "receptacle only"
+    ],
+    "correctIndex": 0,
+    "explanation": "As in lily; epipetalous stamens attach to petals as in brinjal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stamens united into one bunch are called",
+    "options": [
+      "diadelphous",
+      "monoadelphous",
+      "polyadelphous",
+      "syngenesious"
+    ],
+    "correctIndex": 1,
+    "explanation": "China rose: monoadelphous; pea: diadelphous; citrus: polyadelphous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Marginal placentation is found in",
+    "options": [
+      "china rose",
+      "mustard",
+      "pea",
+      "sunflower"
+    ],
+    "correctIndex": 2,
+    "explanation": "Axile: china rose, tomato, lemon; parietal: mustard, Argemone; basal: sunflower, marigold."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Parietal placentation with a false septum (replum) is seen in",
+    "options": [
+      "mustard",
+      "tomato",
+      "Dianthus",
+      "marigold"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ovary becomes two-chambered due to the false septum."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Endosperm is absent in mature seeds of",
+    "options": [
+      "castor",
+      "maize",
+      "wheat",
+      "gram"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bean, gram and pea are non-endospermic."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a maize grain, the single cotyledon is called",
+    "options": [
+      "scutellum",
+      "coleoptile",
+      "coleorhiza",
+      "aleurone layer"
+    ],
+    "correctIndex": 0,
+    "explanation": "The plumule is enclosed in coleoptile, radicle in coleorhiza."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The proteinaceous layer separating endosperm from embryo in maize is",
+    "options": [
+      "scutellum",
+      "hilum",
+      "micropyle",
+      "aleurone layer"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aleurone layer is the outer covering of endosperm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Floral formula of Fabaceae includes",
+    "options": [
+      "K(5) C(5) A5 G(2)",
+      "P3+3 A3+3 G(3)",
+      "K2+2 C4 A2+4 G(2)",
+      "K(5) C1+2+(2) A(9)+1 G1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fabaceae: zygomorphic, monocarpellary, marginal placentation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Liliaceae has",
+    "options": [
+      "twisted aestivation and monoadelphous stamens",
+      "a swollen placenta and oblique ovary",
+      "perianth of six tepals in two whorls and a tricarpellary superior ovary",
+      "a vexillum and keel"
+    ],
+    "correctIndex": 2,
+    "explanation": "Liliaceae: Br ⊕ ⚥ P(3+3) A3+3 G(3)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Colchicum autumnale, a source of colchicine, belongs to",
+    "options": [
+      "Solanaceae",
+      "Liliaceae",
+      "Fabaceae",
+      "Poaceae"
+    ],
+    "correctIndex": 1,
+    "explanation": "Colchicine and Aloe are Liliaceae members."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Belladonna and ashwagandha are",
+    "options": [
+      "members of Fabaceae",
+      "medicinal plants of Solanaceae",
+      "members of Liliaceae",
+      "grasses"
+    ],
+    "correctIndex": 1,
+    "explanation": "Solanaceae also gives tomato, brinjal, potato."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Indigofera, a source of dye, belongs to",
+    "options": [
+      "Fabaceae",
+      "Solanaceae",
+      "Liliaceae",
+      "Malvaceae"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fabaceae also give pulses, oils and fodder."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The edible part of mango is",
+    "options": [
+      "endocarp",
+      "seed",
+      "thalamus",
+      "mesocarp"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mango is a drupe developing from a monocarpellary superior ovary."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Pneumatophores help to get oxygen for respiration.\nStatement II: Pneumatophores grow down into the soil.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "They grow vertically upward."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In a dicot seed, the embryo has an embryonal axis and two cotyledons.\nStatement II: The hilum is the scar on the seed coat through which seeds were attached to the fruit.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hilum and micropyle are features of seed coat."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Hypocotyl is the part of the embryonal axis below the cotyledons.\nStatement II: Epicotyl is the part below the cotyledons.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Epicotyl lies above the cotyledons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Venation in monocot leaves is generally parallel.\nReason (R): Monocot leaves have reticulate venation in most members.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true",
+      "A is true but R is false"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dicots generally have reticulate venation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Vegetative propagation in Bryophyllum occurs by leaves.\nReason (R): Buds arise from notches present at the leaf margins.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "These adventitious buds develop into new plants."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following have hypogynous flowers?\n(A) Mustard\n(B) China rose\n(C) Brinjal\n(D) Guava\n(E) Cucumber",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Guava and cucumber are epigynous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are modified stems?\n(A) Ginger\n(B) Colocasia\n(C) Onion\n(D) Potato\n(E) Turnip",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Turnip is a modified root."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the aestivation with the example.\nList I: (A) Valvate  (B) Twisted  (C) Imbricate  (D) Vexillary\nList II: (i) Calotropis  (ii) Cassia  (iii) cotton  (iv) bean\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-iii, C-i, D-ii",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-i, C-iv, D-ii"
+    ],
+    "correctIndex": 1,
+    "explanation": "NCERT examples."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the placentation with the example.\nList I: (A) Marginal  (B) Axile  (C) Parietal  (D) Free central\nList II: (i) pea  (ii) Dianthus  (iii) Argemone  (iv) tomato\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iv, D-iii",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-iv, B-ii, C-i, D-iii",
+      "A-i, B-iv, C-iii, D-ii"
+    ],
+    "correctIndex": 3,
+    "explanation": "NCERT examples."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Meristems present at the base of leaves or internodes, as in grasses, are",
+    "options": [
+      "apical meristems",
+      "intercalary meristems",
+      "lateral meristems",
+      "secondary meristems"
+    ],
+    "correctIndex": 1,
+    "explanation": "They regenerate parts removed by grazing herbivores."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Vascular cambium and cork cambium are",
+    "options": [
+      "lateral meristems",
+      "apical meristems",
+      "intercalary meristems",
+      "permanent tissues"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lateral meristems add to girth."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Axillary buds originate from",
+    "options": [
+      "root apical meristem",
+      "cork cambium",
+      "pericycle only",
+      "cells left behind from the shoot apical meristem"
+    ],
+    "correctIndex": 3,
+    "explanation": "They are present in leaf axils."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Collenchyma has thickenings of",
+    "options": [
+      "lignin uniformly",
+      "suberin",
+      "cellulose, hemicellulose and pectin at the corners",
+      "silica"
+    ],
+    "correctIndex": 2,
+    "explanation": "It provides mechanical support to young stems and petioles."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sclereids are found in",
+    "options": [
+      "xylem vessels",
+      "phloem companion cells",
+      "root hairs",
+      "pericarp of nuts, guava pulp, pear and tea leaves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sclereids are spherical, oval or cylindrical dead cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Xylem vessels are characteristic of",
+    "options": [
+      "angiosperms",
+      "gymnosperms",
+      "all pteridophytes",
+      "bryophytes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gymnosperms lack vessels."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In stems, protoxylem lies towards the centre and metaxylem towards the periphery. This arrangement is",
+    "options": [
+      "exarch",
+      "mesarch",
+      "centrarch",
+      "endarch"
+    ],
+    "correctIndex": 3,
+    "explanation": "In roots it is exarch."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Companion cells are connected to sieve tubes by",
+    "options": [
+      "plasmodesmata only in transverse walls",
+      "pit fields in longitudinal walls",
+      "sieve plates",
+      "casparian strips"
+    ],
+    "correctIndex": 1,
+    "explanation": "They maintain pressure gradient in sieve tubes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gymnosperms lack",
+    "options": [
+      "sieve tubes and companion cells",
+      "albuminous cells",
+      "sieve cells",
+      "phloem parenchyma"
+    ],
+    "correctIndex": 0,
+    "explanation": "They have albuminous cells and sieve cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Phloem fibres (bast fibres) are generally absent in",
+    "options": [
+      "secondary phloem",
+      "primary phloem",
+      "jute",
+      "hemp"
+    ],
+    "correctIndex": 1,
+    "explanation": "Commercially used in jute, flax, hemp."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Trichomes on stems are",
+    "options": [
+      "unicellular extensions of root hairs",
+      "always glandular",
+      "absent in all dicots",
+      "usually multicellular and may be secretory"
+    ],
+    "correctIndex": 3,
+    "explanation": "They prevent water loss due to transpiration."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stomata of grasses have",
+    "options": [
+      "bean-shaped guard cells",
+      "dumb-bell shaped guard cells",
+      "no guard cells",
+      "three guard cells"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dicots have bean-shaped guard cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a dicot root, the vascular cambium originates from",
+    "options": [
+      "interfascicular cambium",
+      "cork cambium",
+      "endodermis",
+      "conjunctive tissue below phloem and part of pericycle"
+    ],
+    "correctIndex": 3,
+    "explanation": "It becomes wavy and later circular."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pericycle of roots gives rise to",
+    "options": [
+      "root hairs",
+      "root cap",
+      "lateral roots and vascular cambium during secondary growth",
+      "epidermis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pericycle is thick-walled parenchyma inside endodermis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a dicot stem, the hypodermis is",
+    "options": [
+      "collenchymatous",
+      "parenchymatous",
+      "sclerenchymatous",
+      "absent"
+    ],
+    "correctIndex": 0,
+    "explanation": "Monocot stem has sclerenchymatous hypodermis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Starch sheath in dicot stems is the",
+    "options": [
+      "pericycle",
+      "hypodermis",
+      "endodermis rich in starch grains",
+      "pith"
+    ],
+    "correctIndex": 2,
+    "explanation": "Innermost cortical layer."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In dorsiventral leaves, the palisade parenchyma is",
+    "options": [
+      "abaxially placed spongy cells",
+      "absent",
+      "in the midrib only",
+      "adaxially placed, elongated cells"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spongy cells are below with large air spaces."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Isobilateral leaves are characteristic of",
+    "options": [
+      "dicots like mango",
+      "gymnosperms only",
+      "ferns only",
+      "monocots like grasses"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stomata are present on both surfaces; mesophyll undifferentiated."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Spring wood (early wood) is",
+    "options": [
+      "darker with narrow vessels",
+      "formed in winter",
+      "lighter with wider vessels",
+      "formed by cork cambium"
+    ],
+    "correctIndex": 2,
+    "explanation": "Autumn wood is darker and denser."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Periderm consists of",
+    "options": [
+      "cortex and pith",
+      "xylem and phloem",
+      "phellem, phellogen and phelloderm",
+      "epidermis and hypodermis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bark is all tissues outside vascular cambium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Secondary cortex is",
+    "options": [
+      "phellem",
+      "phellogen",
+      "pith",
+      "phelloderm"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phelloderm is formed on the inner side by cork cambium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Interfascicular cambium is formed from",
+    "options": [
+      "pericycle in roots",
+      "cork cambium",
+      "medullary ray cells",
+      "protoxylem"
+    ],
+    "correctIndex": 2,
+    "explanation": "It joins fascicular cambium to form a ring."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is a dead tissue at maturity?",
+    "options": [
+      "Sclerenchyma",
+      "Collenchyma",
+      "Parenchyma",
+      "Companion cells"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sclerenchyma cells have lignified walls and no protoplasm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Medullary rays are",
+    "options": [
+      "xylem vessels",
+      "phloem fibres",
+      "air spaces",
+      "radially placed parenchyma cells between vascular bundles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Present in dicot stems."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of xylem bundles in a typical dicot root is",
+    "options": [
+      "more than 6",
+      "2 to 4",
+      "1",
+      "20"
+    ],
+    "correctIndex": 1,
+    "explanation": "Monocot roots are polyarch."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The outermost layer of the primary plant body is",
+    "options": [
+      "epidermis",
+      "cortex",
+      "pericycle",
+      "endodermis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Epidermis is usually single-layered."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Casparian strips are made of suberin.\nStatement II: Casparian strips are found in the pericycle.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "They are in the endodermis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Phloem parenchyma is absent in most monocots.\nStatement II: Xylem parenchyma stores food materials like starch and fat.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both NCERT facts."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Secondary growth occurs in most monocot stems.\nStatement II: Secondary growth increases the girth of dicot stems and roots.\nChoose the correct answer.",
+    "options": [
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Monocots generally lack secondary growth."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Heartwood is durable and resistant to microorganisms.\nReason (R): Heartwood has deposition of tannins, resins, oils, gums and aromatic substances.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "These make it hard and resistant."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Annual rings can be used to estimate the age of a tree.\nReason (R): Annual rings form because the cambium is equally active throughout the year.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unequal activity in spring and autumn forms distinct rings."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are features of a monocot stem?\n(A) Scattered vascular bundles\n(B) Sclerenchymatous hypodermis\n(C) Bundle sheath of sclerenchyma\n(D) Large pith\n(E) Vascular cambium in bundles",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Monocot stems lack a distinct pith and cambium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are present in phloem of angiosperms?\n(A) Sieve tube elements\n(B) Companion cells\n(C) Phloem parenchyma\n(D) Phloem fibres\n(E) Tracheids",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tracheids belong to xylem."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the tissue with its feature.\nList I: (A) Collenchyma  (B) Sclerenchyma  (C) Parenchyma  (D) Companion cells\nList II: (i) corner thickenings  (ii) connected to sieve tubes  (iii) lignified dead cells  (iv) thin-walled living cells\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-iv, C-i, D-ii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Simple and complex tissue features."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the term with its meaning.\nList I: (A) Phellem  (B) Phellogen  (C) Phelloderm  (D) Bark\nList II: (i) cork cambium  (ii) all tissues outside vascular cambium  (iii) cork  (iv) secondary cortex\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iii, D-iv",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iv, C-iii, D-ii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Secondary growth terms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Squamous epithelium is found in",
+    "options": [
+      "ducts of glands",
+      "inner lining of stomach",
+      "skin outer layer only",
+      "walls of blood vessels and air sacs of lungs"
+    ],
+    "correctIndex": 3,
+    "explanation": "It is a single thin layer of flattened cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cuboidal epithelium is found in",
+    "options": [
+      "ducts of glands and tubular parts of nephrons",
+      "air sacs",
+      "blood vessel walls",
+      "stomach lining only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Main functions: secretion and absorption."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Brush border microvilli are found in",
+    "options": [
+      "air sacs of lungs",
+      "blood capillaries",
+      "proximal convoluted tubules of nephron",
+      "tendons"
+    ],
+    "correctIndex": 2,
+    "explanation": "Microvilli increase surface area for absorption."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Columnar epithelium lines the",
+    "options": [
+      "blood vessels",
+      "alveoli",
+      "stomach and intestine",
+      "skin surface"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tall slender cells with nuclei at the base."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Compound epithelium is found in",
+    "options": [
+      "alveoli",
+      "skin, buccal cavity, pharynx and ducts of salivary glands",
+      "blood vessels",
+      "nephron tubules"
+    ],
+    "correctIndex": 1,
+    "explanation": "Its main function is protection against chemical and mechanical stress."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Goblet cells of the alimentary canal are",
+    "options": [
+      "multicellular glands",
+      "endocrine glands",
+      "nerve cells",
+      "unicellular glands secreting mucus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Salivary glands are multicellular."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Exocrine glands secrete",
+    "options": [
+      "mucus, saliva, earwax, oil, milk and enzymes through ducts",
+      "hormones directly into blood",
+      "only hormones",
+      "only neurotransmitters"
+    ],
+    "correctIndex": 0,
+    "explanation": "Endocrine glands are ductless."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gap junctions",
+    "options": [
+      "connect cytoplasm of adjoining cells for rapid transfer of ions and molecules",
+      "prevent leakage of substances",
+      "cement adjacent cells",
+      "are found only in nerve cells"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tight junctions prevent leakage; adhering junctions cement cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Adipose tissue is",
+    "options": [
+      "dense regular tissue",
+      "loose connective tissue specialised to store fat",
+      "specialised connective tissue like bone",
+      "epithelial tissue"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excess nutrients are stored as fat."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dense regular connective tissue is found in",
+    "options": [
+      "skin dermis",
+      "areolar tissue",
+      "tendons and ligaments",
+      "adipose"
+    ],
+    "correctIndex": 2,
+    "explanation": "Collagen fibres in parallel rows."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dense irregular connective tissue is present in",
+    "options": [
+      "the skin",
+      "tendons",
+      "ligaments",
+      "blood"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fibres and fibroblasts are oriented differently."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Chondrocytes are found in",
+    "options": [
+      "bone",
+      "blood",
+      "adipose tissue",
+      "cartilage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cartilage cells are enclosed in lacunae."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bone cells (osteocytes) are present in",
+    "options": [
+      "Haversian canal walls only",
+      "lacunae",
+      "marrow only",
+      "periosteum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bones have a hard matrix of calcium salts and collagen."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Neuroglia",
+    "options": [
+      "conduct impulses",
+      "are muscle cells",
+      "protect and support neurons and make up more than half the volume of neural tissue",
+      "are blood cells"
+    ],
+    "correctIndex": 2,
+    "explanation": "They are not excitable."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cardiac muscle cells are connected by",
+    "options": [
+      "tight junctions only",
+      "tendons",
+      "desmosomes only",
+      "intercalated discs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Intercalated discs allow cells to contract as a unit."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Smooth muscle is",
+    "options": [
+      "voluntary and striated",
+      "branched and striated",
+      "multinucleate and striated",
+      "involuntary, fusiform and lacks striations"
+    ],
+    "correctIndex": 3,
+    "explanation": "Found in walls of blood vessels, stomach and intestine."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In frog, the skin is mainly used for",
+    "options": [
+      "excretion only",
+      "locomotion",
+      "respiration in water and during hibernation",
+      "storing fat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cutaneous respiration."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Frogs are",
+    "options": [
+      "ureotelic",
+      "ammonotelic",
+      "uricotelic",
+      "aminotelic"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adult frogs excrete urea."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bidder's canal in frog is",
+    "options": [
+      "found in females",
+      "found in males, connecting testes to the urinogenital duct",
+      "a part of the kidney's blood supply",
+      "the oviduct opening"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vasa efferentia enter kidneys and open into Bidder's canal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Frogs do not drink water because they",
+    "options": [
+      "do not need water",
+      "get water only from food",
+      "store water in the bladder",
+      "absorb water through the skin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Their skin is permeable."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The nictitating membrane of the frog",
+    "options": [
+      "helps in hearing",
+      "is part of the skin used for respiration",
+      "helps in feeding",
+      "protects the eyes in water"
+    ],
+    "correctIndex": 3,
+    "explanation": "It is a third eyelid."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Tympanum of the frog helps in",
+    "options": [
+      "respiration",
+      "receiving sound signals",
+      "seeing",
+      "excretion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tympanum is the ear drum."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the frog, the heart has",
+    "options": [
+      "four chambers",
+      "three chambers with sinus venosus on the dorsal side and conus arteriosus on the ventral side",
+      "two chambers",
+      "five chambers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two atria, one ventricle."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Compared with blood, the lymph of a frog has",
+    "options": [
+      "fewer proteins and no RBCs",
+      "more RBCs",
+      "no water",
+      "no WBCs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lymph lacks RBCs and has fewer proteins."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Frog's brain is enclosed in",
+    "options": [
+      "brain box (cranium)",
+      "vertebral column",
+      "coelom",
+      "lungs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Brain has forebrain, midbrain and hindbrain."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the frog, the hepatic portal system",
+    "options": [
+      "carries blood from intestine to liver",
+      "carries blood from hind limbs to kidneys",
+      "is absent",
+      "carries oxygenated blood to lungs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Renal portal system links lower body and kidneys."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Frogs show sexual dimorphism; males have",
+    "options": [
+      "larger body only",
+      "no vocal sacs",
+      "webbed forelimbs",
+      "vocal sacs and copulatory pads on forelimbs"
+    ],
+    "correctIndex": 3,
+    "explanation": "Females lack these."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Fertilisation in frog is",
+    "options": [
+      "external, in water",
+      "internal in oviduct",
+      "absent",
+      "internal in cloaca"
+    ],
+    "correctIndex": 0,
+    "explanation": "Development involves a tadpole larva."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of cranial nerves in the frog is",
+    "options": [
+      "10 pairs",
+      "12 pairs",
+      "31 pairs",
+      "8 pairs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Frog has 10 pairs of cranial nerves."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The frog's digestive system: food is digested by",
+    "options": [
+      "HCl and gastric juices in the stomach, and bile and pancreatic juice in the intestine",
+      "only saliva",
+      "chewing teeth on both jaws",
+      "bacteria only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Frog is carnivorous with a short alimentary canal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Blood is a fluid connective tissue.\nStatement II: Cartilage cells secrete a calcium-rich matrix like bone.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cartilage matrix is solid, pliable and resists compression; bone has calcium salts."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Areolar tissue is present beneath the skin.\nStatement II: Areolar tissue contains fibroblasts, macrophages and mast cells.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "It serves as a support framework for epithelium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Skeletal muscles are attached to bones.\nStatement II: Skeletal muscle fibres are unbranched and striated.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Typical skeletal muscle features."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Neurons are excitable cells.\nReason (R): When stimulated, a neuron generates an electrical disturbance that travels along its membrane.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Neural tissue exerts great control over responsiveness."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Bones form the main structural frame of the body.\nReason (R): The bone matrix is rich in calcium salts and collagen fibres, giving it strength.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hard, non-pliable matrix supports softer tissues."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are specialised connective tissues?\n(A) Cartilage\n(B) Bone\n(C) Blood\n(D) Adipose tissue\n(E) Areolar tissue",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adipose and areolar are loose connective tissues."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of the following are found in the frog?\n(A) Nictitating membrane\n(B) Tympanum\n(C) Cloaca\n(D) External ear (pinna)\n(E) Diaphragm",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Frogs lack pinna and diaphragm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the epithelium with its location.\nList I: (A) Squamous  (B) Cuboidal  (C) Columnar  (D) Ciliated\nList II: (i) lining of intestine  (ii) fallopian tubes  (iii) air sacs of lungs  (iv) tubular parts of nephron\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-iii, C-ii, D-i",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-i, B-iv, C-ii, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "NCERT locations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the junction with its function.\nList I: (A) Tight junction  (B) Adhering junction  (C) Gap junction  (D) Intercalated disc\nList II: (i) rapid transfer of ions and molecules  (ii) cements neighbouring cells  (iii) coordinated contraction of cardiac cells  (iv) prevents leakage across tissue\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iii, C-i, D-iv",
+      "A-iii, B-iv, C-ii, D-i",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iv, B-ii, C-i, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cell-junction functions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Who first explained that new cells arise from pre-existing cells (Omnis cellula-e cellula)?",
+    "options": [
+      "Schleiden",
+      "Schwann",
+      "Rudolf Virchow",
+      "Robert Brown"
+    ],
+    "correctIndex": 2,
+    "explanation": "Virchow (1855) modified the cell theory."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cell theory of Schleiden and Schwann did not explain",
+    "options": [
+      "that plants are made of cells",
+      "how new cells are formed",
+      "that animals are made of cells",
+      "the presence of a plasma membrane"
+    ],
+    "correctIndex": 1,
+    "explanation": "Virchow later added cells arise from pre-existing cells."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is the smallest cell among these?",
+    "options": [
+      "Mycoplasma (about 0.3 µm)",
+      "Bacteria (3–5 µm)",
+      "Human RBC (about 7 µm)",
+      "Ostrich egg"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mycoplasma is the smallest cell; ostrich egg the largest isolated single cell."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The glycocalyx of a bacterial cell envelope, when thick and tough, is called",
+    "options": [
+      "slime layer",
+      "cell wall",
+      "capsule",
+      "mesosome"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loose sheath: slime layer."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Plasmids in bacteria",
+    "options": [
+      "are part of the nucleoid",
+      "are RNA molecules",
+      "are membrane-bound organelles",
+      "are small circular extra-chromosomal DNA that can confer antibiotic resistance"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plasmids are used to monitor bacterial transformation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In prokaryotes, several ribosomes attached to a single mRNA form",
+    "options": [
+      "mesosome",
+      "polysome",
+      "chromatophore",
+      "inclusion body"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polysomes translate the mRNA into proteins."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gas vacuoles are found in",
+    "options": [
+      "animal cells",
+      "blue-green, purple and green photosynthetic bacteria",
+      "yeast",
+      "plant root hairs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inclusion bodies are not membrane-bound."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bacterial flagellum consists of",
+    "options": [
+      "filament, hook and basal body",
+      "9+2 microtubules",
+      "only a basal body",
+      "actin filaments"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prokaryotic flagella differ from eukaryotic ones."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pili and fimbriae are",
+    "options": [
+      "locomotory organs",
+      "parts of mesosome",
+      "ribosome clusters",
+      "surface structures not involved in motility"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fimbriae help attach bacteria to rocks or host tissues."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which lipid is the major component of the plasma membrane?",
+    "options": [
+      "Triglycerides",
+      "Phosphoglycerides",
+      "Waxes",
+      "Steroids only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lipids are arranged in a bilayer with polar heads outward."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In human RBC membrane, the approximate proportion of proteins and lipids is",
+    "options": [
+      "52% protein and 40% lipids",
+      "40% protein and 52% lipids",
+      "70% protein and 20% lipids",
+      "20% protein and 70% lipids"
+    ],
+    "correctIndex": 0,
+    "explanation": "Biochemical studies on erythrocyte membranes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The quasi-fluid nature of lipids in the plasma membrane enables",
+    "options": [
+      "rigid fixation of proteins",
+      "absence of transport",
+      "only passive diffusion of ions",
+      "lateral movement of proteins within the bilayer"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fluidity is important for cell growth, secretion and division."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Movement of water by diffusion across a membrane is",
+    "options": [
+      "osmosis",
+      "active transport",
+      "facilitated diffusion only of ions",
+      "pinocytosis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Na⁺/K⁺ pump is active transport."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The middle lamella is mainly made of",
+    "options": [
+      "calcium pectate",
+      "cellulose",
+      "chitin",
+      "lignin"
+    ],
+    "correctIndex": 0,
+    "explanation": "It holds adjacent plant cells together."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Endomembrane system includes",
+    "options": [
+      "mitochondria and chloroplasts",
+      "ribosomes and centrioles",
+      "peroxisomes only",
+      "ER, Golgi complex, lysosomes and vacuoles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mitochondria, chloroplasts and peroxisomes have independent functions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cis face of the Golgi apparatus is",
+    "options": [
+      "the maturing face releasing vesicles",
+      "absent in plant cells",
+      "where lysosomes are formed directly",
+      "the forming face that receives vesicles from ER"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trans face is the maturing face."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Glycoproteins and glycolipids are formed in the",
+    "options": [
+      "Golgi apparatus",
+      "ribosomes",
+      "nucleolus",
+      "lysosomes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Golgi is the important site of their formation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In plant cells, the tonoplast facilitates",
+    "options": [
+      "protein synthesis",
+      "lipid synthesis",
+      "DNA replication",
+      "transport of ions against concentration gradient into the vacuole"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vacuolar ion concentration is much higher than cytoplasm."
+  }
+]
