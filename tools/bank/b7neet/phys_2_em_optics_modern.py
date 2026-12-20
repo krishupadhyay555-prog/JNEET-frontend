@@ -1,0 +1,105 @@
+# NEET Physics batch 7 — electrostatics, current, magnetism, EMI, AC, EM waves, optics, modern physics.
+# Every value computed here. k = 9 × 10⁹ N m² C⁻², μ₀ = 4π × 10⁻⁷, e = 1.6 × 10⁻¹⁹ C, h = 6.63 × 10⁻³⁴ J s.
+sq, pi, sin, cos, rad = math.sqrt, math.pi, math.sin, math.cos, math.radians
+k, mu0, e, h, c, eps0 = 9e9, 4 * math.pi * 1e-7, 1.6e-19, 6.63e-34, 3e8, 8.85e-12
+ES, CE, MCM, MM, EMI, AC, EMW = ("Electrostatics", "Current Electricity", "Moving Charges and Magnetism", "Magnetism and Matter",
+                                 "Electromagnetic Induction", "Alternating Current", "Electromagnetic Waves")
+RO, WO, DN, AT, NU, SE = ("Ray Optics and Optical Instruments", "Wave Optics", "Dual Nature of Radiation and Matter", "Atoms", "Nuclei",
+                          "Semiconductor Electronics")
+
+# Electrostatics
+N(ES, "m", "Force between two charges of 2 μC and 3 μC placed 30 cm apart in air is", k * 6e-12 / 0.09, [k * 6e-12 / 0.3, k * 6e-12 / 0.9, k * 5e-12 / 0.09], "F = kq₁q₂/r².", " N")
+N(ES, "t", "Two identical charges repel with force F. If the distance is halved and each charge doubled, force becomes", 16, [4, 8, 2], "F ∝ q₁q₂/r²: 4 × 4.", " F", 2)
+N(ES, "m", "Electric field at 10 cm from a point charge of 1 μC is", k * 1e-6 / 0.01, [k * 1e-6 / 0.1, k * 1e-6 / 0.001, k * 1e-6], "E = kq/r².", " N C⁻¹")
+N(ES, "m", "Potential at 20 cm from a point charge of 4 nC is", k * 4e-9 / 0.2, [k * 4e-9 / 0.04, k * 4e-9 * 0.2, k * 4e-9 / 2], "V = kq/r.", " V", 3)
+N(ES, "t", "Work done in moving a 2 μC charge between two points with a potential difference of 50 V is", 2e-6 * 50, [2e-6 / 50, 50 / 2e-6 * 1e-12, 2e-6 * 25], "W = qΔV.", " J")
+N(ES, "t", "Electric flux through a closed surface enclosing a charge of 8.85 μC is", 8.85e-6 / eps0, [8.85e-6 * eps0, 1, 8.85e-6 / (4 * pi * eps0)], "Φ = q/ε₀.", " N m² C⁻¹", 2)
+N(ES, "t", "Torque on a dipole of moment 4 × 10⁻⁹ C m in a field of 10⁴ N C⁻¹ at 30° is", 4e-9 * 1e4 * 0.5, [4e-9 * 1e4, 4e-9 * 1e4 * cos(rad(30)), 4e-9 * 1e4 * 0.25], "τ = pE sin θ.", " N m")
+N(ES, "t", "Capacitance of a parallel-plate capacitor with plate area 0.02 m² and separation 1 mm (air) is", eps0 * 0.02 / 1e-3 * 1e12, [eps0 * 0.02 / 1e-2 * 1e12, 4 * pi * eps0 * 0.02 / 1e-3 * 1e12, eps0 * 0.2 / 1e-3 * 1e12], "C = ε₀A/d ≈ 177 pF.", " pF")
+N(ES, "t", "Three capacitors of 6 μF each are connected in series. Equivalent capacitance is", 2, [18, 6, 3], "1/C = 3/6.", " μF", 1)
+N(ES, "t", "Capacitors 3 μF and 6 μF in parallel are charged by a 10 V battery. Total stored energy is", 0.5 * 9e-6 * 100 * 1e6, [0.5 * 2e-6 * 100 * 1e6, 9e-6 * 100 * 1e6, 0.5 * 9e-6 * 10 * 1e6], "U = ½CV² with C = 9 μF.", " μJ", 3)
+N(ES, "t", "A capacitor of 10 μF is charged to 100 V and connected to an identical uncharged capacitor. Energy lost is", 0.5 * 10e-6 * 1e4 / 2 * 1e3, [0.5 * 10e-6 * 1e4 * 1e3, 0, 0.5 * 10e-6 * 1e4 / 4 * 1e3], "Half of the initial 50 mJ is lost.", " mJ", 2)
+N(ES, "t", "Dielectric constant K = 4 slab fills a capacitor of 5 pF (air). New capacitance is", 20, [5, 1.25, 9], "C' = KC.", " pF", 2)
+
+# Current electricity
+N(CE, "m", "Number of electrons passing per second through a wire carrying 1.6 A is", 1.6 / e, [1.6 * e, 1 / e, 1.6 / e / 10], "n = I/e.", "")
+N(CE, "t", "Resistance of a copper wire of length 10 m and area 1 mm² (ρ = 1.7 × 10⁻⁸ Ω m) is", 1.7e-8 * 10 / 1e-6, [1.7e-8 * 10 / 1e-3, 1.7e-8 / 1e-6, 1.7e-8 * 10 * 1e-6], "R = ρL/A.", " Ω")
+N(CE, "m", "Equivalent resistance of 2 Ω, 3 Ω and 6 Ω in parallel is", 1, [11, 2, 0.5], "1/R = 1/2 + 1/3 + 1/6 = 1.", " Ω", 1)
+N(CE, "t", "A cell of emf 2 V and internal resistance 0.5 Ω is connected to a 3.5 Ω resistor. Current is", 2 / 4, [2 / 3.5, 2 / 0.5, 2 / 3], "I = E/(R + r).", " A", 2)
+N(CE, "m", "Heat produced in a 10 Ω resistor carrying 2 A for 1 minute is", 4 * 10 * 60, [4 * 10, 2 * 10 * 60, 4 * 10 * 60 * 60], "H = I²Rt.", " J", 3)
+N(CE, "t", "Two bulbs of 100 W and 60 W rated at 220 V are connected in series to 220 V. The power drawn is", 1 / (1 / 100 + 1 / 60), [160, 80, 40], "Series: 1/P = 1/P₁ + 1/P₂ (same V rating).", " W", 3)
+N(CE, "t", "A potentiometer wire of length 4 m has 2 V across it. Potential gradient is", 0.5, [2, 8, 0.25], "k = V/L.", " V m⁻¹", 2)
+N(CE, "m", "In a balanced Wheatstone bridge P = 10 Ω, Q = 20 Ω, R = 15 Ω. Value of S is", 30, [7.5, 45, 20], "P/Q = R/S.", " Ω", 2)
+N(CE, "t", "Four identical cells of emf 1.5 V and internal resistance 0.5 Ω in series drive current through 4 Ω. Current is", 6 / 6, [6 / 4, 1.5 / 4.5, 6 / 2], "E = 6 V, r = 2 Ω.", " A", 2)
+N(CE, "m", "Colour code brown–black–red gives a resistance of", 1000, [102, 100, 10200], "1, 0, × 10².", " Ω", 2)
+N(CE, "t", "A wire's resistance is 4 Ω at 0 °C and 5 Ω at 100 °C. Its temperature coefficient of resistance is", 1 / (4 * 100), [1 / 500, 1 / 100, 5 / 400], "α = (R − R₀)/(R₀ ΔT).", " K⁻¹")
+
+# Moving charges, magnetism
+N(MCM, "m", "Force on a 0.5 m wire carrying 4 A perpendicular to a 0.2 T field is", 0.4, [0.1, 2, 0.2], "F = BIL.", " N", 1)
+N(MCM, "t", "Magnetic field at 5 cm from a long straight wire carrying 10 A is", mu0 * 10 / (2 * pi * 0.05) * 1e5, [mu0 * 10 / (2 * 0.05) * 1e5, mu0 * 10 / (4 * pi * 0.05) * 1e5, mu0 * 10 / 0.05 * 1e5], "B = μ₀I/2πr = 4 × 10⁻⁵ T.", " × 10⁻⁵ T", 2)
+N(MCM, "t", "Magnetic field at the centre of a 100-turn coil of radius 10 cm carrying 1 A is", mu0 * 100 * 1 / (2 * 0.1) * 1e4, [mu0 * 1 / (2 * 0.1) * 1e4, mu0 * 100 / (2 * pi * 0.1) * 1e4, mu0 * 100 / 0.1 * 1e4], "B = μ₀NI/2R ≈ 6.28 × 10⁻⁴ T.", " × 10⁻⁴ T")
+N(MCM, "t", "An electron moves at 2 × 10⁶ m s⁻¹ perpendicular to B = 0.01 T (m = 9.1 × 10⁻³¹ kg). Radius of its path is", 9.1e-31 * 2e6 / (e * 0.01) * 1000, [9.1e-31 * 2e6 / e * 1000, 9.1e-31 * 2e6 / (e * 0.1) * 1000, 1.67e-27 * 2e6 / (e * 0.01) * 1000], "r = mv/(qB) ≈ 1.14 mm.", " mm")
+N(MCM, "m", "Cyclotron frequency of a proton in B = 1 T (m = 1.67 × 10⁻²⁷ kg) is", e * 1 / (2 * pi * 1.67e-27) / 1e6, [e / 1.67e-27 / 1e6, e / (pi * 1.67e-27) / 1e6, e / (2 * pi * 9.1e-31) / 1e6 / 1000], "f = qB/2πm ≈ 15.2 MHz.", " MHz")
+N(MCM, "t", "Torque on a 50-turn coil of area 10 cm² carrying 2 A in B = 0.5 T with its plane parallel to the field is", 50 * 2 * 10e-4 * 0.5, [2 * 10e-4 * 0.5, 0, 50 * 2 * 10e-2 * 0.5], "τ = NIAB sin 90°.", " N m", 2)
+N(MCM, "t", "A galvanometer (G = 100 Ω, Ig = 1 mA) is converted to a voltmeter of range 10 V. Series resistance needed is", 10 / 1e-3 - 100, [10 / 1e-3, 10 / 1e-3 + 100, 100], "R = V/Ig − G.", " Ω", 3)
+N(MM, "t", "Magnetic moment of a bar magnet of pole strength 10 A m and length 5 cm is", 0.5, [50, 0.05, 2], "m = q_m × 2l.", " A m²", 1)
+N(MM, "m", "Work done to rotate a magnet of moment 2 A m² from 0° to 90° in B = 0.1 T is", 0.2, [0, 0.1, 0.4], "W = mB(1 − cos 90°).", " J", 1)
+N(MM, "t", "Magnetic field inside a solenoid with a core of relative permeability 500 becomes, compared with air core,", 500, [1, 250, 1 / 500], "B = μ_r μ₀ n I.", " times", 3)
+
+# EMI, AC, EM waves
+N(EMI, "t", "Flux through a 200-turn coil changes from 0.03 Wb to 0.01 Wb per turn in 0.04 s. Induced emf is", 200 * 0.02 / 0.04, [0.02 / 0.04, 200 * 0.03 / 0.04, 200 * 0.02], "ε = NΔΦ/Δt = 100 V.", " V", 2)
+N(EMI, "m", "A 50 cm rod moves at 4 m s⁻¹ perpendicular to B = 0.5 T. Induced emf is", 0.5 * 0.5 * 4, [0.5 * 4, 0.5 * 50 * 4, 0.5 * 0.5], "ε = Blv.", " V", 2)
+N(EMI, "t", "Self-inductance of a coil in which current change of 2 A in 0.1 s induces 4 V is", 4 * 0.1 / 2, [4 / 0.1 / 2, 4 * 2 / 0.1, 2 / (4 * 0.1)], "L = ε/(dI/dt).", " H", 2)
+N(EMI, "m", "Energy stored in an inductor of 2 H carrying 3 A is", 9, [6, 18, 3], "U = ½LI².", " J", 1)
+N(EMI, "t", "A rod of 1 m rotates at 10 rad s⁻¹ about one end in a perpendicular field of 0.2 T. Emf between ends is", 0.5 * 0.2 * 10 * 1, [0.2 * 10, 0.2 * 10 * 2, 0.2], "ε = ½Bωl².", " V", 2)
+N(AC, "m", "RMS value of an AC voltage with peak 311 V is about", 311 / sq(2), [311, 311 * sq(2), 311 / 2], "V_rms = V₀/√2.", " V")
+N(AC, "e", "Reactance of a 0.1 H inductor at 50 Hz is", 2 * pi * 50 * 0.1, [50 * 0.1, 2 * pi * 50 / 0.1, 1 / (2 * pi * 50 * 0.1)], "X_L = 2πfL.", " Ω")
+N(AC, "e", "Reactance of a 100 μF capacitor at 50 Hz is", 1 / (2 * pi * 50 * 100e-6), [2 * pi * 50 * 100e-6, 1 / (50 * 100e-6), 1 / (2 * pi * 100e-6)], "X_C = 1/(2πfC).", " Ω")
+N(AC, "m", "In series LCR: R = 6 Ω, X_L = 12 Ω, X_C = 4 Ω. Impedance is", 10, [22, 14, 2], "Z = √(R² + (X_L − X_C)²).", " Ω", 2)
+N(AC, "t", "Average power in a series LCR circuit with V_rms = 100 V, I_rms = 2 A and power factor 0.6 is", 120, [200, 160, 333], "P = VI cos φ.", " W", 3)
+N(AC, "t", "A step-up transformer has 100 primary and 1000 secondary turns. With 220 V input, output voltage is", 2200, [22, 220, 1000], "V_s/V_p = N_s/N_p.", " V", 2)
+N(AC, "m", "Resonant frequency of L = 10 mH and C = 1 μF is about", 1 / (2 * pi * sq(10e-3 * 1e-6)), [1 / sq(10e-3 * 1e-6), 1 / (2 * pi * 10e-3 * 1e-6), 2 * pi * sq(10e-3 * 1e-6) * 1e8], "f = 1/2π√(LC) ≈ 1.59 kHz.", " Hz")
+N(EMW, "m", "Wavelength of an EM wave of frequency 100 MHz in vacuum is", 3, [0.3, 30, 300], "λ = c/f.", " m", 1)
+N(EMW, "m", "Amplitude of the magnetic field of an EM wave with E₀ = 60 V m⁻¹ is", 60 / c, [60 * c, 60, c / 60], "B₀ = E₀/c.", " T")
+N(EMW, "m", "Speed of EM waves in a medium of refractive index 1.5 is", c / 1.5, [c * 1.5, c, c / 2.25], "v = c/n.", " m s⁻¹")
+
+# Ray optics
+N(RO, "t", "Object 20 cm in front of a concave mirror of f = 10 cm. Image distance is", 20, [10, 6.67, 40], "Object at C gives image at C.", " cm", 2)
+N(RO, "t", "Object 10 cm from a convex lens of f = 15 cm. Image distance is", 30, [6, 15, 25], "1/v − 1/u = 1/f with u = −10: v = −30 cm (virtual).", " cm (virtual, same side)", 2)
+N(RO, "m", "Magnification of a convex mirror of f = 20 cm for an object at 20 cm is", 0.5, [2, 1, 0.25], "v = 10 cm; m = −v/u = 0.5 (erect, diminished).", "", 1)
+N(RO, "m", "Power of a concave lens of focal length 25 cm is", -4, [4, -0.25, -25], "P = 1/f (m).", " D", 1)
+N(RO, "m", "Refractive index of a medium in which light travels at 2 × 10⁸ m s⁻¹ is", 1.5, [0.67, 2, 1.33], "n = c/v.", "", 2)
+N(RO, "t", "A coin at the bottom of a 12 cm deep water tank (n = 4/3) appears raised by", 3, [9, 4, 12], "Apparent depth 9 cm; shift 3 cm.", " cm", 1)
+N(RO, "e", "Critical angle for diamond (n = 2.42) is about", math.degrees(math.asin(1 / 2.42)), [41.8, 48.6, 66], "sin C = 1/n ≈ 24.4°.", "°")
+N(RO, "t", "Focal length of a plano-convex lens (n = 1.5) with radius of curvature 20 cm is", 40, [20, 10, 60], "1/f = (n − 1)/R.", " cm", 2)
+N(RO, "m", "Angle of minimum deviation for a prism of angle 60° and n = √2 is", 30, [45, 60, 15], "n = sin((A + D)/2)/sin(A/2) → (A + D)/2 = 45°.", "°", 2)
+N(RO, "m", "Magnifying power of a simple microscope of f = 5 cm when the image is at 25 cm is", 6, [5, 4, 30], "m = 1 + D/f.", "", 1)
+N(RO, "t", "An astronomical telescope has objective f = 100 cm and eyepiece f = 5 cm. Magnifying power in normal adjustment is", 20, [105, 95, 500], "m = f₀/fₑ.", "", 2)
+
+# Wave optics
+N(WO, "t", "In YDSE, slit separation 1 mm, screen distance 1 m, λ = 500 nm. Fringe width is", 0.5, [5, 0.05, 1], "β = λD/d.", " mm", 1)
+N(WO, "t", "In YDSE, the fringe width is 0.4 mm. If the whole apparatus is immersed in water (n = 4/3), it becomes", 0.3, [0.4, 0.53, 0.2], "β ∝ λ; λ reduces by n.", " mm", 1)
+N(WO, "m", "Polarising angle for glass of refractive index 1.732 is", 60, [30, 45, 90], "tan θ_p = n.", "°", 2)
+N(WO, "t", "Unpolarised light of intensity 32 W m⁻² passes through two polarisers at 45°. Transmitted intensity is", 8, [16, 32, 4], "I = (I₀/2) cos² 45°.", " W m⁻²", 1)
+N(WO, "t", "In a single-slit experiment (a = 0.2 mm, λ = 600 nm, D = 1 m), width of the central maximum is", 2 * 600e-9 * 1 / 0.2e-3 * 1000, [600e-9 / 0.2e-3 * 1000, 4 * 600e-9 / 0.2e-3 * 1000, 2 * 600e-9 / 0.2 * 1000], "2λD/a = 6 mm.", " mm", 2)
+N(WO, "t", "Ratio of maximum to minimum intensity when two waves of intensity ratio 9 : 1 interfere is", 4, [9, 3, 10 / 8], "(√9 + 1)²/(√9 − 1)² = 16/4.", "", 1)
+
+# Dual nature, atoms, nuclei
+N(DN, "m", "Energy of a photon of wavelength 620 nm is", 1240 / 620, [620 / 1240, 1240 / 6.2, 1240 * 620 / 1e6], "E (eV) = 1240/λ (nm).", " eV", 1)
+N(DN, "t", "Work function of a metal is 2 eV. Light of 4 eV falls on it. Stopping potential is", 2, [4, 6, 1], "eV₀ = hν − φ.", " V", 1)
+N(DN, "m", "Threshold frequency of a metal with work function 3.3 eV is about", 3.3 * e / h, [3.3 / h, 3.3 * e * h, 3.3 * e / h / 10], "ν₀ = φ/h ≈ 8 × 10¹⁴ Hz.", " Hz")
+N(DN, "m", "de Broglie wavelength of an electron accelerated through 150 V is about", 12.27 / sq(150), [12.27 / 150, 12.27 * sq(150), 1.227 / sq(150)], "λ = 12.27/√V Å.", " Å")
+N(DN, "m", "Momentum of a photon of wavelength 663 nm is", h / 663e-9, [h * 663e-9, 663e-9 / h, h / 663e-9 * c], "p = h/λ.", " kg m s⁻¹")
+N(DN, "t", "Ratio of de Broglie wavelengths of an electron and a proton with the same kinetic energy is about", sq(1836), [1836, 1 / 1836, 1], "λ ∝ 1/√m for equal KE.", "")
+N(AT, "m", "Energy of the electron in the third orbit of hydrogen is", -13.6 / 9, [-13.6 / 3, -13.6 * 9, 13.6 / 9], "Eₙ = −13.6/n² eV.", " eV")
+N(AT, "m", "Ratio of radii of the first and third Bohr orbits of hydrogen is", 1 / 9, [1 / 3, 9, 3], "r ∝ n².", "", 3)
+N(AT, "t", "Shortest wavelength in the Balmer series of hydrogen (R = 1.097 × 10⁷ m⁻¹) is about", 4 / 1.097e7 * 1e9, [1 / 1.097e7 * 1e9, 36 / (5 * 1.097e7) * 1e9, 9 / 1.097e7 * 1e9], "1/λ = R/4 (n = ∞ → 2).", " nm")
+N(AT, "t", "Distance of closest approach of a 5 MeV α-particle to a gold nucleus (Z = 79) is about", k * 2 * 79 * e ** 2 / (5e6 * e) * 1e15, [k * 79 * e ** 2 / (5e6 * e) * 1e15, k * 4 * 79 * e ** 2 / (5e6 * e) * 1e15, k * 2 * 79 * e ** 2 / (5e6 * e) * 1e14], "r = k(2e)(Ze)/K ≈ 45.5 fm.", " fm")
+N(NU, "m", "Radius of a nucleus of mass number 64 (R₀ = 1.2 fm) is", 1.2 * 4, [1.2 * 64, 1.2 * 8, 1.2 * 16], "R = R₀A^{1/3}.", " fm", 2)
+N(NU, "e", "Ratio of nuclear radii of ²⁷Al and ⁶⁴Cu is", 3 / 4, [27 / 64, 9 / 16, 4 / 3], "R ∝ A^{1/3}.", "", 2)
+N(NU, "e", "Energy equivalent of 1 g of matter is", 1e-3 * c ** 2, [1e-3 * c, c ** 2, 1e-3 * c ** 2 / 2], "E = mc².", " J")
+N(NU, "t", "Mass defect of a nucleus is 0.1 u (1 u = 931 MeV). Its binding energy is", 93.1, [931, 9.31, 0.1], "BE = Δm × 931 MeV.", " MeV", 3)
+N(NU, "t", "Binding energy of ⁵⁶Fe is about 492 MeV. Binding energy per nucleon is", 492 / 56, [492 / 26, 492, 56 / 492], "BE/A.", " MeV")
+N(NU, "t", "Energy released per fission of U-235 is about 200 MeV. Number of fissions per second for 1 W power is", 1 / (200e6 * e), [200e6 * e, 1 / (200 * e), 1 / 200e6], "n = P/E per fission.", " s⁻¹")
+N(SE, "m", "In a common-emitter amplifier, ΔI_B = 10 μA gives ΔI_C = 1 mA. Current gain β is", 100, [10, 1000, 0.01], "β = ΔI_C/ΔI_B.", "", 3)
+N(SE, "m", "A full-wave rectifier is fed 60 Hz AC. Ripple frequency of output is", 120, [60, 30, 240], "Twice the input frequency.", " Hz", 3)

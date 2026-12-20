@@ -1,0 +1,3555 @@
+[
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The centre of mass of a uniform semicircular ring of radius R lies at",
+    "options": [
+      "R/2",
+      "2R/π from the centre on the axis of symmetry",
+      "4R/3π",
+      "at the centre"
+    ],
+    "correctIndex": 1,
+    "explanation": "For a semicircular disc it is 4R/3π."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Angular momentum of a body is conserved when",
+    "options": [
+      "net force is zero",
+      "net external torque is zero",
+      "speed is constant",
+      "it moves in a straight line"
+    ],
+    "correctIndex": 1,
+    "explanation": "dL/dt = τ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A diver curls his body during a dive to",
+    "options": [
+      "increase MI",
+      "decrease MI and increase angular speed",
+      "decrease angular momentum",
+      "increase torque"
+    ],
+    "correctIndex": 1,
+    "explanation": "L conserved."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For rolling without slipping, the velocity of the point of contact with the ground is",
+    "options": [
+      "v",
+      "2v",
+      "zero",
+      "v/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Top point moves at 2v."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which reaches the bottom first when released together on the same incline?",
+    "options": [
+      "Hollow sphere",
+      "Ring",
+      "Disc",
+      "Solid sphere"
+    ],
+    "correctIndex": 3,
+    "explanation": "Least I/(MR²) = 2/5."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Torque is the rotational analogue of force.\nStatement II: Torque has the same unit as work but is a vector.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "N m for both; torque is a vector."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): It is easier to open a door by pushing at the edge than near the hinges.\nReason (R): Torque increases with the perpendicular distance from the axis.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "τ = rF sin θ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these have moment of inertia MR²/2 about the symmetry axis?\n(A) Uniform disc\n(B) Solid cylinder\n(C) Ring\n(D) Solid sphere\n(E) Thin hollow cylinder",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ring and hollow cylinder have MR²; sphere 2MR²/5."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the body (about its symmetry axis) with its MI.\nList I: (A) Ring  (B) Disc  (C) Solid sphere  (D) Hollow sphere\nList II: (i) 2MR²/5  (ii) MR²/2  (iii) MR²  (iv) 2MR²/3\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-i, D-iv",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iv, B-ii, C-iii, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard moments of inertia."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of g is maximum at",
+    "options": [
+      "the equator",
+      "the centre of Earth",
+      "a height of R",
+      "the poles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rotation and shape reduce g at equator."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kepler's second law is a consequence of",
+    "options": [
+      "conservation of energy",
+      "Newton's first law",
+      "Hooke's law",
+      "conservation of angular momentum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Areal velocity is constant."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A geostationary satellite has a time period of",
+    "options": [
+      "24 hours",
+      "12 hours",
+      "84 minutes",
+      "1 year"
+    ],
+    "correctIndex": 0,
+    "explanation": "Orbit at about 36,000 km above equator."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Astronauts in an orbiting spacecraft feel weightless because",
+    "options": [
+      "g is zero there",
+      "they and the spacecraft are in free fall together",
+      "there is no air",
+      "they are far from Earth"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both accelerate at the same rate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Escape velocity does not depend on",
+    "options": [
+      "the mass of the planet",
+      "the mass of the projected body",
+      "the radius of the planet",
+      "g of the planet"
+    ],
+    "correctIndex": 1,
+    "explanation": "v_e = √(2GM/R)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Total energy of a satellite in a circular orbit is",
+    "options": [
+      "positive",
+      "negative and equal to half the potential energy",
+      "zero",
+      "equal to its potential energy"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = −GMm/2r."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Gravitational force is a central force.\nStatement II: Gravitational force can be shielded by placing a medium between bodies.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gravity cannot be shielded."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Orbital speed of a satellite is independent of its mass.\nReason (R): v₀ = √(GM/r) does not contain the satellite's mass.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mass cancels."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these decrease when going to a height above Earth's surface?\n(A) Acceleration due to gravity\n(B) Orbital speed of a satellite at that height\n(C) Weight of a body\n(D) Gravitational potential energy (it increases)\n(E) Time period of a satellite (it increases)",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Potential energy and period increase with height."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the quantity with its expression.\nList I: (A) Orbital speed near Earth  (B) Escape speed  (C) Time period near Earth  (D) g at height h (h ≪ R)\nList II: (i) 2π√(R/g)  (ii) √(2gR)  (iii) g(1 − 2h/R)  (iv) √(gR)\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-i, D-iii",
+      "A-ii, B-iv, C-iii, D-i",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-ii, B-iii, C-iv, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gravitation formulae."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Young's modulus of a perfectly rigid body is",
+    "options": [
+      "zero",
+      "one",
+      "infinite",
+      "negative"
+    ],
+    "correctIndex": 2,
+    "explanation": "No strain for any stress."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The material of a wire for a spring balance should have",
+    "options": [
+      "high Young's modulus with large elastic limit",
+      "low elasticity",
+      "high plasticity",
+      "zero Young's modulus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Steel is preferred over rubber."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bulk modulus of a gas at constant temperature equals",
+    "options": [
+      "its volume",
+      "zero",
+      "infinite",
+      "its pressure"
+    ],
+    "correctIndex": 3,
+    "explanation": "Isothermal B = P."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Poisson's ratio is the ratio of",
+    "options": [
+      "lateral strain to longitudinal strain",
+      "stress to strain",
+      "longitudinal to lateral strain",
+      "shear to bulk modulus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Theoretical range −1 to 0.5."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pascal's law is used in",
+    "options": [
+      "aeroplane lift only",
+      "hydraulic lift and brakes",
+      "barometer only",
+      "capillary rise"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pressure transmitted equally."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bernoulli's principle is a statement of",
+    "options": [
+      "conservation of energy for flowing fluids",
+      "conservation of mass",
+      "conservation of momentum",
+      "Archimedes' principle"
+    ],
+    "correctIndex": 0,
+    "explanation": "P + ½ρv² + ρgh = constant."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Viscosity of gases",
+    "options": [
+      "increases with temperature",
+      "decreases with temperature",
+      "is independent of temperature",
+      "is zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "Liquids' viscosity decreases with temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Surface tension of a liquid",
+    "options": [
+      "increases with temperature",
+      "is independent of temperature",
+      "decreases with increase in temperature",
+      "becomes infinite at boiling"
+    ],
+    "correctIndex": 2,
+    "explanation": "Becomes zero at critical temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A liquid rises in a capillary when",
+    "options": [
+      "cohesive forces exceed adhesive",
+      "angle of contact is obtuse",
+      "surface tension is zero",
+      "adhesive forces exceed cohesive forces"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water in glass."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mercury in a glass capillary",
+    "options": [
+      "rises",
+      "is depressed with a convex meniscus",
+      "stays level",
+      "rises with concave meniscus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Angle of contact obtuse."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Streamline flow occurs when velocity is below the critical velocity.\nStatement II: Reynolds number above about 2000 typically indicates turbulent flow.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Laminar for low Reynolds number."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Raindrops are spherical.\nReason (R): Surface tension tends to minimise surface area.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sphere has least area for a given volume."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are applications of Bernoulli's principle?\n(A) Lift on an aeroplane wing\n(B) Atomiser/sprayer\n(C) Blowing off of roofs in storms\n(D) Venturimeter\n(E) Hydraulic press",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hydraulic press uses Pascal's law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the modulus with the type of strain.\nList I: (A) Young's modulus  (B) Bulk modulus  (C) Shear modulus  (D) Compressibility\nList II: (i) volume strain  (ii) shearing strain  (iii) longitudinal strain  (iv) reciprocal of bulk modulus\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iii, C-ii, D-iv",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iv, B-iii, C-ii, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "Elastic moduli."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heat transfer in a vacuum takes place by",
+    "options": [
+      "radiation",
+      "conduction",
+      "convection",
+      "all three equally"
+    ],
+    "correctIndex": 0,
+    "explanation": "No medium needed."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Land and sea breezes are due to",
+    "options": [
+      "conduction",
+      "radiation only",
+      "evaporation only",
+      "convection currents"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unequal heating of land and water."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Newton's law of cooling is valid for",
+    "options": [
+      "small temperature differences",
+      "large temperature differences",
+      "all temperatures",
+      "only vacuum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rate ∝ (T − T₀)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Specific heat of water is high, so water is used",
+    "options": [
+      "for making ice",
+      "as a fuel",
+      "as a coolant in automobile radiators",
+      "as an insulator"
+    ],
+    "correctIndex": 2,
+    "explanation": "It absorbs large heat with small temperature rise."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stefan–Boltzmann law states that radiant energy emitted per unit area per second by a black body is proportional to",
+    "options": [
+      "T",
+      "T²",
+      "T⁴",
+      "1/T"
+    ],
+    "correctIndex": 2,
+    "explanation": "E = σT⁴."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Good absorbers of heat are good emitters.\nStatement II: A black body absorbs all radiation incident on it.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kirchhoff's law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Metals feel colder than wood at the same temperature.\nReason (R): Metals are good conductors and conduct heat away from the skin faster.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thermal conductivity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these involve latent heat?\n(A) Melting of ice\n(B) Boiling of water\n(C) Condensation of steam\n(D) Sublimation of camphor\n(E) Heating water from 20 °C to 40 °C",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Temperature change involves specific heat, not latent heat."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the law with its statement.\nList I: (A) Stefan's law  (B) Wien's law  (C) Newton's cooling  (D) Kirchhoff's law\nList II: (i) E ∝ T⁴  (ii) rate ∝ temperature difference  (iii) λ_m T = constant  (iv) good absorbers are good emitters\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-i, C-iii, D-ii",
+      "A-i, B-iv, C-iii, D-ii",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-iii, B-ii, C-i, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thermal radiation laws."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The zeroth law of thermodynamics introduces the concept of",
+    "options": [
+      "internal energy",
+      "entropy",
+      "work",
+      "temperature"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thermal equilibrium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an adiabatic expansion, a gas",
+    "options": [
+      "heats up",
+      "cools down",
+      "stays at the same temperature",
+      "absorbs heat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Work is done at the expense of internal energy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For an isochoric process,",
+    "options": [
+      "work done is zero",
+      "heat is zero",
+      "temperature is constant",
+      "pressure is constant"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔV = 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The second law of thermodynamics (Kelvin–Planck) states that",
+    "options": [
+      "no engine can convert all heat into work in a cycle",
+      "energy is conserved",
+      "entropy decreases",
+      "heat flows from cold to hot spontaneously"
+    ],
+    "correctIndex": 0,
+    "explanation": "100% efficiency is impossible."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Slope of an adiabatic curve on a P–V diagram is",
+    "options": [
+      "γ times that of an isothermal at the same point",
+      "equal to the isothermal",
+      "less than isothermal",
+      "zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "dP/dV = −γP/V."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In a cyclic process, change in internal energy is zero.\nStatement II: In a cyclic process, net work done equals net heat absorbed.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "First law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): A Carnot engine has the maximum efficiency between two temperatures.\nReason (R): A Carnot engine works on a reversible cycle.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carnot's theorem."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are state variables?\n(A) Pressure\n(B) Volume\n(C) Temperature\n(D) Internal energy\n(E) Work done",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Work is path dependent."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the process with its condition.\nList I: (A) Isothermal  (B) Isobaric  (C) Isochoric  (D) Adiabatic\nList II: (i) constant volume  (ii) no heat exchange  (iii) constant temperature  (iv) constant pressure\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-iv, D-ii",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iv, B-ii, C-iii, D-i",
+      "A-ii, B-iv, C-iii, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thermodynamic processes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "According to kinetic theory, pressure of a gas is due to",
+    "options": [
+      "weight of the gas",
+      "attraction between molecules",
+      "molecular rotation only",
+      "collisions of molecules with the container walls"
+    ],
+    "correctIndex": 3,
+    "explanation": "P = ⅓ρv²_rms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "At the same temperature, the average kinetic energy per molecule of H₂ and O₂ is",
+    "options": [
+      "the same",
+      "greater for H₂",
+      "greater for O₂",
+      "zero for both"
+    ],
+    "correctIndex": 0,
+    "explanation": "Depends only on T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mean free path of a gas molecule",
+    "options": [
+      "increases with molecular diameter",
+      "increases when the pressure decreases",
+      "is independent of density",
+      "is zero at low pressure"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ ∝ 1/(nd²)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "According to equipartition of energy, each degree of freedom contributes",
+    "options": [
+      "kT",
+      "½kT",
+      "3/2 kT",
+      "2kT"
+    ],
+    "correctIndex": 1,
+    "explanation": "Per molecule."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Real gases behave like ideal gases at high temperature and low pressure.\nStatement II: Ideal gas molecules have significant intermolecular forces.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ideal gas assumes negligible intermolecular forces."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Cp is greater than Cv for a gas.\nReason (R): At constant pressure, part of the heat is used in doing work during expansion.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cp − Cv = R."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are assumptions of kinetic theory of an ideal gas?\n(A) Molecules are point masses\n(B) Collisions are elastic\n(C) No intermolecular forces except during collisions\n(D) Molecules move randomly\n(E) Molecules attract one another strongly",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ideal gas assumptions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the gas type with γ = Cp/Cv.\nList I: (A) Monatomic  (B) Diatomic (rigid)  (C) Non-linear polyatomic (rigid)  (D) Diatomic with vibration\nList II: (i) 9/7  (ii) 7/5  (iii) 4/3  (iv) 5/3\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-i, C-iii, D-ii",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-iv, B-ii, C-iii, D-i",
+      "A-ii, B-iii, C-i, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using equipartition."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In SHM, restoring force is",
+    "options": [
+      "constant",
+      "proportional to velocity",
+      "zero",
+      "proportional to displacement and directed towards the mean position"
+    ],
+    "correctIndex": 3,
+    "explanation": "F = −kx."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In SHM, the phase difference between displacement and velocity is",
+    "options": [
+      "π",
+      "0",
+      "π/2",
+      "2π"
+    ],
+    "correctIndex": 2,
+    "explanation": "Velocity leads displacement by π/2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kinetic energy in SHM is maximum at",
+    "options": [
+      "the mean position",
+      "extreme positions",
+      "halfway point",
+      "all points equally"
+    ],
+    "correctIndex": 0,
+    "explanation": "Speed is maximum at the mean."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The period of a simple pendulum does not depend on",
+    "options": [
+      "its length",
+      "g",
+      "the mass of the bob",
+      "the place where it is used"
+    ],
+    "correctIndex": 2,
+    "explanation": "T = 2π√(L/g)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "When a lift accelerates upward, the period of a pendulum in it",
+    "options": [
+      "decreases",
+      "increases",
+      "stays the same",
+      "becomes infinite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Effective g = g + a."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resonance occurs when",
+    "options": [
+      "damping is maximum",
+      "driving frequency equals natural frequency",
+      "amplitude is zero",
+      "frequency is doubled"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amplitude becomes large."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: All periodic motions are simple harmonic.\nStatement II: All simple harmonic motions are periodic.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Periodic motions need not be sinusoidal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): In damped oscillations, amplitude decreases with time.\nReason (R): Energy is lost due to resistive forces.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "E ∝ A²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are maximum at the mean position in SHM?\n(A) Speed\n(B) Kinetic energy\n(C) Acceleration\n(D) Restoring force\n(E) Potential energy",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "The last three are zero/minimum at the mean."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the quantity with its value at an extreme position in SHM.\nList I: (A) Displacement  (B) Velocity  (C) Magnitude of acceleration  (D) Potential energy\nList II: (i) ±A  (ii) zero  (iii) ½kA² (maximum)  (iv) ω²A\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iii, D-iv",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iv, C-iii, D-ii",
+      "A-iii, B-ii, C-iv, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quantities at the turning points."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sound waves cannot travel through",
+    "options": [
+      "air",
+      "vacuum",
+      "water",
+      "steel"
+    ],
+    "correctIndex": 1,
+    "explanation": "They need a medium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Speed of sound is highest in",
+    "options": [
+      "water",
+      "steel",
+      "air",
+      "vacuum"
+    ],
+    "correctIndex": 1,
+    "explanation": "Solids have high elasticity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Laplace's correction to Newton's formula for sound speed in air assumes",
+    "options": [
+      "isothermal process",
+      "isobaric process",
+      "isochoric process",
+      "adiabatic process"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = √(γP/ρ)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Distance between two consecutive nodes in a stationary wave is",
+    "options": [
+      "λ",
+      "λ/4",
+      "λ/2",
+      "2λ"
+    ],
+    "correctIndex": 2,
+    "explanation": "Node to antinode is λ/4."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An open organ pipe produces",
+    "options": [
+      "only odd harmonics",
+      "only even harmonics",
+      "all harmonics",
+      "no harmonics"
+    ],
+    "correctIndex": 2,
+    "explanation": "Closed pipe produces only odd harmonics."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Beats are produced by superposition of two waves of",
+    "options": [
+      "same frequency",
+      "very different amplitude only",
+      "opposite direction",
+      "slightly different frequencies"
+    ],
+    "correctIndex": 3,
+    "explanation": "Beat frequency = |f₁ − f₂|."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In a closed organ pipe, only odd harmonics are present.\nStatement II: The closed end of a pipe is always a displacement antinode.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Closed end is a displacement node."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Doppler effect is observed for sound and light.\nReason (R): Relative motion between source and observer changes the observed frequency.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Applies to all waves."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are longitudinal waves?\n(A) Sound in air\n(B) Waves in a slinky pushed along its length\n(C) Seismic P-waves\n(D) Waves on a stretched string\n(E) Ripples on water surface (mostly)",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Transverse examples excluded."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the system with its frequency series.\nList I: (A) Open pipe  (B) Closed pipe  (C) String fixed at both ends  (D) Beats\nList II: (i) f, 3f, 5f…  (ii) f, 2f, 3f…  (iii) f, 2f, 3f… with nodes at ends  (iv) |f₁ − f₂|\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iii, D-iv",
+      "A-ii, B-iv, C-iii, D-i",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iii, B-iv, C-ii, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standing waves and beats."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric field inside a charged conductor in electrostatic equilibrium is",
+    "options": [
+      "maximum",
+      "zero",
+      "equal to surface field",
+      "infinite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Charge resides on the surface."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Equipotential surfaces are",
+    "options": [
+      "parallel to field lines",
+      "always spherical",
+      "always planar",
+      "perpendicular to electric field lines"
+    ],
+    "correctIndex": 3,
+    "explanation": "No work is done along them."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric field due to an infinite plane sheet of charge is",
+    "options": [
+      "σ/ε₀",
+      "σ/2ε₀, independent of distance",
+      "inversely proportional to distance",
+      "zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uniform field."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric field on the axial line of a dipole varies with distance r (r ≫ a) as",
+    "options": [
+      "1/r²",
+      "1/r³",
+      "1/r",
+      "r"
+    ],
+    "correctIndex": 1,
+    "explanation": "Same as equatorial dependence, with factor 2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A dielectric placed in a capacitor",
+    "options": [
+      "increases capacitance",
+      "decreases capacitance",
+      "has no effect",
+      "makes C zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "C = Kε₀A/d."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Coulomb's law is valid for point charges.\nStatement II: Charge is quantised.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "q = ne."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): A charged particle placed in a uniform electric field experiences a force.\nReason (R): Force on a charge is F = qE.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Direct definition."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are properties of electric charge?\n(A) Quantisation\n(B) Conservation\n(C) Additivity\n(D) Charge depends on speed\n(E) Charge is a vector",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Charge is a scalar and relativistically invariant."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the configuration with its field.\nList I: (A) Point charge  (B) Infinite line charge  (C) Infinite plane sheet  (D) Inside a charged shell\nList II: (i) σ/(2ε₀)  (ii) kq/r²  (iii) zero  (iv) λ/(2πε₀r)\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iii, D-iv",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-iv, B-ii, C-iii, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gauss's law results."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Drift velocity of electrons is",
+    "options": [
+      "close to speed of light",
+      "zero",
+      "larger than thermal speed",
+      "very small, of the order of mm s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "Current is due to drift."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resistivity of a metal",
+    "options": [
+      "decreases with temperature",
+      "increases with temperature",
+      "is independent of temperature",
+      "is zero always"
+    ],
+    "correctIndex": 1,
+    "explanation": "More collisions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kirchhoff's junction rule is based on",
+    "options": [
+      "conservation of energy",
+      "conservation of charge",
+      "Ohm's law",
+      "Faraday's law"
+    ],
+    "correctIndex": 1,
+    "explanation": "Current in = current out."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A potentiometer is preferred over a voltmeter for measuring emf because",
+    "options": [
+      "it is cheaper",
+      "it is portable",
+      "it has low resistance",
+      "it draws no current at the balance point"
+    ],
+    "correctIndex": 3,
+    "explanation": "Null method."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a meter bridge, end corrections arise because of",
+    "options": [
+      "temperature",
+      "wire thickness only",
+      "galvanometer",
+      "resistance of copper strips and connections at the ends"
+    ],
+    "correctIndex": 3,
+    "explanation": "Interchange method removes them."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ohm's law holds for all conductors at all conditions.\nStatement II: Semiconductors show decrease in resistivity with temperature.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ohm's law fails for many devices."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Bulbs in a house are connected in parallel.\nReason (R): In parallel, each bulb gets the full supply voltage and works independently.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Domestic wiring."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are ohmic?\n(A) Copper wire at constant temperature\n(B) Nichrome wire at constant temperature\n(C) Diode\n(D) Transistor\n(E) Electrolyte with back emf",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Non-ohmic devices excluded."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the device/quantity with use.\nList I: (A) Ammeter  (B) Voltmeter  (C) Potentiometer  (D) Meter bridge\nList II: (i) measure unknown resistance  (ii) compare emfs  (iii) measure p.d. (in parallel)  (iv) measure current (in series)\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-i, D-iv",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-i, B-iv, C-ii, D-iii",
+      "A-iv, B-iii, C-ii, D-i"
+    ],
+    "correctIndex": 3,
+    "explanation": "Instruments."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A charged particle moving parallel to a magnetic field experiences",
+    "options": [
+      "no force",
+      "maximum force",
+      "force along B",
+      "force opposite to velocity"
+    ],
+    "correctIndex": 0,
+    "explanation": "F = qvB sin 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic force on a moving charge",
+    "options": [
+      "always does positive work",
+      "does no work",
+      "changes speed",
+      "is along velocity"
+    ],
+    "correctIndex": 1,
+    "explanation": "Force is perpendicular to velocity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Biot–Savart law gives",
+    "options": [
+      "force between charges",
+      "emf in a coil",
+      "magnetic field due to a current element",
+      "resistance of a wire"
+    ],
+    "correctIndex": 2,
+    "explanation": "dB = (μ₀/4π) I dl × r̂/r²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ampere's circuital law relates",
+    "options": [
+      "flux to charge",
+      "emf to flux",
+      "line integral of B around a closed loop to the current enclosed",
+      "E to charge"
+    ],
+    "correctIndex": 2,
+    "explanation": "∮B·dl = μ₀I."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two parallel wires carrying currents in the same direction",
+    "options": [
+      "repel each other",
+      "attract each other",
+      "do not interact",
+      "rotate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opposite currents repel."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ammeter has",
+    "options": [
+      "high resistance in parallel",
+      "low resistance and is connected in series",
+      "high resistance in series",
+      "zero resistance in parallel"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shunt is used."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: A moving coil galvanometer uses a radial magnetic field.\nStatement II: Radial field makes deflection proportional to current.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Torque independent of coil angle."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): A cyclotron cannot accelerate electrons effectively.\nReason (R): Electrons quickly become relativistic as their mass is very small.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Their period changes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are needed to convert a galvanometer into an ammeter?\n(A) Low-resistance shunt\n(B) Connection in parallel with the galvanometer\n(C) High resistance in series\n(D) Capacitor\n(E) Inductor",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ammeter: shunt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the field with its expression.\nList I: (A) Long straight wire  (B) Centre of circular loop  (C) Inside long solenoid  (D) Inside toroid\nList II: (i) μ₀nI  (ii) μ₀NI/2πr  (iii) μ₀I/2R  (iv) μ₀I/2πr\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-ii, D-iv",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-iii, B-ii, C-iv, D-i"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard results."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic field lines",
+    "options": [
+      "start at N and end at S inside the magnet",
+      "intersect",
+      "are discontinuous",
+      "form closed continuous loops"
+    ],
+    "correctIndex": 3,
+    "explanation": "No magnetic monopoles."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The angle between the geographic and magnetic meridian at a place is",
+    "options": [
+      "dip",
+      "declination",
+      "inclination",
+      "latitude"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dip is angle with horizontal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "At the magnetic equator, angle of dip is",
+    "options": [
+      "0°",
+      "90°",
+      "45°",
+      "180°"
+    ],
+    "correctIndex": 0,
+    "explanation": "At poles, 90°."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Paramagnetic materials have relative permeability",
+    "options": [
+      "slightly greater than 1",
+      "less than 1",
+      "much greater than 1",
+      "equal to zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ferromagnetic: much greater."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Superconductors are",
+    "options": [
+      "ferromagnets",
+      "paramagnets",
+      "perfect diamagnets (Meissner effect)",
+      "non-magnetic always"
+    ],
+    "correctIndex": 2,
+    "explanation": "Expel magnetic field."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Permanent magnets should be made of materials with",
+    "options": [
+      "low coercivity",
+      "low retentivity",
+      "zero hysteresis",
+      "high retentivity and high coercivity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Steel is suitable."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Gauss's law for magnetism states that net magnetic flux through any closed surface is zero.\nStatement II: Isolated magnetic poles exist.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "No monopoles have been found."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Soft iron is used for electromagnet cores.\nReason (R): Soft iron has high permeability and low retentivity.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Easily magnetised and demagnetised."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are diamagnetic?\n(A) Bismuth\n(B) Copper\n(C) Water\n(D) Aluminium\n(E) Iron",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Al is paramagnetic, iron ferromagnetic."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the material with its susceptibility.\nList I: (A) Diamagnetic  (B) Paramagnetic  (C) Ferromagnetic  (D) Superconductor\nList II: (i) large and positive  (ii) −1  (iii) small and positive  (iv) small and negative\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iii, D-iv",
+      "A-ii, B-iv, C-iii, D-i",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-ii, B-iv, C-i, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Magnetic materials."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Eddy currents are used in",
+    "options": [
+      "transformers to increase efficiency",
+      "electromagnetic braking and induction furnaces",
+      "electric bulbs",
+      "resistors"
+    ],
+    "correctIndex": 1,
+    "explanation": "Laminations reduce them in transformers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mutual inductance between two coils depends on",
+    "options": [
+      "the currents only",
+      "the resistance",
+      "geometry, separation, orientation and core material",
+      "the voltage"
+    ],
+    "correctIndex": 2,
+    "explanation": "Not on current."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Induced emf depends on the rate of change of magnetic flux.\nStatement II: A steady magnetic flux through a coil induces a steady emf.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Constant flux induces no emf."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): A magnet falling through a copper tube falls slower than in free fall.\nReason (R): Eddy currents induced in the tube oppose the motion.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lenz's law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these changes induce an emf in a coil?\n(A) Moving a magnet near it\n(B) Changing current in a nearby coil\n(C) Rotating the coil in a magnetic field\n(D) Changing the area of the coil in a field\n(E) Keeping a magnet stationary inside it",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Flux must change."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the quantity with its unit.\nList I: (A) Magnetic flux  (B) Magnetic field  (C) Inductance  (D) Induced emf\nList II: (i) tesla  (ii) henry  (iii) weber  (iv) volt\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-i, D-iv",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iii, B-i, C-ii, D-iv"
+    ],
+    "correctIndex": 3,
+    "explanation": "Units."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a purely inductive AC circuit, current",
+    "options": [
+      "lags voltage by 90°",
+      "leads voltage by 90°",
+      "is in phase with voltage",
+      "lags by 180°"
+    ],
+    "correctIndex": 0,
+    "explanation": "X_L = ωL."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a purely capacitive AC circuit, average power consumed is",
+    "options": [
+      "maximum",
+      "V_rms I_rms",
+      "infinite",
+      "zero"
+    ],
+    "correctIndex": 3,
+    "explanation": "cos 90° = 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wattless current occurs when the phase angle is",
+    "options": [
+      "0°",
+      "45°",
+      "90°",
+      "180°"
+    ],
+    "correctIndex": 2,
+    "explanation": "Power factor zero."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Quality factor of a series LCR circuit is",
+    "options": [
+      "ω₀L/R",
+      "R/ω₀L",
+      "ω₀RC",
+      "LC"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sharpness of resonance."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A transformer works on",
+    "options": [
+      "DC only",
+      "AC only, by mutual induction",
+      "both AC and DC equally",
+      "self-induction only"
+    ],
+    "correctIndex": 1,
+    "explanation": "DC gives no changing flux."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: A capacitor blocks DC and passes AC.\nStatement II: An inductor offers zero reactance to DC.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "X_C → ∞ and X_L → 0 at f = 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Transformer cores are laminated.\nReason (R): Laminations reduce eddy current losses.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thin insulated sheets."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are energy losses in a transformer?\n(A) Copper (I²R) loss\n(B) Eddy current loss\n(C) Hysteresis loss\n(D) Flux leakage\n(E) Increase in frequency of supply",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard losses."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the element with phase relation.\nList I: (A) Resistor  (B) Inductor  (C) Capacitor  (D) LCR at resonance\nList II: (i) V and I in phase  (ii) V and I in phase with Z = R  (iii) I lags V by 90°  (iv) I leads V by 90°\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iii, C-iv, D-ii",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-iii, B-ii, C-iv, D-i",
+      "A-iv, B-i, C-iii, D-ii"
+    ],
+    "correctIndex": 0,
+    "explanation": "AC phase relations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electromagnetic waves were experimentally produced by",
+    "options": [
+      "Maxwell",
+      "Marconi",
+      "Bose",
+      "Hertz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maxwell predicted them."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Displacement current was introduced by",
+    "options": [
+      "Faraday",
+      "Maxwell",
+      "Ampere",
+      "Lenz"
+    ],
+    "correctIndex": 1,
+    "explanation": "i_d = ε₀ dΦ_E/dt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which EM radiation is used for sterilising surgical instruments?",
+    "options": [
+      "Infrared",
+      "Microwaves",
+      "Ultraviolet",
+      "Radio waves"
+    ],
+    "correctIndex": 2,
+    "explanation": "UV kills germs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Infrared radiation is also known as",
+    "options": [
+      "heat waves",
+      "X-rays",
+      "gamma rays",
+      "radio waves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Used in physical therapy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Microwaves are used in",
+    "options": [
+      "X-ray imaging",
+      "sterilisation",
+      "night vision only",
+      "radar and microwave ovens"
+    ],
+    "correctIndex": 3,
+    "explanation": "Frequency ~GHz."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: EM waves are transverse.\nStatement II: EM waves carry energy and momentum.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Radiation pressure."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The ozone layer protects life on Earth.\nReason (R): Ozone absorbs most of the harmful ultraviolet radiation from the sun.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "UV absorption."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these travel at speed c in vacuum?\n(A) Radio waves\n(B) Visible light\n(C) X-rays\n(D) γ-rays\n(E) Ultrasonic sound",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sound is not EM."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the EM radiation with use.\nList I: (A) Radio waves  (B) X-rays  (C) Infrared  (D) UV\nList II: (i) water purification  (ii) remote controls and heat lamps  (iii) communication  (iv) medical imaging\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iv, C-iii, D-i",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-iii, B-iv, C-ii, D-i"
+    ],
+    "correctIndex": 3,
+    "explanation": "Uses of EM spectrum."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A concave mirror is used as a shaving mirror because",
+    "options": [
+      "it forms a diminished image",
+      "it forms an enlarged, erect image when the face is within the focus",
+      "it always forms real images",
+      "it diverges light"
+    ],
+    "correctIndex": 1,
+    "explanation": "Object within F."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rear-view mirrors in vehicles are",
+    "options": [
+      "concave mirrors",
+      "convex mirrors",
+      "plane mirrors",
+      "cylindrical mirrors"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wider field of view."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Twinkling of stars is due to",
+    "options": [
+      "total internal reflection",
+      "atmospheric refraction",
+      "dispersion",
+      "scattering"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fluctuating refractive index."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The blue colour of the sky is due to",
+    "options": [
+      "scattering of light (more for shorter wavelengths)",
+      "dispersion",
+      "refraction",
+      "reflection"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rayleigh scattering ∝ 1/λ⁴."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Optical fibres work on",
+    "options": [
+      "refraction only",
+      "dispersion",
+      "diffraction",
+      "total internal reflection"
+    ],
+    "correctIndex": 3,
+    "explanation": "Core has higher n than cladding."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Myopia is corrected by",
+    "options": [
+      "convex lens",
+      "cylindrical lens",
+      "bifocal convex",
+      "concave lens"
+    ],
+    "correctIndex": 3,
+    "explanation": "Far point is closer."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dispersion of white light by a prism occurs because",
+    "options": [
+      "light speed is same for all colours",
+      "prism reflects light",
+      "of scattering",
+      "refractive index depends on wavelength"
+    ],
+    "correctIndex": 3,
+    "explanation": "Violet deviates most."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Mirage is caused by total internal reflection in hot air layers.\nStatement II: A diamond sparkles due to total internal reflection.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Small critical angle."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The Sun appears reddish at sunrise and sunset.\nReason (R): Light travels a longer path through the atmosphere and blue light is scattered away.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Red reaches the observer."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these use total internal reflection?\n(A) Optical fibres\n(B) Sparkling of diamond\n(C) Mirage\n(D) Totally reflecting prisms in binoculars\n(E) Rainbow formation by dispersion only",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rainbow involves refraction, dispersion and internal reflection, but is not counted here."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the defect with its correction.\nList I: (A) Myopia  (B) Hypermetropia  (C) Astigmatism  (D) Presbyopia\nList II: (i) convex lens  (ii) bifocal lens  (iii) concave lens  (iv) cylindrical lens\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-i, D-iii",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-iv, C-iii, D-i"
+    ],
+    "correctIndex": 1,
+    "explanation": "Eye defects."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Huygens' principle states that every point on a wavefront",
+    "options": [
+      "acts as a source of secondary wavelets",
+      "absorbs light",
+      "is a node",
+      "reflects light"
+    ],
+    "correctIndex": 0,
+    "explanation": "Envelope gives the new wavefront."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For sustained interference, sources must be",
+    "options": [
+      "coherent",
+      "incoherent",
+      "of different frequency",
+      "of very different amplitude"
+    ],
+    "correctIndex": 0,
+    "explanation": "Constant phase difference."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Polarisation proves that light waves are",
+    "options": [
+      "longitudinal",
+      "transverse",
+      "stationary",
+      "sound waves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only transverse waves can be polarised."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Malus's law gives intensity transmitted through an analyser as",
+    "options": [
+      "I₀ cos²θ",
+      "I₀ cos θ",
+      "I₀ sin θ",
+      "I₀/2 always"
+    ],
+    "correctIndex": 0,
+    "explanation": "θ between polariser and analyser."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Diffraction is prominent when the obstacle size is",
+    "options": [
+      "comparable to wavelength",
+      "much larger than wavelength",
+      "zero",
+      "infinite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bending of light around edges."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In YDSE, the central fringe is bright.\nStatement II: Using white light, all fringes in YDSE are white.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only the central fringe is white; others are coloured."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Fringe width in YDSE increases when the screen is moved away from the slits.\nReason (R): Fringe width β = λD/d.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "β ∝ D."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these support the wave nature of light?\n(A) Interference\n(B) Diffraction\n(C) Polarisation\n(D) Photoelectric effect\n(E) Compton effect",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Last two support particle nature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the phenomenon with its example.\nList I: (A) Interference  (B) Diffraction  (C) Polarisation  (D) Scattering\nList II: (i) blue sky  (ii) Polaroid sunglasses reducing glare  (iii) spreading of light around a sharp edge  (iv) colours of a soap film\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iv, C-iii, D-ii",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-iv, B-iii, C-ii, D-i",
+      "A-iii, B-ii, C-i, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wave optics phenomena."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Photoelectric current increases with",
+    "options": [
+      "intensity of light (above threshold)",
+      "wavelength beyond threshold",
+      "decrease in frequency below threshold",
+      "distance of source"
+    ],
+    "correctIndex": 0,
+    "explanation": "More photons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The photoelectric effect is an instantaneous process with time lag of about",
+    "options": [
+      "1 s",
+      "1 minute",
+      "10⁻⁹ s or less",
+      "1 hour"
+    ],
+    "correctIndex": 2,
+    "explanation": "No noticeable delay."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The wave nature of electrons was confirmed by",
+    "options": [
+      "Einstein",
+      "Davisson and Germer",
+      "Millikan",
+      "Hertz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Electron diffraction by nickel crystal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stopping potential depends on",
+    "options": [
+      "intensity only",
+      "area of cathode",
+      "frequency of light and work function",
+      "anode voltage only"
+    ],
+    "correctIndex": 2,
+    "explanation": "eV₀ = hν − φ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Photons carry energy hν and momentum h/λ.\nStatement II: Photons have rest mass.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Photons have zero rest mass."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Electron microscopes have higher resolving power than optical microscopes.\nReason (R): Electrons can have much smaller de Broglie wavelengths than visible light.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Resolution improves with smaller wavelength."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are correct for the photoelectric effect?\n(A) There is a threshold frequency\n(B) KE_max is independent of intensity\n(C) Photocurrent is proportional to intensity\n(D) Emission is instantaneous\n(E) KE_max increases with intensity",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Einstein's explanation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the scientist with the contribution.\nList I: (A) Einstein  (B) de Broglie  (C) Davisson and Germer  (D) Hertz\nList II: (i) first observed photoelectric effect  (ii) electron diffraction  (iii) photoelectric equation  (iv) matter waves\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iii, C-iv, D-ii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-iii, B-iv, C-ii, D-i"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dual nature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Rutherford's experiment, large-angle scattering of a few α-particles showed",
+    "options": [
+      "a small, dense, positively charged nucleus",
+      "uniformly spread positive charge",
+      "electrons in fixed orbits",
+      "neutrons"
+    ],
+    "correctIndex": 0,
+    "explanation": "Most passed undeflected."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bohr's quantisation condition states",
+    "options": [
+      "energy is continuous",
+      "radius is constant",
+      "velocity is quantised as nc",
+      "angular momentum is an integral multiple of h/2π"
+    ],
+    "correctIndex": 3,
+    "explanation": "mvr = nh/2π."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The Lyman series of hydrogen lies in",
+    "options": [
+      "ultraviolet region",
+      "visible region",
+      "infrared",
+      "microwave"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transitions to n = 1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Balmer series lies in",
+    "options": [
+      "ultraviolet",
+      "far infrared",
+      "visible region",
+      "X-ray"
+    ],
+    "correctIndex": 2,
+    "explanation": "Transitions to n = 2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionisation energy of hydrogen atom in ground state is",
+    "options": [
+      "3.4 eV",
+      "10.2 eV",
+      "1.51 eV",
+      "13.6 eV"
+    ],
+    "correctIndex": 3,
+    "explanation": "Energy needed to remove the electron."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Bohr's model explains the stability of atoms.\nStatement II: Bohr's model explains the relative intensities of spectral lines.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "It cannot explain intensities."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Atomic spectra are line spectra.\nReason (R): Electrons make transitions between discrete energy levels.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quantised energy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these series lie in the infrared region?\n(A) Paschen\n(B) Brackett\n(C) Pfund\n(D) Lyman\n(E) Balmer",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lyman UV, Balmer visible."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the series with the final level.\nList I: (A) Lyman  (B) Balmer  (C) Paschen  (D) Brackett\nList II: (i) n = 2  (ii) n = 1  (iii) n = 4  (iv) n = 3\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-iii, B-ii, C-iv, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hydrogen spectral series."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Nuclear forces are",
+    "options": [
+      "long-range",
+      "repulsive only",
+      "electromagnetic",
+      "short-range, strongest attractive forces, charge-independent"
+    ],
+    "correctIndex": 3,
+    "explanation": "They saturate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Binding energy per nucleon is highest for nuclei near",
+    "options": [
+      "A ≈ 238",
+      "A ≈ 56 (iron)",
+      "A ≈ 4",
+      "A ≈ 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Most stable nuclei."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Nuclear fission of a heavy nucleus releases energy because",
+    "options": [
+      "products are heavier",
+      "binding energy per nucleon of products is greater",
+      "mass is created",
+      "charge is lost"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mass defect converts to energy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Nuclear fusion requires very high temperature because",
+    "options": [
+      "neutrons must be slowed",
+      "electrons must be removed only",
+      "nuclei must overcome Coulomb repulsion",
+      "it is endothermic"
+    ],
+    "correctIndex": 2,
+    "explanation": "Thermonuclear reactions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Isotones have the same",
+    "options": [
+      "number of protons",
+      "mass number",
+      "atomic number",
+      "number of neutrons"
+    ],
+    "correctIndex": 3,
+    "explanation": "E.g., ¹⁴C and ¹⁶O both have 8 neutrons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a nuclear reactor, moderators are used to",
+    "options": [
+      "absorb all neutrons",
+      "cool the reactor",
+      "increase neutron speed",
+      "slow down fast neutrons"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water, heavy water, graphite."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Nuclear density is nearly the same for all nuclei.\nStatement II: Nuclear radius is proportional to A^{1/3}.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "ρ is constant ~2.3 × 10¹⁷ kg m⁻³."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Energy is released in fusion of light nuclei.\nReason (R): Binding energy per nucleon increases when light nuclei fuse.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Up to iron."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are conserved in a nuclear reaction?\n(A) Total charge\n(B) Total number of nucleons\n(C) Total energy including rest mass\n(D) Linear momentum\n(E) Total rest mass",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Some mass converts to energy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the reactor component with its function.\nList I: (A) Moderator  (B) Control rods  (C) Coolant  (D) Fuel\nList II: (i) absorb neutrons  (ii) removes heat  (iii) undergoes fission  (iv) slows neutrons\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iv, C-iii, D-ii",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-ii, B-i, C-iii, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nuclear reactor."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an intrinsic semiconductor at room temperature,",
+    "options": [
+      "electrons exceed holes",
+      "holes exceed electrons",
+      "there are no carriers",
+      "number of electrons equals number of holes"
+    ],
+    "correctIndex": 3,
+    "explanation": "nₑ = nₕ = nᵢ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Doping silicon with phosphorus produces",
+    "options": [
+      "p-type semiconductor",
+      "an insulator",
+      "a conductor",
+      "n-type semiconductor"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pentavalent donor."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Doping silicon with boron produces",
+    "options": [
+      "n-type",
+      "intrinsic",
+      "metal",
+      "p-type semiconductor"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trivalent acceptor."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The depletion region in a p-n junction contains",
+    "options": [
+      "free electrons only",
+      "immobile ions",
+      "free holes only",
+      "neutral atoms only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Formed by diffusion of carriers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A Zener diode is used as",
+    "options": [
+      "a rectifier only",
+      "an amplifier",
+      "an oscillator",
+      "a voltage regulator"
+    ],
+    "correctIndex": 3,
+    "explanation": "Works in reverse breakdown."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a reverse-biased p-n junction, the current is",
+    "options": [
+      "very small, due to minority carriers",
+      "large",
+      "zero always",
+      "due to majority carriers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saturation current."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which logic gate gives output 1 only when all inputs are 1?",
+    "options": [
+      "AND",
+      "OR",
+      "NAND",
+      "NOR"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boolean multiplication."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Output of a NOR gate is 1 when",
+    "options": [
+      "any input is 1",
+      "all inputs are 0",
+      "all inputs are 1",
+      "inputs are different"
+    ],
+    "correctIndex": 1,
+    "explanation": "NOT of OR."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The energy gap of germanium is smaller than that of silicon.\nStatement II: Diamond is a semiconductor with a small band gap.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Diamond is an insulator (about 6 eV)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): A p-n junction diode can be used as a rectifier.\nReason (R): It conducts mainly in forward bias and very little in reverse bias.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unidirectional conduction."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are universal or basic logic gates?\n(A) AND\n(B) OR\n(C) NOT\n(D) NAND\n(E) Transistor",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Transistor is a device, not a gate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the gate with its Boolean expression.\nList I: (A) AND  (B) OR  (C) NAND  (D) NOR\nList II: (i) Y = (A·B)′  (ii) Y = A·B  (iii) Y = A + B  (iv) Y = (A + B)′\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iii, C-i, D-iv",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-iii, B-ii, C-i, D-iv"
+    ],
+    "correctIndex": 0,
+    "explanation": "Logic gates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the screw gauge experiment, backlash error is avoided by",
+    "options": [
+      "rotating back and forth",
+      "rotating the screw in one direction only",
+      "using more force",
+      "measuring at two places"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wear in threads causes backlash."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the experiment to find g using a simple pendulum, the graph of L against T² is",
+    "options": [
+      "a straight line through the origin",
+      "a parabola",
+      "a hyperbola",
+      "a circle"
+    ],
+    "correctIndex": 0,
+    "explanation": "L = (g/4π²) T²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Ohm's law verification, the graph of V against I is",
+    "options": [
+      "a parabola",
+      "a hyperbola",
+      "a straight line whose slope gives resistance",
+      "a circle"
+    ],
+    "correctIndex": 2,
+    "explanation": "V = IR."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the experiment to determine the focal length of a concave mirror using u–v method, the graph of 1/v versus 1/u is",
+    "options": [
+      "a parabola",
+      "a hyperbola",
+      "a straight line with negative slope",
+      "a circle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Intercepts give 1/f."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the meter bridge, the null point should be near",
+    "options": [
+      "one end",
+      "outside the wire",
+      "the galvanometer",
+      "the middle of the wire"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reduces error."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: A negative zero error in a vernier is added to the reading.\nStatement II: A positive zero error is added to the reading.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Positive zero error is subtracted."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Resonance tube experiment needs end correction.\nReason (R): The antinode forms slightly above the open end of the tube.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "e ≈ 0.3d."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these reduce random errors?\n(A) Taking several readings\n(B) Averaging the readings\n(C) Correcting zero error\n(D) Using a calibrated instrument\n(E) Improving technique",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Systematic errors need other corrections."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Experimental Skills",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the instrument with its typical least count.\nList I: (A) Vernier calliper  (B) Screw gauge  (C) Metre scale  (D) Stop clock\nList II: (i) 1 mm  (ii) 0.01 mm  (iii) 0.1 mm  (iv) 0.1 s (typical laboratory)\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-i, D-iv",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-iv, B-iii, C-i, D-ii"
+    ],
+    "correctIndex": 0,
+    "explanation": "Least counts."
+  }
+]
