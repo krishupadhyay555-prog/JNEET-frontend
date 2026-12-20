@@ -1,0 +1,1460 @@
+[
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "easy",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Complete the Punnett square for the cross Tt × Tt in pea (T = tall, dominant over t = dwarf). The phenotypic ratio of the offspring is:",
+  "options": [
+   "1 : 1 (tall : dwarf)",
+   "1 : 2 : 1",
+   "3 : 1 (tall : dwarf)",
+   "all tall"
+  ],
+  "correctIndex": 2,
+  "explanation": "Gametes T, t × T, t give {'TT': 1, 'Tt': 2, 'tt': 1} → phenotypes {'tall': 3, 'dwarf': 1}.",
+  "imageUrl": "/diagrams/bank/a73142d03f58.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "From the Punnett square of Tt × Tt shown (T = tall, t = dwarf), what fraction of the offspring are dwarf?",
+  "options": [
+   "1/4",
+   "3/4",
+   "1/8",
+   "1/3"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only tt is dwarf: 1 of 4 boxes = 1/4.",
+  "imageUrl": "/diagrams/bank/525ab049b5a2.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "easy",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Complete the Punnett square for the cross Rr × Rr in pea (R = round seed, dominant over r = wrinkled seed). The phenotypic ratio of the offspring is:",
+  "options": [
+   "3 : 1 (round seed : wrinkled seed)",
+   "1 : 1 (round seed : wrinkled seed)",
+   "1 : 2 : 1",
+   "all round seed"
+  ],
+  "correctIndex": 0,
+  "explanation": "Gametes R, r × R, r give {'RR': 1, 'Rr': 2, 'rr': 1} → phenotypes {'round seed': 3, 'wrinkled seed': 1}.",
+  "imageUrl": "/diagrams/bank/7146ff243cb5.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "From the Punnett square of Rr × Rr shown (R = round seed, r = wrinkled seed), what fraction of the offspring are wrinkled seed?",
+  "options": [
+   "3/4",
+   "1/8",
+   "1/3",
+   "1/4"
+  ],
+  "correctIndex": 3,
+  "explanation": "Only rr is wrinkled seed: 1 of 4 boxes = 1/4.",
+  "imageUrl": "/diagrams/bank/ed531bd3b905.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "easy",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Complete the Punnett square for the cross Yy × Yy in pea (Y = yellow seed, dominant over y = green seed). The phenotypic ratio of the offspring is:",
+  "options": [
+   "1 : 1 (yellow seed : green seed)",
+   "3 : 1 (yellow seed : green seed)",
+   "1 : 2 : 1",
+   "all yellow seed"
+  ],
+  "correctIndex": 1,
+  "explanation": "Gametes Y, y × Y, y give {'YY': 1, 'Yy': 2, 'yy': 1} → phenotypes {'yellow seed': 3, 'green seed': 1}.",
+  "imageUrl": "/diagrams/bank/ab511db19358.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "From the Punnett square of Yy × Yy shown (Y = yellow seed, y = green seed), what fraction of the offspring are green seed?",
+  "options": [
+   "3/4",
+   "1/8",
+   "1/4",
+   "1/3"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only yy is green seed: 1 of 4 boxes = 1/4.",
+  "imageUrl": "/diagrams/bank/9acaa30e9be7.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "easy",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Complete the Punnett square for the cross Pp × Pp in pea (P = violet flower, dominant over p = white flower). The phenotypic ratio of the offspring is:",
+  "options": [
+   "1 : 1 (violet flower : white flower)",
+   "1 : 2 : 1",
+   "3 : 1 (violet flower : white flower)",
+   "all violet flower"
+  ],
+  "correctIndex": 2,
+  "explanation": "Gametes P, p × P, p give {'PP': 1, 'Pp': 2, 'pp': 1} → phenotypes {'violet flower': 3, 'white flower': 1}.",
+  "imageUrl": "/diagrams/bank/b3cce5233d3b.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "From the Punnett square of Pp × Pp shown (P = violet flower, p = white flower), what fraction of the offspring are white flower?",
+  "options": [
+   "3/4",
+   "1/8",
+   "1/4",
+   "1/3"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only pp is white flower: 1 of 4 boxes = 1/4.",
+  "imageUrl": "/diagrams/bank/2f0d298d171d.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "easy",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Complete the Punnett square for the cross Gg × Gg in pea (G = green pod, dominant over g = yellow pod). The phenotypic ratio of the offspring is:",
+  "options": [
+   "1 : 1 (green pod : yellow pod)",
+   "1 : 2 : 1",
+   "all green pod",
+   "3 : 1 (green pod : yellow pod)"
+  ],
+  "correctIndex": 3,
+  "explanation": "Gametes G, g × G, g give {'GG': 1, 'Gg': 2, 'gg': 1} → phenotypes {'green pod': 3, 'yellow pod': 1}.",
+  "imageUrl": "/diagrams/bank/9f5043ae9b3e.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "From the Punnett square of Gg × Gg shown (G = green pod, g = yellow pod), what fraction of the offspring are yellow pod?",
+  "options": [
+   "3/4",
+   "1/8",
+   "1/4",
+   "1/3"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only gg is yellow pod: 1 of 4 boxes = 1/4.",
+  "imageUrl": "/diagrams/bank/b6e1f1582f3c.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "easy",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Complete the Punnett square for the cross Ii × Ii in pea (I = inflated pod, dominant over i = constricted pod). The phenotypic ratio of the offspring is:",
+  "options": [
+   "1 : 1 (inflated pod : constricted pod)",
+   "1 : 2 : 1",
+   "all inflated pod",
+   "3 : 1 (inflated pod : constricted pod)"
+  ],
+  "correctIndex": 3,
+  "explanation": "Gametes I, i × I, i give {'II': 1, 'Ii': 2, 'ii': 1} → phenotypes {'inflated pod': 3, 'constricted pod': 1}.",
+  "imageUrl": "/diagrams/bank/ac54f9c86f39.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "From the Punnett square of Ii × Ii shown (I = inflated pod, i = constricted pod), what fraction of the offspring are constricted pod?",
+  "options": [
+   "1/4",
+   "3/4",
+   "1/8",
+   "1/3"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only ii is constricted pod: 1 of 4 boxes = 1/4.",
+  "imageUrl": "/diagrams/bank/a46c2d7ae765.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "easy",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Complete the Punnett square for the cross Aa × Aa in pea (A = axial flower, dominant over a = terminal flower). The phenotypic ratio of the offspring is:",
+  "options": [
+   "1 : 1 (axial flower : terminal flower)",
+   "3 : 1 (axial flower : terminal flower)",
+   "1 : 2 : 1",
+   "all axial flower"
+  ],
+  "correctIndex": 1,
+  "explanation": "Gametes A, a × A, a give {'AA': 1, 'Aa': 2, 'aa': 1} → phenotypes {'axial flower': 3, 'terminal flower': 1}.",
+  "imageUrl": "/diagrams/bank/3fbbd5a39eaa.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "From the Punnett square of Aa × Aa shown (A = axial flower, a = terminal flower), what fraction of the offspring are terminal flower?",
+  "options": [
+   "3/4",
+   "1/8",
+   "1/4",
+   "1/3"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only aa is terminal flower: 1 of 4 boxes = 1/4.",
+  "imageUrl": "/diagrams/bank/8bae756cce27.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In snapdragon, flower colour shows incomplete dominance (RR red, Rr pink, rr white). For the cross Rr × Rr shown, the phenotypic ratio is:",
+  "options": [
+   "1 : 2 : 1 (red : pink : white)",
+   "3 : 1 (red : white)",
+   "1 : 1 (pink : white)",
+   "1 : 1 (red : pink)"
+  ],
+  "correctIndex": 0,
+  "explanation": "Offspring genotypes {'RR': 1, 'Rr': 2, 'rr': 1}; with incomplete dominance each genotype has its own phenotype → {'red': 1, 'pink': 2, 'white': 1}.",
+  "imageUrl": "/diagrams/bank/a7d9c83e6265.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Using the Punnett square for TtYy × TtYy (T tall > t dwarf; Y yellow > y green; genes assort independently), the fraction of dwarf plants with green seeds is:",
+  "options": [
+   "1/32",
+   "1/16",
+   "9/16",
+   "1/4"
+  ],
+  "correctIndex": 1,
+  "explanation": "Count boxes: 1 of 16 offspring are dwarf plants with green seeds → 1/16.",
+  "imageUrl": "/diagrams/bank/0cdd7dc93add.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Using the Punnett square for TtYy × TtYy (T tall > t dwarf; Y yellow > y green; genes assort independently), the fraction of tall plants with yellow seeds is:",
+  "options": [
+   "9/16",
+   "9/32",
+   "3/16",
+   "1/4"
+  ],
+  "correctIndex": 0,
+  "explanation": "Count boxes: 9 of 16 offspring are tall plants with yellow seeds → 9/16.",
+  "imageUrl": "/diagrams/bank/6b17f8399417.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Using the Punnett square for TtYY × Ttyy (T tall > t dwarf; Y yellow > y green; genes assort independently), the fraction of tall plants with yellow seeds is:",
+  "options": [
+   "3/4",
+   "3/8",
+   "9/16",
+   "1/4"
+  ],
+  "correctIndex": 0,
+  "explanation": "Count boxes: 12 of 16 offspring are tall plants with yellow seeds → 3/4.",
+  "imageUrl": "/diagrams/bank/ae961f03b633.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Principles of Inheritance and Variation",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "Using the Punnett square for TTYy × ttYy (T tall > t dwarf; Y yellow > y green; genes assort independently), the fraction of tall plants with yellow seeds is:",
+  "options": [
+   "3/4",
+   "3/8",
+   "9/16",
+   "1/4"
+  ],
+  "correctIndex": 0,
+  "explanation": "Count boxes: 12 of 16 offspring are tall plants with yellow seeds → 3/4.",
+  "imageUrl": "/diagrams/bank/97b1666d4822.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 1000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "10 J",
+   "0.1 J",
+   "729 J",
+   "1 J"
+  ],
+  "correctIndex": 3,
+  "explanation": "Only about 10% passes to each next level: 1000 × (0.1)^3 = 1 J.",
+  "imageUrl": "/diagrams/bank/dc655314257a.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 2000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "20 J",
+   "0.2 J",
+   "1458 J",
+   "2 J"
+  ],
+  "correctIndex": 3,
+  "explanation": "Only about 10% passes to each next level: 2000 × (0.1)^3 = 2 J.",
+  "imageUrl": "/diagrams/bank/571481b9b78f.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 3000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "30 J",
+   "300 J",
+   "3 J",
+   "2430 J"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only about 10% passes to each next level: 3000 × (0.1)^2 = 30 J.",
+  "imageUrl": "/diagrams/bank/2d149e44e247.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 3000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "30 J",
+   "3 J",
+   "0.3 J",
+   "2187 J"
+  ],
+  "correctIndex": 1,
+  "explanation": "Only about 10% passes to each next level: 3000 × (0.1)^3 = 3 J.",
+  "imageUrl": "/diagrams/bank/2bfc298a4814.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 4000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "40 J",
+   "0.4 J",
+   "4 J",
+   "2916 J"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only about 10% passes to each next level: 4000 × (0.1)^3 = 4 J.",
+  "imageUrl": "/diagrams/bank/1c921ad7ab56.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 5000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "50 J",
+   "5 J",
+   "0.5 J",
+   "3645 J"
+  ],
+  "correctIndex": 1,
+  "explanation": "Only about 10% passes to each next level: 5000 × (0.1)^3 = 5 J.",
+  "imageUrl": "/diagrams/bank/8ff197fa8186.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 8000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "8 J",
+   "80 J",
+   "0.8 J",
+   "5832 J"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only about 10% passes to each next level: 8000 × (0.1)^3 = 8 J.",
+  "imageUrl": "/diagrams/bank/6ffffa1952c6.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 10000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "10 J",
+   "100 J",
+   "1 J",
+   "7290 J"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only about 10% passes to each next level: 10000 × (0.1)^3 = 10 J.",
+  "imageUrl": "/diagrams/bank/5fe3610887e8.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 15000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "150 J",
+   "1500 J",
+   "15 J",
+   "12150 J"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only about 10% passes to each next level: 15000 × (0.1)^2 = 150 J.",
+  "imageUrl": "/diagrams/bank/1981c1f40813.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 15000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "15 J",
+   "150 J",
+   "1.5 J",
+   "10935 J"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only about 10% passes to each next level: 15000 × (0.1)^3 = 15 J.",
+  "imageUrl": "/diagrams/bank/dd4cff48ba8a.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 20000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "2000 J",
+   "20 J",
+   "16200 J",
+   "200 J"
+  ],
+  "correctIndex": 3,
+  "explanation": "Only about 10% passes to each next level: 20000 × (0.1)^2 = 200 J.",
+  "imageUrl": "/diagrams/bank/4fdf3f0969a6.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 20000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "20 J",
+   "200 J",
+   "2 J",
+   "14580 J"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only about 10% passes to each next level: 20000 × (0.1)^3 = 20 J.",
+  "imageUrl": "/diagrams/bank/009b0d645395.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 25000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "2500 J",
+   "25 J",
+   "250 J",
+   "20250 J"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only about 10% passes to each next level: 25000 × (0.1)^2 = 250 J.",
+  "imageUrl": "/diagrams/bank/e7f62a3d2e10.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 25000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "250 J",
+   "2.5 J",
+   "18225 J",
+   "25 J"
+  ],
+  "correctIndex": 3,
+  "explanation": "Only about 10% passes to each next level: 25000 × (0.1)^3 = 25 J.",
+  "imageUrl": "/diagrams/bank/61392bd86fbc.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 40000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "4000 J",
+   "400 J",
+   "40 J",
+   "32400 J"
+  ],
+  "correctIndex": 1,
+  "explanation": "Only about 10% passes to each next level: 40000 × (0.1)^2 = 400 J.",
+  "imageUrl": "/diagrams/bank/a33dadc984a0.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 40000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "40 J",
+   "400 J",
+   "4 J",
+   "29160 J"
+  ],
+  "correctIndex": 0,
+  "explanation": "Only about 10% passes to each next level: 40000 × (0.1)^3 = 40 J.",
+  "imageUrl": "/diagrams/bank/0947cd441db5.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 50000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "5000 J",
+   "50 J",
+   "500 J",
+   "40500 J"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only about 10% passes to each next level: 50000 × (0.1)^2 = 500 J.",
+  "imageUrl": "/diagrams/bank/436cda89d805.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 50000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "500 J",
+   "50 J",
+   "5 J",
+   "36450 J"
+  ],
+  "correctIndex": 1,
+  "explanation": "Only about 10% passes to each next level: 50000 × (0.1)^3 = 50 J.",
+  "imageUrl": "/diagrams/bank/404a8df7de62.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 80000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "8000 J",
+   "80 J",
+   "64800 J",
+   "800 J"
+  ],
+  "correctIndex": 3,
+  "explanation": "Only about 10% passes to each next level: 80000 × (0.1)^2 = 800 J.",
+  "imageUrl": "/diagrams/bank/a0f29b4d4264.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 80000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "800 J",
+   "8 J",
+   "80 J",
+   "58320 J"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only about 10% passes to each next level: 80000 × (0.1)^3 = 80 J.",
+  "imageUrl": "/diagrams/bank/b98167fa1536.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 100000 J. By Lindeman's 10% law, the energy available to secondary consumers is:",
+  "options": [
+   "10000 J",
+   "100 J",
+   "1000 J",
+   "81000 J"
+  ],
+  "correctIndex": 2,
+  "explanation": "Only about 10% passes to each next level: 100000 × (0.1)^2 = 1000 J.",
+  "imageUrl": "/diagrams/bank/bdf12c5b9e8f.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Ecosystem",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "In the energy pyramid shown, producers fix 100000 J. By Lindeman's 10% law, the energy available to tertiary consumers is:",
+  "options": [
+   "1000 J",
+   "100 J",
+   "10 J",
+   "72900 J"
+  ],
+  "correctIndex": 1,
+  "explanation": "Only about 10% passes to each next level: 100000 × (0.1)^3 = 100 J.",
+  "imageUrl": "/diagrams/bank/212738dc1026.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 22, Aa = 255, aa = 722 in a population. The frequency of allele A is:",
+  "options": [
+   "0.851",
+   "0.0224",
+   "0.149",
+   "0.0747"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×22 + 255)/2000 = 0.149.",
+  "imageUrl": "/diagrams/bank/f91239708a5a.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 22, Aa = 255, aa = 722), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.0224",
+   "0.723",
+   "0.254",
+   "0.127"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = 0.149, q = 0.851; heterozygotes = 2pq = 0.254.",
+  "imageUrl": "/diagrams/bank/2676e9d445a5.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 40, Aa = 320, aa = 640 in a population. The frequency of allele A is:",
+  "options": [
+   "0.8",
+   "0.04",
+   "0.2",
+   "0.1"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×40 + 320)/2000 = 0.2.",
+  "imageUrl": "/diagrams/bank/6e7ee0fa467c.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 40, Aa = 320, aa = 640), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.04",
+   "0.32",
+   "0.64",
+   "0.16"
+  ],
+  "correctIndex": 1,
+  "explanation": "p = 0.2, q = 0.8; heterozygotes = 2pq = 0.32.",
+  "imageUrl": "/diagrams/bank/548baf0f5072.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 62, Aa = 375, aa = 562 in a population. The frequency of allele A is:",
+  "options": [
+   "0.249",
+   "0.75",
+   "0.0623",
+   "0.125"
+  ],
+  "correctIndex": 0,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×62 + 375)/2000 = 0.249.",
+  "imageUrl": "/diagrams/bank/779c96b8107c.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 62, Aa = 375, aa = 562), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.0623",
+   "0.374",
+   "0.563",
+   "0.187"
+  ],
+  "correctIndex": 1,
+  "explanation": "p = 0.249, q = 0.75; heterozygotes = 2pq = 0.374.",
+  "imageUrl": "/diagrams/bank/b65da38efd72.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 90, Aa = 420, aa = 490 in a population. The frequency of allele A is:",
+  "options": [
+   "0.7",
+   "0.09",
+   "0.3",
+   "0.15"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×90 + 420)/2000 = 0.3.",
+  "imageUrl": "/diagrams/bank/5749b31bbcba.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 90, Aa = 420, aa = 490), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.09",
+   "0.49",
+   "0.21",
+   "0.42"
+  ],
+  "correctIndex": 3,
+  "explanation": "p = 0.3, q = 0.7; heterozygotes = 2pq = 0.42.",
+  "imageUrl": "/diagrams/bank/857038ea79e6.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 122, Aa = 455, aa = 422 in a population. The frequency of allele A is:",
+  "options": [
+   "0.65",
+   "0.122",
+   "0.349",
+   "0.175"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×122 + 455)/2000 = 0.349.",
+  "imageUrl": "/diagrams/bank/5b3946578862.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 122, Aa = 455, aa = 422), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.122",
+   "0.423",
+   "0.227",
+   "0.455"
+  ],
+  "correctIndex": 3,
+  "explanation": "p = 0.349, q = 0.65; heterozygotes = 2pq = 0.455.",
+  "imageUrl": "/diagrams/bank/a8654fa19fce.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 160, Aa = 480, aa = 360 in a population. The frequency of allele A is:",
+  "options": [
+   "0.6",
+   "0.16",
+   "0.2",
+   "0.4"
+  ],
+  "correctIndex": 3,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×160 + 480)/2000 = 0.4.",
+  "imageUrl": "/diagrams/bank/9a1ebd4ecaaa.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 160, Aa = 480, aa = 360), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.48",
+   "0.16",
+   "0.36",
+   "0.24"
+  ],
+  "correctIndex": 0,
+  "explanation": "p = 0.4, q = 0.6; heterozygotes = 2pq = 0.48.",
+  "imageUrl": "/diagrams/bank/b7b3ce0ea74e.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 202, Aa = 495, aa = 302 in a population. The frequency of allele A is:",
+  "options": [
+   "0.55",
+   "0.45",
+   "0.202",
+   "0.225"
+  ],
+  "correctIndex": 1,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×202 + 495)/2000 = 0.45.",
+  "imageUrl": "/diagrams/bank/235ec3e1dfd9.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 202, Aa = 495, aa = 302), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.202",
+   "0.495",
+   "0.303",
+   "0.247"
+  ],
+  "correctIndex": 1,
+  "explanation": "p = 0.45, q = 0.55; heterozygotes = 2pq = 0.495.",
+  "imageUrl": "/diagrams/bank/5aee610d9d8d.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 302, Aa = 495, aa = 202 in a population. The frequency of allele A is:",
+  "options": [
+   "0.451",
+   "0.549",
+   "0.302",
+   "0.275"
+  ],
+  "correctIndex": 1,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×302 + 495)/2000 = 0.549.",
+  "imageUrl": "/diagrams/bank/b05f517d59a7.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 360, Aa = 480, aa = 160 in a population. The frequency of allele A is:",
+  "options": [
+   "0.4",
+   "0.6",
+   "0.36",
+   "0.3"
+  ],
+  "correctIndex": 1,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×360 + 480)/2000 = 0.6.",
+  "imageUrl": "/diagrams/bank/89e3a62c65e4.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 422, Aa = 455, aa = 122 in a population. The frequency of allele A is:",
+  "options": [
+   "0.649",
+   "0.35",
+   "0.422",
+   "0.325"
+  ],
+  "correctIndex": 0,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×422 + 455)/2000 = 0.649.",
+  "imageUrl": "/diagrams/bank/c8e4ba1d34b9.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 490, Aa = 420, aa = 90 in a population. The frequency of allele A is:",
+  "options": [
+   "0.3",
+   "0.49",
+   "0.7",
+   "0.35"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×490 + 420)/2000 = 0.7.",
+  "imageUrl": "/diagrams/bank/1c2c3bd928d3.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 562, Aa = 375, aa = 62 in a population. The frequency of allele A is:",
+  "options": [
+   "0.251",
+   "0.75",
+   "0.562",
+   "0.375"
+  ],
+  "correctIndex": 1,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×562 + 375)/2000 = 0.75.",
+  "imageUrl": "/diagrams/bank/44276dedf192.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 562, Aa = 375, aa = 62), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.562",
+   "0.0628",
+   "0.375",
+   "0.188"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = 0.75, q = 0.251; heterozygotes = 2pq = 0.375.",
+  "imageUrl": "/diagrams/bank/2d7173408af7.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 640, Aa = 320, aa = 40 in a population. The frequency of allele A is:",
+  "options": [
+   "0.2",
+   "0.64",
+   "0.8",
+   "0.4"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×640 + 320)/2000 = 0.8.",
+  "imageUrl": "/diagrams/bank/6427a157cd74.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 722, Aa = 255, aa = 22 in a population. The frequency of allele A is:",
+  "options": [
+   "0.15",
+   "0.722",
+   "0.425",
+   "0.85"
+  ],
+  "correctIndex": 3,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×722 + 255)/2000 = 0.85.",
+  "imageUrl": "/diagrams/bank/f9d57b56adea.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 722, Aa = 255, aa = 22), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.722",
+   "0.0227",
+   "0.256",
+   "0.128"
+  ],
+  "correctIndex": 2,
+  "explanation": "p = 0.85, q = 0.15; heterozygotes = 2pq = 0.256.",
+  "imageUrl": "/diagrams/bank/4d642aeb5d4d.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "moderate",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The bar chart shows genotype counts AA = 810, Aa = 180, aa = 10 in a population. The frequency of allele A is:",
+  "options": [
+   "0.9",
+   "0.1",
+   "0.81",
+   "0.45"
+  ],
+  "correctIndex": 0,
+  "explanation": "p = (2·AA + Aa)/(2N) = (2×810 + 180)/2000 = 0.9.",
+  "imageUrl": "/diagrams/bank/f11a73bdedee.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Evolution",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "For the population shown (AA = 810, Aa = 180, aa = 10), the expected frequency of heterozygotes under Hardy–Weinberg equilibrium is:",
+  "options": [
+   "0.18",
+   "0.81",
+   "0.01",
+   "0.09"
+  ],
+  "correctIndex": 0,
+  "explanation": "p = 0.9, q = 0.1; heterozygotes = 2pq = 0.18.",
+  "imageUrl": "/diagrams/bank/aa3b6ec46d5b.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 500. When N = 125 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "46.9 per year",
+   "62.5 per year",
+   "250 per year",
+   "23.4 per year"
+  ],
+  "correctIndex": 0,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 125 × (500 − 125)/500 = 46.9.",
+  "imageUrl": "/diagrams/bank/e8d2e5c503fa.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 500. When N = 250 and r = 0.2 per year, the growth rate dN/dt is:",
+  "options": [
+   "50 per year",
+   "100 per year",
+   "12.5 per year",
+   "25 per year"
+  ],
+  "correctIndex": 3,
+  "explanation": "dN/dt = rN(K − N)/K = 0.2 × 250 × (500 − 250)/500 = 25.",
+  "imageUrl": "/diagrams/bank/4d4d5b7e4466.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 500. When N = 250 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "62.5 per year",
+   "125 per year",
+   "250 per year",
+   "31.2 per year"
+  ],
+  "correctIndex": 0,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 250 × (500 − 250)/500 = 62.5.",
+  "imageUrl": "/diagrams/bank/c30ebc5d0d02.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 800. When N = 200 and r = 0.1 per year, the growth rate dN/dt is:",
+  "options": [
+   "20 per year",
+   "15 per year",
+   "80 per year",
+   "7.5 per year"
+  ],
+  "correctIndex": 1,
+  "explanation": "dN/dt = rN(K − N)/K = 0.1 × 200 × (800 − 200)/800 = 15.",
+  "imageUrl": "/diagrams/bank/ca9c950b166c.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 800. When N = 200 and r = 0.2 per year, the growth rate dN/dt is:",
+  "options": [
+   "40 per year",
+   "160 per year",
+   "30 per year",
+   "15 per year"
+  ],
+  "correctIndex": 2,
+  "explanation": "dN/dt = rN(K − N)/K = 0.2 × 200 × (800 − 200)/800 = 30.",
+  "imageUrl": "/diagrams/bank/58b271844559.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 800. When N = 200 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "100 per year",
+   "400 per year",
+   "37.5 per year",
+   "75 per year"
+  ],
+  "correctIndex": 3,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 200 × (800 − 200)/800 = 75.",
+  "imageUrl": "/diagrams/bank/3ccc6e0f8ed0.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 800. When N = 400 and r = 0.1 per year, the growth rate dN/dt is:",
+  "options": [
+   "20 per year",
+   "40 per year",
+   "80 per year",
+   "10 per year"
+  ],
+  "correctIndex": 0,
+  "explanation": "dN/dt = rN(K − N)/K = 0.1 × 400 × (800 − 400)/800 = 20.",
+  "imageUrl": "/diagrams/bank/8302ee9a8b43.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 800. When N = 400 and r = 0.2 per year, the growth rate dN/dt is:",
+  "options": [
+   "80 per year",
+   "160 per year",
+   "20 per year",
+   "40 per year"
+  ],
+  "correctIndex": 3,
+  "explanation": "dN/dt = rN(K − N)/K = 0.2 × 400 × (800 − 400)/800 = 40.",
+  "imageUrl": "/diagrams/bank/dccb92a9e164.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 800. When N = 400 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "200 per year",
+   "100 per year",
+   "400 per year",
+   "50 per year"
+  ],
+  "correctIndex": 1,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 400 × (800 − 400)/800 = 100.",
+  "imageUrl": "/diagrams/bank/6ee84b5762b1.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 1000. When N = 250 and r = 0.2 per year, the growth rate dN/dt is:",
+  "options": [
+   "50 per year",
+   "200 per year",
+   "18.8 per year",
+   "37.5 per year"
+  ],
+  "correctIndex": 3,
+  "explanation": "dN/dt = rN(K − N)/K = 0.2 × 250 × (1000 − 250)/1000 = 37.5.",
+  "imageUrl": "/diagrams/bank/0fbddf79e6a1.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 1000. When N = 250 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "125 per year",
+   "500 per year",
+   "46.9 per year",
+   "93.8 per year"
+  ],
+  "correctIndex": 3,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 250 × (1000 − 250)/1000 = 93.8.",
+  "imageUrl": "/diagrams/bank/bbb4cd1569a7.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 1000. When N = 500 and r = 0.2 per year, the growth rate dN/dt is:",
+  "options": [
+   "100 per year",
+   "50 per year",
+   "200 per year",
+   "25 per year"
+  ],
+  "correctIndex": 1,
+  "explanation": "dN/dt = rN(K − N)/K = 0.2 × 500 × (1000 − 500)/1000 = 50.",
+  "imageUrl": "/diagrams/bank/8dca7511b5bb.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 1000. When N = 500 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "250 per year",
+   "125 per year",
+   "500 per year",
+   "62.5 per year"
+  ],
+  "correctIndex": 1,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 500 × (1000 − 500)/1000 = 125.",
+  "imageUrl": "/diagrams/bank/bc12ffefd537.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 2000. When N = 500 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "250 per year",
+   "1000 per year",
+   "188 per year",
+   "93.8 per year"
+  ],
+  "correctIndex": 2,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 500 × (2000 − 500)/2000 = 188.",
+  "imageUrl": "/diagrams/bank/2c6467424cf4.svg"
+ },
+ {
+  "examMode": "NEET",
+  "subject": "Biology",
+  "chapter": "Organisms and Populations",
+  "difficulty": "tough",
+  "level": "main",
+  "type": "mcq",
+  "questionText": "The curve shows logistic growth with carrying capacity K = 2000. When N = 1000 and r = 0.5 per year, the growth rate dN/dt is:",
+  "options": [
+   "250 per year",
+   "500 per year",
+   "1000 per year",
+   "125 per year"
+  ],
+  "correctIndex": 0,
+  "explanation": "dN/dt = rN(K − N)/K = 0.5 × 1000 × (2000 − 1000)/2000 = 250.",
+  "imageUrl": "/diagrams/bank/513c76cae13a.svg"
+ }
+]
