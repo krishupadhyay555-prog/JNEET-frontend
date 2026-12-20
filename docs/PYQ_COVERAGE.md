@@ -71,3 +71,34 @@ always our own.
 and option order does not match NTA's key, so they cannot carry NTA's answers. The gaps above stay open.
 What works: NTA's own PDF with printed Question IDs, or a candidate response sheet with IDs, whose IDs match
 NTA's final key (Internet Archive copies of jeemain.nta.nic.in / nta.ac.in, collegepravesh-style Drive sheets).
+
+## 19 Dec 2026 — official-only gap sweep
+
+Source of truth for papers: NTA's own **Downloads → Previous Years Question Papers** list
+(`nta.ac.in/downloads/GetList`, exam JEE-Main = 1, NEET = 3) + jeemain.nta.nic.in / neet.nta.nic.in.
+Answers only from NTA's **final** keys. No coaching copies, no reconstructions.
+
+| Exam | Year | Shift | Added | Skipped — why |
+|---|---|---|---|---|
+| NEET (UG) | 2026 | Re-exam 21 Jun, code 50 | ✅ 180 Q (Q26 dropped, Q38 = 2 or 3, as in the final key) | — |
+| NEET (UG) | 2026 | 3 May (codes 11–14) | — | exam cancelled by NTA; no final key |
+| NEET (UG) | 2022 | 17 Jul | — | NTA list has the entry but no file; final key alone is not enough |
+| NEET (UG) | 2018 | 6 May | — | booklets on NTA list (CBSE exam) but no official final key found on NTA/CBSE sites |
+| NEET (UG) | 2013–2017, 2019 | — | — | no official booklet on NTA sites |
+| NEET (UG) | 2023 Manipur, 2024 re-test | — | — | no official booklet |
+| JEE Main | 2021 | 31 Aug S2 | ✅ 90 Q (9 old-syllabus Qs kept, shown as "Not in current syllabus") | — |
+| JEE Main | 2021 | 16 Mar S1 | — | NTA file is a scan; OCR finds only 78 of 90 Question IDs (incomplete) |
+| JEE Main | 2021 | 27 Jul S1 + S2 | — | NTA files have no Question / Option IDs → cannot be matched to the final key |
+| JEE Main | 2021 | 20 Jul S1/S2 | — | only Urdu-medium file on NTA (no English) |
+| JEE Main | 2025 | 4 Apr S1 | — | both NTA files (Jul 2025 + Nov 2026 re-upload) miss the image of Q32 |
+| JEE Main | 2020 | Jan (8, 9 Jan) + 5 Sep S2, 6 Sep S1 | — | papers are on NTA, but NTA's Jan/Sep 2020 final keys are offline (no official copy) |
+| JEE Main | 2023 S1, 2024 27 Jan S2 + 29 Jan S2 | — | — | not on NTA's list |
+| JEE Main | 2019 | all | — | not on NTA's list (archive.org not reachable from the build machine) |
+
+**Note (not changed here):** older papers built before this rule use non-NTA hosts for the file
+(2020 Sep key via careerindia.com copy; 2024 S2 papers via prepp.in; 2025/2026 S1 via candidate
+response sheets). Their Question/Option IDs match NTA's final keys, but they are not NTA-hosted.
+
+New in the tools: `neetscan.layout_text(..., ocr=True, first_page=N)` for booklets typeset as
+outlines (no text layer, no scan): question numbers are read from a thin strip at each column's edge,
+every reading kept, and the numbering must still run 1..count. `neetkey.parse` reads "2, 3".

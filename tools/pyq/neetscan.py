@@ -155,16 +155,79 @@ def _cut_heading(doc, part, first=True):
     return part
 
 
-def layout_text(pdf, expected):
+def _tsv(png, *args):
+    tsv = subprocess.run(["tesseract", png, "-", *args, "tsv"], capture_output=True, text=True).stdout
+    for line in tsv.splitlines()[1:]:
+        c = line.split("\t")
+        if len(c) == 12 and c[11].strip():
+            yield tuple(int(v) for v in c[6:10]), c[11].strip()
+
+
+def _margin_numbers(page, xa, xb, tmp, dpi=300):
+    """Question numbers at a column's left edge: ink blobs in the thin strip [xa, xb] (only the
+    numbers reach into it), each read on its own with Tesseract (digits only, one line)."""
+    H, q = page.rect.height, 72 / dpi
+    a = _gray(page, dpi, clip=pymupdf.Rect(xa, 0, xb, H))
+    rows = np.where((a < 128).any(1))[0]
+    runs, start = [], None
+    for i, r in enumerate(rows):
+        if start is None: start = r
+        if i + 1 == len(rows) or rows[i + 1] - r > 6:
+            runs.append((start, r)); start = None
+    found = []
+    for r0, r1 in runs:
+        if not (12 <= r1 - r0 <= 60):
+            continue
+        cols = np.where((a[r0:r1 + 1] < 128).any(0))[0]
+        x0 = xa + cols[0] * q
+        # every reading from several crop sizes is kept ("94.|904."); layout_text takes the blob
+        # only if the number it expects next is among them, so one misread can't shift anything
+        reads = []
+        for wd, d in ((20, 400), (20, 300), (26, 400), (16, 400), (26, 500)):
+            clip = pymupdf.Rect(x0 - 2, r0 * q - 2, x0 + wd, r1 * q + 2)
+            page.get_pixmap(dpi=d, colorspace=pymupdf.csGRAY, clip=clip).save(tmp)
+            t = "".join(w for _, w in _tsv(tmp, "--psm", "7", "-c", "tessedit_char_whitelist=0123456789."))
+            m = re.fullmatch(r"(\d{1,3})\.*", t)
+            if m and m.group(1) + "." not in reads:
+                reads.append(m.group(1) + ".")
+        if reads:
+            found.append((r0 * q, r1 * q, x0, "|".join(reads)))
+    return found
+
+
+def ocr_words(doc, dpi=200, strips=((0.06, 0.088), (0.502, 0.527))):
+    """Words of a booklet typeset as vector outlines (NEET 2026: no text layer, no page scan),
+    read with Tesseract, as (page, (x0, y0, x1, y1, text)) in PDF points like get_text("words").
+    Question numbers are read separately from a thin strip at each column's left edge (digits
+    only), because full-page OCR drops many bold numbers; other number-only words are ignored."""
+    out, k = [], 72 / dpi
+    num = re.compile(r"\d{1,3}\.?")
+    for pno, page in enumerate(doc):
+        W, H = page.rect.width, page.rect.height
+        with tempfile.NamedTemporaryFile(suffix=".png") as f:
+            page.get_pixmap(dpi=dpi, colorspace=pymupdf.csGRAY).save(f.name)
+            for (x, y, w, h), t in _tsv(f.name, "--psm", "3"):
+                if not num.fullmatch(t):
+                    out.append((pno, (x * k, y * k, (x + w) * k, (y + h) * k, t)))
+            for a, b in strips:
+                for y0, y1, x0, t in _margin_numbers(page, W * a, W * b, f.name):   # t: "94.|904."
+                    out.append((pno, (x0, y0, x0 + 8, y1, t)))
+    return out
+
+
+def layout_text(pdf, expected, ocr=False, first_page=0):
     """Booklets NTA published as typeset PDFs (NEET 2020, 2021): question numbers ("12.") are real
     text at the left edge of each column, so read them from the text layer instead of the scan.
+    ocr=True: the same, with the words read by Tesseract (NEET 2026: text drawn as outlines).
+    first_page: index of the first page with questions (the cover has a numbered instruction list).
     Same output as layout(); the numbering must run 1..expected in order or it is reported."""
     from collections import Counter
     doc = pymupdf.open(pdf)
     num = re.compile(r"\d{1,3}\.")
-    words = [(pno, w) for pno, page in enumerate(doc) for w in page.get_text("words")]
+    words = ocr_words(doc) if ocr else [(pno, w) for pno, page in enumerate(doc) for w in page.get_text("words")]
+    words = [(pno, w) for pno, w in words if pno >= first_page]   # skip the cover / instructions
     W = doc[0].rect.width
-    xs = Counter(round(w[0]) for _, w in words if num.fullmatch(w[4]))
+    xs = Counter(round(w[0]) for _, w in words if any(num.fullmatch(x) for x in w[4].split("|")))
     left = max((x for x in xs if x < W * .2), key=lambda x: xs[x])
     right = max((x for x in xs if W * .4 < x < W * .65), key=lambda x: xs[x])
     columns, idx = [], {}
@@ -186,8 +249,9 @@ def layout_text(pdf, expected):
              and any(p == pno and abs(v[1] - w[1]) < 2 and re.match(r"\(?(Physics|Chemistry|Biology|Botany|Zoology)", v[4]) for p, v in words)]
     starts, n = [], 1
     for pno, w in sorted(words, key=lambda pw: (pw[0], 0 if pw[1][0] < right - 10 else 1, pw[1][1])):
-        side = 0 if abs(w[0] - left) <= 3 else 1 if abs(w[0] - right) <= 3 else None
-        if side is None or w[4] != f"{n}." or (pno, side) not in idx:
+        tol = 6 if ocr else 3   # OCR boxes start at the first ink, a few points off
+        side = 0 if abs(w[0] - left) <= tol else 1 if abs(w[0] - right) <= tol else None
+        if side is None or f"{n}." not in w[4].split("|") or (pno, side) not in idx:
             continue
         starts.append((idx[(pno, side)], w[1] - 3, str(n)))
         n += 1

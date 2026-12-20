@@ -31,7 +31,10 @@ DPI = 200
 
 def export(spec):
     pdf = fetch(spec["paperPdf"])
-    doc, qs, problems = (neetscan.layout_text if spec.get("textLayer") else neetscan.layout)(pdf, spec["count"])
+    if spec.get("ocrWords"):   # typeset as outlines (NEET 2026): numbers read with Tesseract
+        doc, qs, problems = neetscan.layout_text(pdf, spec["count"], ocr=True, first_page=spec.get("firstPage", 0))
+    else:
+        doc, qs, problems = (neetscan.layout_text if spec.get("textLayer") else neetscan.layout)(pdf, spec["count"])
     ok = spec.get("ocrChecked", {})
     problems = [p for p in problems if not (isinstance(p[0], int) and str(p[0]) in ok)]
     if problems:
