@@ -77,8 +77,6 @@ numP(RO, "tough", "A convex lens of focal length 20 cm forms a real image of the
 numP(WO, "tough", "Brewster angle for glass of refractive index √3 is", 60, [30, 45, 90], "tan θ_B = μ.", "°", 2)
 numP(DN, "tough", "Threshold wavelength for a metal of work function 3.1 eV is about", 1240 / 3.1, [1240 * 3.1 / 10, 310, 620], "λ₀ = 1240/φ nm = 400 nm.", " nm")
 numP(AT, "tough", "Kinetic energy of the electron in the ground state of hydrogen is", 13.6, [-13.6, 27.2, 3.4], "KE = −E = 13.6 eV.", " eV")
-_P.append((NU, "tough", "Number of α and β⁻ particles emitted when ²³⁸U (Z = 92) decays to ²⁰⁶Pb (Z = 82) is", "8 α and 6 β⁻", ["6 α and 8 β⁻", "8 α and 8 β⁻", "10 α and 4 β⁻"], "ΔA = 32 → 8α (Z drops by 16 to 76); 6β⁻ raise Z to 82."))
-
 # ── Maths statement pairs (checked) ──
 V(sp.limit(sp.sin(x) / x, x, 0), 1)
 TM(LCD, "lim_{x→0} (sin x)/x = 1.", True, "|x| is differentiable at x = 0.", False, "|x| has a corner at 0.")
@@ -130,4 +128,4 @@ Mx.append((IT, "tough", "Principal value of cos⁻¹(−1/2) is", "2π/3", ["π/
 V(sp.acos(-Rt(1, 2)), 2 * pi / 3)
 Mx.append((TF, "tough", "General solution of tan 2x = 1 is", "x = nπ/2 + π/8", ["x = nπ + π/4", "x = nπ/2 + π/4", "x = nπ + π/8"], "2x = nπ + π/4."))
 addM(Mx)
-addP(_P[-17:])
+addP(_P[-16:])

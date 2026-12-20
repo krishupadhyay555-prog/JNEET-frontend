@@ -207,11 +207,8 @@ num(DN, "tough", "de Broglie wavelength of a proton and an α-particle accelerat
     "λ = h/√(2mqV): ratio = √(m_α q_α / m_p q_p) = √8 ≈ 2.83.", "")
 num(AT, "tough", "Ratio of the longest wavelengths of Lyman and Balmer series of hydrogen is", (1 / 4 - 1 / 9) / (1 - 1 / 4), [4 / 9, 9 / 4, 1 / 4],
     "λ_L/λ_B = (5/36)/(3/4) = 5/27 ≈ 0.185.", "")
-num(NU, "tough", "Half-life of a substance is 20 min. Time for 87.5% decay is", 60, [40, 80, 20 * 0.875], "Three half-lives (1 → ⅛).", " min", 2)
 num(NU, "tough", "Binding energy per nucleon of ⁴He if its mass defect is 0.0304 u (1 u = 931 MeV) is", 0.0304 * 931 / 4, [0.0304 * 931, 0.0304 * 931 / 2, 931 / 4],
     "BE = 28.3 MeV → 7.08 MeV per nucleon.", " MeV")
-num(NU, "tough", "Activity falls from 800 to 100 counts s⁻¹ in 6 h. Decay constant is", math.log(2) / 2, [math.log(8) / 2, 1 / 6, 6 / math.log(2) / 10],
-    "Three half-lives in 6 h → t½ = 2 h → λ = 0.347 h⁻¹.", " h⁻¹")
 num(SE, "tough", "A transistor has current gain β = 100. If base current changes by 20 μA, change in collector current is", 2, [0.2, 20, 5], "ΔI_C = β ΔI_B = 2 mA.", " mA", 2)
 P += [
  (SE, "tough", "In a full-wave rectifier with 50 Hz input, the output ripple frequency is", "100 Hz", ["50 Hz", "25 Hz", "200 Hz"], "Both halves rectified."),

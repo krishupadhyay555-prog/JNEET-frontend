@@ -1536,23 +1536,6 @@
     "difficulty": "tough",
     "level": "main",
     "type": "mcq",
-    "questionText": "Half-life of a substance is 20 min. Time for 87.5% decay is",
-    "options": [
-      "40 min",
-      "60 min",
-      "80 min",
-      "18 min"
-    ],
-    "correctIndex": 1,
-    "explanation": "Three half-lives (1 → ⅛)."
-  },
-  {
-    "examMode": "JEE",
-    "subject": "Physics",
-    "chapter": "Nuclei",
-    "difficulty": "tough",
-    "level": "main",
-    "type": "mcq",
     "questionText": "Binding energy per nucleon of ⁴He if its mass defect is 0.0304 u (1 u = 931 MeV) is",
     "options": [
       "28.3 MeV",
@@ -1562,23 +1545,6 @@
     ],
     "correctIndex": 2,
     "explanation": "BE = 28.3 MeV → 7.08 MeV per nucleon."
-  },
-  {
-    "examMode": "JEE",
-    "subject": "Physics",
-    "chapter": "Nuclei",
-    "difficulty": "tough",
-    "level": "main",
-    "type": "mcq",
-    "questionText": "Activity falls from 800 to 100 counts s⁻¹ in 6 h. Decay constant is",
-    "options": [
-      "0.347 h⁻¹",
-      "1.04 h⁻¹",
-      "0.167 h⁻¹",
-      "0.866 h⁻¹"
-    ],
-    "correctIndex": 0,
-    "explanation": "Three half-lives in 6 h → t½ = 2 h → λ = 0.347 h⁻¹."
   },
   {
     "examMode": "JEE",
@@ -2582,22 +2548,5 @@
     ],
     "correctIndex": 2,
     "explanation": "KE = −E = 13.6 eV."
-  },
-  {
-    "examMode": "JEE",
-    "subject": "Physics",
-    "chapter": "Nuclei",
-    "difficulty": "tough",
-    "level": "main",
-    "type": "mcq",
-    "questionText": "Number of α and β⁻ particles emitted when ²³⁸U (Z = 92) decays to ²⁰⁶Pb (Z = 82) is",
-    "options": [
-      "8 α and 6 β⁻",
-      "6 α and 8 β⁻",
-      "8 α and 8 β⁻",
-      "10 α and 4 β⁻"
-    ],
-    "correctIndex": 0,
-    "explanation": "ΔA = 32 → 8α (Z drops by 16 to 76); 6β⁻ raise Z to 82."
   }
 ]
