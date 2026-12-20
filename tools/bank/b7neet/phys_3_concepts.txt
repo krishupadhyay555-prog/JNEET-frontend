@@ -1,0 +1,284 @@
+// NEET Physics batch 7 — concept, statement, assertion–reason, count and match questions
+## Units and Measurement
+Q m: Which pair has the same dimensions? | Work and torque | Force and pressure | Momentum and energy | Power and work | Both are [ML²T⁻²].
+Q m: Dimensions of gravitational constant G are | [M⁻¹L³T⁻²] | [ML²T⁻²] | [M⁻¹L²T⁻²] | [ML³T⁻²] | F = Gm₁m₂/r².
+Q m: Dimensions of coefficient of viscosity are | [ML⁻¹T⁻¹] | [MLT⁻¹] | [ML⁻²T⁻¹] | [M⁰L⁰T⁰] | F = ηA dv/dx.
+Q m: Which is a dimensionless quantity? | Refractive index | Planck's constant | Gravitational constant | Impulse | Ratio of speeds.
+Q m: Light year is a unit of | distance | time | speed | intensity | Distance travelled by light in one year.
+Q e: 1 parsec is about | 3.08 × 10¹⁶ m | 9.46 × 10¹⁵ m | 1.5 × 10¹¹ m | 3 × 10⁸ m | 1 parsec ≈ 3.26 light years.
+Q m: Systematic errors can be reduced by | improving experimental techniques and instruments | taking more readings | random averaging only | ignoring zero error | Random errors reduce with repeated readings.
+S t: The dimensional method can derive the dependence of a quantity on others. | T | The dimensional method can determine dimensionless constants such as 2π. | F | Constants cannot be found by dimensional analysis.
+A t: Planck's constant has the same dimensions as angular momentum. | T | Both are energy × time. | T | Y | [ML²T⁻¹].
+C t: How many of these are fundamental SI units? | +kelvin | +ampere | +candela | +mole | -newton | Newton is derived.
+M t: Match the quantity with its dimensional formula. | Impulse = [MLT⁻¹] | Pressure = [ML⁻¹T⁻²] | Power = [ML²T⁻³] | Surface tension = [MT⁻²] | Dimensional formulae.
+## Kinematics
+Q m: The area under a velocity–time graph gives | displacement | acceleration | speed | jerk | Slope gives acceleration.
+Q t: For a body moving with uniform velocity, the position–time graph is | a straight line inclined to the time axis | parallel to time axis | parabolic | a circle | Slope = velocity.
+Q m: A projectile has maximum range when projected at | 45° | 30° | 60° | 90° | sin 2θ = 1.
+Q t: For two projection angles θ and (90° − θ) with the same speed, the ranges are | equal | in ratio 2 : 1 | in ratio sin θ : cos θ | zero | sin 2θ = sin (180° − 2θ).
+Q m: In uniform circular motion, | speed is constant but velocity changes | velocity is constant | acceleration is zero | speed changes | Centripetal acceleration acts towards the centre.
+Q t: The path of a projectile in uniform gravity (no drag) is | parabolic | circular | straight | elliptical | y = x tan θ − gx²/(2u² cos² θ).
+S t: Average speed is always greater than or equal to the magnitude of average velocity. | T | Instantaneous speed equals the magnitude of instantaneous velocity. | T | Path length ≥ displacement.
+A t: A body can have zero velocity and non-zero acceleration. | T | At the highest point of vertical motion, velocity is zero but acceleration is g. | T | Y | Classic example.
+C t: How many of these are vector quantities? | +Displacement | +Velocity | +Acceleration | -Speed | -Distance | Speed and distance are scalars.
+M t: Match the graph feature with its meaning. | Slope of x–t = velocity | Slope of v–t = acceleration | Area under v–t = displacement | Area under a–t = change in velocity | Motion graphs.
+## Laws of Motion
+Q m: Inertia of a body depends on its | mass | velocity | shape | colour | Newton's first law.
+Q t: A passenger falls backward when a bus suddenly starts due to | inertia of rest | inertia of motion | friction | gravity | The lower body moves with the bus.
+Q m: The rocket works on the principle of | conservation of linear momentum | conservation of energy only | Pascal's law | Bernoulli's principle | Gases pushed back, rocket moves forward.
+Q m: Rolling friction is generally | smaller than sliding friction | larger than static friction | equal to static friction | infinite | Ball bearings use this.
+Q t: Angle of repose θ relates to static friction coefficient by | μs = tan θ | μs = sin θ | μs = cos θ | μs = cot θ | At the verge of sliding.
+Q t: The apparent weight of a person in a freely falling lift is | zero | mg | 2mg | mg/2 | N = m(g − g).
+S t: Action and reaction forces act on different bodies. | T | Action and reaction forces cancel each other. | F | They act on different bodies, so they do not cancel.
+A t: Banking of roads reduces wear and tear of tyres. | T | The horizontal component of the normal reaction provides part of the centripetal force. | T | Y | Less reliance on friction.
+C t: How many of these are examples of Newton's third law? | +Walking on the ground | +Recoil of a gun | +Rocket propulsion | +Swimming | -A book resting on a table remaining at rest | Rest illustrates the first law / equilibrium.
+M t: Match the situation with the governing principle. | Jerk when a bus starts = inertia of rest | Recoil of gun = momentum conservation | Catching ball by moving hands back = increase time of impact | Banking of roads = centripetal force from normal reaction | Applications of Newton's laws.
+## Work, Energy and Power
+Q t: Work done by centripetal force in uniform circular motion is | zero | positive | negative | maximum | Force is perpendicular to displacement.
+Q m: Work done by friction on a sliding block is | negative | zero | positive | always maximum | Friction opposes motion.
+Q m: The SI unit of power is | watt | joule | newton | horsepower | 1 hp = 746 W.
+Q t: In an elastic one-dimensional collision of equal masses with one at rest, | velocities are exchanged | both stop | both move together | the first rebounds | Classic result.
+Q m: For a conservative force, the work done | is independent of path | depends on path | is always positive | is always zero | Gravity and spring forces are conservative.
+S t: Kinetic energy is always non-negative. | T | Potential energy can be negative. | T | Depends on reference level.
+A t: A body moving in a circle with constant speed has constant kinetic energy. | T | Net work done by the centripetal force is zero. | T | Y | Work–energy theorem.
+C t: How many of these forces are non-conservative? | +Friction | +Air resistance | +Viscous force | -Gravitational force | -Spring force | Dissipative forces.
+M t: Match the quantity with its unit. | Work = joule | Power = watt | Momentum = kg m s⁻¹ | Spring constant = N m⁻¹ | Units.
+## System of Particles and Rotational Motion
+Q m: Moment of inertia depends on | mass distribution about the axis | angular velocity | torque | angular acceleration | Rotational analogue of mass.
+Q t: The centre of mass of a uniform semicircular ring of radius R lies at | 2R/π from the centre on the axis of symmetry | R/2 | 4R/3π | at the centre | For a semicircular disc it is 4R/3π.
+Q m: Angular momentum of a body is conserved when | net external torque is zero | net force is zero | speed is constant | it moves in a straight line | dL/dt = τ.
+Q m: A diver curls his body during a dive to | decrease MI and increase angular speed | increase MI | decrease angular momentum | increase torque | L conserved.
+Q t: For rolling without slipping, the velocity of the point of contact with the ground is | zero | v | 2v | v/2 | Top point moves at 2v.
+Q t: Which reaches the bottom first when released together on the same incline? | Solid sphere | Hollow sphere | Ring | Disc | Least I/(MR²) = 2/5.
+S t: Torque is the rotational analogue of force. | T | Torque has the same unit as work but is a vector. | T | N m for both; torque is a vector.
+A t: It is easier to open a door by pushing at the edge than near the hinges. | T | Torque increases with the perpendicular distance from the axis. | T | Y | τ = rF sin θ.
+C t: How many of these have moment of inertia MR²/2 about the symmetry axis? | +Uniform disc | +Solid cylinder | -Ring | -Solid sphere | -Thin hollow cylinder | Ring and hollow cylinder have MR²; sphere 2MR²/5.
+M t: Match the body (about its symmetry axis) with its MI. | Ring = MR² | Disc = MR²/2 | Solid sphere = 2MR²/5 | Hollow sphere = 2MR²/3 | Standard moments of inertia.
+## Gravitation
+Q m: The value of g is maximum at | the poles | the equator | the centre of Earth | a height of R | Rotation and shape reduce g at equator.
+Q m: Kepler's second law is a consequence of | conservation of angular momentum | conservation of energy | Newton's first law | Hooke's law | Areal velocity is constant.
+Q m: A geostationary satellite has a time period of | 24 hours | 12 hours | 84 minutes | 1 year | Orbit at about 36,000 km above equator.
+Q t: Astronauts in an orbiting spacecraft feel weightless because | they and the spacecraft are in free fall together | g is zero there | there is no air | they are far from Earth | Both accelerate at the same rate.
+Q m: Escape velocity does not depend on | the mass of the projected body | the mass of the planet | the radius of the planet | g of the planet | v_e = √(2GM/R).
+Q m: Total energy of a satellite in a circular orbit is | negative and equal to half the potential energy | positive | zero | equal to its potential energy | E = −GMm/2r.
+S t: Gravitational force is a central force. | T | Gravitational force can be shielded by placing a medium between bodies. | F | Gravity cannot be shielded.
+A t: Orbital speed of a satellite is independent of its mass. | T | v₀ = √(GM/r) does not contain the satellite's mass. | T | Y | Mass cancels.
+C t: How many of these decrease when going to a height above Earth's surface? | +Acceleration due to gravity | +Orbital speed of a satellite at that height | +Weight of a body | -Gravitational potential energy (it increases) | -Time period of a satellite (it increases) | Potential energy and period increase with height.
+M t: Match the quantity with its expression. | Orbital speed near Earth = √(gR) | Escape speed = √(2gR) | Time period near Earth = 2π√(R/g) | g at height h (h ≪ R) = g(1 − 2h/R) | Gravitation formulae.
+## Mechanical Properties of Solids and Fluids
+Q m: Young's modulus of a perfectly rigid body is | infinite | zero | one | negative | No strain for any stress.
+Q t: The material of a wire for a spring balance should have | high Young's modulus with large elastic limit | low elasticity | high plasticity | zero Young's modulus | Steel is preferred over rubber.
+Q t: Bulk modulus of a gas at constant temperature equals | its pressure | its volume | zero | infinite | Isothermal B = P.
+Q m: Poisson's ratio is the ratio of | lateral strain to longitudinal strain | stress to strain | longitudinal to lateral strain | shear to bulk modulus | Theoretical range −1 to 0.5.
+Q m: Pascal's law is used in | hydraulic lift and brakes | aeroplane lift only | barometer only | capillary rise | Pressure transmitted equally.
+Q m: Bernoulli's principle is a statement of | conservation of energy for flowing fluids | conservation of mass | conservation of momentum | Archimedes' principle | P + ½ρv² + ρgh = constant.
+Q e: Viscosity of gases | increases with temperature | decreases with temperature | is independent of temperature | is zero | Liquids' viscosity decreases with temperature.
+Q m: Surface tension of a liquid | decreases with increase in temperature | increases with temperature | is independent of temperature | becomes infinite at boiling | Becomes zero at critical temperature.
+Q m: A liquid rises in a capillary when | adhesive forces exceed cohesive forces | cohesive forces exceed adhesive | angle of contact is obtuse | surface tension is zero | Water in glass.
+Q m: Mercury in a glass capillary | is depressed with a convex meniscus | rises | stays level | rises with concave meniscus | Angle of contact obtuse.
+S t: Streamline flow occurs when velocity is below the critical velocity. | T | Reynolds number above about 2000 typically indicates turbulent flow. | T | Laminar for low Reynolds number.
+A t: Raindrops are spherical. | T | Surface tension tends to minimise surface area. | T | Y | Sphere has least area for a given volume.
+C t: How many of these are applications of Bernoulli's principle? | +Lift on an aeroplane wing | +Atomiser/sprayer | +Blowing off of roofs in storms | +Venturimeter | -Hydraulic press | Hydraulic press uses Pascal's law.
+M t: Match the modulus with the type of strain. | Young's modulus = longitudinal strain | Bulk modulus = volume strain | Shear modulus = shearing strain | Compressibility = reciprocal of bulk modulus | Elastic moduli.
+## Thermal Properties of Matter
+Q m: Water has maximum density at | 4 °C | 0 °C | 100 °C | −4 °C | Anomalous expansion.
+Q m: Heat transfer in a vacuum takes place by | radiation | conduction | convection | all three equally | No medium needed.
+Q m: Land and sea breezes are due to | convection currents | conduction | radiation only | evaporation only | Unequal heating of land and water.
+Q m: Newton's law of cooling is valid for | small temperature differences | large temperature differences | all temperatures | only vacuum | Rate ∝ (T − T₀).
+Q m: Specific heat of water is high, so water is used | as a coolant in automobile radiators | for making ice | as a fuel | as an insulator | It absorbs large heat with small temperature rise.
+Q t: Stefan–Boltzmann law states that radiant energy emitted per unit area per second by a black body is proportional to | T⁴ | T | T² | 1/T | E = σT⁴.
+S t: Good absorbers of heat are good emitters. | T | A black body absorbs all radiation incident on it. | T | Kirchhoff's law.
+A t: Metals feel colder than wood at the same temperature. | T | Metals are good conductors and conduct heat away from the skin faster. | T | Y | Thermal conductivity.
+C t: How many of these involve latent heat? | +Melting of ice | +Boiling of water | +Condensation of steam | +Sublimation of camphor | -Heating water from 20 °C to 40 °C | Temperature change involves specific heat, not latent heat.
+M t: Match the law with its statement. | Stefan's law = E ∝ T⁴ | Wien's law = λ_m T = constant | Newton's cooling = rate ∝ temperature difference | Kirchhoff's law = good absorbers are good emitters | Thermal radiation laws.
+## Thermodynamics
+Q t: The zeroth law of thermodynamics introduces the concept of | temperature | internal energy | entropy | work | Thermal equilibrium.
+Q m: In an isothermal expansion of an ideal gas, | heat absorbed equals work done by the gas | internal energy increases | no work is done | temperature rises | ΔU = 0.
+Q m: In an adiabatic expansion, a gas | cools down | heats up | stays at the same temperature | absorbs heat | Work is done at the expense of internal energy.
+Q m: For an isochoric process, | work done is zero | heat is zero | temperature is constant | pressure is constant | ΔV = 0.
+Q t: The second law of thermodynamics (Kelvin–Planck) states that | no engine can convert all heat into work in a cycle | energy is conserved | entropy decreases | heat flows from cold to hot spontaneously | 100% efficiency is impossible.
+Q m: Slope of an adiabatic curve on a P–V diagram is | γ times that of an isothermal at the same point | equal to the isothermal | less than isothermal | zero | dP/dV = −γP/V.
+S t: In a cyclic process, change in internal energy is zero. | T | In a cyclic process, net work done equals net heat absorbed. | T | First law.
+A t: A Carnot engine has the maximum efficiency between two temperatures. | T | A Carnot engine works on a reversible cycle. | T | Y | Carnot's theorem.
+C t: How many of these are state variables? | +Pressure | +Volume | +Temperature | +Internal energy | -Work done | Work is path dependent.
+M t: Match the process with its condition. | Isothermal = constant temperature | Isobaric = constant pressure | Isochoric = constant volume | Adiabatic = no heat exchange | Thermodynamic processes.
+## Kinetic Theory
+Q t: According to kinetic theory, pressure of a gas is due to | collisions of molecules with the container walls | weight of the gas | attraction between molecules | molecular rotation only | P = ⅓ρv²_rms.
+Q t: At the same temperature, the average kinetic energy per molecule of H₂ and O₂ is | the same | greater for H₂ | greater for O₂ | zero for both | Depends only on T.
+Q m: Mean free path of a gas molecule | increases when the pressure decreases | increases with molecular diameter | is independent of density | is zero at low pressure | λ ∝ 1/(nd²).
+Q t: According to equipartition of energy, each degree of freedom contributes | ½kT | kT | 3/2 kT | 2kT | Per molecule.
+S t: Real gases behave like ideal gases at high temperature and low pressure. | T | Ideal gas molecules have significant intermolecular forces. | F | Ideal gas assumes negligible intermolecular forces.
+A t: Cp is greater than Cv for a gas. | T | At constant pressure, part of the heat is used in doing work during expansion. | T | Y | Cp − Cv = R.
+C t: How many of these are assumptions of kinetic theory of an ideal gas? | +Molecules are point masses | +Collisions are elastic | +No intermolecular forces except during collisions | +Molecules move randomly | -Molecules attract one another strongly | Ideal gas assumptions.
+M t: Match the gas type with γ = Cp/Cv. | Monatomic = 5/3 | Diatomic (rigid) = 7/5 | Non-linear polyatomic (rigid) = 4/3 | Diatomic with vibration = 9/7 | Using equipartition.
+## Oscillations
+Q m: In SHM, restoring force is | proportional to displacement and directed towards the mean position | constant | proportional to velocity | zero | F = −kx.
+Q t: In SHM, the phase difference between displacement and velocity is | π/2 | π | 0 | 2π | Velocity leads displacement by π/2.
+Q m: Kinetic energy in SHM is maximum at | the mean position | extreme positions | halfway point | all points equally | Speed is maximum at the mean.
+Q m: The period of a simple pendulum does not depend on | the mass of the bob | its length | g | the place where it is used | T = 2π√(L/g).
+Q t: When a lift accelerates upward, the period of a pendulum in it | decreases | increases | stays the same | becomes infinite | Effective g = g + a.
+Q e: Resonance occurs when | driving frequency equals natural frequency | damping is maximum | amplitude is zero | frequency is doubled | Amplitude becomes large.
+S t: All periodic motions are simple harmonic. | F | All simple harmonic motions are periodic. | T | Periodic motions need not be sinusoidal.
+A t: In damped oscillations, amplitude decreases with time. | T | Energy is lost due to resistive forces. | T | Y | E ∝ A².
+C t: How many of these are maximum at the mean position in SHM? | +Speed | +Kinetic energy | -Acceleration | -Restoring force | -Potential energy | The last three are zero/minimum at the mean.
+M t: Match the quantity with its value at an extreme position in SHM. | Displacement = ±A | Velocity = zero | Magnitude of acceleration = ω²A | Potential energy = ½kA² (maximum) | Quantities at the turning points.
+## Waves
+Q m: Sound waves cannot travel through | vacuum | air | water | steel | They need a medium.
+Q m: Speed of sound is highest in | steel | water | air | vacuum | Solids have high elasticity.
+Q t: Laplace's correction to Newton's formula for sound speed in air assumes | adiabatic process | isothermal process | isobaric process | isochoric process | v = √(γP/ρ).
+Q t: Distance between two consecutive nodes in a stationary wave is | λ/2 | λ | λ/4 | 2λ | Node to antinode is λ/4.
+Q m: An open organ pipe produces | all harmonics | only odd harmonics | only even harmonics | no harmonics | Closed pipe produces only odd harmonics.
+Q m: Beats are produced by superposition of two waves of | slightly different frequencies | same frequency | very different amplitude only | opposite direction | Beat frequency = |f₁ − f₂|.
+S t: In a closed organ pipe, only odd harmonics are present. | T | The closed end of a pipe is always a displacement antinode. | F | Closed end is a displacement node.
+A t: Doppler effect is observed for sound and light. | T | Relative motion between source and observer changes the observed frequency. | T | Y | Applies to all waves.
+C t: How many of these are longitudinal waves? | +Sound in air | +Waves in a slinky pushed along its length | +Seismic P-waves | -Waves on a stretched string | -Ripples on water surface (mostly) | Transverse examples excluded.
+M t: Match the system with its frequency series. | Open pipe = f, 2f, 3f… | Closed pipe = f, 3f, 5f… | String fixed at both ends = f, 2f, 3f… with nodes at ends | Beats = |f₁ − f₂| | Standing waves and beats.
+## Electrostatics
+Q e: Electric field lines | start on positive charges and end on negative charges | form closed loops | cross each other | are parallel always | They never intersect.
+Q t: Electric field inside a charged conductor in electrostatic equilibrium is | zero | maximum | equal to surface field | infinite | Charge resides on the surface.
+Q m: Equipotential surfaces are | perpendicular to electric field lines | parallel to field lines | always spherical | always planar | No work is done along them.
+Q t: Electric field due to an infinite plane sheet of charge is | σ/2ε₀, independent of distance | σ/ε₀ | inversely proportional to distance | zero | Uniform field.
+Q t: Electric field on the axial line of a dipole varies with distance r (r ≫ a) as | 1/r³ | 1/r² | 1/r | r | Same as equatorial dependence, with factor 2.
+Q m: A dielectric placed in a capacitor | increases capacitance | decreases capacitance | has no effect | makes C zero | C = Kε₀A/d.
+S t: Coulomb's law is valid for point charges. | T | Charge is quantised. | T | q = ne.
+A t: A charged particle placed in a uniform electric field experiences a force. | T | Force on a charge is F = qE. | T | Y | Direct definition.
+C t: How many of these are properties of electric charge? | +Quantisation | +Conservation | +Additivity | -Charge depends on speed | -Charge is a vector | Charge is a scalar and relativistically invariant.
+M t: Match the configuration with its field. | Point charge = kq/r² | Infinite line charge = λ/(2πε₀r) | Infinite plane sheet = σ/(2ε₀) | Inside a charged shell = zero | Gauss's law results.
+## Current Electricity
+Q m: Drift velocity of electrons is | very small, of the order of mm s⁻¹ | close to speed of light | zero | larger than thermal speed | Current is due to drift.
+Q e: Resistivity of a metal | increases with temperature | decreases with temperature | is independent of temperature | is zero always | More collisions.
+Q m: Kirchhoff's junction rule is based on | conservation of charge | conservation of energy | Ohm's law | Faraday's law | Current in = current out.
+Q t: A potentiometer is preferred over a voltmeter for measuring emf because | it draws no current at the balance point | it is cheaper | it is portable | it has low resistance | Null method.
+Q m: In a meter bridge, end corrections arise because of | resistance of copper strips and connections at the ends | temperature | wire thickness only | galvanometer | Interchange method removes them.
+S t: Ohm's law holds for all conductors at all conditions. | F | Semiconductors show decrease in resistivity with temperature. | T | Ohm's law fails for many devices.
+A t: Bulbs in a house are connected in parallel. | T | In parallel, each bulb gets the full supply voltage and works independently. | T | Y | Domestic wiring.
+C t: How many of these are ohmic? | +Copper wire at constant temperature | +Nichrome wire at constant temperature | -Diode | -Transistor | -Electrolyte with back emf | Non-ohmic devices excluded.
+M t: Match the device/quantity with use. | Ammeter = measure current (in series) | Voltmeter = measure p.d. (in parallel) | Potentiometer = compare emfs | Meter bridge = measure unknown resistance | Instruments.
+## Moving Charges and Magnetism
+Q t: A charged particle moving parallel to a magnetic field experiences | no force | maximum force | force along B | force opposite to velocity | F = qvB sin 0.
+Q m: Magnetic force on a moving charge | does no work | always does positive work | changes speed | is along velocity | Force is perpendicular to velocity.
+Q e: Biot–Savart law gives | magnetic field due to a current element | force between charges | emf in a coil | resistance of a wire | dB = (μ₀/4π) I dl × r̂/r².
+Q m: Ampere's circuital law relates | line integral of B around a closed loop to the current enclosed | flux to charge | emf to flux | E to charge | ∮B·dl = μ₀I.
+Q t: Two parallel wires carrying currents in the same direction | attract each other | repel each other | do not interact | rotate | Opposite currents repel.
+Q e: An ammeter has | low resistance and is connected in series | high resistance in parallel | high resistance in series | zero resistance in parallel | Shunt is used.
+S t: A moving coil galvanometer uses a radial magnetic field. | T | Radial field makes deflection proportional to current. | T | Torque independent of coil angle.
+A t: A cyclotron cannot accelerate electrons effectively. | T | Electrons quickly become relativistic as their mass is very small. | T | Y | Their period changes.
+C t: How many of these are needed to convert a galvanometer into an ammeter? | +Low-resistance shunt | +Connection in parallel with the galvanometer | -High resistance in series | -Capacitor | -Inductor | Ammeter: shunt.
+M t: Match the field with its expression. | Long straight wire = μ₀I/2πr | Centre of circular loop = μ₀I/2R | Inside long solenoid = μ₀nI | Inside toroid = μ₀NI/2πr | Standard results.
+## Magnetism and Matter
+Q e: Magnetic field lines | form closed continuous loops | start at N and end at S inside the magnet | intersect | are discontinuous | No magnetic monopoles.
+Q t: The angle between the geographic and magnetic meridian at a place is | declination | dip | inclination | latitude | Dip is angle with horizontal.
+Q m: At the magnetic equator, angle of dip is | 0° | 90° | 45° | 180° | At poles, 90°.
+Q m: Paramagnetic materials have relative permeability | slightly greater than 1 | less than 1 | much greater than 1 | equal to zero | Ferromagnetic: much greater.
+Q e: Superconductors are | perfect diamagnets (Meissner effect) | ferromagnets | paramagnets | non-magnetic always | Expel magnetic field.
+Q m: Permanent magnets should be made of materials with | high retentivity and high coercivity | low coercivity | low retentivity | zero hysteresis | Steel is suitable.
+S t: Gauss's law for magnetism states that net magnetic flux through any closed surface is zero. | T | Isolated magnetic poles exist. | F | No monopoles have been found.
+A t: Soft iron is used for electromagnet cores. | T | Soft iron has high permeability and low retentivity. | T | Y | Easily magnetised and demagnetised.
+C t: How many of these are diamagnetic? | +Bismuth | +Copper | +Water | -Aluminium | -Iron | Al is paramagnetic, iron ferromagnetic.
+M t: Match the material with its susceptibility. | Diamagnetic = small and negative | Paramagnetic = small and positive | Ferromagnetic = large and positive | Superconductor = −1 | Magnetic materials.
+## Electromagnetic Induction
+Q t: Lenz's law is a consequence of the law of conservation of | energy | charge | momentum | mass | Induced current opposes the cause.
+Q m: The SI unit of inductance is | henry | weber | tesla | farad | 1 H = 1 V s A⁻¹.
+Q m: Eddy currents are used in | electromagnetic braking and induction furnaces | transformers to increase efficiency | electric bulbs | resistors | Laminations reduce them in transformers.
+Q m: Mutual inductance between two coils depends on | geometry, separation, orientation and core material | the currents only | the resistance | the voltage | Not on current.
+S t: Induced emf depends on the rate of change of magnetic flux. | T | A steady magnetic flux through a coil induces a steady emf. | F | Constant flux induces no emf.
+A t: A magnet falling through a copper tube falls slower than in free fall. | T | Eddy currents induced in the tube oppose the motion. | T | Y | Lenz's law.
+C t: How many of these changes induce an emf in a coil? | +Moving a magnet near it | +Changing current in a nearby coil | +Rotating the coil in a magnetic field | +Changing the area of the coil in a field | -Keeping a magnet stationary inside it | Flux must change.
+M t: Match the quantity with its unit. | Magnetic flux = weber | Magnetic field = tesla | Inductance = henry | Induced emf = volt | Units.
+## Alternating Current
+Q m: In a purely inductive AC circuit, current | lags voltage by 90° | leads voltage by 90° | is in phase with voltage | lags by 180° | X_L = ωL.
+Q t: In a purely capacitive AC circuit, average power consumed is | zero | maximum | V_rms I_rms | infinite | cos 90° = 0.
+Q m: Wattless current occurs when the phase angle is | 90° | 0° | 45° | 180° | Power factor zero.
+Q m: Quality factor of a series LCR circuit is | ω₀L/R | R/ω₀L | ω₀RC | LC | Sharpness of resonance.
+Q e: A transformer works on | AC only, by mutual induction | DC only | both AC and DC equally | self-induction only | DC gives no changing flux.
+S t: A capacitor blocks DC and passes AC. | T | An inductor offers zero reactance to DC. | T | X_C → ∞ and X_L → 0 at f = 0.
+A t: Transformer cores are laminated. | T | Laminations reduce eddy current losses. | T | Y | Thin insulated sheets.
+C t: How many of these are energy losses in a transformer? | +Copper (I²R) loss | +Eddy current loss | +Hysteresis loss | +Flux leakage | -Increase in frequency of supply | Standard losses.
+M t: Match the element with phase relation. | Resistor = V and I in phase | Inductor = I lags V by 90° | Capacitor = I leads V by 90° | LCR at resonance = V and I in phase with Z = R | AC phase relations.
+## Electromagnetic Waves
+Q t: Electromagnetic waves were experimentally produced by | Hertz | Maxwell | Marconi | Bose | Maxwell predicted them.
+Q m: Displacement current was introduced by | Maxwell | Faraday | Ampere | Lenz | i_d = ε₀ dΦ_E/dt.
+Q t: Which EM radiation is used for sterilising surgical instruments? | Ultraviolet | Infrared | Microwaves | Radio waves | UV kills germs.
+Q m: Infrared radiation is also known as | heat waves | X-rays | gamma rays | radio waves | Used in physical therapy.
+Q e: Microwaves are used in | radar and microwave ovens | X-ray imaging | sterilisation | night vision only | Frequency ~GHz.
+Q m: The correct order of increasing wavelength is | γ-rays < X-rays < UV < visible | visible < UV < X-rays < γ | UV < γ < X < visible | X < γ < visible < UV | Shortest is γ.
+S t: EM waves are transverse. | T | EM waves carry energy and momentum. | T | Radiation pressure.
+A t: The ozone layer protects life on Earth. | T | Ozone absorbs most of the harmful ultraviolet radiation from the sun. | T | Y | UV absorption.
+C t: How many of these travel at speed c in vacuum? | +Radio waves | +Visible light | +X-rays | +γ-rays | -Ultrasonic sound | Sound is not EM.
+M t: Match the EM radiation with use. | Radio waves = communication | X-rays = medical imaging | Infrared = remote controls and heat lamps | UV = water purification | Uses of EM spectrum.
+## Ray Optics and Optical Instruments
+Q t: A concave mirror is used as a shaving mirror because | it forms an enlarged, erect image when the face is within the focus | it forms a diminished image | it always forms real images | it diverges light | Object within F.
+Q m: Rear-view mirrors in vehicles are | convex mirrors | concave mirrors | plane mirrors | cylindrical mirrors | Wider field of view.
+Q m: Twinkling of stars is due to | atmospheric refraction | total internal reflection | dispersion | scattering | Fluctuating refractive index.
+Q m: The blue colour of the sky is due to | scattering of light (more for shorter wavelengths) | dispersion | refraction | reflection | Rayleigh scattering ∝ 1/λ⁴.
+Q m: Optical fibres work on | total internal reflection | refraction only | dispersion | diffraction | Core has higher n than cladding.
+Q m: Myopia is corrected by | concave lens | convex lens | cylindrical lens | bifocal convex | Far point is closer.
+Q m: Dispersion of white light by a prism occurs because | refractive index depends on wavelength | light speed is same for all colours | prism reflects light | of scattering | Violet deviates most.
+S t: Mirage is caused by total internal reflection in hot air layers. | T | A diamond sparkles due to total internal reflection. | T | Small critical angle.
+A t: The Sun appears reddish at sunrise and sunset. | T | Light travels a longer path through the atmosphere and blue light is scattered away. | T | Y | Red reaches the observer.
+C t: How many of these use total internal reflection? | +Optical fibres | +Sparkling of diamond | +Mirage | +Totally reflecting prisms in binoculars | -Rainbow formation by dispersion only | Rainbow involves refraction, dispersion and internal reflection, but is not counted here.
+M t: Match the defect with its correction. | Myopia = concave lens | Hypermetropia = convex lens | Astigmatism = cylindrical lens | Presbyopia = bifocal lens | Eye defects.
+## Wave Optics
+Q t: Huygens' principle states that every point on a wavefront | acts as a source of secondary wavelets | absorbs light | is a node | reflects light | Envelope gives the new wavefront.
+Q m: For sustained interference, sources must be | coherent | incoherent | of different frequency | of very different amplitude | Constant phase difference.
+Q m: Polarisation proves that light waves are | transverse | longitudinal | stationary | sound waves | Only transverse waves can be polarised.
+Q t: Malus's law gives intensity transmitted through an analyser as | I₀ cos²θ | I₀ cos θ | I₀ sin θ | I₀/2 always | θ between polariser and analyser.
+Q m: Diffraction is prominent when the obstacle size is | comparable to wavelength | much larger than wavelength | zero | infinite | Bending of light around edges.
+S t: In YDSE, the central fringe is bright. | T | Using white light, all fringes in YDSE are white. | F | Only the central fringe is white; others are coloured.
+A t: Fringe width in YDSE increases when the screen is moved away from the slits. | T | Fringe width β = λD/d. | T | Y | β ∝ D.
+C t: How many of these support the wave nature of light? | +Interference | +Diffraction | +Polarisation | -Photoelectric effect | -Compton effect | Last two support particle nature.
+M t: Match the phenomenon with its example. | Interference = colours of a soap film | Diffraction = spreading of light around a sharp edge | Polarisation = Polaroid sunglasses reducing glare | Scattering = blue sky | Wave optics phenomena.
+## Dual Nature of Radiation and Matter
+Q t: In the photoelectric effect, the maximum kinetic energy of emitted electrons depends on | frequency of incident light | intensity of light | area of the metal | exposure time | KE_max = hν − φ.
+Q m: Photoelectric current increases with | intensity of light (above threshold) | wavelength beyond threshold | decrease in frequency below threshold | distance of source | More photons.
+Q t: The photoelectric effect is an instantaneous process with time lag of about | 10⁻⁹ s or less | 1 s | 1 minute | 1 hour | No noticeable delay.
+Q m: The wave nature of electrons was confirmed by | Davisson and Germer | Einstein | Millikan | Hertz | Electron diffraction by nickel crystal.
+Q m: Stopping potential depends on | frequency of light and work function | intensity only | area of cathode | anode voltage only | eV₀ = hν − φ.
+S t: Photons carry energy hν and momentum h/λ. | T | Photons have rest mass. | F | Photons have zero rest mass.
+A t: Electron microscopes have higher resolving power than optical microscopes. | T | Electrons can have much smaller de Broglie wavelengths than visible light. | T | Y | Resolution improves with smaller wavelength.
+C t: How many of these are correct for the photoelectric effect? | +There is a threshold frequency | +KE_max is independent of intensity | +Photocurrent is proportional to intensity | +Emission is instantaneous | -KE_max increases with intensity | Einstein's explanation.
+M t: Match the scientist with the contribution. | Einstein = photoelectric equation | de Broglie = matter waves | Davisson and Germer = electron diffraction | Hertz = first observed photoelectric effect | Dual nature.
+## Atoms
+Q t: In Rutherford's experiment, large-angle scattering of a few α-particles showed | a small, dense, positively charged nucleus | uniformly spread positive charge | electrons in fixed orbits | neutrons | Most passed undeflected.
+Q m: Bohr's quantisation condition states | angular momentum is an integral multiple of h/2π | energy is continuous | radius is constant | velocity is quantised as nc | mvr = nh/2π.
+Q m: The Lyman series of hydrogen lies in | ultraviolet region | visible region | infrared | microwave | Transitions to n = 1.
+Q e: Balmer series lies in | visible region | ultraviolet | far infrared | X-ray | Transitions to n = 2.
+Q t: Ionisation energy of hydrogen atom in ground state is | 13.6 eV | 3.4 eV | 10.2 eV | 1.51 eV | Energy needed to remove the electron.
+S t: Bohr's model explains the stability of atoms. | T | Bohr's model explains the relative intensities of spectral lines. | F | It cannot explain intensities.
+A t: Atomic spectra are line spectra. | T | Electrons make transitions between discrete energy levels. | T | Y | Quantised energy.
+C t: How many of these series lie in the infrared region? | +Paschen | +Brackett | +Pfund | -Lyman | -Balmer | Lyman UV, Balmer visible.
+M t: Match the series with the final level. | Lyman = n = 1 | Balmer = n = 2 | Paschen = n = 3 | Brackett = n = 4 | Hydrogen spectral series.
+## Nuclei
+Q e: Nuclear forces are | short-range, strongest attractive forces, charge-independent | long-range | repulsive only | electromagnetic | They saturate.
+Q t: Binding energy per nucleon is highest for nuclei near | A ≈ 56 (iron) | A ≈ 238 | A ≈ 4 | A ≈ 2 | Most stable nuclei.
+Q t: Nuclear fission of a heavy nucleus releases energy because | binding energy per nucleon of products is greater | products are heavier | mass is created | charge is lost | Mass defect converts to energy.
+Q t: Nuclear fusion requires very high temperature because | nuclei must overcome Coulomb repulsion | neutrons must be slowed | electrons must be removed only | it is endothermic | Thermonuclear reactions.
+Q m: Isotones have the same | number of neutrons | number of protons | mass number | atomic number | E.g., ¹⁴C and ¹⁶O both have 8 neutrons.
+Q m: In a nuclear reactor, moderators are used to | slow down fast neutrons | absorb all neutrons | cool the reactor | increase neutron speed | Water, heavy water, graphite.
+S t: Nuclear density is nearly the same for all nuclei. | T | Nuclear radius is proportional to A^{1/3}. | T | ρ is constant ~2.3 × 10¹⁷ kg m⁻³.
+A t: Energy is released in fusion of light nuclei. | T | Binding energy per nucleon increases when light nuclei fuse. | T | Y | Up to iron.
+C t: How many of these are conserved in a nuclear reaction? | +Total charge | +Total number of nucleons | +Total energy including rest mass | +Linear momentum | -Total rest mass | Some mass converts to energy.
+M t: Match the reactor component with its function. | Moderator = slows neutrons | Control rods = absorb neutrons | Coolant = removes heat | Fuel = undergoes fission | Nuclear reactor.
+## Semiconductor Electronics
+Q m: In an intrinsic semiconductor at room temperature, | number of electrons equals number of holes | electrons exceed holes | holes exceed electrons | there are no carriers | nₑ = nₕ = nᵢ.
+Q m: Doping silicon with phosphorus produces | n-type semiconductor | p-type semiconductor | an insulator | a conductor | Pentavalent donor.
+Q m: Doping silicon with boron produces | p-type semiconductor | n-type | intrinsic | metal | Trivalent acceptor.
+Q m: The depletion region in a p-n junction contains | immobile ions | free electrons only | free holes only | neutral atoms only | Formed by diffusion of carriers.
+Q m: A Zener diode is used as | a voltage regulator | a rectifier only | an amplifier | an oscillator | Works in reverse breakdown.
+Q m: In a reverse-biased p-n junction, the current is | very small, due to minority carriers | large | zero always | due to majority carriers | Saturation current.
+Q t: Which logic gate gives output 1 only when all inputs are 1? | AND | OR | NAND | NOR | Boolean multiplication.
+Q m: Output of a NOR gate is 1 when | all inputs are 0 | any input is 1 | all inputs are 1 | inputs are different | NOT of OR.
+S t: The energy gap of germanium is smaller than that of silicon. | T | Diamond is a semiconductor with a small band gap. | F | Diamond is an insulator (about 6 eV).
+A t: A p-n junction diode can be used as a rectifier. | T | It conducts mainly in forward bias and very little in reverse bias. | T | Y | Unidirectional conduction.
+C t: How many of these are universal or basic logic gates? | +AND | +OR | +NOT | +NAND | -Transistor | Transistor is a device, not a gate.
+M t: Match the gate with its Boolean expression. | AND = Y = A·B | OR = Y = A + B | NAND = Y = (A·B)′ | NOR = Y = (A + B)′ | Logic gates.
+## Experimental Skills
+Q t: In the screw gauge experiment, backlash error is avoided by | rotating the screw in one direction only | rotating back and forth | using more force | measuring at two places | Wear in threads causes backlash.
+Q t: In the experiment to find g using a simple pendulum, the graph of L against T² is | a straight line through the origin | a parabola | a hyperbola | a circle | L = (g/4π²) T².
+Q t: In Ohm's law verification, the graph of V against I is | a straight line whose slope gives resistance | a parabola | a hyperbola | a circle | V = IR.
+Q t: In the experiment to determine the focal length of a concave mirror using u–v method, the graph of 1/v versus 1/u is | a straight line with negative slope | a parabola | a hyperbola | a circle | Intercepts give 1/f.
+Q m: In the meter bridge, the null point should be near | the middle of the wire | one end | outside the wire | the galvanometer | Reduces error.
+S t: A negative zero error in a vernier is added to the reading. | T | A positive zero error is added to the reading. | F | Positive zero error is subtracted.
+A t: Resonance tube experiment needs end correction. | T | The antinode forms slightly above the open end of the tube. | T | Y | e ≈ 0.3d.
+C t: How many of these reduce random errors? | +Taking several readings | +Averaging the readings | -Correcting zero error | -Using a calibrated instrument | -Improving technique | Systematic errors need other corrections.
+M t: Match the instrument with its typical least count. | Vernier calliper = 0.1 mm | Screw gauge = 0.01 mm | Metre scale = 1 mm | Stop clock = 0.1 s (typical laboratory) | Least counts.

@@ -1,0 +1,4065 @@
+[
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The colour of transition metal ions arises from",
+    "options": [
+      "s–s transitions",
+      "nuclear transitions",
+      "ionisation",
+      "d–d transitions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Visible light absorption."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Highest melting point in 3d series is shown by",
+    "options": [
+      "Zn",
+      "Cu",
+      "Cr",
+      "Sc"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strong metallic bonding with maximum unpaired electrons near the middle."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "E°(M²⁺/M) for copper is positive, so copper",
+    "options": [
+      "dissolves in dilute HCl readily",
+      "is a strong reducing agent",
+      "reacts with water",
+      "does not liberate H₂ from dilute acids"
+    ],
+    "correctIndex": 3,
+    "explanation": "High ΔₐH and low ΔhydH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Potassium dichromate is prepared from",
+    "options": [
+      "pyrolusite",
+      "haematite",
+      "magnetite",
+      "chromite ore (FeCr₂O₄)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fused with Na₂CO₃ in air."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Potassium permanganate is prepared from",
+    "options": [
+      "chromite",
+      "pyrolusite (MnO₂)",
+      "bauxite",
+      "cinnabar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fused with KOH and oxidant to manganate, then oxidised."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In neutral or faintly alkaline medium, KMnO₄ oxidises iodide to",
+    "options": [
+      "iodine",
+      "iodate",
+      "periodate",
+      "iodide stays"
+    ],
+    "correctIndex": 1,
+    "explanation": "2MnO₄⁻ + H₂O + I⁻ → 2MnO₂ + 2OH⁻ + IO₃⁻."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lanthanoid contraction is due to",
+    "options": [
+      "imperfect shielding of 4f electrons",
+      "perfect shielding",
+      "increase in nuclear charge without new electrons",
+      "s orbitals"
+    ],
+    "correctIndex": 0,
+    "explanation": "Size decreases steadily from La to Lu."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Actinoids show greater range of oxidation states than lanthanoids because",
+    "options": [
+      "5f are inner",
+      "they are smaller",
+      "they lack electrons",
+      "5f, 6d and 7s levels are comparable in energy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Actinoids are radioactive."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Interstitial compounds",
+    "options": [
+      "are ionic",
+      "are formed when small atoms like H, C, N are trapped inside metal lattices",
+      "are gases",
+      "have low melting points"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hard, high melting."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Zinc is not regarded as a transition element.\nStatement II: Zinc has completely filled d orbitals in its ground state and common oxidation state.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hence it shows no typical transition properties."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Cr²⁺ is a reducing agent.\nStatement II: Mn³⁺ is a reducing agent.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mn³⁺ is an oxidising agent."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Transition metals form alloys easily.\nReason (R): Atomic sizes of transition metals are similar.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Atoms can replace each other in the lattice."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these ions are colourless?\n(A) Sc³⁺\n(B) Ti⁴⁺\n(C) Zn²⁺\n(D) Cu⁺\n(E) Cu²⁺",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "d⁰ and d¹⁰ ions are colourless."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the ion with its spin-only magnetic moment.\nList I: (A) Sc³⁺  (B) Ti³⁺  (C) Cr³⁺  (D) Mn²⁺\nList II: (i) 5.92 BM  (ii) 0 BM  (iii) 3.87 BM  (iv) 1.73 BM\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iii, D-iv",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-ii, B-iv, C-iii, D-i",
+      "A-iv, B-iii, C-i, D-ii"
+    ],
+    "correctIndex": 2,
+    "explanation": "√(n(n+2))."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In [Co(NH₃)₆]Cl₃, the coordination number and oxidation state of Co are",
+    "options": [
+      "3 and +6",
+      "6 and +6",
+      "9 and +3",
+      "6 and +3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Six NH₃ ligands; three Cl⁻ counter ions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of ions given by [Co(NH₃)₅Cl]Cl₂ in water is",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "[Co(NH₃)₅Cl]²⁺ + 2Cl⁻."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ambidentate ligand is",
+    "options": [
+      "NH₃",
+      "H₂O",
+      "NO₂⁻",
+      "en"
+    ],
+    "correctIndex": 2,
+    "explanation": "Binds through N or O; SCN⁻ also."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "IUPAC name of K₄[Fe(CN)₆] is",
+    "options": [
+      "potassium hexacyanoiron(II)",
+      "potassium hexacyanidoferrate(II)",
+      "potassium ferrocyanide(III)",
+      "hexacyanidoferrate(III) potassium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Anionic complex ends with -ate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "[Fe(H₂O)₆]²⁺ and [Fe(CN)₆]⁴⁻ differ in",
+    "options": [
+      "number of unpaired electrons (4 and 0)",
+      "oxidation state of iron",
+      "coordination number",
+      "geometry"
+    ],
+    "correctIndex": 0,
+    "explanation": "H₂O weak field; CN⁻ strong field."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Facial and meridional isomers are possible for",
+    "options": [
+      "[Co(NH₃)₃(NO₂)₃]",
+      "[Co(NH₃)₆]³⁺",
+      "[Co(NH₃)₅Cl]²⁺",
+      "[PtCl₄]²⁻"
+    ],
+    "correctIndex": 0,
+    "explanation": "MA₃B₃ octahedral."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionisation isomers are",
+    "options": [
+      "[Co(NH₃)₅NO₂]²⁺ and [Co(NH₃)₅ONO]²⁺",
+      "cis and trans [Pt(NH₃)₂Cl₂]",
+      "[Co(NH₃)₅SO₄]Br and [Co(NH₃)₅Br]SO₄",
+      "[Co(NH₃)₆][Cr(CN)₆] and [Cr(NH₃)₆][Co(CN)₆]"
+    ],
+    "correctIndex": 2,
+    "explanation": "Exchange of ligand and counter ion."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In octahedral crystal field, the d orbitals split into",
+    "options": [
+      "eg lower and t₂g higher",
+      "t₂g (lower) and eg (higher)",
+      "three levels",
+      "no splitting"
+    ],
+    "correctIndex": 1,
+    "explanation": "Δₒ is the splitting."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "When Δₒ < P (pairing energy), the d⁴ configuration is",
+    "options": [
+      "t₂g⁴ eg⁰",
+      "t₂g² eg²",
+      "t₂g³ eg¹ (high spin)",
+      "t₂g¹ eg³"
+    ],
+    "correctIndex": 2,
+    "explanation": "Weak-field ligands."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "[Ti(H₂O)₆]³⁺ is violet due to",
+    "options": [
+      "charge transfer",
+      "d–d transition of a single electron absorbing yellow-green light",
+      "no absorption",
+      "f–f transition"
+    ],
+    "correctIndex": 1,
+    "explanation": "Complementary colour is violet."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Geometry of [Ni(CO)₄] is",
+    "options": [
+      "square planar",
+      "octahedral",
+      "trigonal bipyramidal",
+      "tetrahedral"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ni(0), sp³."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hybridisation of Co in [CoF₆]³⁻ is",
+    "options": [
+      "sp³d² (outer orbital)",
+      "d²sp³",
+      "dsp²",
+      "sp³"
+    ],
+    "correctIndex": 0,
+    "explanation": "F⁻ is weak field."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cisplatin used in cancer treatment is",
+    "options": [
+      "cis-[PtCl₂(NH₃)₂]",
+      "trans-[PtCl₂(NH₃)₂]",
+      "[Pt(NH₃)₄]²⁺",
+      "[PtCl₄]²⁻"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inhibits tumour growth."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Chlorophyll and haemoglobin contain respectively",
+    "options": [
+      "Fe and Mg",
+      "Co and Fe",
+      "Mg and Fe",
+      "Mg and Co"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vitamin B₁₂ contains Co."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Werner's theory distinguishes primary (ionisable) and secondary (non-ionisable) valences.\nStatement II: Secondary valency corresponds to the coordination number.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Werner's postulates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Tetrahedral complexes show geometrical isomerism.\nStatement II: Square planar complexes of type MA₂B₂ show geometrical isomerism.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "All positions in a tetrahedron are adjacent."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): [Ni(CN)₄]²⁻ is diamagnetic.\nReason (R): CN⁻ is a strong-field ligand that pairs the d electrons in dsp² hybridisation.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Square planar."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these ligands are stronger field than H₂O?\n(A) NH₃\n(B) en\n(C) CN⁻\n(D) CO\n(E) F⁻",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spectrochemical series."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the complex with its magnetic behaviour.\nList I: (A) [Fe(CN)₆]⁴⁻  (B) [Fe(CN)₆]³⁻  (C) [CoF₆]³⁻  (D) [MnCl₄]²⁻\nList II: (i) one unpaired electron  (ii) five unpaired electrons  (iii) diamagnetic  (iv) four unpaired electrons\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iv, C-iii, D-ii",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-i, B-ii, C-iii, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Crystal field configurations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the Lassaigne test, sulphur is detected by a violet colour with",
+    "options": [
+      "FeCl₃",
+      "sodium nitroprusside",
+      "lead acetate only",
+      "AgNO₃"
+    ],
+    "correctIndex": 1,
+    "explanation": "[Fe(CN)₅NOS]⁴⁻."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The flame colour of strontium salts is",
+    "options": [
+      "apple green",
+      "brick red",
+      "golden yellow",
+      "crimson red"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ca brick red; Ba apple green; Na yellow."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Group reagent for group IV cations is",
+    "options": [
+      "dil. HCl",
+      "H₂S in acidic medium",
+      "H₂S in presence of NH₄OH",
+      "(NH₄)₂CO₃"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zn²⁺, Mn²⁺, Ni²⁺, Co²⁺."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A white precipitate soluble in excess NaOH is given by",
+    "options": [
+      "Fe³⁺",
+      "Cu²⁺",
+      "Zn²⁺",
+      "Ni²⁺"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zn(OH)₂ is amphoteric."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The yellow precipitate with AgNO₃ insoluble in NH₄OH indicates",
+    "options": [
+      "Cl⁻",
+      "Br⁻ (pale yellow, partly soluble)",
+      "I⁻",
+      "NO₃⁻"
+    ],
+    "correctIndex": 2,
+    "explanation": "AgI is insoluble in ammonia."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In acid–base titration of a weak acid with a strong base, the suitable indicator is",
+    "options": [
+      "phenolphthalein",
+      "methyl orange",
+      "starch",
+      "KMnO₄"
+    ],
+    "correctIndex": 0,
+    "explanation": "End point lies in the basic range."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mohr's salt is",
+    "options": [
+      "FeSO₄·(NH₄)₂SO₄·6H₂O",
+      "CuSO₄·5H₂O",
+      "K₂SO₄·Al₂(SO₄)₃·24H₂O",
+      "ZnSO₄·7H₂O"
+    ],
+    "correctIndex": 0,
+    "explanation": "Used as primary standard in KMnO₄ titrations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dimethylglyoxime gives a red precipitate with",
+    "options": [
+      "Co²⁺",
+      "Zn²⁺",
+      "Ni²⁺",
+      "Mn²⁺"
+    ],
+    "correctIndex": 2,
+    "explanation": "In ammoniacal medium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these anions are detected with dilute H₂SO₄?\n(A) CO₃²⁻\n(B) S²⁻\n(C) SO₃²⁻\n(D) NO₂⁻\n(E) Cl⁻",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cl⁻ needs conc. H₂SO₄."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Practical Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the ion with its confirmatory colour.\nList I: (A) Fe³⁺  (B) Cu²⁺  (C) Ni²⁺  (D) NH₄⁺\nList II: (i) red with dimethylglyoxime  (ii) chocolate brown with K₄[Fe(CN)₆]  (iii) brown with Nessler's reagent  (iv) blood red with KSCN\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-iv, B-ii, C-i, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Salt analysis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The IUPAC name of CH₃–CH(CH₃)–CH₂–CH₂–OH is",
+    "options": [
+      "2-methylbutan-4-ol",
+      "isopentanol-1",
+      "3-methylbutan-1-ol",
+      "3-methylbutan-4-ol"
+    ],
+    "correctIndex": 2,
+    "explanation": "Number from the end nearer to –OH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The IUPAC name of CH₂=CH–CH₂–Cl is",
+    "options": [
+      "1-chloroprop-2-ene",
+      "allyl chloride-1",
+      "3-chloropropene-2",
+      "3-chloroprop-1-ene"
+    ],
+    "correctIndex": 3,
+    "explanation": "Double bond gets lower locant."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The IUPAC name of CH₃COCH₂COOH is",
+    "options": [
+      "2-oxobutanoic acid",
+      "3-oxobutanoic acid",
+      "3-ketobutanal",
+      "butan-3-one-1-oic acid"
+    ],
+    "correctIndex": 1,
+    "explanation": "–COOH is the principal group."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of σ bonds in benzene is",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "15"
+    ],
+    "correctIndex": 2,
+    "explanation": "6 C–C + 6 C–H."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which shows functional group isomerism?",
+    "options": [
+      "butane and isobutane",
+      "but-1-ene and but-2-ene",
+      "cis- and trans-but-2-ene",
+      "C₂H₅OH and CH₃OCH₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alcohol and ether."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pentan-2-one and pentan-3-one are",
+    "options": [
+      "functional isomers",
+      "position isomers",
+      "metamers only",
+      "chain isomers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Position of the carbonyl differs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Metamerism is shown by",
+    "options": [
+      "diethyl ether and methyl propyl ether",
+      "ethanol and dimethyl ether",
+      "propanal and propanone",
+      "butane and isobutane"
+    ],
+    "correctIndex": 0,
+    "explanation": "Different alkyl groups on either side of the functional group."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which free radical is most stable?",
+    "options": [
+      "(CH₃)₃C•",
+      "CH₃•",
+      "CH₃CH₂•",
+      "(CH₃)₂CH•"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hyperconjugation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The electromeric effect is",
+    "options": [
+      "a permanent effect",
+      "a temporary effect in the presence of an attacking reagent",
+      "displacement of σ electrons",
+      "the same as hyperconjugation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Complete transfer of π electrons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hyperconjugation involves delocalisation of",
+    "options": [
+      "lone pairs only",
+      "π electrons only",
+      "σ electrons of C–H bond with an adjacent π system or empty p orbital",
+      "d electrons"
+    ],
+    "correctIndex": 2,
+    "explanation": "No-bond resonance."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is an electrophile?",
+    "options": [
+      "NH₃",
+      "OH⁻",
+      "NO₂⁺",
+      "CN⁻"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electron-deficient species."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is a nucleophile?",
+    "options": [
+      "H₂O",
+      "BF₃",
+      "AlCl₃",
+      "CH₃⁺"
+    ],
+    "correctIndex": 0,
+    "explanation": "Has lone pairs to donate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which order of acidity is correct?",
+    "options": [
+      "C₂H₅COOH > CH₃COOH > HCOOH",
+      "HCOOH > CH₃COOH > C₂H₅COOH",
+      "CH₃COOH > HCOOH > C₂H₅COOH",
+      "all equal"
+    ],
+    "correctIndex": 1,
+    "explanation": "+I effect of alkyl groups reduces acidity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Duma's method, nitrogen in an organic compound is estimated as",
+    "options": [
+      "NH₃",
+      "N₂ gas",
+      "NO₂",
+      "nitrate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kjeldahl's method estimates it as NH₃."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kjeldahl's method is not applicable to compounds containing nitrogen in",
+    "options": [
+      "nitro groups, azo groups and pyridine ring",
+      "amines",
+      "amides",
+      "amino acids"
+    ],
+    "correctIndex": 0,
+    "explanation": "N in these is not converted to ammonium sulphate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the Carius method, halogen is estimated as",
+    "options": [
+      "silver halide",
+      "sodium halide",
+      "HX gas",
+      "halogen gas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heated with fuming HNO₃ and AgNO₃."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Chromatography in which the stationary phase is a liquid on an inert support and mobile phase is a liquid is",
+    "options": [
+      "adsorption chromatography",
+      "partition chromatography",
+      "column chromatography only on alumina",
+      "TLC only on silica"
+    ],
+    "correctIndex": 1,
+    "explanation": "Paper chromatography is a partition type."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rf value in chromatography is",
+    "options": [
+      "distance moved by solvent ÷ substance",
+      "mass ratio",
+      "distance moved by substance ÷ distance moved by solvent front",
+      "always greater than 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rf ≤ 1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A mixture of glycerol and spent-lye in soap industry is separated by",
+    "options": [
+      "distillation under reduced pressure",
+      "simple distillation",
+      "steam distillation",
+      "sublimation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Glycerol decomposes at its boiling point."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aniline is purified by",
+    "options": [
+      "steam distillation",
+      "sublimation",
+      "crystallisation",
+      "simple distillation at 1 atm"
+    ],
+    "correctIndex": 0,
+    "explanation": "It is steam volatile and immiscible with water."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Camphor, naphthalene and anthracene are purified by",
+    "options": [
+      "sublimation",
+      "distillation",
+      "chromatography",
+      "crystallisation only"
+    ],
+    "correctIndex": 0,
+    "explanation": "They sublime on heating."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The hybridisation of the carbocation carbon is",
+    "options": [
+      "sp³",
+      "sp",
+      "sp²",
+      "dsp²"
+    ],
+    "correctIndex": 2,
+    "explanation": "Planar with an empty p orbital."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Carbanion CH₃⁻ has",
+    "options": [
+      "sp² planar shape",
+      "sp³ hybridised carbon with a pyramidal shape",
+      "linear shape",
+      "no lone pair"
+    ],
+    "correctIndex": 1,
+    "explanation": "One lone pair."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which compound shows geometrical isomerism?",
+    "options": [
+      "But-1-ene",
+      "2-Methylpropene",
+      "Propene",
+      "But-2-ene"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each double-bond carbon carries two different groups."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Inductive effect is a permanent effect transmitted through σ bonds.\nStatement II: Inductive effect increases with distance from the substituent.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "It decreases rapidly with distance."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Resonance structures have the same arrangement of atoms.\nStatement II: Resonance energy is the difference between the energy of the most stable canonical structure and the actual molecule.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both correct."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Phenoxide ion is more stable than ethoxide ion.\nReason (R): Negative charge in phenoxide is delocalised over the benzene ring.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Phenol is more acidic."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Tertiary carbocations are more stable than primary ones.\nReason (R): Alkyl groups show −I effect.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alkyl groups are +I (electron-releasing)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these show +I effect?\n(A) –CH₃\n(B) –C₂H₅\n(C) –C(CH₃)₃\n(D) –NO₂\n(E) –Cl",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Alkyl groups are electron-releasing."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are electrophiles?\n(A) H⁺\n(B) BF₃\n(C) Cl⁺\n(D) R–C⁺=O (acylium)\n(E) NH₃",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "NH₃ is a nucleophile."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the purification method with the example.\nList I: (A) Sublimation  (B) Steam distillation  (C) Distillation under reduced pressure  (D) Fractional distillation\nList II: (i) naphthalene  (ii) glycerol  (iii) crude oil fractions  (iv) aniline\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iv, C-iii, D-ii",
+      "A-iv, B-iii, C-ii, D-i",
+      "A-i, B-iv, C-ii, D-iii",
+      "A-ii, B-iv, C-i, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Methods of purification."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry Basic Principles",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the estimation method with the element.\nList I: (A) Dumas  (B) Kjeldahl  (C) Carius  (D) Liebig\nList II: (i) halogens as AgX  (ii) carbon and hydrogen as CO₂ and H₂O  (iii) nitrogen as N₂  (iv) nitrogen as NH₃\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iv, C-ii, D-iii",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-iv, B-ii, C-i, D-iii",
+      "A-iii, B-iv, C-i, D-ii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Quantitative analysis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kolbe's electrolysis of sodium propanoate gives",
+    "options": [
+      "ethane",
+      "propane",
+      "butane",
+      "hexane"
+    ],
+    "correctIndex": 2,
+    "explanation": "2CH₃CH₂COO⁻ → C₄H₁₀ + 2CO₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Decarboxylation of sodium propanoate with soda lime gives",
+    "options": [
+      "propane",
+      "methane",
+      "ethane",
+      "butane"
+    ],
+    "correctIndex": 2,
+    "explanation": "One carbon is lost."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reduction of alkyl halides with Zn and dilute HCl gives",
+    "options": [
+      "alkanes",
+      "alkenes",
+      "alkynes",
+      "alcohols"
+    ],
+    "correctIndex": 0,
+    "explanation": "Replaces X by H."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Isomerisation of n-alkanes to branched alkanes uses",
+    "options": [
+      "Ni/H₂",
+      "KMnO₄",
+      "Br₂/hν",
+      "anhydrous AlCl₃ and HCl"
+    ],
+    "correctIndex": 3,
+    "explanation": "Branched alkanes improve octane rating."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of chain isomers of C₅H₁₂ is",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pentane, isopentane, neopentane."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of monochloro products (excluding stereoisomers) of 2-methylbutane is",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Four types of H."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Addition of HBr to 2-methylpropene (no peroxide) gives",
+    "options": [
+      "1-bromo-2-methylpropane",
+      "2-bromobutane",
+      "2-bromo-2-methylpropane",
+      "1-bromobutane"
+    ],
+    "correctIndex": 2,
+    "explanation": "Markovnikov."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ozonolysis of but-2-ene gives",
+    "options": [
+      "formaldehyde and propanal",
+      "acetone",
+      "two molecules of acetaldehyde",
+      "acetic acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each =CHCH₃ becomes CH₃CHO."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cold dilute alkaline KMnO₄ converts ethene to",
+    "options": [
+      "ethanol",
+      "acetic acid",
+      "ethane-1,2-diol",
+      "ethanal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Baeyer's test; pink colour disappears."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hot acidic KMnO₄ oxidises but-2-ene to",
+    "options": [
+      "ethanal",
+      "butane-2,3-diol",
+      "CO₂ only",
+      "ethanoic acid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Oxidative cleavage."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The reagent that converts an alkyne into a cis-alkene is",
+    "options": [
+      "Na in liquid NH₃",
+      "H₂ with Lindlar's catalyst",
+      "Zn/HCl",
+      "LiAlH₄"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pd poisoned with quinoline/BaSO₄."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Acidity order of hydrocarbons is",
+    "options": [
+      "CH₃CH₃ > CH₂=CH₂ > HC≡CH",
+      "HC≡CH > CH₂=CH₂ > CH₃–CH₃",
+      "CH₂=CH₂ > HC≡CH > CH₃CH₃",
+      "all equal"
+    ],
+    "correctIndex": 1,
+    "explanation": "sp carbon has 50% s-character."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ethyne reacts with sodamide to give",
+    "options": [
+      "ethene",
+      "ethane",
+      "acetaldehyde",
+      "sodium acetylide and NH₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "Terminal alkyne is acidic."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Huckel's rule for aromaticity requires",
+    "options": [
+      "4n π electrons",
+      "any number of π electrons",
+      "non-planar ring",
+      "(4n + 2) π electrons in a planar cyclic conjugated system"
+    ],
+    "correctIndex": 3,
+    "explanation": "n = 0, 1, 2…"
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is an ortho/para-directing and activating group?",
+    "options": [
+      "–NO₂",
+      "–CHO",
+      "–OCH₃",
+      "–COOH"
+    ],
+    "correctIndex": 2,
+    "explanation": "+R effect."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Halogens on benzene are",
+    "options": [
+      "activating and meta-directing",
+      "activating and o/p-directing",
+      "deactivating and meta-directing",
+      "deactivating but ortho/para-directing"
+    ],
+    "correctIndex": 3,
+    "explanation": "−I outweighs +R for reactivity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sulphonation of benzene uses",
+    "options": [
+      "dilute H₂SO₄",
+      "fuming sulphuric acid (SO₃ electrophile)",
+      "SO₂",
+      "H₂S"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reversible reaction."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Friedel–Crafts acylation of benzene with CH₃COCl/AlCl₃ gives",
+    "options": [
+      "toluene",
+      "benzaldehyde",
+      "acetophenone",
+      "benzoic acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Acylium ion attacks."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Benzene on reaction with Cl₂ in UV light gives",
+    "options": [
+      "chlorobenzene",
+      "benzene hexachloride (C₆H₆Cl₆)",
+      "dichlorobenzene",
+      "no reaction"
+    ],
+    "correctIndex": 1,
+    "explanation": "Addition reaction under free radical conditions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Carcinogenic polynuclear hydrocarbons are formed by",
+    "options": [
+      "complete combustion",
+      "fermentation",
+      "hydrogenation",
+      "incomplete combustion of organic materials like tobacco and coal"
+    ],
+    "correctIndex": 3,
+    "explanation": "E.g., benzpyrene."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Alkenes undergo electrophilic addition reactions.\nStatement II: Benzene readily undergoes addition like alkenes.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Benzene prefers substitution to retain aromaticity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Wurtz reaction is suitable for preparing alkanes with even number of carbons.\nStatement II: Methane can be prepared by Wurtz reaction.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wurtz couples two alkyl groups; methane cannot be made."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Terminal alkynes are acidic.\nReason (R): The sp hybridised carbon holds the C–H electrons closer.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "50% s-character."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Cyclooctatetraene is non-aromatic.\nReason (R): It is a non-planar molecule with 8 π electrons.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fails Huckel's rule and planarity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are meta-directing groups?\n(A) –NO₂\n(B) –CN\n(C) –CHO\n(D) –COOH\n(E) –OH",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "–OH is o/p-directing."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these decolourise bromine water?\n(A) Ethene\n(B) Ethyne\n(C) Propene\n(D) Benzene\n(E) Ethane",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unsaturated aliphatic compounds add Br₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the reaction with its product.\nList I: (A) Ethyne + H₂O (Hg²⁺/H⁺)  (B) Propyne + H₂O (Hg²⁺/H⁺)  (C) Ethene + cold dil. KMnO₄  (D) Benzene + CH₃Cl/AlCl₃\nList II: (i) ethanal  (ii) ethane-1,2-diol  (iii) toluene  (iv) propanone\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iv, C-i, D-iii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-i, B-iv, C-ii, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hydrocarbon reactions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the conformation/term with its meaning.\nList I: (A) Staggered  (B) Eclipsed  (C) Newman projection  (D) Sawhorse\nList II: (i) view from an oblique angle  (ii) maximum torsional strain  (iii) view along C–C bond  (iv) minimum torsional strain\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-i, C-ii, D-iii",
+      "A-i, B-iv, C-ii, D-iii",
+      "A-iv, B-ii, C-iii, D-i",
+      "A-i, B-iii, C-iv, D-ii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conformations of ethane."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Alkyl chlorides are best prepared from alcohols using",
+    "options": [
+      "SOCl₂ (thionyl chloride)",
+      "HCl alone",
+      "Cl₂",
+      "NaCl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gaseous by-products SO₂ and HCl escape."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Swarts reaction produces",
+    "options": [
+      "alkyl iodides",
+      "alkyl fluorides from alkyl chlorides/bromides using metallic fluorides",
+      "alkanes",
+      "alkenes"
+    ],
+    "correctIndex": 1,
+    "explanation": "AgF, Hg₂F₂, CoF₂, SbF₃."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sandmeyer reaction converts benzenediazonium chloride into chlorobenzene using",
+    "options": [
+      "Cu powder/HCl",
+      "CuCl/HCl",
+      "KI",
+      "H₃PO₂"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gattermann uses Cu powder."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Chlorobenzene is prepared industrially (lab) from benzene using",
+    "options": [
+      "Cl₂ in UV light",
+      "HCl",
+      "NaOCl",
+      "Cl₂ with FeCl₃ in dark"
+    ],
+    "correctIndex": 3,
+    "explanation": "Electrophilic substitution."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Boiling points of isomeric haloalkanes decrease with",
+    "options": [
+      "increase in branching",
+      "decrease in branching",
+      "increase in molar mass",
+      "no relation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spherical shapes have less surface contact."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the highest boiling point?",
+    "options": [
+      "CH₃I",
+      "CH₃Br",
+      "CH₃Cl",
+      "CH₃F"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher molar mass and van der Waals forces."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "SN2 reaction proceeds through",
+    "options": [
+      "carbocation intermediate",
+      "a single step with a pentacoordinate transition state",
+      "free radical",
+      "carbanion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Backside attack."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "SN1 reactions are favoured by",
+    "options": [
+      "polar protic solvents and tertiary substrates",
+      "non-polar solvents",
+      "primary substrates",
+      "strong nucleophiles only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Carbocation stability."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Racemisation occurs in",
+    "options": [
+      "SN2 reactions",
+      "elimination reactions only",
+      "SN1 reactions of optically active substrates",
+      "free-radical halogenation only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Planar carbocation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An optically active compound rotating plane-polarised light clockwise is",
+    "options": [
+      "laevorotatory (−)",
+      "meso",
+      "dextrorotatory (+)",
+      "racemic"
+    ],
+    "correctIndex": 2,
+    "explanation": "Measured with polarimeter."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A carbon atom bonded to four different groups is",
+    "options": [
+      "achiral",
+      "prochiral",
+      "meso",
+      "asymmetric (stereocentre)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Causes chirality."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dehydrohalogenation of 2-bromopentane with alcoholic KOH mainly gives",
+    "options": [
+      "pent-1-ene",
+      "pentan-2-ol",
+      "pentane",
+      "pent-2-ene"
+    ],
+    "correctIndex": 3,
+    "explanation": "Zaitsev rule."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Grignard reagent is prepared by reacting alkyl halide with",
+    "options": [
+      "sodium in water",
+      "zinc in acid",
+      "magnesium in dry ether",
+      "Mg in water"
+    ],
+    "correctIndex": 2,
+    "explanation": "Water destroys it."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Grignard reagent with water gives",
+    "options": [
+      "alcohol",
+      "ether",
+      "alkene",
+      "alkane"
+    ],
+    "correctIndex": 3,
+    "explanation": "R–MgX + H₂O → R–H."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Fittig reaction gives",
+    "options": [
+      "alkanes",
+      "phenols",
+      "biphenyl from aryl halides with Na in dry ether",
+      "anilines"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wurtz–Fittig gives alkylarenes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dow's process converts chlorobenzene into phenol at",
+    "options": [
+      "room temperature",
+      "100 K",
+      "623 K and 300 atm with NaOH",
+      "1 atm and 373 K"
+    ],
+    "correctIndex": 2,
+    "explanation": "Harsh conditions for aryl halides."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Presence of –NO₂ at ortho/para positions of chlorobenzene",
+    "options": [
+      "decreases it",
+      "increases reactivity towards nucleophilic substitution",
+      "has no effect",
+      "makes it meta-directing for nucleophiles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stabilises the carbanion intermediate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "DDT was the first chlorinated organic insecticide; its problem is",
+    "options": [
+      "it is water soluble",
+      "it is not biodegradable and accumulates in fatty tissues",
+      "it is too reactive",
+      "it is volatile"
+    ],
+    "correctIndex": 1,
+    "explanation": "Banned in many countries."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Carbon tetrachloride released into air",
+    "options": [
+      "is harmless",
+      "forms acid rain",
+      "rises to the atmosphere and depletes the ozone layer",
+      "is absorbed by plants"
+    ],
+    "correctIndex": 2,
+    "explanation": "Also causes liver damage."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Iodoform was earlier used as",
+    "options": [
+      "an antiseptic, due to liberated iodine",
+      "an anaesthetic",
+      "a refrigerant",
+      "a fire extinguisher"
+    ],
+    "correctIndex": 0,
+    "explanation": "Replaced due to objectionable smell."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Haloarenes are less reactive than haloalkanes towards nucleophilic substitution.\nStatement II: In haloarenes, C–X has partial double-bond character due to resonance.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Also sp² carbon and instability of phenyl cation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Chloroform is slowly oxidised by air in light to phosgene.\nStatement II: Phosgene is a harmless gas.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phosgene is extremely poisonous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Alkyl halides are insoluble in water.\nReason (R): Alkyl halides cannot form hydrogen bonds with water and energy needed to break water's H-bonds is not regained.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Less energy released than required."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): (CH₃)₃CBr reacts mainly by SN1 with water.\nReason (R): Tertiary carbocation is highly stabilised.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Also steric hindrance for SN2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are allylic halides?\n(A) CH₂=CH–CH₂Br\n(B) CH₃CH=CH–CH₂Cl\n(C) Cyclohex-2-enyl chloride\n(D) CH₂=CHCl\n(E) C₆H₅Cl",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Halogen bonded to sp³ carbon next to C=C."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these reactions convert alcohols into alkyl halides?\n(A) ROH + SOCl₂\n(B) ROH + PCl₅\n(C) ROH + HX with ZnCl₂\n(D) ROH + PBr₃\n(E) ROH + NaOH",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "All except NaOH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the named reaction with the product.\nList I: (A) Finkelstein  (B) Swarts  (C) Wurtz  (D) Fittig\nList II: (i) alkyl iodide  (ii) alkane  (iii) biphenyl  (iv) alkyl fluoride\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iv, C-i, D-iii",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-i, B-ii, C-iii, D-iv",
+      "A-i, B-iv, C-ii, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Haloalkane reactions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the halide type with example.\nList I: (A) Vinylic  (B) Allylic  (C) Benzylic  (D) Aryl\nList II: (i) CH₂=CHCl  (ii) C₆H₅CH₂Cl  (iii) CH₂=CHCH₂Cl  (iv) C₆H₅Cl\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-i, D-iv",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-iv, B-i, C-iii, D-ii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Classification of halides."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hydration of propene with dilute H₂SO₄ gives",
+    "options": [
+      "propan-1-ol",
+      "propanal",
+      "propanoic acid",
+      "propan-2-ol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Markovnikov hydration."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reduction of propanone with NaBH₄ gives",
+    "options": [
+      "propan-2-ol",
+      "propan-1-ol",
+      "propane",
+      "propene"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ketones give secondary alcohols."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reaction of HCHO with CH₃MgBr followed by hydrolysis gives",
+    "options": [
+      "methanol",
+      "propan-2-ol",
+      "ethanol",
+      "acetone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Formaldehyde gives primary alcohols."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reaction of acetone with CH₃MgBr followed by hydrolysis gives",
+    "options": [
+      "propan-2-ol",
+      "butan-2-ol",
+      "2-methylpropan-1-ol",
+      "2-methylpropan-2-ol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ketones give tertiary alcohols."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Phenol is manufactured from cumene by",
+    "options": [
+      "reduction",
+      "nitration",
+      "air oxidation to cumene hydroperoxide followed by acid treatment",
+      "sulphonation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Acetone is a by-product."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Order of boiling points is",
+    "options": [
+      "2-methylpropan-2-ol > butan-2-ol > butan-1-ol",
+      "all equal",
+      "butan-2-ol > butan-1-ol > tertiary",
+      "butan-1-ol > butan-2-ol > 2-methylpropan-2-ol"
+    ],
+    "correctIndex": 3,
+    "explanation": "Branching lowers boiling point."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Order of acidity of alcohols is",
+    "options": [
+      "primary > secondary > tertiary",
+      "tertiary > secondary > primary",
+      "secondary > primary > tertiary",
+      "all equal"
+    ],
+    "correctIndex": 0,
+    "explanation": "+I effect destabilises alkoxide."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Phenol with bromine water gives",
+    "options": [
+      "o-bromophenol only",
+      "p-bromophenol only",
+      "bromobenzene",
+      "2,4,6-tribromophenol (white precipitate)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Highly activated ring."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Phenol with Br₂ in CS₂ at low temperature gives",
+    "options": [
+      "tribromophenol",
+      "mainly mono-bromophenols (o and p)",
+      "benzene",
+      "no reaction"
+    ],
+    "correctIndex": 1,
+    "explanation": "Less polar solvent."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Nitration of phenol with conc. HNO₃ gives",
+    "options": [
+      "picric acid (2,4,6-trinitrophenol)",
+      "o-nitrophenol only",
+      "nitrobenzene",
+      "p-nitrophenol only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dilute HNO₃ gives o/p mixtures."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Primary alcohol is oxidised to aldehyde selectively with",
+    "options": [
+      "acidified KMnO₄",
+      "conc. HNO₃",
+      "K₂Cr₂O₇ in excess",
+      "PCC (pyridinium chlorochromate)"
+    ],
+    "correctIndex": 3,
+    "explanation": "PCC stops at aldehyde."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Tertiary alcohols on heating with Cu at 573 K give",
+    "options": [
+      "ketones",
+      "aldehydes",
+      "acids",
+      "alkenes (dehydration)"
+    ],
+    "correctIndex": 3,
+    "explanation": "No α-H for dehydrogenation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Secondary alcohols on passing over heated Cu at 573 K give",
+    "options": [
+      "aldehydes",
+      "alkenes",
+      "ketones",
+      "acids"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dehydrogenation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Phenol on heating with zinc dust gives",
+    "options": [
+      "benzene",
+      "cyclohexanol",
+      "toluene",
+      "biphenyl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reduction."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Oxidation of phenol with chromic acid gives",
+    "options": [
+      "salicylic acid",
+      "benzoquinone",
+      "benzene",
+      "cyclohexanone"
+    ],
+    "correctIndex": 1,
+    "explanation": "Conjugated diketone."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ethers can be prepared by dehydration of alcohols mainly for",
+    "options": [
+      "primary alcohols at 413 K",
+      "tertiary alcohols",
+      "phenols",
+      "secondary alcohols only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tertiary alcohols give alkenes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Williamson synthesis for tert-butyl methyl ether, the correct reagents are",
+    "options": [
+      "tert-butyl bromide and sodium methoxide",
+      "methanol and tert-butanol",
+      "methyl bromide and tert-butanol",
+      "sodium tert-butoxide and methyl bromide"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tertiary halides undergo elimination."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cleavage of methyl tert-butyl ether by HI gives",
+    "options": [
+      "methyl iodide and tert-butanol",
+      "only methyl iodide",
+      "methanol and tert-butyl iodide",
+      "only tert-butanol"
+    ],
+    "correctIndex": 2,
+    "explanation": "SN1 at tertiary carbon."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Anisole undergoes electrophilic substitution at",
+    "options": [
+      "meta position",
+      "ortho and para positions",
+      "only ipso",
+      "no position"
+    ],
+    "correctIndex": 1,
+    "explanation": "–OCH₃ is activating."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Methanol is called wood spirit because",
+    "options": [
+      "it was obtained by destructive distillation of wood",
+      "it smells like wood",
+      "it burns wood",
+      "it is in wood polish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Poisonous; can cause blindness."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Phenols are more acidic than alcohols.\nStatement II: Phenols react with NaOH to give phenoxides.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alcohols do not react with NaOH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: o-Nitrophenol is steam volatile.\nStatement II: p-Nitrophenol is steam volatile.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "p-Nitrophenol has intermolecular H-bonding."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Ethanol has a higher boiling point than methoxymethane.\nReason (R): Ethanol molecules are associated by intermolecular hydrogen bonding.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Same molar mass."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Phenol is less acidic than p-nitrophenol.\nReason (R): –NO₂ is an electron-releasing group.\nChoose the correct answer.",
+    "options": [
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "–NO₂ is electron-withdrawing; it stabilises phenoxide."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these give an alkene on dehydration with conc. H₂SO₄?\n(A) Ethanol\n(B) Propan-2-ol\n(C) 2-Methylpropan-2-ol\n(D) Butan-2-ol\n(E) Methanol",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Methanol cannot form an alkene."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these increase the acidity of phenol when present at para position?\n(A) –NO₂\n(B) –CN\n(C) –CHO\n(D) –CH₃\n(E) –OCH₃",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electron-withdrawing groups."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the reaction with its product from phenol.\nList I: (A) Reimer–Tiemann  (B) Kolbe  (C) Br₂ water  (D) Zn dust\nList II: (i) salicylic acid  (ii) salicylaldehyde  (iii) benzene  (iv) 2,4,6-tribromophenol\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-i, B-ii, C-iii, D-iv"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phenol reactions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the alcohol with Lucas test response.\nList I: (A) Tertiary  (B) Secondary  (C) Primary  (D) Methanol\nList II: (i) no turbidity at room temperature  (ii) no turbidity  (iii) turbidity immediately  (iv) turbidity in about 5 minutes\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-iv, C-i, D-ii",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-iv, B-iii, C-ii, D-i",
+      "A-iv, B-i, C-ii, D-iii"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lucas reagent: conc. HCl + ZnCl₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Etard reaction converts toluene into",
+    "options": [
+      "benzaldehyde using chromyl chloride",
+      "benzoic acid",
+      "benzyl alcohol",
+      "benzene"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chromium complex is hydrolysed."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gattermann–Koch reaction converts benzene into",
+    "options": [
+      "benzoic acid",
+      "acetophenone",
+      "phenol",
+      "benzaldehyde using CO and HCl with AlCl₃/CuCl"
+    ],
+    "correctIndex": 3,
+    "explanation": "Formylation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ozonolysis of 2-methylprop-1-ene gives",
+    "options": [
+      "acetone and formaldehyde",
+      "acetaldehyde only",
+      "two acetone",
+      "propanal"
+    ],
+    "correctIndex": 0,
+    "explanation": "(CH₃)₂C=CH₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aldehydes are more reactive than ketones in nucleophilic addition due to",
+    "options": [
+      "aldehydes have two alkyl groups",
+      "ketones have lower dipole moment",
+      "aldehydes are aromatic",
+      "steric and electronic (fewer alkyl groups) reasons"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alkyl groups reduce electrophilicity and add hindrance."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Addition of HCN to acetaldehyde gives",
+    "options": [
+      "nitrile",
+      "cyanohydrin",
+      "amine",
+      "oxime"
+    ],
+    "correctIndex": 1,
+    "explanation": "CH₃CH(OH)CN."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aldehydes react with hydroxylamine to give",
+    "options": [
+      "oximes",
+      "hydrazones",
+      "semicarbazones",
+      "imines with ammonia only"
+    ],
+    "correctIndex": 0,
+    "explanation": "NH₂OH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wolff–Kishner reduction uses",
+    "options": [
+      "hydrazine followed by KOH in ethylene glycol",
+      "Zn-Hg/HCl",
+      "LiAlH₄",
+      "H₂/Pd"
+    ],
+    "correctIndex": 0,
+    "explanation": "Converts C=O to CH₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Fehling's test is NOT given by",
+    "options": [
+      "acetaldehyde",
+      "benzaldehyde",
+      "formaldehyde",
+      "propanal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aromatic aldehydes do not reduce Fehling's."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cross aldol condensation of benzaldehyde and acetone (base) gives",
+    "options": [
+      "acetophenone",
+      "cinnamic acid",
+      "benzalacetone (4-phenylbut-3-en-2-one)",
+      "benzyl alcohol"
+    ],
+    "correctIndex": 2,
+    "explanation": "Claisen–Schmidt condensation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Carboxylic acids have higher boiling points than alcohols of similar mass because",
+    "options": [
+      "they form dimers through extensive hydrogen bonding",
+      "they are ionic",
+      "they have no H-bonds",
+      "they are lighter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dimers persist even in vapour."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Acidity order is",
+    "options": [
+      "p-methoxybenzoic > benzoic > p-nitrobenzoic",
+      "p-nitrobenzoic acid > benzoic acid > p-methoxybenzoic acid",
+      "benzoic > p-nitro > p-methoxy",
+      "all equal"
+    ],
+    "correctIndex": 1,
+    "explanation": "EWG increases, EDG decreases acidity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Carboxylic acids react with NaHCO₃ to give",
+    "options": [
+      "CO₂ effervescence",
+      "H₂ gas",
+      "O₂ gas",
+      "no reaction"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phenols do not react."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reduction of carboxylic acids to primary alcohols uses",
+    "options": [
+      "LiAlH₄ or diborane",
+      "NaBH₄",
+      "Zn/HCl",
+      "H₂/Pd-BaSO₄"
+    ],
+    "correctIndex": 0,
+    "explanation": "NaBH₄ does not reduce –COOH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Decarboxylation of sodium salts of carboxylic acids with soda lime gives",
+    "options": [
+      "alcohols",
+      "aldehydes",
+      "ketones",
+      "hydrocarbons with one carbon less"
+    ],
+    "correctIndex": 3,
+    "explanation": "NaOH + CaO."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Benzoic acid on nitration gives",
+    "options": [
+      "m-nitrobenzoic acid",
+      "o-nitrobenzoic acid",
+      "p-nitrobenzoic acid",
+      "nitrobenzene"
+    ],
+    "correctIndex": 0,
+    "explanation": "–COOH is meta-directing."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Benzoic acid does not undergo Friedel–Crafts reaction because",
+    "options": [
+      "–COOH deactivates the ring and AlCl₃ binds to the carboxyl group",
+      "it is too reactive",
+      "it is aliphatic",
+      "AlCl₃ is weak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lewis acid complexation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hydrolysis of nitriles in acid gives",
+    "options": [
+      "carboxylic acids via amides",
+      "amines",
+      "aldehydes",
+      "alcohols"
+    ],
+    "correctIndex": 0,
+    "explanation": "RCN → RCONH₂ → RCOOH."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Esterification of acetic acid with ethanol requires",
+    "options": [
+      "NaOH",
+      "LiAlH₄",
+      "Zn",
+      "conc. H₂SO₄ catalyst"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fischer esterification."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which carbonyl compound gives both iodoform and Tollens' tests?",
+    "options": [
+      "Acetone",
+      "Acetaldehyde",
+      "Formaldehyde",
+      "Benzaldehyde"
+    ],
+    "correctIndex": 1,
+    "explanation": "CH₃CHO has CH₃CO– and is an aldehyde."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Formaldehyde undergoes Cannizzaro reaction.\nStatement II: Products of Cannizzaro reaction of formaldehyde are methanol and formate.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Disproportionation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ketones give a silver mirror with Tollens' reagent.\nStatement II: Acetone gives iodoform test.\nChoose the correct answer.",
+    "options": [
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ketones are not easily oxidised."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Aldehydes and ketones have higher boiling points than hydrocarbons of similar mass.\nReason (R): Carbonyl compounds have dipole–dipole interactions.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "But lower than alcohols (no H-bonding)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Chloroacetic acid is stronger than acetic acid.\nReason (R): Chlorine shows +I effect.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is false but R is true",
+      "A is true but R is false"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cl is −I; it stabilises the carboxylate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these give a positive Tollens' test?\n(A) HCHO\n(B) CH₃CHO\n(C) C₆H₅CHO\n(D) HCOOH\n(E) CH₃COCH₃",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aldehydes and formic acid reduce Tollens'."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these undergo Cannizzaro reaction?\n(A) HCHO\n(B) C₆H₅CHO\n(C) (CH₃)₃C–CHO\n(D) CH₃CHO\n(E) CH₃CH₂CHO",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Need no α-hydrogen."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the reagent with the conversion.\nList I: (A) PCC  (B) Zn-Hg/HCl  (C) DIBAL-H  (D) LiAlH₄\nList II: (i) acid to primary alcohol  (ii) primary alcohol to aldehyde  (iii) ketone to alkane  (iv) ester to aldehyde\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iii, C-i, D-iv",
+      "A-iv, B-ii, C-i, D-iii",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-ii, B-iii, C-iv, D-i"
+    ],
+    "correctIndex": 3,
+    "explanation": "Reagents."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the acid with its common source/name.\nList I: (A) HCOOH  (B) CH₃COOH  (C) C₆H₅COOH  (D) HOOC–COOH\nList II: (i) acetic acid (vinegar)  (ii) oxalic acid  (iii) formic acid (ants)  (iv) benzoic acid\nChoose the correct answer.",
+    "options": [
+      "A-i, B-iv, C-iii, D-ii",
+      "A-iii, B-iv, C-ii, D-i",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-iii, B-ii, C-i, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Common carboxylic acids."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reduction of nitrobenzene with Fe and HCl gives",
+    "options": [
+      "aniline",
+      "nitrosobenzene",
+      "azobenzene",
+      "phenylhydroxylamine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Preferred industrially."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ammonolysis of alkyl halides gives",
+    "options": [
+      "only primary amine",
+      "a mixture of primary, secondary, tertiary amines and quaternary salt",
+      "only tertiary amine",
+      "nitriles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excess ammonia favours primary amine."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reduction of nitriles with LiAlH₄ gives",
+    "options": [
+      "secondary amines",
+      "amides",
+      "aldehydes",
+      "primary amines"
+    ],
+    "correctIndex": 3,
+    "explanation": "RCN → RCH₂NH₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hoffmann bromamide degradation of acetamide gives",
+    "options": [
+      "methylamine",
+      "ethylamine",
+      "acetic acid",
+      "acetonitrile"
+    ],
+    "correctIndex": 0,
+    "explanation": "One carbon fewer."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Order of basic strength of ethylamines in water is",
+    "options": [
+      "(C₂H₅)₃N > (C₂H₅)₂NH > C₂H₅NH₂",
+      "NH₃ > C₂H₅NH₂",
+      "C₂H₅NH₂ > NH₃ > (C₂H₅)₂NH",
+      "(C₂H₅)₂NH > (C₂H₅)₃N > C₂H₅NH₂ > NH₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "Combination of +I, solvation and steric effects."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For methyl-substituted amines in water, basic strength order is",
+    "options": [
+      "(CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃",
+      "(CH₃)₃N > (CH₃)₂NH > CH₃NH₂",
+      "NH₃ > CH₃NH₂",
+      "CH₃NH₂ > (CH₃)₂NH > (CH₃)₃N > NH₃"
+    ],
+    "correctIndex": 0,
+    "explanation": "NCERT order."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aniline reacts with bromine water to give",
+    "options": [
+      "2,4,6-tribromoaniline",
+      "p-bromoaniline only",
+      "bromobenzene",
+      "no reaction"
+    ],
+    "correctIndex": 0,
+    "explanation": "–NH₂ strongly activates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "To get p-bromoaniline as the main product, aniline is first",
+    "options": [
+      "nitrated",
+      "sulphonated",
+      "acetylated to acetanilide",
+      "diazotised"
+    ],
+    "correctIndex": 2,
+    "explanation": "Moderates activation; hydrolysed later."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Sulphanilic acid exists as",
+    "options": [
+      "a neutral molecule only",
+      "a cation only",
+      "an anion only",
+      "a zwitterion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Formed by sulphonation of aniline."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aniline does not undergo Friedel–Crafts reaction because",
+    "options": [
+      "it is too reactive",
+      "it has no lone pair",
+      "it forms a salt with AlCl₃, deactivating the ring",
+      "it is aliphatic"
+    ],
+    "correctIndex": 2,
+    "explanation": "N becomes positively charged."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Diazotisation of aniline is carried out at",
+    "options": [
+      "room temperature",
+      "373 K",
+      "223 K",
+      "273–278 K with NaNO₂ and HCl"
+    ],
+    "correctIndex": 3,
+    "explanation": "Diazonium salts are unstable at higher T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Benzenediazonium chloride on treatment with H₃PO₂ gives",
+    "options": [
+      "phenol",
+      "benzene",
+      "chlorobenzene",
+      "aniline"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reduction replaces –N₂⁺ by H."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Benzenediazonium chloride with KI gives",
+    "options": [
+      "iodobenzene",
+      "phenol",
+      "benzene",
+      "aniline"
+    ],
+    "correctIndex": 0,
+    "explanation": "I⁻ replaces N₂ easily."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Benzenediazonium fluoroborate on heating gives",
+    "options": [
+      "phenol",
+      "fluorobenzene",
+      "benzene",
+      "aniline"
+    ],
+    "correctIndex": 1,
+    "explanation": "Balz–Schiemann reaction."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The product of coupling of benzenediazonium chloride with aniline is",
+    "options": [
+      "p-aminoazobenzene (yellow dye)",
+      "p-hydroxyazobenzene",
+      "biphenyl",
+      "benzene"
+    ],
+    "correctIndex": 0,
+    "explanation": "Coupling at para position."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Aliphatic primary amines with nitrous acid give",
+    "options": [
+      "stable diazonium salts",
+      "alcohols with N₂ evolution",
+      "nitriles",
+      "secondary amines"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quantitative N₂ evolution."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Primary aromatic amines cannot be prepared by Gabriel phthalimide synthesis because",
+    "options": [
+      "the reaction is too fast",
+      "aryl halides do not undergo nucleophilic substitution with phthalimide anion",
+      "aniline is unstable",
+      "phthalimide is aromatic"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sₙ2 fails on aryl carbon."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Amines are more basic than amides.\nStatement II: In amides, the lone pair on N is delocalised to the carbonyl group.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Resonance reduces basicity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Tertiary amines react with Hinsberg's reagent to give an alkali-soluble product.\nStatement II: Primary amines give sulphonamides soluble in alkali.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tertiary amines do not react."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Aniline is a weaker base than ammonia.\nReason (R): The lone pair of nitrogen in aniline is in conjugation with the benzene ring.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Less available for protonation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Nitration of aniline gives a significant amount of m-nitroaniline.\nReason (R): In strongly acidic medium, aniline is protonated to anilinium ion which is meta-directing.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "About 47% meta product."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these reactions give a primary amine?\n(A) Hoffmann bromamide degradation of an amide\n(B) Gabriel phthalimide synthesis\n(C) Reduction of a nitrile\n(D) Reduction of a nitro compound\n(E) Reaction of a primary amine with excess CH₃I",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Excess CH₃I gives quaternary salt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these give a positive carbylamine test?\n(A) Aniline\n(B) Methylamine\n(C) Ethylamine\n(D) Dimethylamine\n(E) Trimethylamine",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Only primary amines."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the reagent with the product from benzenediazonium chloride.\nList I: (A) CuCl/HCl  (B) CuCN/KCN  (C) H₂O, warm  (D) H₃PO₂\nList II: (i) benzonitrile  (ii) chlorobenzene  (iii) benzene  (iv) phenol\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iii, B-iv, C-ii, D-i",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-i, B-iii, C-ii, D-iv"
+    ],
+    "correctIndex": 0,
+    "explanation": "Diazonium reactions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the test with the amine class identified.\nList I: (A) Carbylamine test  (B) Hinsberg (insoluble in alkali)  (C) No reaction with Hinsberg  (D) Azo dye with β-naphthol after diazotisation\nList II: (i) secondary amine  (ii) primary amine  (iii) tertiary amine  (iv) primary aromatic amine\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iii, D-iv",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-ii, B-iv, C-i, D-iii"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amine tests."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Glucose on prolonged heating with HI gives",
+    "options": [
+      "n-hexane",
+      "gluconic acid",
+      "sorbitol",
+      "saccharic acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Indicates a straight chain of six carbons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Glucose on oxidation with bromine water gives",
+    "options": [
+      "saccharic acid",
+      "glucaric acid",
+      "n-hexane",
+      "gluconic acid"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aldehyde group oxidised."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Glucose on oxidation with nitric acid gives",
+    "options": [
+      "saccharic acid (glucaric acid)",
+      "gluconic acid",
+      "oxalic acid only",
+      "lactic acid"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both ends oxidised; shows a primary alcohol group."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Acetylation of glucose with acetic anhydride gives a pentaacetate, indicating",
+    "options": [
+      "five –OH groups",
+      "one –CHO",
+      "six carbons",
+      "a ketone"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hydroxyl groups on different carbons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The two cyclic forms of glucose, α and β, are called",
+    "options": [
+      "enantiomers",
+      "anomers",
+      "epimers of C-4",
+      "conformers"
+    ],
+    "correctIndex": 1,
+    "explanation": "They differ at C-1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The six-membered cyclic form of glucose is called",
+    "options": [
+      "furanose",
+      "pyranose",
+      "pentose",
+      "hexose ring of fructose"
+    ],
+    "correctIndex": 1,
+    "explanation": "Analogy with pyran."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lactose on hydrolysis gives",
+    "options": [
+      "glucose and fructose",
+      "β-D-galactose and β-D-glucose",
+      "two glucose",
+      "galactose and fructose"
+    ],
+    "correctIndex": 1,
+    "explanation": "Milk sugar."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Invert sugar is",
+    "options": [
+      "pure fructose",
+      "maltose",
+      "an equimolar mixture of glucose and fructose from sucrose hydrolysis",
+      "starch"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sign of rotation changes from dextro to laevo."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Amylopectin is",
+    "options": [
+      "branched, with C1–C4 glycosidic links in chains and C1–C6 at branches",
+      "linear only",
+      "made of β-glucose",
+      "water-soluble"
+    ],
+    "correctIndex": 0,
+    "explanation": "Forms 80–85% of starch."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Glycogen is called animal starch and is",
+    "options": [
+      "linear",
+      "made of fructose",
+      "a protein",
+      "highly branched like amylopectin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stored in liver, muscles and brain."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Essential amino acids are those",
+    "options": [
+      "made in the body",
+      "not found in proteins",
+      "only in plants",
+      "which cannot be synthesised in the body and must be obtained from diet"
+    ],
+    "correctIndex": 3,
+    "explanation": "E.g., valine, leucine, lysine."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The secondary structure of protein is stabilised by",
+    "options": [
+      "peptide bonds only",
+      "disulphide bonds only",
+      "ionic bonds only",
+      "hydrogen bonds between –CO and –NH groups"
+    ],
+    "correctIndex": 3,
+    "explanation": "α-helix and β-pleated sheet."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Globular proteins are usually",
+    "options": [
+      "insoluble in water",
+      "fibrous",
+      "structural only",
+      "soluble in water"
+    ],
+    "correctIndex": 3,
+    "explanation": "Insulin and albumins."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Coagulation of egg white on boiling is an example of",
+    "options": [
+      "hydrolysis",
+      "denaturation of protein",
+      "polymerisation",
+      "oxidation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Primary structure intact."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Vitamin B₁₂ deficiency causes",
+    "options": [
+      "pernicious anaemia",
+      "beriberi",
+      "scurvy",
+      "rickets"
+    ],
+    "correctIndex": 0,
+    "explanation": "B₁ deficiency causes beriberi."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which vitamin is NOT stored in the body (must be supplied regularly)?",
+    "options": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correctIndex": 0,
+    "explanation": "Water-soluble vitamins (except B₁₂) are excreted."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In DNA, the base pairs are",
+    "options": [
+      "A with G and C with T",
+      "A with U",
+      "A with T and G with C",
+      "G with T"
+    ],
+    "correctIndex": 2,
+    "explanation": "Complementary base pairing."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A nucleoside contains",
+    "options": [
+      "a base, sugar and phosphate",
+      "only sugar and phosphate",
+      "only a base",
+      "a base and a sugar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nucleotide includes phosphate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Enzymes are mostly",
+    "options": [
+      "carbohydrates",
+      "lipids",
+      "nucleic acids",
+      "globular proteins"
+    ],
+    "correctIndex": 3,
+    "explanation": "Biological catalysts."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Night blindness is caused by deficiency of",
+    "options": [
+      "vitamin D",
+      "vitamin E",
+      "vitamin A",
+      "vitamin K"
+    ],
+    "correctIndex": 2,
+    "explanation": "Xerophthalmia too."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Sucrose is dextrorotatory but after hydrolysis gives a laevorotatory mixture.\nStatement II: Fructose has a larger laevorotation than the dextrorotation of glucose.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hence inversion of sugar."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: All naturally occurring α-amino acids are optically active.\nStatement II: Glycine is optically inactive.\nChoose the correct answer.",
+    "options": [
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Glycine has two H atoms on α-carbon."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Glucose does not give Schiff's test though it has an aldehyde group.\nReason (R): Glucose exists mainly in a cyclic hemiacetal form.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Free –CHO is present only in small amounts."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Vitamin D can be stored in the body.\nReason (R): Vitamin D is a fat-soluble vitamin.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fat-soluble vitamins are stored in liver and adipose tissue."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are disaccharides?\n(A) Sucrose\n(B) Maltose\n(C) Lactose\n(D) Glucose\n(E) Starch",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Glucose is a monosaccharide; starch a polysaccharide."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these vitamins are fat-soluble?\n(A) A\n(B) D\n(C) E\n(D) K\n(E) C",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vitamins A, D, E and K."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the vitamin with deficiency disease.\nList I: (A) Vitamin A  (B) Vitamin B₁  (C) Vitamin C  (D) Vitamin D\nList II: (i) xerophthalmia  (ii) scurvy  (iii) rickets  (iv) beriberi\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-i, D-iv",
+      "A-i, B-ii, C-iii, D-iv",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-i, B-iv, C-ii, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Deficiency diseases."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the protein structure level with its stabilising feature.\nList I: (A) Primary  (B) Secondary  (C) Tertiary  (D) Quaternary\nList II: (i) overall folding of the polypeptide chain  (ii) hydrogen bonds giving α-helix/β-sheet  (iii) arrangement of subunits  (iv) sequence linked by peptide bonds\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iv, C-ii, D-iii",
+      "A-iii, B-iv, C-ii, D-i",
+      "A-iv, B-ii, C-i, D-iii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Protein structure."
+  }
+]

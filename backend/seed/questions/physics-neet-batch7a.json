@@ -1,0 +1,3572 @@
+[
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The percentage error in the volume of a sphere when its radius is measured with 1.5% error is",
+    "options": [
+      "1.5%",
+      "4.5%",
+      "3.0%",
+      "3.4%"
+    ],
+    "correctIndex": 1,
+    "explanation": "V ∝ r³ → 3 × 1.5%."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A physical quantity P = a²b³/(c√d). Errors in a, b, c, d are 1%, 2%, 3%, 4%. Maximum % error in P is",
+    "options": [
+      "10%",
+      "15%",
+      "13%",
+      "3.0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "2(1) + 3(2) + 1(3) + ½(4) = 13%."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A Vernier calliper has 10 Vernier divisions equal to 9 main-scale divisions of 1 mm. Its least count is",
+    "options": [
+      "0.9 mm",
+      "0.1 mm",
+      "1 mm",
+      "0.01 mm"
+    ],
+    "correctIndex": 1,
+    "explanation": "LC = 1 MSD − 1 VSD = 1 − 0.9 = 0.1 mm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The value of 1 J in a system where units of mass, length and time are 100 g, 10 cm and 0.1 s is",
+    "options": [
+      "100",
+      "0.10",
+      "10",
+      "1000"
+    ],
+    "correctIndex": 2,
+    "explanation": "J = kg m² s⁻²; new unit = 0.1 kg × (0.1 m)² × (0.1 s)⁻² = 0.1 J → 1 J = 10 new units."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of significant figures in 6.0200 × 10³ is",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "All digits of the mantissa count, including trailing zeros after the decimal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A car moving at 72 km h⁻¹ is brought to rest in 4 s with uniform retardation. Distance covered is",
+    "options": [
+      "40 m",
+      "80 m",
+      "144 m",
+      "20 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "u = 20 m s⁻¹; s = (u/2)t = 40 m."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A ball thrown vertically up returns to the thrower in 6 s. Its initial speed was",
+    "options": [
+      "30 m s⁻¹",
+      "60 m s⁻¹",
+      "15 m s⁻¹",
+      "3.0 m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "Time to top = 3 s → u = gt = 30 m s⁻¹."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A ball thrown up with 20 m s⁻¹ reaches a maximum height of",
+    "options": [
+      "40 m",
+      "20 m",
+      "2.0 m",
+      "10 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "H = u²/2g."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle moves with v = 3t² − 2t (m s⁻¹). Displacement from t = 0 to t = 2 s is",
+    "options": [
+      "4.0 m",
+      "8.0 m",
+      "6.0 m",
+      "10 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "x = t³ − t² from 0 to 2 = 4 m."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two cars move in the same direction at 54 km h⁻¹ and 36 km h⁻¹. Relative speed of the faster with respect to the slower is",
+    "options": [
+      "25 m s⁻¹",
+      "18 m s⁻¹",
+      "5.0 m s⁻¹",
+      "15 m s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "15 − 10 = 5 m s⁻¹."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A projectile is fired at 60° with speed 20 m s⁻¹. Its time of flight is",
+    "options": [
+      "3.46 s",
+      "2.00 s",
+      "1.73 s",
+      "4.00 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "T = 2u sin θ/g ≈ 3.46 s."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Horizontal range of a projectile at 30° with speed 40 m s⁻¹ is",
+    "options": [
+      "80.0 m",
+      "160 m",
+      "200 m",
+      "139 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "R = u² sin 2θ/g ≈ 139 m."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A stone is thrown horizontally at 15 m s⁻¹ from a 45 m high cliff. It lands at a horizontal distance of",
+    "options": [
+      "135 m",
+      "45 m",
+      "30 m",
+      "68 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "t = √(2h/g) = 3 s; x = 45 m."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Angular speed of the minute hand of a clock is",
+    "options": [
+      "0.105 rad s⁻¹",
+      "0.00175 rad s⁻¹",
+      "1.45 × 10⁻⁴ rad s⁻¹",
+      "8.73 × 10⁻⁴ rad s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "One revolution in 3600 s."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A particle moves in a circle of radius 2 m at 4 m s⁻¹. Centripetal acceleration is",
+    "options": [
+      "8.0 m s⁻²",
+      "2.0 m s⁻²",
+      "16 m s⁻²",
+      "32 m s⁻²"
+    ],
+    "correctIndex": 0,
+    "explanation": "a = v²/r."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rain falls vertically at 3 m s⁻¹ and a man walks at 4 m s⁻¹. Speed of rain relative to the man is",
+    "options": [
+      "7 m s⁻¹",
+      "5 m s⁻¹",
+      "1 m s⁻¹",
+      "12 m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "√(3² + 4²)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A force of 10 N acts on a 2 kg body at rest for 3 s. Its final velocity is",
+    "options": [
+      "5.0 m s⁻¹",
+      "30 m s⁻¹",
+      "60 m s⁻¹",
+      "15 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = (F/m)t."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 1 kg ball moving at 5 m s⁻¹ is caught and stopped in 0.1 s. Average force by the hands is",
+    "options": [
+      "5.0 N",
+      "0.50 N",
+      "25 N",
+      "50 N"
+    ],
+    "correctIndex": 3,
+    "explanation": "F = Δp/Δt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A man of mass 50 kg stands in a lift moving up with acceleration 2 m s⁻². Normal reaction on him is",
+    "options": [
+      "500 N",
+      "400 N",
+      "100 N",
+      "600 N"
+    ],
+    "correctIndex": 3,
+    "explanation": "N = m(g + a)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A block of 5 kg rests on a horizontal surface (μs = 0.4). Minimum horizontal force needed to move it is",
+    "options": [
+      "20 N",
+      "50 N",
+      "2.0 N",
+      "30 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "f_max = μN."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two masses 4 kg and 6 kg tied by a string over a frictionless pulley. Acceleration of the system is",
+    "options": [
+      "10 m s⁻²",
+      "3.3 m s⁻²",
+      "50 m s⁻²",
+      "2.0 m s⁻²"
+    ],
+    "correctIndex": 3,
+    "explanation": "a = (m₂ − m₁)g/(m₁ + m₂)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A bullet of 20 g fired at 400 m s⁻¹ from a gun of 4 kg. Recoil speed of gun is",
+    "options": [
+      "100 m s⁻¹",
+      "8.0 m s⁻¹",
+      "2.0 m s⁻¹",
+      "80 m s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "Momentum conservation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Safe speed on a road banked at 45° with radius 40 m (no friction) is",
+    "options": [
+      "14.1 m s⁻¹",
+      "20.0 m s⁻¹",
+      "40.0 m s⁻¹",
+      "28.3 m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "v = √(rg tan θ)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 3 kg block on a smooth incline of 30° is held by a string parallel to the incline. Tension is",
+    "options": [
+      "30 N",
+      "26 N",
+      "15 N",
+      "7.5 N"
+    ],
+    "correctIndex": 2,
+    "explanation": "T = mg sin θ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Impulse given by a force F = 6t (N) from t = 0 to 2 s is",
+    "options": [
+      "48 N s",
+      "12 N s",
+      "18 N s",
+      "6.0 N s"
+    ],
+    "correctIndex": 1,
+    "explanation": "∫ 6t dt = 3t²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done to stretch a spring (k = 400 N m⁻¹) from 5 cm to 10 cm is",
+    "options": [
+      "0.50 J",
+      "2.0 J",
+      "1.5 J",
+      "1.0 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "½k(x₂² − x₁²) = 1.5 J."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Kinetic energy of a body becomes four times. Its momentum becomes",
+    "options": [
+      "2 times",
+      "4 times",
+      "16 times",
+      "1 times"
+    ],
+    "correctIndex": 0,
+    "explanation": "p ∝ √K."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A motor lifts 200 kg through 10 m in 20 s. Its power is",
+    "options": [
+      "100 W",
+      "20000 W",
+      "1000 W",
+      "1.00 W"
+    ],
+    "correctIndex": 2,
+    "explanation": "P = mgh/t."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A ball dropped from 20 m rebounds to 5 m. Fraction of energy lost is",
+    "options": [
+      "0.25",
+      "0.50",
+      "0.75",
+      "0.80"
+    ],
+    "correctIndex": 2,
+    "explanation": "Energy ∝ height: 1 − 5/20."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Coefficient of restitution for the ball dropped from 20 m that rebounds to 5 m is",
+    "options": [
+      "0.2",
+      "0.8",
+      "0.4",
+      "0.5"
+    ],
+    "correctIndex": 3,
+    "explanation": "e = √(h₂/h₁)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 4 kg body moving at 3 m s⁻¹ collides with and sticks to a 2 kg body at rest. Their common velocity is",
+    "options": [
+      "3.0 m s⁻¹",
+      "1.5 m s⁻¹",
+      "2.0 m s⁻¹",
+      "6.0 m s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "Momentum conservation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A pendulum bob is released from a height of 0.8 m above its lowest point. Speed at the lowest point is",
+    "options": [
+      "4.0 m s⁻¹",
+      "16 m s⁻¹",
+      "2.8 m s⁻¹",
+      "0.80 m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "v = √(2gh)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Minimum speed at the lowest point for a stone on a string of length 1.6 m to complete a vertical circle is",
+    "options": [
+      "4.0 m s⁻¹",
+      "5.7 m s⁻¹",
+      "8.9 m s⁻¹",
+      "6.9 m s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "v = √(5gL)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Potential energy of a body is U = 2x² − 8x (J). Position of stable equilibrium is",
+    "options": [
+      "4 m",
+      "0 m",
+      "8 m",
+      "2 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "dU/dx = 4x − 8 = 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Moment of inertia of a ring of mass 2 kg and radius 0.5 m about a diameter is",
+    "options": [
+      "0.500 kg m²",
+      "0.750 kg m²",
+      "0.250 kg m²",
+      "0.125 kg m²"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = MR²/2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Moment of inertia of a disc of mass 4 kg, radius 0.2 m, about a tangent in its plane is",
+    "options": [
+      "0.240 kg m²",
+      "0.0400 kg m²",
+      "0.200 kg m²",
+      "0.0800 kg m²"
+    ],
+    "correctIndex": 2,
+    "explanation": "I = MR²/4 + MR² = 5MR²/4."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wheel accelerates from rest at 2 rad s⁻². Its angular speed after 5 s is",
+    "options": [
+      "2.5 rad s⁻¹",
+      "25 rad s⁻¹",
+      "5.0 rad s⁻¹",
+      "10 rad s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "ω = αt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A flywheel of MI 0.5 kg m² rotating at 20 rad s⁻¹ has rotational KE",
+    "options": [
+      "100 J",
+      "200 J",
+      "5.00 J",
+      "10.0 J"
+    ],
+    "correctIndex": 0,
+    "explanation": "K = ½Iω²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Torque needed to give a disc of MI 2 kg m² an angular acceleration of 3 rad s⁻² is",
+    "options": [
+      "2 N m",
+      "0.7 N m",
+      "9 N m",
+      "6 N m"
+    ],
+    "correctIndex": 3,
+    "explanation": "τ = Iα."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solid cylinder rolls without slipping at 4 m s⁻¹. Ratio of its rotational to total kinetic energy is",
+    "options": [
+      "0.500",
+      "0.667",
+      "0.333",
+      "0.286"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rotational: ¼mv²; total: ¾mv²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Centre of mass of two particles 2 kg at x = 0 and 3 kg at x = 5 m lies at",
+    "options": [
+      "2.5 m",
+      "2.0 m",
+      "3.5 m",
+      "3.0 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "x = Σmx/Σm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A skater spinning at 4 rev s⁻¹ pulls in her arms, reducing her MI to half. New angular speed is",
+    "options": [
+      "2 rev s⁻¹",
+      "4 rev s⁻¹",
+      "16 rev s⁻¹",
+      "8 rev s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "L = Iω conserved."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Radius of gyration of a uniform rod of length 3 m about a perpendicular axis through its centre is",
+    "options": [
+      "1.73 m",
+      "0.866 m",
+      "1.50 m",
+      "0.250 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "k = L/√12."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Acceleration due to gravity at a depth equal to half the Earth's radius (g = 9.8) is",
+    "options": [
+      "2.5 m s⁻²",
+      "9.8 m s⁻²",
+      "7.4 m s⁻²",
+      "4.9 m s⁻²"
+    ],
+    "correctIndex": 3,
+    "explanation": "g_d = g(1 − d/R)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Weight of a body on Earth is 72 N. Its weight at a height equal to half the Earth's radius is",
+    "options": [
+      "36 N",
+      "18 N",
+      "32 N",
+      "108 N"
+    ],
+    "correctIndex": 2,
+    "explanation": "g ∝ 1/(R + h)²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Escape velocity from Earth is 11.2 km s⁻¹. From a planet with same density and twice the radius, it is",
+    "options": [
+      "11.2 km s⁻¹",
+      "22.4 km s⁻¹",
+      "5.60 km s⁻¹",
+      "44.8 km s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "v_e ∝ R√ρ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Time period of a satellite orbiting close to Earth's surface (R = 6.4 × 10⁶ m, g = 10) is about",
+    "options": [
+      "1.4 min",
+      "13 min",
+      "84 min",
+      "24 min"
+    ],
+    "correctIndex": 2,
+    "explanation": "T = 2π√(R/g) ≈ 84 min."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gravitational force between two 10 kg masses 1 m apart (G = 6.67 × 10⁻¹¹) is",
+    "options": [
+      "6.67 × 10⁻¹⁰ N",
+      "1.33 × 10⁻⁹ N",
+      "6.67 × 10⁻¹¹ N",
+      "6.67 × 10⁻⁹ N"
+    ],
+    "correctIndex": 3,
+    "explanation": "F = Gm₁m₂/r²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two planets have orbital radii in ratio 1 : 4. Ratio of their time periods is",
+    "options": [
+      "0.250",
+      "0.125",
+      "0.0625",
+      "0.500"
+    ],
+    "correctIndex": 1,
+    "explanation": "T ∝ r^{3/2}."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gravitational potential energy of a 1 kg body on Earth's surface (gR = 6.4 × 10⁷ J kg⁻¹) is",
+    "options": [
+      "6.4 × 10⁷ J",
+      "−3.2 × 10⁷ J",
+      "−6.4 × 10⁷ J",
+      "−1.3 × 10⁸ J"
+    ],
+    "correctIndex": 2,
+    "explanation": "U = −GMm/R = −mgR."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Pressure due to a 10 m column of water (ρ = 1000 kg m⁻³) is",
+    "options": [
+      "1.0 × 10⁵ Pa",
+      "10000 Pa",
+      "100 Pa",
+      "1.0 × 10⁶ Pa"
+    ],
+    "correctIndex": 0,
+    "explanation": "P = hρg."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a hydraulic lift, pistons have areas 0.01 m² and 0.5 m². A force of 100 N on the small piston can lift a load of",
+    "options": [
+      "5000 N",
+      "2.0 N",
+      "500 N",
+      "100 N"
+    ],
+    "correctIndex": 0,
+    "explanation": "F₂ = F₁A₂/A₁."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Stress in a wire of cross-section 2 mm² carrying a load of 40 N is",
+    "options": [
+      "20000 N m⁻²",
+      "2.0 × 10⁷ N m⁻²",
+      "8.0 × 10⁻⁵ N m⁻²",
+      "20 N m⁻²"
+    ],
+    "correctIndex": 1,
+    "explanation": "σ = F/A."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Strain in a 2 m wire stretched by 1 mm is",
+    "options": [
+      "5.0 × 10⁻⁴",
+      "0.0010",
+      "2000",
+      "0.0020"
+    ],
+    "correctIndex": 0,
+    "explanation": "Strain = ΔL/L."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Water flows at 5 m s⁻¹ through a pipe of radius 2 cm. Its speed where the radius is 1 cm is",
+    "options": [
+      "10 m s⁻¹",
+      "20 m s⁻¹",
+      "2.5 m s⁻¹",
+      "5.0 m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "A₁v₁ = A₂v₂, A ∝ r²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Velocity of efflux from a hole 5 m below the water surface in a tank is",
+    "options": [
+      "10 m s⁻¹",
+      "5.0 m s⁻¹",
+      "7.1 m s⁻¹",
+      "100 m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "v = √(2gh)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Surface energy needed to blow a soap bubble of radius 1 cm (T = 0.03 N m⁻¹) is",
+    "options": [
+      "3.77 × 10⁻⁵ J",
+      "7.54 × 10⁻⁵ J",
+      "0.00754 J",
+      "1.88 × 10⁻⁵ J"
+    ],
+    "correctIndex": 1,
+    "explanation": "Two surfaces: W = T × 2 × 4πr²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Excess pressure inside a water drop of radius 0.5 mm (T = 0.07 N m⁻¹) is",
+    "options": [
+      "560 Pa",
+      "140 Pa",
+      "280 Pa",
+      "28 Pa"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔP = 2T/r for a drop."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids and Fluids",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Terminal velocity of a 2 mm-radius ball is 6 cm s⁻¹. That of a 4 mm-radius ball of the same material in the same fluid is",
+    "options": [
+      "12 cm s⁻¹",
+      "6.0 cm s⁻¹",
+      "24 cm s⁻¹",
+      "48 cm s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "v ∝ r²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Temperature at which Celsius and Fahrenheit readings are equal is",
+    "options": [
+      "40",
+      "0",
+      "−32",
+      "−40"
+    ],
+    "correctIndex": 3,
+    "explanation": "F = 9C/5 + 32 = C → C = −40."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 100 °C reading on the Celsius scale corresponds on the Kelvin scale to",
+    "options": [
+      "100.00 K",
+      "273.15 K",
+      "373.15 K",
+      "212.00 K"
+    ],
+    "correctIndex": 2,
+    "explanation": "K = °C + 273.15."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heat needed to raise 2 kg of water from 20 °C to 70 °C (c = 4200 J kg⁻¹ K⁻¹) is",
+    "options": [
+      "4.2 × 10⁵ J",
+      "2.1 × 10⁵ J",
+      "5.9 × 10⁵ J",
+      "1.7 × 10⁵ J"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q = mcΔT."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A brass rod 2 m long (α = 2 × 10⁻⁵ K⁻¹) is heated by 50 K. Change in length is",
+    "options": [
+      "2.0 mm",
+      "1.0 mm",
+      "0.0020 mm",
+      "6.0 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔL = LαΔT = 2 mm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Coefficient of volume expansion of a solid with α = 1.2 × 10⁻⁵ K⁻¹ is",
+    "options": [
+      "1.20 × 10⁻⁵ K⁻¹",
+      "2.40 × 10⁻⁵ K⁻¹",
+      "3.60 × 10⁻⁵ K⁻¹",
+      "1.73 × 10⁻¹⁵ K⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "γ = 3α."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "10 g of ice at 0 °C is mixed with 10 g of water at 80 °C (L = 80 cal g⁻¹). Final temperature is",
+    "options": [
+      "40 °C",
+      "20 °C",
+      "0 °C",
+      "10 °C"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heat from water = 800 cal = heat to melt ice exactly; final at 0 °C."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wien's law: a body has peak emission at 500 nm. Its temperature (b = 2.9 × 10⁻³ m K) is",
+    "options": [
+      "1.45 × 10⁻⁹ K",
+      "1.72 × 10⁻⁴ K",
+      "5.80 K",
+      "5800 K"
+    ],
+    "correctIndex": 3,
+    "explanation": "T = b/λ_m."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Efficiency of a Carnot engine working between 400 K and 300 K is",
+    "options": [
+      "75%",
+      "33%",
+      "133%",
+      "25%"
+    ],
+    "correctIndex": 3,
+    "explanation": "η = 1 − T₂/T₁."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an isobaric process at 2 × 10⁵ Pa, a gas expands from 1 L to 3 L. Work done by the gas is",
+    "options": [
+      "600 J",
+      "4.0 × 10⁵ J",
+      "200 J",
+      "400 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "W = PΔV."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A gas absorbs 500 J of heat and does 200 J of work. Change in internal energy is",
+    "options": [
+      "700 J",
+      "−300 J",
+      "300 J",
+      "200 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔU = Q − W."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "COP of a refrigerator working between −23 °C and 27 °C is",
+    "options": [
+      "5.0",
+      "6.0",
+      "0.20",
+      "0.46"
+    ],
+    "correctIndex": 0,
+    "explanation": "β = T₂/(T₁ − T₂)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "RMS speed of a gas is 300 m s⁻¹ at 27 °C. At 327 °C it is",
+    "options": [
+      "600 m s⁻¹",
+      "424 m s⁻¹",
+      "300 m s⁻¹",
+      "150 m s⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "v ∝ √T: 600/300 K ratio 2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Average kinetic energy of a gas molecule at 300 K (k = 1.38 × 10⁻²³ J K⁻¹) is",
+    "options": [
+      "4.14 × 10⁻²¹ J",
+      "6.21 × 10⁻²¹ J",
+      "2.07 × 10⁻²¹ J",
+      "1.24 × 10⁻²⁰ J"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = (3/2)kT."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio Cp/Cv for a diatomic gas (rigid rotor) is",
+    "options": [
+      "1.7",
+      "1.4",
+      "1.3",
+      "1.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cv = 5R/2, Cp = 7R/2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Degrees of freedom of a non-linear triatomic molecule (no vibration) is",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "3 translational + 3 rotational."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A gas at 2 atm and 27 °C is heated at constant volume to 327 °C. New pressure is",
+    "options": [
+      "2 atm",
+      "4 atm",
+      "24 atm",
+      "1 atm"
+    ],
+    "correctIndex": 1,
+    "explanation": "P ∝ T (in K): 600/300."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Time period of a simple pendulum of length 1 m (g = π² m s⁻²) is",
+    "options": [
+      "2 s",
+      "1 s",
+      "4 s",
+      "3 s"
+    ],
+    "correctIndex": 0,
+    "explanation": "T = 2π√(L/g) = 2 s."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A spring of k = 100 N m⁻¹ with a 1 kg mass. Its oscillation frequency is",
+    "options": [
+      "1.59 Hz",
+      "10.0 Hz",
+      "62.8 Hz",
+      "15.9 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f = (1/2π)√(k/m)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Maximum speed of a particle in SHM with amplitude 5 cm and period 2 s is",
+    "options": [
+      "2.50 cm s⁻¹",
+      "31.4 cm s⁻¹",
+      "7.85 cm s⁻¹",
+      "15.7 cm s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v_max = Aω."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Maximum acceleration of a particle in SHM with amplitude 2 cm and angular frequency 10 rad s⁻¹ is",
+    "options": [
+      "0.20 m s⁻²",
+      "200 m s⁻²",
+      "2.0 m s⁻²",
+      "20 m s⁻²"
+    ],
+    "correctIndex": 2,
+    "explanation": "a_max = Aω²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A spring is cut into two equal halves. Spring constant of each half becomes",
+    "options": [
+      "2 times",
+      "0.5 times",
+      "4 times",
+      "1 times"
+    ],
+    "correctIndex": 0,
+    "explanation": "k ∝ 1/length."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Total energy of a particle (m = 0.1 kg) in SHM with amplitude 0.1 m and ω = 10 rad s⁻¹ is",
+    "options": [
+      "0.10 J",
+      "0.050 J",
+      "0.0050 J",
+      "0.50 J"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = ½mω²A²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Speed of a wave of frequency 500 Hz and wavelength 0.66 m is",
+    "options": [
+      "758 m s⁻¹",
+      "0.00132 m s⁻¹",
+      "660 m s⁻¹",
+      "330 m s⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "v = fλ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Fundamental frequency of an open pipe of length 50 cm (v = 340 m s⁻¹) is",
+    "options": [
+      "340 Hz",
+      "170 Hz",
+      "680 Hz",
+      "85.0 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f = v/2L."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Third harmonic of a closed pipe has frequency 300 Hz. Its fundamental frequency is",
+    "options": [
+      "150 Hz",
+      "100 Hz",
+      "60.0 Hz",
+      "900 Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Closed pipe: f₃ = 3f₁."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A string fixed at both ends vibrates in 3 loops at 240 Hz. Its fundamental frequency is",
+    "options": [
+      "240 Hz",
+      "120 Hz",
+      "80 Hz",
+      "720 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "fₙ = n f₁."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Tension in a string is made four times. Speed of transverse waves becomes",
+    "options": [
+      "2 times",
+      "4 times",
+      "16 times",
+      "0.5 times"
+    ],
+    "correctIndex": 0,
+    "explanation": "v ∝ √T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two sources of 256 Hz and 260 Hz produce beats. Beat frequency is",
+    "options": [
+      "2 Hz",
+      "4 Hz",
+      "516 Hz",
+      "8 Hz"
+    ],
+    "correctIndex": 1,
+    "explanation": "|f₁ − f₂|."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An observer moves towards a stationary 400 Hz source at 34 m s⁻¹ (v = 340 m s⁻¹). Apparent frequency is",
+    "options": [
+      "444 Hz",
+      "360 Hz",
+      "440 Hz",
+      "400 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "f' = f(v + v₀)/v."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Speed of sound in a gas at 27 °C is 330 m s⁻¹. At 127 °C it is",
+    "options": [
+      "381 m s⁻¹",
+      "440 m s⁻¹",
+      "330 m s⁻¹",
+      "1552 m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "v ∝ √T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Force between two charges of 2 μC and 3 μC placed 30 cm apart in air is",
+    "options": [
+      "0.180 N",
+      "0.0600 N",
+      "0.600 N",
+      "0.500 N"
+    ],
+    "correctIndex": 2,
+    "explanation": "F = kq₁q₂/r²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two identical charges repel with force F. If the distance is halved and each charge doubled, force becomes",
+    "options": [
+      "4.0 F",
+      "8.0 F",
+      "2.0 F",
+      "16 F"
+    ],
+    "correctIndex": 3,
+    "explanation": "F ∝ q₁q₂/r²: 4 × 4."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric field at 10 cm from a point charge of 1 μC is",
+    "options": [
+      "90000 N C⁻¹",
+      "9.00 × 10⁵ N C⁻¹",
+      "9.00 × 10⁶ N C⁻¹",
+      "9000 N C⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "E = kq/r²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Potential at 20 cm from a point charge of 4 nC is",
+    "options": [
+      "900 V",
+      "180 V",
+      "7.20 V",
+      "18.0 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "V = kq/r."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done in moving a 2 μC charge between two points with a potential difference of 50 V is",
+    "options": [
+      "4.00 × 10⁻⁸ J",
+      "1.00 × 10⁻⁴ J",
+      "2.50 × 10⁻⁵ J",
+      "5.00 × 10⁻⁵ J"
+    ],
+    "correctIndex": 1,
+    "explanation": "W = qΔV."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electric flux through a closed surface enclosing a charge of 8.85 μC is",
+    "options": [
+      "7.8 × 10⁻¹⁷ N m² C⁻¹",
+      "1.0 N m² C⁻¹",
+      "1.0 × 10⁶ N m² C⁻¹",
+      "79577 N m² C⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "Φ = q/ε₀."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Torque on a dipole of moment 4 × 10⁻⁹ C m in a field of 10⁴ N C⁻¹ at 30° is",
+    "options": [
+      "2.00 × 10⁻⁵ N m",
+      "4.00 × 10⁻⁵ N m",
+      "3.46 × 10⁻⁵ N m",
+      "1.00 × 10⁻⁵ N m"
+    ],
+    "correctIndex": 0,
+    "explanation": "τ = pE sin θ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Capacitance of a parallel-plate capacitor with plate area 0.02 m² and separation 1 mm (air) is",
+    "options": [
+      "177 pF",
+      "17.7 pF",
+      "2224 pF",
+      "1770 pF"
+    ],
+    "correctIndex": 0,
+    "explanation": "C = ε₀A/d ≈ 177 pF."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Three capacitors of 6 μF each are connected in series. Equivalent capacitance is",
+    "options": [
+      "2 μF",
+      "18 μF",
+      "6 μF",
+      "3 μF"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/C = 3/6."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Capacitors 3 μF and 6 μF in parallel are charged by a 10 V battery. Total stored energy is",
+    "options": [
+      "100 μJ",
+      "900 μJ",
+      "45.0 μJ",
+      "450 μJ"
+    ],
+    "correctIndex": 3,
+    "explanation": "U = ½CV² with C = 9 μF."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A capacitor of 10 μF is charged to 100 V and connected to an identical uncharged capacitor. Energy lost is",
+    "options": [
+      "50 mJ",
+      "0 mJ",
+      "12 mJ",
+      "25 mJ"
+    ],
+    "correctIndex": 3,
+    "explanation": "Half of the initial 50 mJ is lost."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dielectric constant K = 4 slab fills a capacitor of 5 pF (air). New capacitance is",
+    "options": [
+      "5.0 pF",
+      "1.2 pF",
+      "20 pF",
+      "9.0 pF"
+    ],
+    "correctIndex": 2,
+    "explanation": "C' = KC."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of electrons passing per second through a wire carrying 1.6 A is",
+    "options": [
+      "2.56 × 10⁻¹⁹",
+      "1.00 × 10¹⁹",
+      "6.25 × 10¹⁸",
+      "1.00 × 10¹⁸"
+    ],
+    "correctIndex": 1,
+    "explanation": "n = I/e."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resistance of a copper wire of length 10 m and area 1 mm² (ρ = 1.7 × 10⁻⁸ Ω m) is",
+    "options": [
+      "0.170 Ω",
+      "1.70 × 10⁻⁴ Ω",
+      "0.0170 Ω",
+      "1.70 × 10⁻¹³ Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "R = ρL/A."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Equivalent resistance of 2 Ω, 3 Ω and 6 Ω in parallel is",
+    "options": [
+      "1 Ω",
+      "11 Ω",
+      "2 Ω",
+      "0.5 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "1/R = 1/2 + 1/3 + 1/6 = 1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A cell of emf 2 V and internal resistance 0.5 Ω is connected to a 3.5 Ω resistor. Current is",
+    "options": [
+      "0.57 A",
+      "0.50 A",
+      "4.0 A",
+      "0.67 A"
+    ],
+    "correctIndex": 1,
+    "explanation": "I = E/(R + r)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heat produced in a 10 Ω resistor carrying 2 A for 1 minute is",
+    "options": [
+      "40.0 J",
+      "2400 J",
+      "1200 J",
+      "1.44 × 10⁵ J"
+    ],
+    "correctIndex": 1,
+    "explanation": "H = I²Rt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Two bulbs of 100 W and 60 W rated at 220 V are connected in series to 220 V. The power drawn is",
+    "options": [
+      "160 W",
+      "37.5 W",
+      "80.0 W",
+      "40.0 W"
+    ],
+    "correctIndex": 1,
+    "explanation": "Series: 1/P = 1/P₁ + 1/P₂ (same V rating)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A potentiometer wire of length 4 m has 2 V across it. Potential gradient is",
+    "options": [
+      "0.50 V m⁻¹",
+      "2.0 V m⁻¹",
+      "8.0 V m⁻¹",
+      "0.25 V m⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "k = V/L."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a balanced Wheatstone bridge P = 10 Ω, Q = 20 Ω, R = 15 Ω. Value of S is",
+    "options": [
+      "30 Ω",
+      "7.5 Ω",
+      "45 Ω",
+      "20 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "P/Q = R/S."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Four identical cells of emf 1.5 V and internal resistance 0.5 Ω in series drive current through 4 Ω. Current is",
+    "options": [
+      "1.5 A",
+      "0.33 A",
+      "3.0 A",
+      "1.0 A"
+    ],
+    "correctIndex": 3,
+    "explanation": "E = 6 V, r = 2 Ω."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Colour code brown–black–red gives a resistance of",
+    "options": [
+      "1000 Ω",
+      "102 Ω",
+      "100 Ω",
+      "10200 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "1, 0, × 10²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A wire's resistance is 4 Ω at 0 °C and 5 Ω at 100 °C. Its temperature coefficient of resistance is",
+    "options": [
+      "0.00200 K⁻¹",
+      "0.0100 K⁻¹",
+      "0.0125 K⁻¹",
+      "0.00250 K⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "α = (R − R₀)/(R₀ ΔT)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Force on a 0.5 m wire carrying 4 A perpendicular to a 0.2 T field is",
+    "options": [
+      "0.1 N",
+      "0.4 N",
+      "2 N",
+      "0.2 N"
+    ],
+    "correctIndex": 1,
+    "explanation": "F = BIL."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic field at 5 cm from a long straight wire carrying 10 A is",
+    "options": [
+      "13 × 10⁻⁵ T",
+      "2.0 × 10⁻⁵ T",
+      "4.0 × 10⁻⁵ T",
+      "25 × 10⁻⁵ T"
+    ],
+    "correctIndex": 2,
+    "explanation": "B = μ₀I/2πr = 4 × 10⁻⁵ T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic field at the centre of a 100-turn coil of radius 10 cm carrying 1 A is",
+    "options": [
+      "0.0628 × 10⁻⁴ T",
+      "6.28 × 10⁻⁴ T",
+      "2.00 × 10⁻⁴ T",
+      "12.6 × 10⁻⁴ T"
+    ],
+    "correctIndex": 1,
+    "explanation": "B = μ₀NI/2R ≈ 6.28 × 10⁻⁴ T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An electron moves at 2 × 10⁶ m s⁻¹ perpendicular to B = 0.01 T (m = 9.1 × 10⁻³¹ kg). Radius of its path is",
+    "options": [
+      "1.14 mm",
+      "0.0114 mm",
+      "0.114 mm",
+      "2088 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "r = mv/(qB) ≈ 1.14 mm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Cyclotron frequency of a proton in B = 1 T (m = 1.67 × 10⁻²⁷ kg) is",
+    "options": [
+      "95.8 MHz",
+      "15.2 MHz",
+      "30.5 MHz",
+      "28.0 MHz"
+    ],
+    "correctIndex": 1,
+    "explanation": "f = qB/2πm ≈ 15.2 MHz."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Torque on a 50-turn coil of area 10 cm² carrying 2 A in B = 0.5 T with its plane parallel to the field is",
+    "options": [
+      "0.0010 N m",
+      "0.050 N m",
+      "0 N m",
+      "5.0 N m"
+    ],
+    "correctIndex": 1,
+    "explanation": "τ = NIAB sin 90°."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A galvanometer (G = 100 Ω, Ig = 1 mA) is converted to a voltmeter of range 10 V. Series resistance needed is",
+    "options": [
+      "10000 Ω",
+      "9900 Ω",
+      "10100 Ω",
+      "100 Ω"
+    ],
+    "correctIndex": 1,
+    "explanation": "R = V/Ig − G."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic moment of a bar magnet of pole strength 10 A m and length 5 cm is",
+    "options": [
+      "0.5 A m²",
+      "50 A m²",
+      "0.05 A m²",
+      "2 A m²"
+    ],
+    "correctIndex": 0,
+    "explanation": "m = q_m × 2l."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done to rotate a magnet of moment 2 A m² from 0° to 90° in B = 0.1 T is",
+    "options": [
+      "0 J",
+      "0.1 J",
+      "0.4 J",
+      "0.2 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "W = mB(1 − cos 90°)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnetic field inside a solenoid with a core of relative permeability 500 becomes, compared with air core,",
+    "options": [
+      "500 times",
+      "1.00 times",
+      "250 times",
+      "0.00200 times"
+    ],
+    "correctIndex": 0,
+    "explanation": "B = μ_r μ₀ n I."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Flux through a 200-turn coil changes from 0.03 Wb to 0.01 Wb per turn in 0.04 s. Induced emf is",
+    "options": [
+      "0.50 V",
+      "150 V",
+      "100 V",
+      "4.0 V"
+    ],
+    "correctIndex": 2,
+    "explanation": "ε = NΔΦ/Δt = 100 V."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 50 cm rod moves at 4 m s⁻¹ perpendicular to B = 0.5 T. Induced emf is",
+    "options": [
+      "2.0 V",
+      "1.0 V",
+      "100 V",
+      "0.25 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "ε = Blv."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Self-inductance of a coil in which current change of 2 A in 0.1 s induces 4 V is",
+    "options": [
+      "20 H",
+      "80 H",
+      "0.20 H",
+      "5.0 H"
+    ],
+    "correctIndex": 2,
+    "explanation": "L = ε/(dI/dt)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A rod of 1 m rotates at 10 rad s⁻¹ about one end in a perpendicular field of 0.2 T. Emf between ends is",
+    "options": [
+      "1.0 V",
+      "2.0 V",
+      "4.0 V",
+      "0.20 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "ε = ½Bωl²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "RMS value of an AC voltage with peak 311 V is about",
+    "options": [
+      "220 V",
+      "311 V",
+      "440 V",
+      "156 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "V_rms = V₀/√2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reactance of a 0.1 H inductor at 50 Hz is",
+    "options": [
+      "5.00 Ω",
+      "3142 Ω",
+      "31.4 Ω",
+      "0.0318 Ω"
+    ],
+    "correctIndex": 2,
+    "explanation": "X_L = 2πfL."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Reactance of a 100 μF capacitor at 50 Hz is",
+    "options": [
+      "0.0314 Ω",
+      "200 Ω",
+      "1592 Ω",
+      "31.8 Ω"
+    ],
+    "correctIndex": 3,
+    "explanation": "X_C = 1/(2πfC)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In series LCR: R = 6 Ω, X_L = 12 Ω, X_C = 4 Ω. Impedance is",
+    "options": [
+      "10 Ω",
+      "22 Ω",
+      "14 Ω",
+      "2.0 Ω"
+    ],
+    "correctIndex": 0,
+    "explanation": "Z = √(R² + (X_L − X_C)²)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Average power in a series LCR circuit with V_rms = 100 V, I_rms = 2 A and power factor 0.6 is",
+    "options": [
+      "120 W",
+      "200 W",
+      "160 W",
+      "333 W"
+    ],
+    "correctIndex": 0,
+    "explanation": "P = VI cos φ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A step-up transformer has 100 primary and 1000 secondary turns. With 220 V input, output voltage is",
+    "options": [
+      "22 V",
+      "2200 V",
+      "220 V",
+      "1000 V"
+    ],
+    "correctIndex": 1,
+    "explanation": "V_s/V_p = N_s/N_p."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resonant frequency of L = 10 mH and C = 1 μF is about",
+    "options": [
+      "1592 Hz",
+      "10000 Hz",
+      "1.59 × 10⁷ Hz",
+      "62832 Hz"
+    ],
+    "correctIndex": 0,
+    "explanation": "f = 1/2π√(LC) ≈ 1.59 kHz."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wavelength of an EM wave of frequency 100 MHz in vacuum is",
+    "options": [
+      "0.3 m",
+      "3 m",
+      "30 m",
+      "300 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ = c/f."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Amplitude of the magnetic field of an EM wave with E₀ = 60 V m⁻¹ is",
+    "options": [
+      "1.80 × 10¹⁰ T",
+      "60.0 T",
+      "2.00 × 10⁻⁷ T",
+      "5.00 × 10⁶ T"
+    ],
+    "correctIndex": 2,
+    "explanation": "B₀ = E₀/c."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Speed of EM waves in a medium of refractive index 1.5 is",
+    "options": [
+      "2.00 × 10⁸ m s⁻¹",
+      "4.50 × 10⁸ m s⁻¹",
+      "3.00 × 10⁸ m s⁻¹",
+      "1.33 × 10⁸ m s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "v = c/n."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Object 20 cm in front of a concave mirror of f = 10 cm. Image distance is",
+    "options": [
+      "10 cm",
+      "20 cm",
+      "6.7 cm",
+      "40 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Object at C gives image at C."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Object 10 cm from a convex lens of f = 15 cm. Image distance is",
+    "options": [
+      "6.0 cm (virtual, same side)",
+      "15 cm (virtual, same side)",
+      "30 cm (virtual, same side)",
+      "25 cm (virtual, same side)"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/v − 1/u = 1/f with u = −10: v = −30 cm (virtual)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnification of a convex mirror of f = 20 cm for an object at 20 cm is",
+    "options": [
+      "2",
+      "0.5",
+      "1",
+      "0.2"
+    ],
+    "correctIndex": 1,
+    "explanation": "v = 10 cm; m = −v/u = 0.5 (erect, diminished)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Power of a concave lens of focal length 25 cm is",
+    "options": [
+      "4 D",
+      "−4 D",
+      "−0.2 D",
+      "−25 D"
+    ],
+    "correctIndex": 1,
+    "explanation": "P = 1/f (m)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Refractive index of a medium in which light travels at 2 × 10⁸ m s⁻¹ is",
+    "options": [
+      "0.67",
+      "1.5",
+      "2.0",
+      "1.3"
+    ],
+    "correctIndex": 1,
+    "explanation": "n = c/v."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A coin at the bottom of a 12 cm deep water tank (n = 4/3) appears raised by",
+    "options": [
+      "3 cm",
+      "9 cm",
+      "4 cm",
+      "12 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Apparent depth 9 cm; shift 3 cm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Critical angle for diamond (n = 2.42) is about",
+    "options": [
+      "24.4°",
+      "41.8°",
+      "48.6°",
+      "66.0°"
+    ],
+    "correctIndex": 0,
+    "explanation": "sin C = 1/n ≈ 24.4°."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Focal length of a plano-convex lens (n = 1.5) with radius of curvature 20 cm is",
+    "options": [
+      "20 cm",
+      "10 cm",
+      "40 cm",
+      "60 cm"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/f = (n − 1)/R."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Angle of minimum deviation for a prism of angle 60° and n = √2 is",
+    "options": [
+      "45°",
+      "60°",
+      "15°",
+      "30°"
+    ],
+    "correctIndex": 3,
+    "explanation": "n = sin((A + D)/2)/sin(A/2) → (A + D)/2 = 45°."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Magnifying power of a simple microscope of f = 5 cm when the image is at 25 cm is",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "30"
+    ],
+    "correctIndex": 0,
+    "explanation": "m = 1 + D/f."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An astronomical telescope has objective f = 100 cm and eyepiece f = 5 cm. Magnifying power in normal adjustment is",
+    "options": [
+      "105",
+      "20",
+      "95",
+      "500"
+    ],
+    "correctIndex": 1,
+    "explanation": "m = f₀/fₑ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In YDSE, slit separation 1 mm, screen distance 1 m, λ = 500 nm. Fringe width is",
+    "options": [
+      "5 mm",
+      "0.05 mm",
+      "1 mm",
+      "0.5 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "β = λD/d."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In YDSE, the fringe width is 0.4 mm. If the whole apparatus is immersed in water (n = 4/3), it becomes",
+    "options": [
+      "0.4 mm",
+      "0.5 mm",
+      "0.2 mm",
+      "0.3 mm"
+    ],
+    "correctIndex": 3,
+    "explanation": "β ∝ λ; λ reduces by n."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Polarising angle for glass of refractive index 1.732 is",
+    "options": [
+      "30°",
+      "60°",
+      "45°",
+      "90°"
+    ],
+    "correctIndex": 1,
+    "explanation": "tan θ_p = n."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Unpolarised light of intensity 32 W m⁻² passes through two polarisers at 45°. Transmitted intensity is",
+    "options": [
+      "16 W m⁻²",
+      "8 W m⁻²",
+      "32 W m⁻²",
+      "4 W m⁻²"
+    ],
+    "correctIndex": 1,
+    "explanation": "I = (I₀/2) cos² 45°."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a single-slit experiment (a = 0.2 mm, λ = 600 nm, D = 1 m), width of the central maximum is",
+    "options": [
+      "6.0 mm",
+      "3.0 mm",
+      "12 mm",
+      "0.0060 mm"
+    ],
+    "correctIndex": 0,
+    "explanation": "2λD/a = 6 mm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of maximum to minimum intensity when two waves of intensity ratio 9 : 1 interfere is",
+    "options": [
+      "9",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "(√9 + 1)²/(√9 − 1)² = 16/4."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy of a photon of wavelength 620 nm is",
+    "options": [
+      "0.5 eV",
+      "200 eV",
+      "2 eV",
+      "0.8 eV"
+    ],
+    "correctIndex": 2,
+    "explanation": "E (eV) = 1240/λ (nm)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work function of a metal is 2 eV. Light of 4 eV falls on it. Stopping potential is",
+    "options": [
+      "4 V",
+      "6 V",
+      "1 V",
+      "2 V"
+    ],
+    "correctIndex": 3,
+    "explanation": "eV₀ = hν − φ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Threshold frequency of a metal with work function 3.3 eV is about",
+    "options": [
+      "4.98 × 10³³ Hz",
+      "3.50 × 10⁻⁵² Hz",
+      "7.96 × 10¹³ Hz",
+      "7.96 × 10¹⁴ Hz"
+    ],
+    "correctIndex": 3,
+    "explanation": "ν₀ = φ/h ≈ 8 × 10¹⁴ Hz."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Momentum of a photon of wavelength 663 nm is",
+    "options": [
+      "4.40 × 10⁻⁴⁰ kg m s⁻¹",
+      "1.00 × 10²⁷ kg m s⁻¹",
+      "1.00 × 10⁻²⁷ kg m s⁻¹",
+      "3.00 × 10⁻¹⁹ kg m s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "p = h/λ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of de Broglie wavelengths of an electron and a proton with the same kinetic energy is about",
+    "options": [
+      "1836",
+      "42.8",
+      "5.45 × 10⁻⁴",
+      "1.00"
+    ],
+    "correctIndex": 1,
+    "explanation": "λ ∝ 1/√m for equal KE."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy of the electron in the third orbit of hydrogen is",
+    "options": [
+      "−1.51 eV",
+      "−4.53 eV",
+      "−122 eV",
+      "1.51 eV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eₙ = −13.6/n² eV."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of radii of the first and third Bohr orbits of hydrogen is",
+    "options": [
+      "0.333",
+      "0.111",
+      "9.00",
+      "3.00"
+    ],
+    "correctIndex": 1,
+    "explanation": "r ∝ n²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Shortest wavelength in the Balmer series of hydrogen (R = 1.097 × 10⁷ m⁻¹) is about",
+    "options": [
+      "91.2 nm",
+      "365 nm",
+      "656 nm",
+      "820 nm"
+    ],
+    "correctIndex": 1,
+    "explanation": "1/λ = R/4 (n = ∞ → 2)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Distance of closest approach of a 5 MeV α-particle to a gold nucleus (Z = 79) is about",
+    "options": [
+      "45.5 fm",
+      "22.8 fm",
+      "91.0 fm",
+      "4.55 fm"
+    ],
+    "correctIndex": 0,
+    "explanation": "r = k(2e)(Ze)/K ≈ 45.5 fm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Radius of a nucleus of mass number 64 (R₀ = 1.2 fm) is",
+    "options": [
+      "77 fm",
+      "4.8 fm",
+      "9.6 fm",
+      "19 fm"
+    ],
+    "correctIndex": 1,
+    "explanation": "R = R₀A^{1/3}."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ratio of nuclear radii of ²⁷Al and ⁶⁴Cu is",
+    "options": [
+      "0.75",
+      "0.42",
+      "0.56",
+      "1.3"
+    ],
+    "correctIndex": 0,
+    "explanation": "R ∝ A^{1/3}."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy equivalent of 1 g of matter is",
+    "options": [
+      "9.00 × 10¹³ J",
+      "3.00 × 10⁵ J",
+      "9.00 × 10¹⁶ J",
+      "4.50 × 10¹³ J"
+    ],
+    "correctIndex": 0,
+    "explanation": "E = mc²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mass defect of a nucleus is 0.1 u (1 u = 931 MeV). Its binding energy is",
+    "options": [
+      "931 MeV",
+      "9.31 MeV",
+      "93.1 MeV",
+      "0.100 MeV"
+    ],
+    "correctIndex": 2,
+    "explanation": "BE = Δm × 931 MeV."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Binding energy of ⁵⁶Fe is about 492 MeV. Binding energy per nucleon is",
+    "options": [
+      "18.9 MeV",
+      "492 MeV",
+      "8.79 MeV",
+      "0.114 MeV"
+    ],
+    "correctIndex": 2,
+    "explanation": "BE/A."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy released per fission of U-235 is about 200 MeV. Number of fissions per second for 1 W power is",
+    "options": [
+      "3.20 × 10⁻¹¹ s⁻¹",
+      "3.13 × 10¹⁶ s⁻¹",
+      "3.12 × 10¹⁰ s⁻¹",
+      "5.00 × 10⁻⁹ s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "n = P/E per fission."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a common-emitter amplifier, ΔI_B = 10 μA gives ΔI_C = 1 mA. Current gain β is",
+    "options": [
+      "100",
+      "10.0",
+      "1000",
+      "0.0100"
+    ],
+    "correctIndex": 0,
+    "explanation": "β = ΔI_C/ΔI_B."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A full-wave rectifier is fed 60 Hz AC. Ripple frequency of output is",
+    "options": [
+      "60.0 Hz",
+      "30.0 Hz",
+      "120 Hz",
+      "240 Hz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Twice the input frequency."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dimensions of gravitational constant G are",
+    "options": [
+      "[ML²T⁻²]",
+      "[M⁻¹L²T⁻²]",
+      "[ML³T⁻²]",
+      "[M⁻¹L³T⁻²]"
+    ],
+    "correctIndex": 3,
+    "explanation": "F = Gm₁m₂/r²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Dimensions of coefficient of viscosity are",
+    "options": [
+      "[MLT⁻¹]",
+      "[ML⁻²T⁻¹]",
+      "[M⁰L⁰T⁰]",
+      "[ML⁻¹T⁻¹]"
+    ],
+    "correctIndex": 3,
+    "explanation": "F = ηA dv/dx."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is a dimensionless quantity?",
+    "options": [
+      "Planck's constant",
+      "Refractive index",
+      "Gravitational constant",
+      "Impulse"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ratio of speeds."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Light year is a unit of",
+    "options": [
+      "time",
+      "distance",
+      "speed",
+      "intensity"
+    ],
+    "correctIndex": 1,
+    "explanation": "Distance travelled by light in one year."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "1 parsec is about",
+    "options": [
+      "3.08 × 10¹⁶ m",
+      "9.46 × 10¹⁵ m",
+      "1.5 × 10¹¹ m",
+      "3 × 10⁸ m"
+    ],
+    "correctIndex": 0,
+    "explanation": "1 parsec ≈ 3.26 light years."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Systematic errors can be reduced by",
+    "options": [
+      "taking more readings",
+      "random averaging only",
+      "improving experimental techniques and instruments",
+      "ignoring zero error"
+    ],
+    "correctIndex": 2,
+    "explanation": "Random errors reduce with repeated readings."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The dimensional method can derive the dependence of a quantity on others.\nStatement II: The dimensional method can determine dimensionless constants such as 2π.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Constants cannot be found by dimensional analysis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Planck's constant has the same dimensions as angular momentum.\nReason (R): Both are energy × time.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "[ML²T⁻¹]."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are fundamental SI units?\n(A) kelvin\n(B) ampere\n(C) candela\n(D) mole\n(E) newton",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Newton is derived."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Units and Measurement",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the quantity with its dimensional formula.\nList I: (A) Impulse  (B) Pressure  (C) Power  (D) Surface tension\nList II: (i) [MLT⁻¹]  (ii) [MT⁻²]  (iii) [ML⁻¹T⁻²]  (iv) [ML²T⁻³]\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-iv, D-ii",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-i, B-iii, C-iv, D-ii",
+      "A-i, B-ii, C-iii, D-iv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dimensional formulae."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The area under a velocity–time graph gives",
+    "options": [
+      "acceleration",
+      "displacement",
+      "speed",
+      "jerk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slope gives acceleration."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a body moving with uniform velocity, the position–time graph is",
+    "options": [
+      "parallel to time axis",
+      "a straight line inclined to the time axis",
+      "parabolic",
+      "a circle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slope = velocity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A projectile has maximum range when projected at",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "correctIndex": 1,
+    "explanation": "sin 2θ = 1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For two projection angles θ and (90° − θ) with the same speed, the ranges are",
+    "options": [
+      "equal",
+      "in ratio 2 : 1",
+      "in ratio sin θ : cos θ",
+      "zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "sin 2θ = sin (180° − 2θ)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In uniform circular motion,",
+    "options": [
+      "velocity is constant",
+      "speed is constant but velocity changes",
+      "acceleration is zero",
+      "speed changes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Centripetal acceleration acts towards the centre."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The path of a projectile in uniform gravity (no drag) is",
+    "options": [
+      "circular",
+      "straight",
+      "parabolic",
+      "elliptical"
+    ],
+    "correctIndex": 2,
+    "explanation": "y = x tan θ − gx²/(2u² cos² θ)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Average speed is always greater than or equal to the magnitude of average velocity.\nStatement II: Instantaneous speed equals the magnitude of instantaneous velocity.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Path length ≥ displacement."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): A body can have zero velocity and non-zero acceleration.\nReason (R): At the highest point of vertical motion, velocity is zero but acceleration is g.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Classic example."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are vector quantities?\n(A) Displacement\n(B) Velocity\n(C) Acceleration\n(D) Speed\n(E) Distance",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Speed and distance are scalars."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the graph feature with its meaning.\nList I: (A) Slope of x–t  (B) Slope of v–t  (C) Area under v–t  (D) Area under a–t\nList II: (i) change in velocity  (ii) displacement  (iii) velocity  (iv) acceleration\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-iv, C-ii, D-i",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-iv, B-i, C-iii, D-ii",
+      "A-ii, B-iii, C-i, D-iv"
+    ],
+    "correctIndex": 0,
+    "explanation": "Motion graphs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Inertia of a body depends on its",
+    "options": [
+      "velocity",
+      "shape",
+      "colour",
+      "mass"
+    ],
+    "correctIndex": 3,
+    "explanation": "Newton's first law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A passenger falls backward when a bus suddenly starts due to",
+    "options": [
+      "inertia of motion",
+      "inertia of rest",
+      "friction",
+      "gravity"
+    ],
+    "correctIndex": 1,
+    "explanation": "The lower body moves with the bus."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The rocket works on the principle of",
+    "options": [
+      "conservation of linear momentum",
+      "conservation of energy only",
+      "Pascal's law",
+      "Bernoulli's principle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gases pushed back, rocket moves forward."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rolling friction is generally",
+    "options": [
+      "larger than static friction",
+      "smaller than sliding friction",
+      "equal to static friction",
+      "infinite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ball bearings use this."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Angle of repose θ relates to static friction coefficient by",
+    "options": [
+      "μs = sin θ",
+      "μs = tan θ",
+      "μs = cos θ",
+      "μs = cot θ"
+    ],
+    "correctIndex": 1,
+    "explanation": "At the verge of sliding."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The apparent weight of a person in a freely falling lift is",
+    "options": [
+      "mg",
+      "2mg",
+      "zero",
+      "mg/2"
+    ],
+    "correctIndex": 2,
+    "explanation": "N = m(g − g)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Action and reaction forces act on different bodies.\nStatement II: Action and reaction forces cancel each other.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "They act on different bodies, so they do not cancel."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Banking of roads reduces wear and tear of tyres.\nReason (R): The horizontal component of the normal reaction provides part of the centripetal force.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Less reliance on friction."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are examples of Newton's third law?\n(A) Walking on the ground\n(B) Recoil of a gun\n(C) Rocket propulsion\n(D) Swimming\n(E) A book resting on a table remaining at rest",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rest illustrates the first law / equilibrium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the situation with the governing principle.\nList I: (A) Jerk when a bus starts  (B) Recoil of gun  (C) Catching ball by moving hands back  (D) Banking of roads\nList II: (i) momentum conservation  (ii) centripetal force from normal reaction  (iii) inertia of rest  (iv) increase time of impact\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-iv, D-ii",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-ii, B-iii, C-iv, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Applications of Newton's laws."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done by centripetal force in uniform circular motion is",
+    "options": [
+      "positive",
+      "negative",
+      "zero",
+      "maximum"
+    ],
+    "correctIndex": 2,
+    "explanation": "Force is perpendicular to displacement."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Work done by friction on a sliding block is",
+    "options": [
+      "zero",
+      "positive",
+      "negative",
+      "always maximum"
+    ],
+    "correctIndex": 2,
+    "explanation": "Friction opposes motion."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The SI unit of power is",
+    "options": [
+      "joule",
+      "newton",
+      "horsepower",
+      "watt"
+    ],
+    "correctIndex": 3,
+    "explanation": "1 hp = 746 W."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In an elastic one-dimensional collision of equal masses with one at rest,",
+    "options": [
+      "both stop",
+      "velocities are exchanged",
+      "both move together",
+      "the first rebounds"
+    ],
+    "correctIndex": 1,
+    "explanation": "Classic result."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a conservative force, the work done",
+    "options": [
+      "depends on path",
+      "is always positive",
+      "is independent of path",
+      "is always zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gravity and spring forces are conservative."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Kinetic energy is always non-negative.\nStatement II: Potential energy can be negative.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Depends on reference level."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): A body moving in a circle with constant speed has constant kinetic energy.\nReason (R): Net work done by the centripetal force is zero.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Work–energy theorem."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these forces are non-conservative?\n(A) Friction\n(B) Air resistance\n(C) Viscous force\n(D) Gravitational force\n(E) Spring force",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dissipative forces."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the quantity with its unit.\nList I: (A) Work  (B) Power  (C) Momentum  (D) Spring constant\nList II: (i) watt  (ii) kg m s⁻¹  (iii) joule  (iv) N m⁻¹\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-ii, C-i, D-iv",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-iii, B-iv, C-i, D-ii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Units."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Moment of inertia depends on",
+    "options": [
+      "angular velocity",
+      "torque",
+      "mass distribution about the axis",
+      "angular acceleration"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rotational analogue of mass."
+  }
+]

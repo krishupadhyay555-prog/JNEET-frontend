@@ -1,0 +1,4082 @@
+[
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of hydrogen atoms in 3.4 g of NH₃ is",
+    "options": [
+      "1.20 × 10²³",
+      "4.82 × 10²³",
+      "6.14 × 10²⁴",
+      "3.61 × 10²³"
+    ],
+    "correctIndex": 3,
+    "explanation": "0.2 mol NH₃ × 3 H × 6.022 × 10²³."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mass of CaO formed by heating 25 g of CaCO₃ completely is",
+    "options": [
+      "11.0 g",
+      "31.8 g",
+      "25.0 g",
+      "14.0 g"
+    ],
+    "correctIndex": 3,
+    "explanation": "CaCO₃ → CaO + CO₂; 0.25 mol gives 0.25 × 56 g."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Volume of CO₂ at STP (22.4 L mol⁻¹) from 10 g CaCO₃ with excess HCl is",
+    "options": [
+      "2.24 L",
+      "4.54 L",
+      "4.48 L",
+      "5.09 L"
+    ],
+    "correctIndex": 0,
+    "explanation": "0.1 mol CaCO₃ gives 0.1 mol CO₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mass of oxygen needed to burn 8 g of CH₄ completely is",
+    "options": [
+      "16.0 g",
+      "32.0 g",
+      "64.0 g",
+      "48.0 g"
+    ],
+    "correctIndex": 1,
+    "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O: 0.5 mol × 2 × 32."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "If 4 g of H₂ and 32 g of O₂ react to form water, the mass of water formed is",
+    "options": [
+      "36 g",
+      "72 g",
+      "18 g",
+      "32 g"
+    ],
+    "correctIndex": 0,
+    "explanation": "2H₂ + O₂ → 2H₂O; O₂ (1 mol) is limiting → 2 mol water."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Molarity of a solution of 4 g NaOH in 250 mL of solution is",
+    "options": [
+      "0.40 M",
+      "0.10 M",
+      "0.040 M",
+      "16 M"
+    ],
+    "correctIndex": 0,
+    "explanation": "0.1 mol in 0.25 L."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Volume of water to be added to 200 mL of 0.5 M HCl to make it 0.2 M is",
+    "options": [
+      "500 mL",
+      "80.0 mL",
+      "300 mL",
+      "100 mL"
+    ],
+    "correctIndex": 2,
+    "explanation": "M₁V₁ = M₂V₂ → V₂ = 500 mL; add 300 mL."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mole fraction of solute in a 2 molal aqueous solution is",
+    "options": [
+      "0.0347",
+      "0.0360",
+      "0.00200",
+      "0.111"
+    ],
+    "correctIndex": 0,
+    "explanation": "n(water) = 55.56; x = 2/57.56."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Percentage of nitrogen by mass in urea (NH₂CONH₂) is",
+    "options": [
+      "23.3%",
+      "60.9%",
+      "46.7%",
+      "45.2%"
+    ],
+    "correctIndex": 2,
+    "explanation": "28/60 × 100."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of moles of electrons in 1.6 g of CH₄ is",
+    "options": [
+      "0.10 mol",
+      "0.60 mol",
+      "0.80 mol",
+      "1.0 mol"
+    ],
+    "correctIndex": 3,
+    "explanation": "CH₄ has 10 electrons; 0.1 mol → 1 mol e⁻."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mass of 2.24 L of an ideal gas at STP is 4.4 g. Its molar mass is",
+    "options": [
+      "1.96 g mol⁻¹",
+      "9.86 g mol⁻¹",
+      "22.4 g mol⁻¹",
+      "44.0 g mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "0.1 mol weighs 4.4 g."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A hydrocarbon has 85.7% C and 14.3% H; its molar mass is 56 g mol⁻¹. Number of carbon atoms per molecule is",
+    "options": [
+      "2",
+      "8",
+      "6",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Empirical CH₂ (14); 56/14 = 4 → C₄H₈."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Molality of a solution of 9 g glucose (M = 180) in 500 g water is",
+    "options": [
+      "0.050 m",
+      "0.10 m",
+      "0.025 m",
+      "0.018 m"
+    ],
+    "correctIndex": 1,
+    "explanation": "0.05 mol / 0.5 kg."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Equivalent weight of H₂SO₄ in complete neutralisation is",
+    "options": [
+      "98 g",
+      "49 g",
+      "33 g",
+      "24 g"
+    ],
+    "correctIndex": 1,
+    "explanation": "Basicity 2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy of a photon of wavelength 400 nm is",
+    "options": [
+      "4.97 × 10⁻¹⁷ J",
+      "1.66 × 10⁻²⁷ J",
+      "3.10 J",
+      "4.97 × 10⁻¹⁹ J"
+    ],
+    "correctIndex": 3,
+    "explanation": "E = hc/λ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Frequency of radiation of wavelength 600 nm is",
+    "options": [
+      "5.00 × 10¹⁴ s⁻¹",
+      "2.00 × 10⁻¹⁵ s⁻¹",
+      "5.00 × 10¹¹ s⁻¹",
+      "180 s⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "ν = c/λ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Energy needed to remove the electron from the n = 2 level of a hydrogen atom is",
+    "options": [
+      "6.80 eV",
+      "13.6 eV",
+      "3.40 eV",
+      "10.2 eV"
+    ],
+    "correctIndex": 2,
+    "explanation": "E₂ = −13.6/4 eV; ionisation from n = 2 needs 3.4 eV."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Radius of the second Bohr orbit of He⁺ is",
+    "options": [
+      "212 pm",
+      "106 pm",
+      "26.4 pm",
+      "52.9 pm"
+    ],
+    "correctIndex": 1,
+    "explanation": "rₙ = 52.9 n²/Z pm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Wavelength of the second line of the Balmer series of hydrogen (R = 1.097 × 10⁷ m⁻¹) is",
+    "options": [
+      "486 nm",
+      "656 nm",
+      "97.2 nm",
+      "1875 nm"
+    ],
+    "correctIndex": 0,
+    "explanation": "n = 4 → 2: 1/λ = R(1/4 − 1/16)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "de Broglie wavelength of a 0.1 kg ball moving at 10 m s⁻¹ is",
+    "options": [
+      "6.63 × 10⁻³³ m",
+      "6.63 × 10⁻³² m",
+      "6.63 × 10⁻³⁷ m",
+      "6.63 × 10⁻³⁴ m"
+    ],
+    "correctIndex": 3,
+    "explanation": "λ = h/mv: negligible for macroscopic bodies."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The total number of orbitals in the shell with n = 4 is",
+    "options": [
+      "8.0",
+      "16",
+      "32",
+      "4.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "n² orbitals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Maximum number of electrons in a subshell with l = 3 is",
+    "options": [
+      "14",
+      "7.0",
+      "10",
+      "6.0"
+    ],
+    "correctIndex": 0,
+    "explanation": "2(2l + 1)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "An ideal gas expands from 2 L to 6 L against a constant external pressure of 1 atm. Work done (1 L atm = 101.3 J) is",
+    "options": [
+      "405 J",
+      "−608 J",
+      "−405 J",
+      "−203 J"
+    ],
+    "correctIndex": 2,
+    "explanation": "w = −P_ext ΔV = −4 L atm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Heat absorbed by a system is 300 J and work done by the system is 120 J. Change in internal energy is",
+    "options": [
+      "420 J",
+      "−180 J",
+      "300 J",
+      "180 J"
+    ],
+    "correctIndex": 3,
+    "explanation": "ΔU = q + w = 300 + (−120)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Enthalpy of combustion of C (graphite) is −393.5 kJ mol⁻¹. Heat released when 3 g of carbon burns is",
+    "options": [
+      "98.4 kJ",
+      "1180 kJ",
+      "32.8 kJ",
+      "131 kJ"
+    ],
+    "correctIndex": 0,
+    "explanation": "0.25 mol × 393.5."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a reaction, ΔH = −10 kJ mol⁻¹ and ΔS = −20 J K⁻¹ mol⁻¹. ΔG at 300 K is",
+    "options": [
+      "−4.0 kJ mol⁻¹",
+      "−16 kJ mol⁻¹",
+      "−10 kJ mol⁻¹",
+      "6.0 kJ mol⁻¹"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔG = ΔH − TΔS = −10 + 6 = −4 kJ mol⁻¹."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Temperature at which a reaction with ΔH = −20 kJ mol⁻¹ and ΔS = −50 J K⁻¹ mol⁻¹ is at equilibrium is",
+    "options": [
+      "0.00250 K",
+      "0.400 K",
+      "400 K",
+      "4000 K"
+    ],
+    "correctIndex": 2,
+    "explanation": "T = ΔH/ΔS; below 400 K it is spontaneous."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Entropy change when 1 mol of water vaporises at 373 K (ΔvapH = 40.7 kJ mol⁻¹) is",
+    "options": [
+      "0.109 J K⁻¹ mol⁻¹",
+      "9.16 J K⁻¹ mol⁻¹",
+      "109 J K⁻¹ mol⁻¹",
+      "149 J K⁻¹ mol⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "ΔS = ΔH/T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given ΔfH°: CO₂ = −393.5, H₂O(l) = −285.8, C₂H₆ = −84.7 kJ mol⁻¹. ΔcH° of ethane is",
+    "options": [
+      "−594.6 kJ mol⁻¹",
+      "−1729 kJ mol⁻¹",
+      "−1560 kJ mol⁻¹",
+      "−1274 kJ mol⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "C₂H₆ + 7/2 O₂ → 2CO₂ + 3H₂O."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bond enthalpies (kJ mol⁻¹): C–H 414, Cl–Cl 243, C–Cl 330, H–Cl 431. ΔH of CH₄ + Cl₂ → CH₃Cl + HCl is",
+    "options": [
+      "104 kJ mol⁻¹",
+      "327 kJ mol⁻¹",
+      "−17.0 kJ mol⁻¹",
+      "−104 kJ mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "Broken: C–H + Cl–Cl; formed: C–Cl + H–Cl."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.01 M NaOH at 298 K is",
+    "options": [
+      "2.0",
+      "12",
+      "10",
+      "13"
+    ],
+    "correctIndex": 1,
+    "explanation": "pOH = 2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of 0.001 M H₂SO₄ (complete dissociation) is",
+    "options": [
+      "2.70",
+      "3.00",
+      "3.30",
+      "2.00"
+    ],
+    "correctIndex": 0,
+    "explanation": "[H⁺] = 0.002 M."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Degree of ionisation of 0.1 M HCN (Kₐ = 4.9 × 10⁻¹⁰) is about",
+    "options": [
+      "4.90 × 10⁻⁹",
+      "2.21 × 10⁻⁵",
+      "7.00 × 10⁻⁵",
+      "7.00 × 10⁻⁶"
+    ],
+    "correctIndex": 2,
+    "explanation": "α = √(Kₐ/c) = 7 × 10⁻⁵."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Solubility product of CaF₂ with solubility 2 × 10⁻⁴ M is",
+    "options": [
+      "8.00 × 10⁻¹²",
+      "3.20 × 10⁻¹¹",
+      "1.60 × 10⁻¹¹",
+      "4.00 × 10⁻⁸"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ksp = s(2s)² = 4s³."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of a buffer of 0.1 M NH₄OH and 0.1 M NH₄Cl (pKb = 4.75) is",
+    "options": [
+      "4.75",
+      "9.25",
+      "7.00",
+      "10.2"
+    ],
+    "correctIndex": 1,
+    "explanation": "pOH = pKb + log(salt/base) = 4.75; pH = 9.25."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For 2SO₂ + O₂ ⇌ 2SO₃, Kc = 278. Kc for SO₃ ⇌ SO₂ + ½O₂ is",
+    "options": [
+      "0.0600",
+      "0.00360",
+      "16.7",
+      "139"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reverse and halve: K' = (1/K)^{1/2}."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hydrogen ion concentration of a solution with pH 4.3 is",
+    "options": [
+      "2.00 × 10⁻¹⁰ M",
+      "5.01 × 10⁻⁵ M",
+      "4.30 × 10⁻⁴ M",
+      "1.00 × 10⁻⁴ M"
+    ],
+    "correctIndex": 1,
+    "explanation": "[H⁺] = 10⁻ᵖᴴ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of the solution obtained by mixing equal volumes of solutions of pH 2 and pH 4 is about",
+    "options": [
+      "3.00",
+      "2.70",
+      "2.30",
+      "4.00"
+    ],
+    "correctIndex": 2,
+    "explanation": "[H⁺] = (10⁻² + 10⁻⁴)/2 ≈ 5.05 × 10⁻³."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "E°cell for Mg|Mg²⁺||Ag⁺|Ag (E°Mg²⁺/Mg = −2.37 V, E°Ag⁺/Ag = 0.80 V) is",
+    "options": [
+      "3.17 V",
+      "−1.57 V",
+      "1.57 V",
+      "3.97 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "E° = E°cathode − E°anode."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Charge needed to reduce 1 mol of Al³⁺ to Al is",
+    "options": [
+      "96500 C",
+      "2.90 × 10⁵ C",
+      "1.93 × 10⁵ C",
+      "32167 C"
+    ],
+    "correctIndex": 1,
+    "explanation": "3 mol electrons × 96500 C."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A current of 0.5 A is passed for 30 min through AgNO₃ solution. Mass of silver deposited (Ag = 108) is",
+    "options": [
+      "0.0168 g",
+      "0.504 g",
+      "1.01 g",
+      "0.00933 g"
+    ],
+    "correctIndex": 2,
+    "explanation": "Q = 900 C → 9.33 mmol Ag."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Molar conductivity of 0.05 M solution with conductivity 6.0 × 10⁻³ S cm⁻¹ is",
+    "options": [
+      "0.120 S cm² mol⁻¹",
+      "0.300 S cm² mol⁻¹",
+      "120 S cm² mol⁻¹",
+      "12.0 S cm² mol⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "Λm = κ × 1000/M."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Λ°m (NaCl) = 126.4, Λ°m (HCl) = 425.9 and Λ°m (CH₃COONa) = 91.0 S cm² mol⁻¹. Λ°m (CH₃COOH) is",
+    "options": [
+      "461.3 S cm² mol⁻¹",
+      "−208.5 S cm² mol⁻¹",
+      "334.9 S cm² mol⁻¹",
+      "390.5 S cm² mol⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kohlrausch's law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "EMF of Cu|Cu²⁺(0.01 M)||Ag⁺(0.1 M)|Ag at 298 K (E° = 0.46 V) is",
+    "options": [
+      "0.460 V",
+      "0.401 V",
+      "0.490 V",
+      "0.430 V"
+    ],
+    "correctIndex": 0,
+    "explanation": "Q = [Cu²⁺]/[Ag⁺]² = 0.01/0.01 = 1, so E = E° = 0.46 V."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Oxidation number of S in Na₂S₄O₆ is",
+    "options": [
+      "2.0",
+      "2.5",
+      "6.0",
+      "4.0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Average: 2(+1) + 4x − 12 = 0 → x = +2.5."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Depression in freezing point of 0.1 m aqueous urea (Kf = 1.86 K kg mol⁻¹) is",
+    "options": [
+      "0.186 K",
+      "1.86 K",
+      "0.0186 K",
+      "0.372 K"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔTf = Kf m."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Freezing point of 0.1 m aqueous NaCl assuming complete dissociation (Kf = 1.86) is",
+    "options": [
+      "−0.372 °C",
+      "−0.186 °C",
+      "−0.0372 °C",
+      "0.372 °C"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔTf = i Kf m = 2 × 1.86 × 0.1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Boiling point elevation of 0.5 m K₂SO₄ (complete dissociation, Kb = 0.52) is",
+    "options": [
+      "0.260 K",
+      "0.780 K",
+      "0.520 K",
+      "1.04 K"
+    ],
+    "correctIndex": 1,
+    "explanation": "i = 3."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Vapour pressure of pure benzene is 640 mm Hg. A non-volatile solute lowers it to 600 mm Hg. Mole fraction of solute is",
+    "options": [
+      "0.938",
+      "0.0667",
+      "0.400",
+      "0.0625"
+    ],
+    "correctIndex": 3,
+    "explanation": "Δp/p° = x(solute)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Osmotic pressure of 0.05 M glucose at 27 °C (R = 0.0821 L atm K⁻¹ mol⁻¹) is",
+    "options": [
+      "0.111 atm",
+      "12.3 atm",
+      "125 atm",
+      "1.23 atm"
+    ],
+    "correctIndex": 3,
+    "explanation": "π = CRT."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solution of 0.4 g of a protein in 100 mL shows osmotic pressure 2.46 × 10⁻³ atm at 27 °C. Molar mass of the protein is",
+    "options": [
+      "4005 g mol⁻¹",
+      "40049 g mol⁻¹",
+      "1626 g mol⁻¹",
+      "4.06 × 10⁶ g mol⁻¹"
+    ],
+    "correctIndex": 1,
+    "explanation": "M = wRT/(πV)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mole fraction of A in vapour above an ideal solution (x_A = 0.5, p°_A = 300, p°_B = 100 mm Hg) is",
+    "options": [
+      "0.500",
+      "0.250",
+      "0.750",
+      "0.600"
+    ],
+    "correctIndex": 2,
+    "explanation": "y_A = 150/(150 + 50)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Henry's law constant of N₂ in water at 298 K is 1 × 10⁵ atm. Mole fraction of N₂ in water at a partial pressure of 0.8 atm is",
+    "options": [
+      "1.25 × 10⁵",
+      "80000",
+      "8.00 × 10⁻⁶",
+      "1.00 × 10⁻⁵"
+    ],
+    "correctIndex": 2,
+    "explanation": "x = p/K_H."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Van't Hoff factor of a solute that dimerises 80% in benzene is",
+    "options": [
+      "0.80",
+      "1.8",
+      "0.20",
+      "0.60"
+    ],
+    "correctIndex": 3,
+    "explanation": "i = 1 − α + α/2 = 0.6."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Half-life of a first-order reaction with k = 0.0693 min⁻¹ is",
+    "options": [
+      "10 min",
+      "1.0 min",
+      "100 min",
+      "0.035 min"
+    ],
+    "correctIndex": 0,
+    "explanation": "t½ = 0.693/k."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A first-order reaction is 20% complete in 10 min. Its rate constant is",
+    "options": [
+      "0.0200 min⁻¹",
+      "0.161 min⁻¹",
+      "0.0693 min⁻¹",
+      "0.0223 min⁻¹"
+    ],
+    "correctIndex": 3,
+    "explanation": "k = (2.303/t) log(a/(a − x))."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a zero-order reaction with k = 0.002 M s⁻¹ and [A]₀ = 0.1 M, time to complete it fully is",
+    "options": [
+      "25 s",
+      "346 s",
+      "50 s",
+      "0.020 s"
+    ],
+    "correctIndex": 2,
+    "explanation": "t = [A]₀/k for completion."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rate constants at 300 K and 310 K are 0.02 and 0.06 s⁻¹. Activation energy is about",
+    "options": [
+      "0.914 kJ mol⁻¹",
+      "36.9 kJ mol⁻¹",
+      "85.0 kJ mol⁻¹",
+      "53.6 kJ mol⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "log(k₂/k₁) = (Ea/2.303R)(T₂ − T₁)/(T₁T₂)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rate = k[A][B]². If the volume of the vessel is halved, the rate becomes",
+    "options": [
+      "4.0 times",
+      "2.0 times",
+      "8.0 times",
+      "0.12 times"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each concentration doubles: 2 × 2² = 8."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The fraction of a first-order reactant remaining after 3 half-lives is",
+    "options": [
+      "0.333",
+      "0.125",
+      "0.167",
+      "0.375"
+    ],
+    "correctIndex": 1,
+    "explanation": "(1/2)³."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Time for 90% completion of a first-order reaction with k = 2.303 × 10⁻² s⁻¹ is",
+    "options": [
+      "10.0 s",
+      "30.1 s",
+      "1000 s",
+      "100 s"
+    ],
+    "correctIndex": 3,
+    "explanation": "t = (2.303/k) log 10 = 100 s."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bond order of N₂⁺ is",
+    "options": [
+      "3.0",
+      "2.0",
+      "1.5",
+      "2.5"
+    ],
+    "correctIndex": 3,
+    "explanation": "(9 − 4)/2 with 13 electrons using MO filling."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bond order of He₂⁺ is",
+    "options": [
+      "0.5",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "(2 − 1)/2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of lone pairs on Xe in XeF₂ is",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "correctIndex": 0,
+    "explanation": "8 valence e⁻ − 2 used = 6 → 3 lone pairs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Formal charge on N in NO₃⁻ is",
+    "options": [
+      "1",
+      "0",
+      "−1",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 − 0 − ½(8) = +1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Percentage s-character in sp² hybrid orbitals is",
+    "options": [
+      "25.0%",
+      "50.0%",
+      "33.3%",
+      "75.0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "One s in three hybrids."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of elements in the 5th period of the periodic table is",
+    "options": [
+      "8.0",
+      "18",
+      "32",
+      "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "5s, 4d, 5p: 2 + 10 + 6."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Atomic number of the element in period 4, group 16 is",
+    "options": [
+      "34",
+      "16",
+      "24",
+      "36"
+    ],
+    "correctIndex": 0,
+    "explanation": "Selenium: [Ar] 3d¹⁰ 4s² 4p⁴."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of the following has the maximum number of molecules?",
+    "options": [
+      "2 g H₂",
+      "16 g O₂",
+      "14 g N₂",
+      "22 g CO₂"
+    ],
+    "correctIndex": 0,
+    "explanation": "2 g H₂ = 1 mol; the others are 0.5 mol each."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The law that states 'a given compound always contains exactly the same proportion of elements by weight' is",
+    "options": [
+      "law of multiple proportions",
+      "law of definite proportions (Proust)",
+      "Avogadro's law",
+      "Gay-Lussac's law"
+    ],
+    "correctIndex": 1,
+    "explanation": "Proust's law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Gay-Lussac's law of gaseous volumes states that gases combine in",
+    "options": [
+      "equal masses",
+      "proportion to molar masses",
+      "any ratio",
+      "simple whole-number ratios of volume at the same T and P"
+    ],
+    "correctIndex": 3,
+    "explanation": "Example: H₂ + Cl₂ → 2HCl, 1:1:2 by volume."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The SI unit of amount of substance is",
+    "options": [
+      "mole",
+      "gram",
+      "kilogram",
+      "litre"
+    ],
+    "correctIndex": 0,
+    "explanation": "One mole contains 6.022 × 10²³ entities."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which concentration term is independent of temperature?",
+    "options": [
+      "Molarity",
+      "Normality",
+      "Mass by volume percentage",
+      "Molality"
+    ],
+    "correctIndex": 3,
+    "explanation": "Molality is based on mass of solvent."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the same number of significant figures as 0.0450?",
+    "options": [
+      "450",
+      "4.50",
+      "0.45",
+      "4500"
+    ],
+    "correctIndex": 1,
+    "explanation": "0.0450 has three significant figures; 4.50 also three."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The result of 2.5 × 1.25 reported to correct significant figures is",
+    "options": [
+      "3.125",
+      "3.13",
+      "3",
+      "3.1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Least significant figures in the data is two."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Precision refers to the closeness of various measurements of the same quantity.\nStatement II: Accuracy is the agreement of a value with the true value.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both definitions are correct."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The mass of a reaction mixture remains constant during a chemical reaction.\nReason (R): Matter can neither be created nor destroyed in a chemical reaction.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Law of conservation of mass (Lavoisier)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are intensive quantities?\n(A) Molarity\n(B) Density\n(C) Mole fraction\n(D) Mass\n(E) Volume",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Intensive quantities do not depend on amount."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which experiment led to the discovery of the nucleus?",
+    "options": [
+      "Millikan's oil drop",
+      "Rutherford's α-particle scattering on gold foil",
+      "Thomson's cathode-ray experiment",
+      "Chadwick's beryllium experiment"
+    ],
+    "correctIndex": 1,
+    "explanation": "Most α-particles passed undeflected."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The charge on an electron was determined by",
+    "options": [
+      "J.J. Thomson",
+      "Rutherford",
+      "R.A. Millikan",
+      "Chadwick"
+    ],
+    "correctIndex": 2,
+    "explanation": "Oil drop experiment: 1.6 × 10⁻¹⁹ C."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The neutron was discovered by",
+    "options": [
+      "Rutherford",
+      "Goldstein",
+      "James Chadwick",
+      "Bohr"
+    ],
+    "correctIndex": 2,
+    "explanation": "By bombarding beryllium with α-particles."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Isotopes have the same",
+    "options": [
+      "mass number but different atomic number",
+      "number of neutrons",
+      "atomic number but different mass number",
+      "neutron/proton ratio always"
+    ],
+    "correctIndex": 2,
+    "explanation": "E.g., ¹H, ²H, ³H."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Isobars have the same",
+    "options": [
+      "mass number",
+      "atomic number",
+      "number of neutrons",
+      "number of electrons"
+    ],
+    "correctIndex": 0,
+    "explanation": "E.g., ¹⁴C and ¹⁴N."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The photoelectric effect was explained by",
+    "options": [
+      "Einstein using Planck's quantum theory",
+      "Bohr",
+      "Rutherford",
+      "de Broglie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Electrons are ejected only above threshold frequency."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The quantum number that determines the shape of an orbital is",
+    "options": [
+      "principal (n)",
+      "azimuthal quantum number (l)",
+      "magnetic (m)",
+      "spin (s)"
+    ],
+    "correctIndex": 1,
+    "explanation": "l = 0, 1, 2, 3 for s, p, d, f."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which orbital is spherically symmetric?",
+    "options": [
+      "2p",
+      "3d",
+      "2s",
+      "4f"
+    ],
+    "correctIndex": 2,
+    "explanation": "All s orbitals are spherically symmetric."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The (n + l) rule predicts that 4s is filled before 3d because",
+    "options": [
+      "4s has lower n",
+      "3d is a higher shell",
+      "4s has more nodes",
+      "4s has n + l = 4 while 3d has n + l = 5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aufbau order."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Electronic configuration of Cu (Z = 29) is",
+    "options": [
+      "[Ar] 3d¹⁰ 4s¹",
+      "[Ar] 3d⁹ 4s²",
+      "[Ar] 3d¹⁰ 4s²",
+      "[Ar] 4s² 4p⁹"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fully filled d is stable."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which set of quantum numbers is possible?",
+    "options": [
+      "n = 2, l = 2, m = 0, s = +½",
+      "n = 3, l = 1, m = −1, s = +½",
+      "n = 1, l = 1, m = 0, s = −½",
+      "n = 3, l = 0, m = 1, s = +½"
+    ],
+    "correctIndex": 1,
+    "explanation": "l < n and |m| ≤ l."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Number of unpaired electrons in Fe²⁺ (Z = 26) is",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fe²⁺: [Ar] 3d⁶."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Heisenberg's uncertainty principle rules out the existence of definite paths for electrons.\nStatement II: The uncertainty principle is significant for macroscopic objects.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 3,
+    "explanation": "It matters only for microscopic particles."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Hydrogen spectrum consists of discrete lines.\nReason (R): Electron energy in hydrogen atom is quantised.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Transitions between fixed levels give lines."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these orbitals have l = 1?\n(A) 2p\n(B) 3p\n(C) 4p\n(D) 3d\n(E) 2s",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "p orbitals have l = 1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the scientist with the discovery.\nList I: (A) J.J. Thomson  (B) Millikan  (C) Chadwick  (D) Rutherford\nList II: (i) charge of electron  (ii) nucleus  (iii) electron (e/m ratio)  (iv) neutron\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iv, C-iii, D-i",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iii, B-i, C-iv, D-ii",
+      "A-i, B-iv, C-ii, D-iii"
+    ],
+    "correctIndex": 2,
+    "explanation": "Atomic structure history."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mendeleev arranged elements in his periodic table in increasing order of",
+    "options": [
+      "atomic numbers",
+      "electronegativity",
+      "valence electrons",
+      "atomic weights"
+    ],
+    "correctIndex": 3,
+    "explanation": "Moseley showed atomic number is more fundamental."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The modern periodic law is based on",
+    "options": [
+      "atomic mass",
+      "density",
+      "atomic number",
+      "ionisation enthalpy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Properties are periodic functions of atomic number."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Mendeleev predicted the properties of eka-aluminium, which was later found as",
+    "options": [
+      "germanium",
+      "gallium",
+      "scandium",
+      "aluminium"
+    ],
+    "correctIndex": 1,
+    "explanation": "Eka-silicon was germanium."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which element has the highest first ionisation enthalpy?",
+    "options": [
+      "Ne",
+      "F",
+      "He",
+      "H"
+    ],
+    "correctIndex": 2,
+    "explanation": "Helium has the highest IE."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the least negative electron gain enthalpy among halogens?",
+    "options": [
+      "F",
+      "Cl",
+      "Br",
+      "I"
+    ],
+    "correctIndex": 3,
+    "explanation": "Electron gain enthalpy becomes less negative down the group (F anomalous)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The element with the highest electronegativity is",
+    "options": [
+      "fluorine",
+      "oxygen",
+      "chlorine",
+      "nitrogen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pauling value about 4.0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which oxide is the most basic?",
+    "options": [
+      "MgO",
+      "Al₂O₃",
+      "SiO₂",
+      "Na₂O"
+    ],
+    "correctIndex": 3,
+    "explanation": "Metallic character decreases across the period."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Anomalous properties of the second-period elements are due to",
+    "options": [
+      "large size",
+      "small size, high electronegativity and absence of d orbitals",
+      "low IE",
+      "presence of d orbitals"
+    ],
+    "correctIndex": 1,
+    "explanation": "E.g., Li, Be, B."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which pair shows a diagonal relationship?",
+    "options": [
+      "Na and K",
+      "B and C",
+      "Mg and Ca",
+      "Be and Al"
+    ],
+    "correctIndex": 3,
+    "explanation": "Be–Al and B–Si are diagonal pairs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Elements of group 18 are",
+    "options": [
+      "noble gases with ns²np⁶ (He 1s²)",
+      "alkali metals",
+      "halogens",
+      "chalcogens"
+    ],
+    "correctIndex": 0,
+    "explanation": "Very low reactivity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In a period, valence electrons",
+    "options": [
+      "remain the same",
+      "decrease",
+      "increase from left to right",
+      "are always 8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Group number reflects it."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ionisation enthalpy generally decreases down a group.\nStatement II: Shielding effect increases down a group.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both statements are correct."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Electronegativity is a measurable quantity like ionisation enthalpy.\nStatement II: Electron gain enthalpy of chlorine is more negative than that of fluorine.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "Electronegativity is a qualitative tendency, not directly measurable."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): First ionisation enthalpy of N is greater than that of O.\nReason (R): N has a stable half-filled 2p³ configuration.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Removing an electron from O (2p⁴) relieves pairing repulsion."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these elements are metalloids?\n(A) Si\n(B) Ge\n(C) As\n(D) Al\n(E) P",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Metalloids show intermediate properties."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the block with its general configuration.\nList I: (A) s-block  (B) p-block  (C) d-block  (D) f-block\nList II: (i) (n−2)f¹⁻¹⁴(n−1)d⁰⁻¹ns²  (ii) ns²np¹⁻⁶  (iii) ns¹⁻²  (iv) (n−1)d¹⁻¹⁰ns⁰⁻²\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-iv, D-ii",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iii, B-ii, C-iv, D-i"
+    ],
+    "correctIndex": 3,
+    "explanation": "Block configurations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The octet rule is NOT obeyed in",
+    "options": [
+      "CH₄",
+      "NH₃",
+      "H₂O",
+      "BF₃"
+    ],
+    "correctIndex": 3,
+    "explanation": "B has only six electrons; PCl₅ and SF₆ have expanded octets."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The geometry of SF₆ is",
+    "options": [
+      "tetrahedral",
+      "trigonal bipyramidal",
+      "square planar",
+      "octahedral"
+    ],
+    "correctIndex": 3,
+    "explanation": "sp³d²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Shape of NH₃ is",
+    "options": [
+      "trigonal planar",
+      "trigonal pyramidal",
+      "tetrahedral without lone pair",
+      "T-shaped"
+    ],
+    "correctIndex": 1,
+    "explanation": "One lone pair."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Shape of PCl₅ is",
+    "options": [
+      "octahedral",
+      "trigonal bipyramidal",
+      "square pyramidal",
+      "see-saw"
+    ],
+    "correctIndex": 1,
+    "explanation": "sp³d."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hybridisation of C in diamond and graphite respectively is",
+    "options": [
+      "sp² and sp³",
+      "sp and sp²",
+      "sp³ and sp²",
+      "sp³ and sp"
+    ],
+    "correctIndex": 2,
+    "explanation": "Graphite layers have delocalised π electrons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the highest bond angle?",
+    "options": [
+      "NH₃",
+      "H₂O",
+      "CH₄",
+      "H₂S"
+    ],
+    "correctIndex": 2,
+    "explanation": "No lone pairs on C: 109.5°."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Paramagnetism of O₂ is explained by",
+    "options": [
+      "VSEPR theory",
+      "valence bond theory",
+      "Lewis theory",
+      "molecular orbital theory"
+    ],
+    "correctIndex": 3,
+    "explanation": "Two unpaired electrons in π* orbitals."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The species with the shortest bond length is",
+    "options": [
+      "O₂",
+      "O₂⁺",
+      "O₂⁻",
+      "O₂²⁻"
+    ],
+    "correctIndex": 1,
+    "explanation": "Highest bond order (2.5)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the highest dipole moment?",
+    "options": [
+      "HCl",
+      "HBr",
+      "HF",
+      "HI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Largest electronegativity difference."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Resonance in ozone means",
+    "options": [
+      "ozone switches between two forms",
+      "the actual structure is a hybrid of two canonical forms with equal O–O bond lengths",
+      "one O–O is single and other double",
+      "ozone is linear"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both bonds are 128 pm."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which molecule has polar bonds but zero dipole moment?",
+    "options": [
+      "CCl₄",
+      "CHCl₃",
+      "NH₃",
+      "H₂O"
+    ],
+    "correctIndex": 0,
+    "explanation": "Symmetric tetrahedron cancels the C–Cl bond dipoles."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Intramolecular hydrogen bonding is present in",
+    "options": [
+      "o-nitrophenol",
+      "p-nitrophenol",
+      "water",
+      "HF"
+    ],
+    "correctIndex": 0,
+    "explanation": "Leads to lower boiling point and steam volatility."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Sigma bond is formed by head-on overlap of orbitals.\nStatement II: Pi bond is formed by sidewise overlap of orbitals.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both correct."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In BF₃, all B–F bonds are equal.\nStatement II: BF₃ has a trigonal pyramidal shape.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "BF₃ is trigonal planar."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): H₂O has a bent shape.\nReason (R): The O atom has two lone pairs that repel bond pairs.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bond angle 104.5°."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): He₂ molecule does not exist under normal conditions.\nReason (R): Bond order of He₂ is zero.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Equal bonding and antibonding electrons give no net bond."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these have sp³d hybridisation?\n(A) PCl₅\n(B) SF₄\n(C) ClF₃\n(D) XeF₂\n(E) SF₆",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "SF₆ is sp³d²."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the molecule with its shape.\nList I: (A) BeCl₂  (B) BF₃  (C) CH₄  (D) SF₆\nList II: (i) trigonal planar  (ii) octahedral  (iii) linear  (iv) tetrahedral\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-iv, D-ii",
+      "A-iii, B-ii, C-i, D-iv",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-ii, B-i, C-iv, D-iii"
+    ],
+    "correctIndex": 0,
+    "explanation": "VSEPR shapes."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For an isolated system",
+    "options": [
+      "neither energy nor matter is exchanged with the surroundings",
+      "only energy is exchanged",
+      "only matter is exchanged",
+      "both are exchanged"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thermos flask approximates it."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is a state function?",
+    "options": [
+      "Work",
+      "Internal energy",
+      "Heat",
+      "Path length"
+    ],
+    "correctIndex": 1,
+    "explanation": "State functions depend only on state."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Standard enthalpy of formation is zero for",
+    "options": [
+      "O₃(g)",
+      "H₂O(l)",
+      "O₂(g)",
+      "CO₂(g)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Elements in their reference states."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Hess's law is based on",
+    "options": [
+      "entropy being zero at 0 K",
+      "first law of motion",
+      "Le Chatelier's principle",
+      "enthalpy being a state function"
+    ],
+    "correctIndex": 3,
+    "explanation": "Overall ΔH is the same whatever the route."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For an exothermic reaction, ΔH is",
+    "options": [
+      "positive",
+      "negative",
+      "zero",
+      "always equal to ΔU"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heat is released."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A process is spontaneous at all temperatures if",
+    "options": [
+      "ΔH < 0 and ΔS > 0",
+      "ΔH > 0 and ΔS < 0",
+      "ΔH < 0 and ΔS < 0",
+      "ΔH > 0 and ΔS > 0"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔG < 0 at all T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "ΔH = ΔU for the reaction",
+    "options": [
+      "N₂(g) + 3H₂(g) → 2NH₃(g)",
+      "PCl₅(g) → PCl₃(g) + Cl₂(g)",
+      "2SO₂(g) + O₂(g) → 2SO₃(g)",
+      "H₂(g) + Cl₂(g) → 2HCl(g)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Δn(g) = 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Entropy increases in",
+    "options": [
+      "freezing of water",
+      "condensation of steam",
+      "sublimation of dry ice",
+      "crystallisation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gas has more disorder."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The relation between ΔG° and K is",
+    "options": [
+      "ΔG° = −2.303 RT log K",
+      "ΔG° = 2.303 RT log K",
+      "ΔG° = RT/K",
+      "ΔG° = −RT/K"
+    ],
+    "correctIndex": 0,
+    "explanation": "At equilibrium ΔG = 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The first law of thermodynamics is the law of conservation of energy.\nStatement II: According to the first law, ΔU = q − w where w is work done on the system.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "With IUPAC convention ΔU = q + w (w done on the system)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Enthalpy of atomisation of methane is four times the C–H bond enthalpy on average.\nStatement II: Bond enthalpy is the same as bond dissociation enthalpy for polyatomic molecules in each step.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Successive C–H dissociation enthalpies differ; average is used."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Melting of ice at 273 K and 1 atm is at equilibrium.\nReason (R): At this temperature ΔG for the process is zero.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "ΔH = TΔS at the melting point."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these processes have positive ΔS?\n(A) Evaporation of water\n(B) Dissolution of NaCl in water\n(C) 2NH₃(g) → N₂(g) + 3H₂(g)\n(D) Freezing of water\n(E) N₂(g) + 3H₂(g) → 2NH₃(g)",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "More gas moles or disorder increase entropy."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In Le Chatelier's principle, increasing temperature for an exothermic reaction",
+    "options": [
+      "shifts forward",
+      "has no effect on K",
+      "increases K",
+      "shifts equilibrium backward and decreases K"
+    ],
+    "correctIndex": 3,
+    "explanation": "K decreases for exothermic reactions on heating."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For PCl₅ ⇌ PCl₃ + Cl₂, increasing pressure",
+    "options": [
+      "shifts equilibrium backward",
+      "shifts forward",
+      "has no effect",
+      "doubles K"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fewer gas moles on the left."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Lewis base among the following is",
+    "options": [
+      "BF₃",
+      "NH₃",
+      "AlCl₃",
+      "Fe³⁺"
+    ],
+    "correctIndex": 1,
+    "explanation": "Electron-pair donor."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Conjugate acid of NH₃ is",
+    "options": [
+      "NH₂⁻",
+      "N₂H₄",
+      "NH₃ itself",
+      "NH₄⁺"
+    ],
+    "correctIndex": 3,
+    "explanation": "Add H⁺."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "pH of pure water at 298 K is 7; at 323 K it is",
+    "options": [
+      "more than 7",
+      "exactly 7",
+      "less than 7 but water stays neutral",
+      "14"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kw increases with temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which salt solution has pH less than 7?",
+    "options": [
+      "CuSO₄",
+      "Na₂CO₃",
+      "KCl",
+      "CH₃COOK"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salt of a strong acid and weak base."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A buffer solution resists change in",
+    "options": [
+      "temperature",
+      "volume",
+      "concentration of salt only",
+      "pH on addition of small amounts of acid or base"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acidic buffer: weak acid + its salt."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The common-ion effect is used in group II analysis to",
+    "options": [
+      "increase S²⁻",
+      "suppress ionisation of H₂S by HCl so that only low-Ksp sulphides precipitate",
+      "dissolve sulphides",
+      "precipitate group IV"
+    ],
+    "correctIndex": 1,
+    "explanation": "[S²⁻] is lowered."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ionic product of water Kw at 298 K is",
+    "options": [
+      "1.0 × 10⁻⁷",
+      "1.0 × 10⁻¹⁰",
+      "1.0 × 10¹⁴",
+      "1.0 × 10⁻¹⁴"
+    ],
+    "correctIndex": 3,
+    "explanation": "[H⁺][OH⁻]."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A precipitate forms when",
+    "options": [
+      "ionic product equals zero",
+      "Ksp exceeds ionic product",
+      "pH is 7",
+      "ionic product exceeds Ksp"
+    ],
+    "correctIndex": 3,
+    "explanation": "Supersaturation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Kc depends on temperature.\nStatement II: Kc depends on the initial concentrations of reactants.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "K is independent of initial concentrations."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In a solution of a weak acid, the degree of ionisation increases on dilution.\nStatement II: Strong electrolytes are only partially ionised in water.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "Strong electrolytes ionise almost completely."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Aqueous solution of sodium acetate is basic.\nReason (R): Acetate ions undergo hydrolysis producing OH⁻ ions.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are Lewis acids?\n(A) BF₃\n(B) AlCl₃\n(C) Fe³⁺\n(D) NH₃\n(E) H₂O",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Electron-pair acceptors."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the salt with the nature of its aqueous solution.\nList I: (A) NH₄Cl  (B) CH₃COONa  (C) NaCl  (D) CH₃COONH₄\nList II: (i) neutral  (ii) acidic  (iii) nearly neutral  (iv) basic\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iv, C-i, D-iii",
+      "A-i, B-ii, C-iii, D-iv",
+      "A-iv, B-ii, C-i, D-iii",
+      "A-ii, B-iv, C-iii, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salt hydrolysis."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the reaction 2Fe³⁺ + Sn²⁺ → 2Fe²⁺ + Sn⁴⁺, the reducing agent is",
+    "options": [
+      "Fe³⁺",
+      "Fe²⁺",
+      "Sn⁴⁺",
+      "Sn²⁺"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sn²⁺ loses electrons."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Oxidation number of Mn in KMnO₄ is",
+    "options": [
+      "+7",
+      "+6",
+      "+5",
+      "+4"
+    ],
+    "correctIndex": 0,
+    "explanation": "1 + x − 8 = 0."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Oxidation number of oxygen in OF₂ is",
+    "options": [
+      "−2",
+      "−1",
+      "+2",
+      "0"
+    ],
+    "correctIndex": 2,
+    "explanation": "F is always −1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Oxidation number of Cr in CrO₅ (butterfly structure) is",
+    "options": [
+      "+10",
+      "+5",
+      "+3",
+      "+6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Four peroxide O (−1 each) and one oxide O (−2)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which is an example of a comproportionation (reverse disproportionation) reaction?",
+    "options": [
+      "Ag²⁺ + Ag → 2Ag⁺",
+      "2H₂O₂ → 2H₂O + O₂",
+      "Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O",
+      "4KClO₃ → 3KClO₄ + KCl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two oxidation states of Ag give an intermediate one."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The electrode at which reduction occurs in a galvanic cell is",
+    "options": [
+      "anode (negative)",
+      "cathode (negative)",
+      "cathode (positive)",
+      "salt bridge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Electrons flow from anode to cathode outside."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A metal with a more negative E°",
+    "options": [
+      "is a stronger reducing agent",
+      "is a stronger oxidising agent",
+      "cannot react with acids",
+      "is a noble metal"
+    ],
+    "correctIndex": 0,
+    "explanation": "It loses electrons readily."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which metal can displace copper from CuSO₄ solution?",
+    "options": [
+      "Zinc",
+      "Silver",
+      "Gold",
+      "Platinum"
+    ],
+    "correctIndex": 0,
+    "explanation": "E° of Zn is lower than Cu."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the electrolysis of molten NaCl, the product at the cathode is",
+    "options": [
+      "hydrogen",
+      "sodium metal",
+      "chlorine",
+      "oxygen"
+    ],
+    "correctIndex": 1,
+    "explanation": "No water present."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Faraday's first law states that the mass deposited is",
+    "options": [
+      "inversely proportional to current",
+      "proportional to the quantity of electricity passed",
+      "independent of time",
+      "proportional to resistance"
+    ],
+    "correctIndex": 1,
+    "explanation": "m = ZQ."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Limiting molar conductivity is obtained for a weak electrolyte by",
+    "options": [
+      "extrapolation of Λm vs √c",
+      "dilution to zero",
+      "measuring conductivity at infinite concentration",
+      "Kohlrausch's law of independent migration of ions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Weak electrolytes do not give a straight line."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The cell constant of a conductivity cell is",
+    "options": [
+      "l/A",
+      "A/l",
+      "R × A",
+      "κ/R"
+    ],
+    "correctIndex": 0,
+    "explanation": "G* = l/A."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: The standard reduction potential of fluorine is the highest.\nStatement II: Lithium has the most negative standard reduction potential.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "F₂ strongest oxidant; Li strongest reductant in aqueous solution."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: In the Daniell cell, zinc is the cathode.\nStatement II: In the Daniell cell, copper ions are reduced.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zinc is the anode."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Conductivity of an electrolyte decreases on dilution.\nReason (R): Number of ions per unit volume decreases on dilution.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "κ falls though Λm rises."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are redox reactions?\n(A) Zn + CuSO₄ → ZnSO₄ + Cu\n(B) 2Mg + O₂ → 2MgO\n(C) Cl₂ + 2KI → 2KCl + I₂\n(D) NaOH + HCl → NaCl + H₂O\n(E) AgNO₃ + NaCl → AgCl + NaNO₃",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Neutralisation and precipitation are not redox."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions and Electrochemistry",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the species with oxidation number of the underlined central atom.\nList I: (A) N in NH₃  (B) N in HNO₃  (C) S in H₂SO₄  (D) Cl in HClO\nList II: (i) +1  (ii) −3  (iii) +5  (iv) +6\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-ii, C-iii, D-i",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-ii, B-i, C-iv, D-iii"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oxidation numbers."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A solution of two liquids A and B shows positive deviation from Raoult's law when",
+    "options": [
+      "A–B interactions are stronger",
+      "interactions are equal",
+      "the solution is ideal",
+      "A–B interactions are weaker than A–A and B–B"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ethanol–acetone is an example."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A mixture of ethanol and water forms",
+    "options": [
+      "a maximum-boiling azeotrope",
+      "a minimum-boiling azeotrope at about 95% ethanol",
+      "an ideal solution",
+      "no azeotrope"
+    ],
+    "correctIndex": 1,
+    "explanation": "Positive deviation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A mixture of HNO₃ (68%) and water forms",
+    "options": [
+      "a minimum-boiling azeotrope",
+      "an ideal solution",
+      "a maximum-boiling azeotrope",
+      "an immiscible system"
+    ],
+    "correctIndex": 2,
+    "explanation": "Negative deviation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which concentration unit changes with temperature?",
+    "options": [
+      "Molarity",
+      "Molality",
+      "Mole fraction",
+      "Mass percentage"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume changes with temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "According to Henry's law, solubility of a gas",
+    "options": [
+      "decreases with pressure",
+      "is independent of pressure",
+      "increases with its partial pressure",
+      "increases with temperature"
+    ],
+    "correctIndex": 2,
+    "explanation": "p = K_H x."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Scuba divers face 'bends' because",
+    "options": [
+      "high pressure dissolves more N₂ in blood, which forms bubbles on rapid ascent",
+      "O₂ dissolves less",
+      "CO₂ is released",
+      "blood pressure falls"
+    ],
+    "correctIndex": 0,
+    "explanation": "Henry's law application."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Anoxia at high altitudes is due to",
+    "options": [
+      "high O₂",
+      "excess N₂",
+      "low CO₂ only",
+      "low blood oxygen as partial pressure of O₂ is less"
+    ],
+    "correctIndex": 3,
+    "explanation": "Climbers become weak."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A 0.9% (w/v) NaCl solution is isotonic with",
+    "options": [
+      "sea water",
+      "pure water",
+      "human blood cells",
+      "10% glucose"
+    ],
+    "correctIndex": 2,
+    "explanation": "Saline is used for injections."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Red blood cells placed in a hypotonic solution",
+    "options": [
+      "shrink",
+      "remain unchanged",
+      "swell and may burst",
+      "crystallise"
+    ],
+    "correctIndex": 2,
+    "explanation": "Water flows in."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which aqueous solution has the highest boiling point?",
+    "options": [
+      "0.1 M NaCl",
+      "0.1 M Al₂(SO₄)₃",
+      "0.1 M glucose",
+      "0.1 M MgSO₄"
+    ],
+    "correctIndex": 1,
+    "explanation": "Highest i (5)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Abnormal molar mass from colligative measurements arises due to",
+    "options": [
+      "volatility of solvent",
+      "high temperature",
+      "presence of catalyst",
+      "association or dissociation of solute"
+    ],
+    "correctIndex": 3,
+    "explanation": "Van't Hoff factor corrects it."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The freezing point of a solution is lower than that of the pure solvent because",
+    "options": [
+      "vapour pressure of the solution is lower",
+      "solute increases vapour pressure",
+      "solvent molecules become heavier",
+      "solute freezes first"
+    ],
+    "correctIndex": 0,
+    "explanation": "Solid and liquid vapour pressures meet at a lower T."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Molal elevation constant depends on",
+    "options": [
+      "the nature of the solute",
+      "concentration of solute",
+      "atmospheric pressure only",
+      "the nature of the solvent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kb = RTb²M/(1000 ΔvapH)."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: An ideal solution obeys Raoult's law over the entire concentration range.\nStatement II: For ideal solutions, ΔmixH and ΔmixV are both zero.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct"
+    ],
+    "correctIndex": 3,
+    "explanation": "n-hexane/n-heptane is nearly ideal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Osmosis occurs from a concentrated solution to a dilute solution.\nStatement II: Osmotic pressure is a colligative property.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Solvent moves from dilute to concentrated through a semipermeable membrane."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Elevation of boiling point is directly proportional to molality for dilute solutions.\nStatement II: Kb has units of K mol kg⁻¹.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kb has units K kg mol⁻¹."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Salt is spread on icy roads in cold countries.\nReason (R): Salt depresses the freezing point of water.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A and R are both true, and R correctly explains A",
+      "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ice melts at lower temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Osmotic pressure method is preferred for molar mass of proteins.\nReason (R): Osmotic pressure measurement is done at room temperature and the effect is large even for dilute solutions.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A and R are both true, and R correctly explains A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 1,
+    "explanation": "Suits biomolecules unstable at high temperatures."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): Acetone–chloroform shows negative deviation.\nReason (R): Acetone and chloroform form hydrogen bonds between them.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, and R correctly explains A",
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stronger A–B interactions reduce vapour pressure."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are colligative properties?\n(A) Relative lowering of vapour pressure\n(B) Elevation in boiling point\n(C) Depression in freezing point\n(D) Osmotic pressure\n(E) Surface tension",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Depend on number of particles only."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these mixtures show positive deviation from Raoult's law?\n(A) Ethanol + water\n(B) Ethanol + acetone\n(C) Carbon disulphide + acetone\n(D) Chloroform + acetone\n(E) Phenol + aniline",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "Last two show negative deviation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the term with its meaning.\nList I: (A) Isotonic  (B) Hypertonic  (C) Azeotrope  (D) Reverse osmosis\nList II: (i) higher osmotic pressure  (ii) solvent flow against concentration by applied pressure  (iii) same osmotic pressure  (iv) constant-boiling mixture\nChoose the correct answer.",
+    "options": [
+      "A-i, B-ii, C-iii, D-iv",
+      "A-i, B-ii, C-iv, D-iii",
+      "A-i, B-iv, C-iii, D-ii",
+      "A-iii, B-i, C-iv, D-ii"
+    ],
+    "correctIndex": 3,
+    "explanation": "Solution terms."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the solute (0.1 m) with its van't Hoff factor (complete dissociation).\nList I: (A) Glucose  (B) KCl  (C) K₂SO₄  (D) K₄[Fe(CN)₆]\nList II: (i) 2  (ii) 1  (iii) 3  (iv) 5\nChoose the correct answer.",
+    "options": [
+      "A-iv, B-iii, C-i, D-ii",
+      "A-iii, B-i, C-ii, D-iv",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-ii, B-i, C-iii, D-iv"
+    ],
+    "correctIndex": 3,
+    "explanation": "i equals number of ions."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The rate of a reaction",
+    "options": [
+      "is always constant",
+      "can be expressed as rate of decrease of reactant or increase of product concentration",
+      "depends only on catalyst",
+      "has unit s only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Average and instantaneous rates."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Molecularity of an elementary reaction",
+    "options": [
+      "can be fractional",
+      "cannot be zero or fractional",
+      "is determined experimentally only",
+      "is always 3"
+    ],
+    "correctIndex": 1,
+    "explanation": "It is the number of species colliding."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Unit of rate constant for a zero-order reaction is",
+    "options": [
+      "s⁻¹",
+      "L mol⁻¹ s⁻¹",
+      "mol L⁻¹ s⁻¹",
+      "L² mol⁻² s⁻¹"
+    ],
+    "correctIndex": 2,
+    "explanation": "Same as rate."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Decomposition of NH₃ on a hot platinum surface at high pressure is",
+    "options": [
+      "zero order",
+      "first order",
+      "second order",
+      "third order"
+    ],
+    "correctIndex": 0,
+    "explanation": "Surface is saturated."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "For a first-order reaction, a plot of ln[A] versus t is",
+    "options": [
+      "a straight line with slope −k",
+      "a curve",
+      "a straight line with slope +k",
+      "parallel to t-axis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Integrated rate law."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the Arrhenius equation k = A e^{−Ea/RT}, the term e^{−Ea/RT} represents",
+    "options": [
+      "fraction of molecules with energy ≥ Ea",
+      "frequency factor",
+      "number of collisions",
+      "rate constant at 0 K"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boltzmann factor."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The rate of most reactions nearly doubles for every",
+    "options": [
+      "1 °C rise",
+      "100 °C rise",
+      "50 °C rise",
+      "10 °C rise in temperature"
+    ],
+    "correctIndex": 3,
+    "explanation": "Temperature coefficient about 2."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Effective collisions require",
+    "options": [
+      "sufficient energy and proper orientation",
+      "only high energy",
+      "only orientation",
+      "catalysts always"
+    ],
+    "correctIndex": 0,
+    "explanation": "Collision theory."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "A catalyst",
+    "options": [
+      "changes equilibrium constant",
+      "lowers activation energy but does not change ΔG",
+      "is consumed in the reaction",
+      "increases ΔH"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alternative pathway."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Half-life of a zero-order reaction is proportional to initial concentration.\nStatement II: Half-life of a first-order reaction depends on initial concentration.\nChoose the correct answer.",
+    "options": [
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "explanation": "First-order t½ = 0.693/k."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Rate law can be written from a balanced equation for any reaction.\nStatement II: Rate law is determined experimentally.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Order need not equal stoichiometric coefficients."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): The rate of reaction increases with temperature.\nReason (R): At higher temperature, a larger fraction of molecules possess energy greater than activation energy.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maxwell–Boltzmann distribution shifts."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these increase the rate of a reaction?\n(A) Increasing temperature\n(B) Adding a catalyst\n(C) Increasing concentration of reactants\n(D) Increasing surface area of solid reactant\n(E) Decreasing temperature",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "All except cooling."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the order with the unit of k.\nList I: (A) Zero  (B) First  (C) Second  (D) Third\nList II: (i) L² mol⁻² s⁻¹  (ii) mol L⁻¹ s⁻¹  (iii) L mol⁻¹ s⁻¹  (iv) s⁻¹\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-i, C-iv, D-iii",
+      "A-ii, B-i, C-iii, D-iv",
+      "A-iv, B-iii, C-i, D-ii",
+      "A-ii, B-iv, C-iii, D-i"
+    ],
+    "correctIndex": 3,
+    "explanation": "(mol L⁻¹)^{1−n} s⁻¹."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Boron forms only covalent compounds because of",
+    "options": [
+      "small size and high ionisation enthalpy",
+      "large size",
+      "low electronegativity",
+      "presence of d orbitals"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boron is a non-metal."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "The inert pair effect becomes prominent in",
+    "options": [
+      "lighter elements",
+      "noble gases",
+      "heavier elements of groups 13–15",
+      "alkali metals"
+    ],
+    "correctIndex": 2,
+    "explanation": "ns² electrons resist participation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which of these exists as a dimer Al₂Cl₆ in vapour phase?",
+    "options": [
+      "BCl₃",
+      "NaCl",
+      "AlCl₃",
+      "TlCl"
+    ],
+    "correctIndex": 2,
+    "explanation": "Al completes its octet by dimerisation."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Most stable oxidation state of thallium is",
+    "options": [
+      "+3",
+      "+2",
+      "+1",
+      "+5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Inert pair effect."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Nitrogen exists as a diatomic molecule with a triple bond because",
+    "options": [
+      "it has d orbitals",
+      "it is large",
+      "it is a metal",
+      "it can form pπ–pπ multiple bonds due to small size"
+    ],
+    "correctIndex": 3,
+    "explanation": "Phosphorus forms P₄."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which oxide of nitrogen is a neutral oxide?",
+    "options": [
+      "N₂O₅",
+      "N₂O",
+      "N₂O₃",
+      "NO₂"
+    ],
+    "correctIndex": 1,
+    "explanation": "N₂O and NO are neutral."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the Haber process, the catalyst used is",
+    "options": [
+      "platinum",
+      "iron oxide with small amounts of K₂O and Al₂O₃",
+      "V₂O₅",
+      "nickel"
+    ],
+    "correctIndex": 1,
+    "explanation": "200 atm, about 700 K."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "In the contact process, SO₂ is oxidised to SO₃ using",
+    "options": [
+      "iron",
+      "platinum gauze only",
+      "V₂O₅ catalyst",
+      "nickel"
+    ],
+    "correctIndex": 2,
+    "explanation": "2 bar, 720 K."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Ostwald's process involves catalytic oxidation of",
+    "options": [
+      "N₂ by O₂",
+      "NO₂ by water only",
+      "HNO₃ to NO₂",
+      "NH₃ by O₂ over Pt/Rh gauze to NO"
+    ],
+    "correctIndex": 3,
+    "explanation": "Used to make HNO₃."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Concentrated HNO₃ makes Fe, Cr and Al",
+    "options": [
+      "dissolve rapidly",
+      "form hydrides",
+      "passive due to a protective oxide film",
+      "form nitrides"
+    ],
+    "correctIndex": 2,
+    "explanation": "Passivity."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Phosphine is prepared by heating white phosphorus with",
+    "options": [
+      "water",
+      "concentrated NaOH in an inert atmosphere",
+      "HCl",
+      "H₂"
+    ],
+    "correctIndex": 1,
+    "explanation": "P₄ + 3NaOH + 3H₂O → PH₃ + 3NaH₂PO₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which oxoacid of phosphorus is a good reducing agent due to P–H bonds?",
+    "options": [
+      "H₃PO₂",
+      "H₃PO₄",
+      "H₄P₂O₇",
+      "HPO₃"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hypophosphorous acid has two P–H bonds."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Rhombic sulphur and monoclinic sulphur are",
+    "options": [
+      "allotropes, interconvertible at 369 K",
+      "isotopes",
+      "isomers",
+      "identical"
+    ],
+    "correctIndex": 0,
+    "explanation": "Transition temperature."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bond angle in O₃ is about",
+    "options": [
+      "104.5°",
+      "120°",
+      "180°",
+      "117°"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bent molecule."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which halogen acid is the strongest?",
+    "options": [
+      "HF",
+      "HCl",
+      "HI",
+      "HBr"
+    ],
+    "correctIndex": 2,
+    "explanation": "Weakest H–X bond."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Bleaching powder is prepared by",
+    "options": [
+      "passing Cl₂ through dry slaked lime",
+      "passing Cl₂ through hot NaOH",
+      "heating CaCO₃",
+      "electrolysis of brine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ca(OH)₂ + Cl₂."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Xenon fluorides are formed by direct reaction because",
+    "options": [
+      "Xe has relatively low ionisation enthalpy and F is highly electronegative",
+      "Xe is very reactive",
+      "F has d orbitals",
+      "Xe is a metal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bartlett's discovery."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "easy",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Shape of XeF₂ is",
+    "options": [
+      "bent",
+      "T-shaped",
+      "linear",
+      "trigonal planar"
+    ],
+    "correctIndex": 2,
+    "explanation": "sp³d with three lone pairs."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Helium is used in diving apparatus because",
+    "options": [
+      "it has very low solubility in blood",
+      "it is heavy",
+      "it is reactive",
+      "it is coloured"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prevents bends."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Fluorine forms only one oxoacid, HOF.\nStatement II: Fluorine shows positive oxidation states in its oxoacids.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Statement I is correct but Statement II is incorrect",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "F is the most electronegative and shows only −1."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements.\nStatement I: Ozone acts as a powerful oxidising agent.\nStatement II: Ozone is thermodynamically stable with respect to oxygen.\nChoose the correct answer.",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "explanation": "Its decomposition to O₂ is exothermic; ozone is unstable."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): NH₃ is a good complexing agent.\nReason (R): N in NH₃ has a lone pair available for donation.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lewis base."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Given below are two statements: one is labelled Assertion (A) and the other Reason (R).\nAssertion (A): H₂O is a liquid while H₂S is a gas at room temperature.\nReason (R): Oxygen is more electronegative and smaller, allowing extensive hydrogen bonding.\nChoose the correct answer.",
+    "options": [
+      "A and R are both true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "A and R are both true, and R correctly explains A"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hydrogen bonding raises boiling point."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these are acidic oxides?\n(A) SO₃\n(B) P₄O₁₀\n(C) Cl₂O₇\n(D) CO\n(E) Al₂O₃",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": "CO is neutral; Al₂O₃ amphoteric."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "How many of these noble-gas compounds exist?\n(A) XeF₂\n(B) XeF₄\n(C) XeF₆\n(D) XeO₃\n(E) HeF₂",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "explanation": "Helium forms no stable compound."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the compound with its shape.\nList I: (A) XeF₄  (B) XeF₆  (C) ClF₃  (D) SF₄\nList II: (i) distorted octahedral  (ii) see-saw  (iii) square planar  (iv) T-shaped\nChoose the correct answer.",
+    "options": [
+      "A-ii, B-iv, C-i, D-iii",
+      "A-ii, B-i, C-iv, D-iii",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-iii, B-i, C-iv, D-ii"
+    ],
+    "correctIndex": 3,
+    "explanation": "VSEPR."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Match the industrial process with its catalyst.\nList I: (A) Haber process  (B) Contact process  (C) Ostwald process  (D) Deacon's process\nList II: (i) V₂O₅  (ii) Pt/Rh gauze  (iii) Fe oxide with K₂O, Al₂O₃  (iv) CuCl₂\nChoose the correct answer.",
+    "options": [
+      "A-iii, B-i, C-ii, D-iv",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-ii, B-iii, C-iv, D-i",
+      "A-iv, B-ii, C-iii, D-i"
+    ],
+    "correctIndex": 0,
+    "explanation": "Catalysts."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Transition elements show variable oxidation states because",
+    "options": [
+      "they are large",
+      "(n−1)d and ns electrons have similar energies",
+      "they lack d electrons",
+      "they are non-metals"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both can be lost."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "moderate",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Transition metals act as catalysts because of",
+    "options": [
+      "low melting point",
+      "lack of d electrons",
+      "high reactivity with water",
+      "variable oxidation states and ability to form complexes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fe in Haber, V₂O₅ in contact."
+  },
+  {
+    "examMode": "NEET",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "difficulty": "tough",
+    "level": "main",
+    "type": "mcq",
+    "questionText": "Which has the maximum number of oxidation states among 3d series?",
+    "options": [
+      "Mn",
+      "Sc",
+      "Zn",
+      "Ti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mn: +2 to +7."
+  }
+]
