@@ -15,6 +15,7 @@ import { useAuth } from "../context/AuthContext.jsx";
 import { useGoBack } from "../hooks/useGoBack.js";
 import { Spinner } from "../components/ui/Spinner.jsx";
 import { ReferralsPanel } from "../components/admin/ReferralsPanel.jsx";
+import { SourcesPanel } from "../components/admin/SourcesPanel.jsx";
 import { AffiliatesPanel } from "../components/admin/AffiliatesPanel.jsx";
 import { ReportedQuestions } from "../components/admin/ReportedQuestions.jsx";
 import { SupportInbox } from "../components/admin/SupportInbox.jsx";
@@ -279,6 +280,8 @@ export default function AdminDashboard() {
             <SupportInbox />
 
             <ReportedQuestions />
+
+            <SourcesPanel />
 
             <ReferralsPanel />
 
