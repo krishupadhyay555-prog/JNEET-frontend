@@ -12,6 +12,7 @@ import connectDB from "./config/db.js";
 import app from "./app.js";
 import { startAccountPurgeJob } from "./services/accountPurge.js";
 import { startPaymentReconcileJob } from "./services/payments/billing.js";
+import { startTelegramQuizJob } from "./services/telegramQuiz.js";
 
 const PORT = parseInt(env.PORT, 10) || 5000;
 
@@ -19,6 +20,7 @@ const PORT = parseInt(env.PORT, 10) || 5000;
   await connectDB();
   startAccountPurgeJob();
   startPaymentReconcileJob();
+  startTelegramQuizJob();
 
   const server = app.listen(PORT, () => {
     console.log(`✅ Server running in ${env.NODE_ENV} mode on port ${PORT}`);
