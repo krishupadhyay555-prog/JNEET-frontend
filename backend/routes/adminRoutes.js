@@ -9,6 +9,7 @@ import { refreshAiSwitch, aiSwitchStatus, todaysSpendInr } from "../services/ai/
 //    PATCH /api/admin/reports/:questionId      mark them fixed / dismissed / open
 //    GET   /api/admin/support?status=open      Contact-form inbox
 //    PATCH /api/admin/support/:id              open / close a message
+//    GET   /api/admin/sources?campaign=dec_launch&days=30  sign-ups → paid per ad source (+ report.csv)
 //    GET   /api/admin/audit                    last 200 admin actions (every request is logged)
 // ============================================================
 
@@ -28,6 +29,7 @@ import { z } from "zod";
 import Affiliate from "../models/Affiliate.js";
 import { affiliateReport, affiliateCsv, createAffiliate, markCommissionsPaid } from "../services/affiliates.js";
 import AdminAudit from "../models/AdminAudit.js";
+import { sourceReport, sourceCsv } from "../services/sourceReport.js";
 import { GRACE_DAYS } from "../services/accountPurge.js";
 
 const router = Router();
@@ -58,6 +60,24 @@ router.post("/ai-switch", async (req, res, next) => {
 router.get("/stats", async (req, res, next) => {
   try {
     return res.json({ success: true, stats: await buildAdminStats() });
+  } catch (err) { return next(err); }
+});
+
+// Ad report: sign-ups → paid students → revenue per utm_source (Telegram / Reddit channels).
+const sourceQuery = z.object({
+  campaign: z.string().trim().max(60).regex(/^[\w.\-+ ]*$/).optional().catch(undefined),
+  days: z.coerce.number().int().min(1).max(365).optional().catch(undefined),
+});
+router.get("/sources", async (req, res, next) => {
+  try { return res.json({ success: true, ...(await sourceReport(sourceQuery.parse(req.query))) }); } catch (err) { return next(err); }
+});
+router.get("/sources/report.csv", async (req, res, next) => {
+  try {
+    const report = await sourceReport(sourceQuery.parse(req.query));
+    res.setHeader("Content-Type", "text/csv; charset=utf-8");
+    res.setHeader("Content-Disposition", `attachment; filename="jneet-sources-${new Date().toISOString().slice(0, 10)}.csv"`);
+    res.setHeader("Cache-Control", "no-store");
+    return res.send(sourceCsv(report));
   } catch (err) { return next(err); }
 });
 

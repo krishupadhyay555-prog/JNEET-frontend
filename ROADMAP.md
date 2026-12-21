@@ -40,6 +40,7 @@
 ## 0.5 Live status — what is actually on the website (check every session)
 
 > **12 Dec 2026 check:** 0 open PRs at start; #88 + #92 merged. PRs #93–#97 opened (audit, chat tip, notes & bookmarks, admin preview, rank predictor) — each based on main, no shared files.
+> **21 Dec 2026:** ✅ Ad source report built — `/admin → Sign-ups by source (ads)` + `GET /api/admin/sources?campaign=dec_launch&days=7` (+ `report.csv`): per `utm_source` → sign-ups, paid students, conversion %, net revenue, creator codes. For the Telegram/Reddit Dec launch (links `?utm_source=tg_<channel>&utm_campaign=dec_launch`).
 > **10 Dec 2026 check:** no open PRs; live: 14,962 questions, 11,354 PYQs, 100 OneShots; `/api/payments/plans` → **enabled:false (payments OFF)**. Founder left: Razorpay live (F1/L10), OpenAI key + limits (F5/L3), paid hosting (F2–F4, L7), UptimeRobot, L8 smoke test. Free Mock QR codes (per channel, UTM `dec_launch`) given in chat 10 Dec.
 
 Code only goes live after its PR is **merged into `main`**. Until then the founder will not see it, even if it is "done" here.

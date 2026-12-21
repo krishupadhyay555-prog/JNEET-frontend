@@ -14,3 +14,8 @@ export const adminAffiliateApi = {
   markPaid: (paymentIds)   => api.post("/admin/affiliates/commissions/mark-paid", { paymentIds }),
   csv:      ()             => api.get("/admin/affiliates/report.csv", { responseType: "blob" }),
 };
+
+export const adminSourceApi = {
+  report: (params) => api.get("/admin/sources", { params }),
+  csv:    (params) => api.get("/admin/sources/report.csv", { params, responseType: "blob" }),
+};
