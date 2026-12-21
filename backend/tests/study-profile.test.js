@@ -134,3 +134,37 @@ describe("study profile", () => {
     expect(formatProfile(h).length).toBeLessThanOrEqual(PROFILE_MAX_CHARS);
   });
 });
+
+describe("AI coach context — always fresh, exam-aware (audit 21 Dec 2026)", () => {
+  it("uses the new test immediately (no 5-min stale cache) and lists the student's own recent mistakes", async () => {
+    const { c, body } = await signedInClient();
+    const user = await User.findOne({ email: body.email });
+    await attempt(user._id, Array.from({ length: 8 }, () => q("Biology", "Cell Cycle", "r")));
+    await ask(c, "hi");
+    expect(calls.at(-1).instructions).not.toContain("Optics");
+    // New test + a new mistake, seconds later: the next chat must see both.
+    await attempt(user._id, Array.from({ length: 6 }, () => q("Physics", "Optics", "w")));
+    await MistakeEntry.create({ userId: user._id, examMode: "NEET", key: "bank:opt1", subject: "Physics", chapter: "Optics", q: { questionText: "A convex lens of focal length 20 cm forms an image" }, wrongCount: 2, nextReviewAt: new Date() });
+    await ask(c, "hi again");
+    const ins = calls.at(-1).instructions;
+    expect(ins).toContain("Optics");
+    expect(ins).toContain("A convex lens of focal length 20 cm");
+    expect(ins).toMatch(/Exam: NEET UG — target NEET 20\d\d.*\d+ days? left/);
+  });
+
+  it("examLine counts days to the student's target in IST and separates JEE", async () => {
+    const { examLine } = await import("../services/studyProfile.js");
+    const now = new Date("2027-01-12T03:30:00.000Z");
+    const { getTargetExamOption } = await import("../config/targetExams.js");
+    const days = Math.ceil((new Date(getTargetExamOption("JEE_MAIN_2027").date) - now) / 86_400_000);
+    expect(examLine({ examMode: "JEE", targetExam: "JEE_MAIN_2027" }, now)).toBe(`Exam: JEE Main — target JEE Main 2027 (Session 1), ${days} days left.`);
+    expect(examLine({ examMode: "NEET", targetExam: "JEE_MAIN_2027" }, now)).toContain("Exam: NEET UG — target NEET 2027");
+  });
+
+  it("persona teaches as a coach: diagnose → explain → practice → check, using the study record", async () => {
+    const { buildSystemPrompt } = await import("../services/ai/persona.js");
+    const p = buildSystemPrompt({ examMode: "JEE" });
+    expect(p).toMatch(/diagnose[\s\S]*explain[\s\S]*practice question[\s\S]*check/);
+    expect(p).toContain("past mistake");
+  });
+});

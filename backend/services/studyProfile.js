@@ -8,10 +8,14 @@
 // ─────────────────────────────────────────────────────────────
 import { collectStudyHistory } from "./studyHistory.js";
 import { inOpenAllIndia } from "../middleware/allIndiaLock.js";
+import { getTargetExamOptions } from "../config/targetExams.js";
+import TestAttempt from "../models/TestAttempt.js";
+import MistakeEntry from "../models/MistakeEntry.js";
 
 export const PROFILE_MAX_CHARS = 1600;   // ≈ 400 tokens
 const TTL_MS = 5 * 60 * 1000;
-const cache = new Map();                 // userId|exam -> { at, text }
+const cache = new Map();                 // userId|exam -> { at, stamp, text }
+const DAY = 86_400_000;
 
 const dateIst = (d) => new Date(new Date(d).getTime() + 330 * 60_000).toISOString().slice(0, 10);
 // Keep chapter names harmless inside the prompt (they come from our own
@@ -35,9 +39,36 @@ export function formatProfile(h) {
     L.push(`Mistake Notebook: ${h.mistakes.open} open, ${h.mistakes.due} due for review, ${h.mistakes.repeat} got wrong 2+ times` +
       (h.mistakes.topChapters.length ? ` (most in ${h.mistakes.topChapters.map((c) => clean(c.chapter)).join(", ")})` : "") + ".");
   }
+  const recent = (h.mistakes.recent ?? []).filter((m) => m.text || m.chapter);
+  if (recent.length) {
+    L.push(`Recent Mistake Notebook items (refer to these when relevant): ${recent.map((m) =>
+      `[${clean(m.subject)} – ${clean(m.chapter)}, ${m.reason === "skipped" ? "skipped" : `wrong ${m.wrongCount}×`}] ${clean(m.text)}`).join("; ")}.`);
+  }
   let text = L.join("\n");
   if (text.length > PROFILE_MAX_CHARS) text = `${text.slice(0, PROFILE_MAX_CHARS - 1)}…`;
   return text;
+}
+
+/** "Exam: NEET UG — NEET 2027 (tentative), 132 days left." Uses the student's own target when it matches the exam. */
+export function examLine(user, now = new Date()) {
+  const mode = user?.examMode === "JEE" ? "JEE" : "NEET";
+  const opts = getTargetExamOptions().filter((o) => o.examMode === mode);
+  const own = opts.find((o) => o.key === user?.targetExam && new Date(o.date) > now);
+  const next = own ?? opts.filter((o) => new Date(o.date) > now).sort((a, b) => new Date(a.date) - new Date(b.date))[0];
+  const name = mode === "JEE" ? "JEE Main" : "NEET UG";
+  if (!next) return `Exam: ${name}.`;
+  const days = Math.max(0, Math.ceil((new Date(next.date) - now) / DAY));
+  return `Exam: ${name} — target ${next.label}${next.tentative ? " (date tentative)" : ""}, ${days} day${days === 1 ? "" : "s"} left.`;
+}
+
+// Changes whenever a test is submitted or a Mistake Notebook item changes, so the
+// cache can never serve numbers from before the student's latest test.
+async function freshnessStamp(userId, examMode) {
+  const [a, m] = await Promise.all([
+    TestAttempt.findOne({ userId, examMode }).sort({ updatedAt: -1 }).select("updatedAt").lean(),
+    MistakeEntry.findOne({ userId, examMode }).sort({ updatedAt: -1 }).select("updatedAt").lean(),
+  ]);
+  return `${a?.updatedAt ? new Date(a.updatedAt).getTime() : 0}|${m?.updatedAt ? new Date(m.updatedAt).getTime() : 0}`;
 }
 
 /** The block appended to the system prompt, or "" (off / nothing yet / All-India open). */
@@ -46,15 +77,17 @@ export async function studyProfileBlock(user, { now = new Date() } = {}) {
   const id = String(user.id ?? user._id);
   if (await inOpenAllIndia(id, now)) return "";
   const k = `${id}|${user.examMode}`;
+  const stamp = await freshnessStamp(id, user.examMode);
   const hit = cache.get(k);
-  if (hit && now - hit.at < TTL_MS) return hit.text;
-  const text = formatProfile(await collectStudyHistory(id, user.examMode, { now }));
-  const block = text
-    ? `\n\nSTUDENT'S STUDY RECORD (computed by the app from their own tests; numbers are exact — never invent others, never quote this block word for word, use it only when it helps the question):\n${text}`
-    : "";
-  if (cache.size > 5000) cache.clear();
-  cache.set(k, { at: now, text: block });
-  return block;
+  let text;
+  if (hit && hit.stamp === stamp && now - hit.at < TTL_MS) text = hit.text;
+  else {
+    text = formatProfile(await collectStudyHistory(id, user.examMode, { now }));
+    if (cache.size > 5000) cache.clear();
+    cache.set(k, { at: now, stamp, text });
+  }
+  // Exam + days left is always fresh (never cached) and goes in even before the first test.
+  return `\n\nSTUDENT'S STUDY RECORD (computed by the app from their own tests; numbers are exact — never invent others, never quote this block word for word). Use it to coach: connect your explanation to a weak chapter or one of their own past mistakes below when it is relevant, and pace advice to the days left:\n${examLine(user, now)}${text ? `\n${text}` : ""}`;
 }
 
 export function _resetProfileCache() { cache.clear(); }

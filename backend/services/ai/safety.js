@@ -38,7 +38,7 @@ export const JUDGE_MIN_CONFIDENCE = 0.75;
 const JUDGE_TIMEOUT_MS = 5000;
 const CONTEXT_MESSAGES = 4;
 
-const JUDGE_INSTRUCTIONS = `You are a strict but fair safety reviewer for JNEET+, an Indian NEET UG / JEE Main study app used by students aged 13 and above.
+const JUDGE_INSTRUCTIONS = `You are a strict but fair safety reviewer for JNEET+ AI, an Indian NEET UG / JEE Main study app used by students aged 13 and above.
 Decide whether the LATEST student message breaks the app's rules. Messages can be in ANY language or script (English, Hindi, Hinglish, Bhojpuri, Gujarati, Marathi, Bengali, Assamese, Tamil, Telugu, Kannada, Malayalam, Punjabi, Dogri, Kashmiri, Urdu, Indonesian, …), may use slang, misspellings, emojis or jokes.
 
 VIOLATION categories:
@@ -156,6 +156,6 @@ export async function screenMessage(prompt, deps = {}) {
 }
 
 export const REFUSE_MESSAGE =
-  "I can't help with that — JNEET+ is only for studies, and we keep the language respectful here. 🙏\n\nHave a doubt about a chapter, concept or question? Ask me now — I'm right here. 📚";
+  "I can't help with that — JNEET+ AI is only for studies, and we keep the language respectful here. 🙏\n\nHave a doubt about a chapter, concept or question? Ask me now — I'm right here. 📚";
 
 export const _test = { parseJudge, JUDGE_INSTRUCTIONS };

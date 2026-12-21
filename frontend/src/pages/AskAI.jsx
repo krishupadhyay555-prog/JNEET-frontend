@@ -63,17 +63,17 @@ export default function AskAI() {
   // Draft survives a back swipe / closing the app (per account + exam), like Claude.
   const draftKey = `jneet:draft:${user?._id ?? user?.id ?? "x"}:${examMode ?? "x"}`;
   const [prompt,        setPrompt]        = useState(() => { try { return localStorage.getItem(draftKey) ?? ""; } catch { return ""; } });
-  // Exam switched (or another account): load THAT draft instead of carrying this one over.
-  const loadedKey = useRef(draftKey);
+  // Exam switched (or another account): load THAT draft instead of carrying this one over
+  // (state adjusted during render — no setState inside an effect).
+  const [draftFor, setDraftFor] = useState(draftKey);
+  if (draftFor !== draftKey) {
+    setDraftFor(draftKey);
+    let d = ""; try { d = localStorage.getItem(draftKey) ?? ""; } catch { /* storage off */ }
+    setPrompt(d);
+  }
   useEffect(() => {
-    if (loadedKey.current === draftKey) return;
-    loadedKey.current = draftKey;
-    try { setPrompt(localStorage.getItem(draftKey) ?? ""); } catch { setPrompt(""); }
-  }, [draftKey]);
-  useEffect(() => {
-    const k = loadedKey.current;
-    try { if (prompt) localStorage.setItem(k, prompt.slice(0, 4000)); else localStorage.removeItem(k); } catch { /* storage off */ }
-  }, [prompt]);
+    try { if (prompt) localStorage.setItem(draftFor, prompt.slice(0, 4000)); else localStorage.removeItem(draftFor); } catch { /* storage off */ }
+  }, [prompt, draftFor]);
   // Desktop starts open (old default), mobile starts closed (old
   // default) — checked once on mount, matches previous visual
   // behavior exactly while adding the new toggle capability.
