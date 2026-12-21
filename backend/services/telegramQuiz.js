@@ -128,11 +128,12 @@ export async function postBatch(n, { sleep = (ms) => new Promise((r) => setTimeo
 export async function tick(now = new Date(), opts) {
   if (!telegramEnabled()) return 0;
   const c = cfg();
-  if (c.backfill && (await claim("backfill"))) {
-    const n = await postBatch(c.backfill, opts);
-    console.log(`[tg-quiz] backfill posted ${n}`);
-    // Nothing went out (wrong channel id, bot not admin yet…): try again on the next tick.
-    if (n === 0) await TelegramPost.deleteOne({ _id: "slot:backfill" });
+  // Backfill until the channel has c.backfill quizzes (self-heals after a failed first run).
+  const have = c.backfill ? await TelegramPost.countDocuments({ kind: "quiz" }) : 0;
+  if (have < c.backfill) {
+    if (!(await claim(`backfill:${Math.floor(now.getTime() / (10 * 60 * 1000))}`))) return 0;
+    const n = await postBatch(c.backfill - have, opts);
+    console.log(`[tg-quiz] backfill posted ${n} (had ${have})`);
     return n;
   }
   const ist = new Date(now.getTime() + IST_MS);

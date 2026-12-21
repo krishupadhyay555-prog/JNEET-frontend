@@ -38,7 +38,7 @@ describe("telegram quiz bot", () => {
 
   it("first tick posts the backfill once; picks skip LaTeX/images; no repeats", async () => {
     expect(await tick(new Date("2026-12-21T05:00:00Z"), { sleep })).toBe(5);
-    expect(await tick(new Date("2026-12-21T05:01:00Z"), { sleep })).toBe(0); // not a slot hour, backfill done
+    expect(await tick(new Date("2026-12-21T05:20:00Z"), { sleep })).toBe(0); // not a slot hour, backfill done
     const polls = sent.filter((s) => s.method === "sendPoll");
     expect(polls).toHaveLength(5);
     expect(polls.every((p) => !p.body.question.includes("$") && p.body.chat_id === "@c")).toBe(true);
@@ -62,7 +62,12 @@ describe("telegram quiz bot", () => {
     vi.stubGlobal("fetch", async () => ({ status: 400, json: async () => ({ ok: false, description: "Bad Request: chat not found" }) }));
     expect(await tick(new Date("2026-12-21T05:00:00Z"), { sleep })).toBe(0);
     vi.stubGlobal("fetch", async (url, init) => { sent.push({ method: url.split("/").pop(), body: JSON.parse(init.body) }); return { status: 200, json: async () => ({ ok: true, result: { message_id: 1 } }) }; });
-    expect(await tick(new Date("2026-12-21T05:05:00Z"), { sleep })).toBe(5);
+    expect(await tick(new Date("2026-12-21T05:15:00Z"), { sleep })).toBe(5);
+  });
+
+  it("an old 'backfill done' marker from a failed run doesn't block it", async () => {
+    await TelegramPost.create({ _id: "slot:backfill", kind: "slot" });
+    expect(await tick(new Date("2026-12-21T05:00:00Z"), { sleep })).toBe(5);
   });
 
   it("does nothing when switched off", async () => {
