@@ -59,6 +59,7 @@ async function call(method, body) {
   const { token } = cfg();
   const res = await fetch(`${API}/bot${token}/${method}`, {
     method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
+    signal: AbortSignal.timeout(20000), // never hang the job
   });
   const data = await res.json().catch(() => ({}));
   if (!data.ok) {
@@ -114,6 +115,7 @@ async function claim(key) {
 
 export async function postBatch(n, { sleep = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
   const qs = await pickQuestions(n);
+  if (!qs.length) console.error("[tg-quiz] no suitable questions found in the bank");
   let posted = 0;
   for (const q of qs) {
     try { if (await postOne(q)) posted += 1; }
@@ -132,6 +134,7 @@ export async function tick(now = new Date(), opts) {
   const have = c.backfill ? await TelegramPost.countDocuments({ kind: "quiz" }) : 0;
   if (have < c.backfill) {
     if (!(await claim(`backfill:${Math.floor(now.getTime() / (10 * 60 * 1000))}`))) return 0;
+    console.log(`[tg-quiz] backfill starting: have ${have}, posting ${c.backfill - have}`);
     const n = await postBatch(c.backfill - have, opts);
     console.log(`[tg-quiz] backfill posted ${n} (had ${have})`);
     return n;
@@ -146,10 +149,28 @@ export async function tick(now = new Date(), opts) {
   return n;
 }
 
+/** Startup check: says in the logs exactly what is wrong (token, channel, admin rights). */
+export async function selfCheck() {
+  try {
+    const me = await call("getMe", {});
+    const chat = await call("getChat", { chat_id: cfg().chat });
+    const member = await call("getChatMember", { chat_id: cfg().chat, user_id: me.id });
+    const canPost = member.status === "administrator" && member.can_post_messages !== false;
+    console.log(`[tg-quiz] check: bot @${me.username} · channel "${chat.title}" (${chat.type}) · bot is ${member.status}${canPost ? " · can post ✅" : " · CANNOT post ❌ (make it admin with Post Messages)"}`);
+    return canPost;
+  } catch (err) {
+    console.error(`[tg-quiz] check failed: ${err.message} — check TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID (e.g. @jneetai)`);
+    return false;
+  }
+}
+
 export function startTelegramQuizJob() {
-  if (!telegramEnabled()) return null;
+  if (!telegramEnabled()) {
+    if (process.env.TELEGRAM_BOT_TOKEN || process.env.TELEGRAM_QUIZ_ENABLED) console.log("[tg-quiz] off — needs TELEGRAM_QUIZ_ENABLED=true, TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID");
+    return null;
+  }
   const run = () => tick().catch((err) => console.error("[tg-quiz] failed:", err.message));
-  run();
+  selfCheck().then(run);
   const timer = setInterval(run, 5 * 60 * 1000);
   timer.unref();
   console.log("[tg-quiz] on");

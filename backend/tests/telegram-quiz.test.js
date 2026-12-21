@@ -2,7 +2,7 @@
 import { describe, it, expect, beforeAll, afterAll, beforeEach, vi } from "vitest";
 import Question from "../models/Question.js";
 import TelegramPost from "../models/TelegramPost.js";
-import { fitsTelegram, toPoll, tick, pickQuestions } from "../services/telegramQuiz.js";
+import { fitsTelegram, toPoll, tick, pickQuestions, selfCheck } from "../services/telegramQuiz.js";
 import { connectTestDb, disconnectTestDb } from "./helpers.js";
 
 const sent = [];
@@ -68,6 +68,17 @@ describe("telegram quiz bot", () => {
   it("an old 'backfill done' marker from a failed run doesn't block it", async () => {
     await TelegramPost.create({ _id: "slot:backfill", kind: "slot" });
     expect(await tick(new Date("2026-12-21T05:00:00Z"), { sleep })).toBe(5);
+  });
+
+  it("self-check reports whether the bot can post", async () => {
+    vi.stubGlobal("fetch", async (url) => {
+      const m = url.split("/").pop();
+      const result = m === "getMe" ? { id: 1, username: "b" } : m === "getChat" ? { title: "T", type: "channel" } : { status: "administrator", can_post_messages: true };
+      return { status: 200, json: async () => ({ ok: true, result }) };
+    });
+    expect(await selfCheck()).toBe(true);
+    vi.stubGlobal("fetch", async () => ({ status: 400, json: async () => ({ ok: false, description: "Bad Request: chat not found" }) }));
+    expect(await selfCheck()).toBe(false);
   });
 
   it("does nothing when switched off", async () => {
