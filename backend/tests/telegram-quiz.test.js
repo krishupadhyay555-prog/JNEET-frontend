@@ -58,6 +58,13 @@ describe("telegram quiz bot", () => {
     expect(sent.some((s) => s.method === "sendMessage" && s.body.text.includes("jneetai.com"))).toBe(true); // evening invite
   });
 
+  it("retries the backfill on the next tick if Telegram refused everything", async () => {
+    vi.stubGlobal("fetch", async () => ({ status: 400, json: async () => ({ ok: false, description: "Bad Request: chat not found" }) }));
+    expect(await tick(new Date("2026-12-21T05:00:00Z"), { sleep })).toBe(0);
+    vi.stubGlobal("fetch", async (url, init) => { sent.push({ method: url.split("/").pop(), body: JSON.parse(init.body) }); return { status: 200, json: async () => ({ ok: true, result: { message_id: 1 } }) }; });
+    expect(await tick(new Date("2026-12-21T05:05:00Z"), { sleep })).toBe(5);
+  });
+
   it("does nothing when switched off", async () => {
     process.env.TELEGRAM_QUIZ_ENABLED = "false";
     expect(await tick(new Date(), { sleep })).toBe(0);

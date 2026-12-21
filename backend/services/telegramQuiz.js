@@ -131,6 +131,8 @@ export async function tick(now = new Date(), opts) {
   if (c.backfill && (await claim("backfill"))) {
     const n = await postBatch(c.backfill, opts);
     console.log(`[tg-quiz] backfill posted ${n}`);
+    // Nothing went out (wrong channel id, bot not admin yet…): try again on the next tick.
+    if (n === 0) await TelegramPost.deleteOne({ _id: "slot:backfill" });
     return n;
   }
   const ist = new Date(now.getTime() + IST_MS);
@@ -138,6 +140,7 @@ export async function tick(now = new Date(), opts) {
   if (!c.slots.includes(hour)) return 0;
   if (!(await claim(`${ist.toISOString().slice(0, 10)}T${hour}`))) return 0;
   const n = await postBatch(1, opts);
+  if (n === 0) await TelegramPost.deleteOne({ _id: `slot:${ist.toISOString().slice(0, 10)}T${hour}` });
   if (hour === Math.max(...c.slots)) await postInvite().catch((e) => console.error("[tg-quiz]", e.message));
   return n;
 }
