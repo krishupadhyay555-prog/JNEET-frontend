@@ -62,7 +62,9 @@ export function planView(user, now = new Date()) {
   const exam = user?.planExam ?? user?.examMode ?? null;
   const planName = plan === "free" ? "Free" : onPass ? `${exam ?? "Exam"} Pass` : cap(plan);
   const end = plan !== "free" && user?.planExpiresAt ? new Date(user.planExpiresAt) : null;
-  const extendFrom = end ? new Date(end.getTime() - EXTEND_WINDOW_DAYS * DAY_MS) : null;
+  // Opens at 00:00 IST of the day the UI shows ("extend from 3 Jan"), not at the exact minute.
+  const IST = 330 * 60_000;
+  const extendFrom = end ? new Date(Math.floor((end.getTime() - EXTEND_WINDOW_DAYS * DAY_MS + IST) / DAY_MS) * DAY_MS - IST) : null;
   return { plan, planName, onPass, extendFrom, canExtend: Boolean(extendFrom) && now.getTime() >= extendFrom.getTime() };
 }
 
@@ -88,6 +90,8 @@ function orderResponse(doc, plan, preview) {
     planId: plan.id,
     tier: plan.tier,
     months: plan.months,
+    duration: plan.duration ?? null,
+    exam: plan.exam ?? null,
     newEnd: preview.end,
     newTier: preview.tier,
     listAmount: doc.listAmount ?? doc.amount,

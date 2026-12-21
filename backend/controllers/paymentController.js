@@ -117,6 +117,7 @@ export const webhook = async (req, res, next) => {
 };
 
 function describe(order) {
+  if (order.duration === "pass" && order.exam) return `${order.exam} Pass (prepaid, non-refundable)`;
   const t = order.tier === "elite" ? "Elite" : "Pro";
   return `${t} · ${order.months} month${order.months > 1 ? "s" : ""} (prepaid, non-refundable)`;
 }

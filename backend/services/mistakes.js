@@ -119,10 +119,10 @@ export function publicMistake(m) {
   };
 }
 
-export async function mistakeSummary(userId, now = new Date()) {
+export async function mistakeSummary(userId, now = new Date(), examMode = null) {
   const uid = new mongoose.Types.ObjectId(String(userId));
   const [row] = await MistakeEntry.aggregate([
-    { $match: { userId: uid } },
+    { $match: examMode ? { userId: uid, examMode: examMode === "JEE" ? "JEE" : "NEET" } : { userId: uid } },
     { $facet: {
       open: [{ $match: { resolvedAt: null } }, { $group: { _id: "$subject", n: { $sum: 1 }, due: { $sum: { $cond: [{ $lte: ["$nextReviewAt", now] }, 1, 0] } } } }],
       cleared: [{ $match: { resolvedAt: { $ne: null } } }, { $group: { _id: null, n: { $sum: 1 }, week: { $sum: { $cond: [{ $gte: ["$resolvedAt", new Date(now.getTime() - 7 * DAY)] }, 1, 0] } } } }],

@@ -40,7 +40,7 @@ export const getSummary = async (req, res, next) => {
     const visible = open.size ? attempts.filter((a) => !a.allIndiaMockId || !open.has(String(a.allIndiaMockId))) : attempts;
 
     const summary = buildWMSSummary(foldAttempts(visible));
-    summary.window = { attempts: attempts.length, max: WMS_RECENT_ATTEMPTS };
+    summary.window = { attempts: visible.length, max: WMS_RECENT_ATTEMPTS };
 
     return res.json({ success: true, summary });
   } catch (err) {
