@@ -182,9 +182,9 @@ export function Sidebar({ pinned, onTogglePin, mobileOpen, onMobileClose }) {
       <div className="flex items-center justify-between px-3 py-4 border-b border-bg-border shrink-0">
         <div className="flex items-center gap-2">
           <div className="w-7 h-7 rounded-lg overflow-hidden shadow-glow-sm">
-            <img src="/icon-192.png" alt="JNEET+" className="w-full h-full object-cover" />
+            <img src="/icon-192.png" alt="JNEET+ AI" className="w-full h-full object-cover" />
           </div>
-          <span className="font-bold text-sm tracking-wide gradient-text">JNEET+</span>
+          <span className="font-bold text-sm tracking-wide gradient-text">JNEET+ AI</span>
         </div>
         {isDesktop ? (
           <button
@@ -386,7 +386,7 @@ export function Sidebar({ pinned, onTogglePin, mobileOpen, onMobileClose }) {
   const rail = (
     <div className="w-14 h-full flex flex-col items-center py-3 gap-1.5 bg-bg-surface">
       <button onClick={() => setHovered(true)} className="w-9 h-9 rounded-lg overflow-hidden shadow-glow-sm mb-2 active:scale-90 transition-transform" title="Open sidebar" aria-label="Open sidebar">
-        <img src="/icon-192.png" alt="JNEET+" className="w-full h-full object-cover" />
+        <img src="/icon-192.png" alt="JNEET+ AI" className="w-full h-full object-cover" />
       </button>
       <button onClick={handleNewChat} className={`${railBtn} bg-violet-600 !text-white hover:!bg-violet-500 shadow-glow-sm`} title="New chat" aria-label="New chat"><Plus size={17} /></button>
       <button onClick={expandAndFocusSearch} className={railBtn} title="Search chats" aria-label="Search chats"><Search size={17} /></button>

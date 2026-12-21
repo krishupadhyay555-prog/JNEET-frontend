@@ -138,7 +138,7 @@ function AccountNotices({ policy }) {
         <p className="text-xs font-semibold text-fg-primary">Account notices</p>
       </div>
       <p className="text-[11px] text-gray-600 leading-relaxed mb-2.5">
-        JNEET+ is for NEET UG / JEE Main preparation only. 18+ content and abusive language are not
+        JNEET+ AI is for NEET UG / JEE Main preparation only. 18+ content and abusive language are not
         allowed: 2 warnings, then a 1-hour pause, a 24-hour pause, and finally a lock. Remarks stay
         here. A clean month clears the warning count. Your messages are never stored for this.
       </p>

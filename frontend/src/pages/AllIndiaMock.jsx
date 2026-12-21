@@ -194,7 +194,7 @@ export default function AllIndiaMock() {
                 <Stat icon={<Users size={11} />} label="Finished" value={cur.participants.toLocaleString("en-IN")} />
               </div>
               <p className="text-xs text-gray-600 leading-relaxed">
-                Same paper for every {cur.examMode === "JEE" ? "JEE Main" : "NEET UG"} student on JNEET+ — {cur.pyqCount} real previous-year
+                Same paper for every {cur.examMode === "JEE" ? "JEE Main" : "NEET UG"} student on JNEET+ AI — {cur.pyqCount} real previous-year
                 questions (NTA&apos;s originals, NTA&apos;s answers) and our toughest questions, on the NTA-style screen with
                 +4 / −1 marking. One attempt. Your All-India rank appears as soon as you submit.
               </p>

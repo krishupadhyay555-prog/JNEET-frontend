@@ -26,21 +26,10 @@ import { signupSource } from "../utils/signupSource.js";
 import { readRef } from "../utils/referralRef.js";
 import { referralApi } from "../api/referralApi.js";
 import { store, FM_PENDING } from "../api/freeMockApi.js";
+import { ageFromDob } from "../utils/ageFromDob.js";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function ageFromDob(dob) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(dob)) return null;
-  const [y, m, d] = dob.split("-").map(Number);
-  const born = new Date(Date.UTC(y, m - 1, d));
-  if (born.getUTCFullYear() !== y || born.getUTCMonth() !== m - 1 || born.getUTCDate() !== d) return null;
-  const now = new Date();
-  if (born.getTime() > now.getTime()) return null;
-  let age = now.getUTCFullYear() - y;
-  const md = now.getUTCMonth() - (m - 1);
-  if (md < 0 || (md === 0 && now.getUTCDate() < d)) age -= 1;
-  return age;
-}
 
 function todayIso() {
   return new Date().toISOString().slice(0, 10);
