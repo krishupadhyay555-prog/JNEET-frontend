@@ -175,7 +175,10 @@ app.use((err, req, res, next) => {
       requestId: req.id,
     });
   }
-  return res.status(status).json({ success: false, error: err.message || "Request failed." });
+  // Only messages we wrote on purpose (errors carrying a statusCode) reach students.
+  const own = Number.isInteger(err.statusCode) && typeof err.message === "string" && err.message.length <= 180
+    && !/Error:|E11000|ECONN|mongo|at \S+ \(/i.test(err.message);
+  return res.status(status).json({ success: false, error: own ? err.message : "Request failed. Please try again." });
 });
 
 export default app;

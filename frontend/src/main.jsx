@@ -23,6 +23,11 @@ window.addEventListener("vite:preloadError", (event) => {
   window.location.reload();
 });
 
+// Last safety net: a stray failed promise must never surface to students.
+window.addEventListener("unhandledrejection", (e) => {
+  if (import.meta.env.PROD) e.preventDefault();
+});
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <App />
