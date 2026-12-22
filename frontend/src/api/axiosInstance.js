@@ -9,6 +9,7 @@
 
 import axios from "axios";
 import { isAppShell } from "../utils/appShell.js";
+import { shieldError } from "../utils/safeError.js";
 
 // In development, Vite proxy routes /api → http://localhost:5000
 // In production, set VITE_API_BASE_URL to your backend origin
@@ -57,6 +58,7 @@ api.interceptors.response.use(
       return Promise.reject(error);
     }
 
+    shieldError(error); // never let server/library text reach the screen
     const { status } = error.response;
 
     // 401: session expired or invalid cookie — dispatch event so
