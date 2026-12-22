@@ -63,6 +63,7 @@ const envSchema = z.object({
   BREVO_API_KEY: z.string().optional(),
   EMAIL_FROM:    z.string().optional(),
   EMAIL_FROM_NAME: z.string().default("JNEET+ AI"),
+  SUPPORT_EMAIL: z.string().email().default("support@jneetai.com"), // reply-to on every email we send
 
   // ── Bot protection (Cloudflare Turnstile). Unset = captcha is off. ──
   TURNSTILE_SECRET_KEY: z.string().optional(),

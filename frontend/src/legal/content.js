@@ -21,9 +21,9 @@ export const BUSINESS = {
   // Phone shown on the Contact page (Razorpay asks for one). Set a string like "+91 98xxxxxx10", or leave null.
   phone: "+91 84830 61178",
   phoneHours: "Mon–Sat, 10 am – 6 pm IST",
-  supportEmail: "official.krishupadhyay@gmail.com",
+  supportEmail: "support@jneetai.com",   // ImprovMX → founder inbox; personal Gmail never shown
   // IT Rules / DPDP Act: name and contact of the person who handles complaints.
-  grievanceOfficer: { name: "Krish Upadhyay", email: "official.krishupadhyay@gmail.com" },
+  grievanceOfficer: { name: "Krish Upadhyay", email: "privacy@jneetai.com" },
 };
 
 export const LEGAL_VERSION = "2026-11-14";
@@ -142,7 +142,7 @@ export const LEGAL = {
       {
         h: "12. Contact and Grievance Officer",
         p: [
-          `Questions, requests or complaints about your data: ${B.supportEmail}.`,
+          `Questions, requests or complaints about your data: ${B.grievanceOfficer.email}.`,
           `Grievance Officer: ${B.grievanceOfficer.name}, ${B.grievanceOfficer.email}. We acknowledge complaints promptly and aim to resolve them within one month.`,
         ],
       },

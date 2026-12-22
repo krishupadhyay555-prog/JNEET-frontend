@@ -73,6 +73,7 @@ async function sendEmail({ to, subject, html, text }) {
         },
         body: JSON.stringify({
           sender: { name: env.EMAIL_FROM_NAME, email: env.EMAIL_FROM },
+          replyTo: { email: env.SUPPORT_EMAIL, name: "JNEET+ AI Support" },
           to: [{ email: to }],
           subject,
           htmlContent: html,
