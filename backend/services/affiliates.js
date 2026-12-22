@@ -21,7 +21,9 @@ const DAY_MS = 86_400_000;
  * The creator code for an order, or an error to show. Never trusts a
  * price from the browser: the discount is fixed here.
  */
-export async function resolveCreatorCode(raw, plan) {
+const emailsIn = (s) => (String(s ?? "").toLowerCase().match(/[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/g) ?? []);
+
+export async function resolveCreatorCode(raw, plan, buyer = null) {
   if (raw === undefined || raw === null || String(raw).trim() === "") return { creator: null };
   const code = normalizeCode(raw);
   if (!code) return { error: { status: 400, code: "BAD_CODE", message: "That code isn't valid." } };
@@ -34,6 +36,11 @@ export async function resolveCreatorCode(raw, plan) {
   }
   if (plan.duration !== "pass") {
     return { error: { status: 400, code: "PASS_ONLY", message: "Creator codes work on Exam Passes only." } };
+  }
+  // A creator can't use their own code (no self-discount, no self-commission).
+  const buyerEmail = String(buyer?.email ?? "").toLowerCase();
+  if (buyerEmail && emailsIn(a.contact).includes(buyerEmail)) {
+    return { error: { status: 400, code: "OWN_CODE", message: "You can't use your own creator code." } };
   }
   return { creator: { id: a._id, code: a.code, percent: a.percent, discount: CREATOR_DISCOUNT } };
 }

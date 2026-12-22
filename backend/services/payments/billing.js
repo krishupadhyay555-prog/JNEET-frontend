@@ -216,7 +216,7 @@ export async function startOrder(user, planId, { payer, code = null }) {
     }
   }
 
-  const { creator, error: codeError } = await resolveCreatorCode(code, base);
+  const { creator, error: codeError } = await resolveCreatorCode(code, base, user);
   if (codeError) throw new BillingError(codeError.status, codeError.code, codeError.message);
   const off = creator?.discount ?? 0;
   const sameOrder = (o) => (o.affiliateCode ?? null) === (creator?.code ?? null)

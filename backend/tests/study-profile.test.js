@@ -74,6 +74,14 @@ describe("countRows — strict NTA marking", () => {
 });
 
 describe("study profile", () => {
+  it("mentions often-skipped chapters gently, never as mistakes", () => {
+    const t = formatProfile({ attemptCount: 1, mocks: [], chapterTests: 1, revisionSessions: 0, revisionLast7: 0, weak: [], strong: [],
+      skippedOften: [{ subject: "Physics", chapter: "Optics", skipped: 5, total: 10 }], mistakes: { open: 0, recent: [] } });
+    expect(t).toMatch(/Often skipped \(not wrong/);
+    expect(t).toMatch(/never pressure/);
+    expect(t).toMatch(/Physics – Optics 5\/10 skipped/);
+  });
+
   it("is empty for a student with no data", () => {
     expect(formatProfile({ attemptCount: 0, mistakes: { open: 0 } })).toBe("");
   });

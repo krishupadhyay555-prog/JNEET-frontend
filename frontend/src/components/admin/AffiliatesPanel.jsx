@@ -64,7 +64,7 @@ export function AffiliatesPanel() {
         <input className={input} placeholder="Creator name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} aria-label="Creator name" required />
         <input className={`${input} uppercase tracking-wider`} placeholder="CODE" value={form.code} onChange={(e) => setForm({ ...form, code: e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 16) })} aria-label="Code" required />
         <input className={input} type="number" min={1} max={40} value={form.percent} onChange={(e) => setForm({ ...form, percent: e.target.value })} aria-label="Commission percent" />
-        <input className={input} placeholder="Contact / UPI (private)" value={form.contact} onChange={(e) => setForm({ ...form, contact: e.target.value })} aria-label="Contact" />
+        <input className={input} placeholder="Creator's email + UPI (private)" value={form.contact} onChange={(e) => setForm({ ...form, contact: e.target.value })} aria-label="Contact" />
         <button disabled={busy || !form.adultConfirmed} className="min-h-[36px] rounded-lg bg-violet-600 text-white text-[12px] font-semibold disabled:opacity-50">Add creator</button>
         <label className="sm:col-span-5 flex items-center gap-2 text-[11.5px] text-gray-600">
           <input type="checkbox" checked={form.adultConfirmed} onChange={(e) => setForm({ ...form, adultConfirmed: e.target.checked })} />

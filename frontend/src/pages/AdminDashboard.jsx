@@ -19,6 +19,7 @@ import { SourcesPanel } from "../components/admin/SourcesPanel.jsx";
 import { AffiliatesPanel } from "../components/admin/AffiliatesPanel.jsx";
 import { ReportedQuestions } from "../components/admin/ReportedQuestions.jsx";
 import { SupportInbox } from "../components/admin/SupportInbox.jsx";
+import { DataExport } from "../components/admin/DataExport.jsx";
 import { RestoreAccount } from "../components/admin/RestoreAccount.jsx";
 import { AiSwitch } from "../components/admin/AiSwitch.jsx";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
@@ -278,6 +279,7 @@ export default function AdminDashboard() {
             </Section>
 
             <SupportInbox />
+            <DataExport />
 
             <ReportedQuestions />
 

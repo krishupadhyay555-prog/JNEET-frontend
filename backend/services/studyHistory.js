@@ -86,6 +86,11 @@ export async function collectStudyHistory(userId, examMode, { now = new Date(), 
   const weak = chapters
     .filter((c) => c.correct + c.wrong >= 4 && c.accuracy !== null && c.accuracy < 70)
     .sort((a, b) => a.accuracy - b.accuracy || b.wrong - a.wrong).slice(0, 6);
+  // Chapters skipped a lot (founder: not a mistake — ask kindly why).
+  const skippedOften = chapters
+    .filter((c) => c.total >= 5 && c.skipped / c.total >= 0.4)
+    .sort((a, b) => b.skipped / b.total - a.skipped / a.total).slice(0, 3)
+    .map((c) => ({ subject: c.subject, chapter: c.chapter, skipped: c.skipped, total: c.total }));
   const strong = chapters
     .filter((c) => c.correct + c.wrong >= 6 && c.accuracy >= 85)
     .sort((a, b) => b.accuracy - a.accuracy || b.correct - a.correct).slice(0, 3);
@@ -111,5 +116,5 @@ export async function collectStudyHistory(userId, examMode, { now = new Date(), 
       .map((m) => ({ subject: m.subject, chapter: m.chapter, reason: m.reason ?? "wrong", wrongCount: m.wrongCount ?? 0, text: m.q?.questionText ?? "" })),
   };
 
-  return { examMode, mocks: mocks.slice(0, 6), chapterTests, revisionSessions, revisionLast7, chapters, weak, strong, mistakes, attemptCount: attempts.length };
+  return { examMode, mocks: mocks.slice(0, 6), chapterTests, revisionSessions, revisionLast7, chapters, weak, strong, skippedOften, mistakes, attemptCount: attempts.length };
 }
