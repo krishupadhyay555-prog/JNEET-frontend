@@ -58,7 +58,8 @@ describe("data export (admin only)", () => {
     const r = await boss.c.get(`/api/admin/users/${uid}/export`);
     expect(r.status).toBe(200);
     expect(r.headers["content-disposition"]).toMatch(/attachment; filename="jneet-user-data-/);
-    expect((await boss.c.get(`/api/admin/users/export?email=${encodeURIComponent(s.body.email)}`)).status).toBe(200);
+    expect((await boss.c.post("/api/admin/users/export").send({ email: s.body.email })).status).toBe(200);
+    expect((await boss.c.get(`/api/admin/users/export?email=${encodeURIComponent(s.body.email)}`)).status).toBe(404); // never via URL
     const text = r.text;
     const data = JSON.parse(text);
     expect(data.account.email).toBe(s.body.email);

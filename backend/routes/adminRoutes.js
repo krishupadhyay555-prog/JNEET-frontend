@@ -36,7 +36,7 @@ const router = Router();
 router.use(auditAdmin);   // every founder action is logged (AdminAudit)
 
 // DPDP access request: founder downloads one student's data and emails it to them.
-router.get("/users/export", exportMyData);            // ?email=student@x.com
+router.post("/users/export", exportMyData);           // body { email } — never in the URL
 router.get("/users/:userId/export", exportMyData);
 
 // Instant AI on/off (no redeploy). Every change is in the admin audit log.

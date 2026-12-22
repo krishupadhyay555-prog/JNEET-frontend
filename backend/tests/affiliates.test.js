@@ -135,6 +135,15 @@ describe("discount at checkout (server decides)", () => {
     expect(rz.orders.size).toBe(0);
   });
 
+  it("a creator can't use their own code (no self-discount, no self-commission)", async () => {
+    const s = await signedInClient({ examMode: "JEE" });
+    await Affiliate.updateOne({ code: "RAHUL15" }, { $set: { contact: `UPI rahul@ybl, mail ${s.body.email.toUpperCase()}` } });
+    const r = await s.c.post("/api/payments/order").send({ planId: "jee_pass", code: "RAHUL15" });
+    expect(r.status).toBe(400);
+    expect(r.body.code).toBe("OWN_CODE");
+    expect(rz.orders.size).toBe(0);
+  });
+
   it("same plan + same code reuses the open order; a different code makes a new one", async () => {
     const s = await buyPass();
     const again = await s.c.post("/api/payments/order").send({ planId: "jee_pass", code: "RAHUL15" });

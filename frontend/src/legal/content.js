@@ -27,7 +27,7 @@ export const BUSINESS = {
 };
 
 export const LEGAL_VERSION = "2026-11-14";
-export const LEGAL_UPDATED = "1 December 2026";
+export const LEGAL_UPDATED = "22 December 2026";
 
 const B = BUSINESS;
 

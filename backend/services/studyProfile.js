@@ -34,6 +34,9 @@ export function formatProfile(h) {
   if (h.weak.length) {
     L.push(`Weakest chapters (accuracy, wrong answers): ${h.weak.map((c) => `${clean(c.subject)} – ${clean(c.chapter)} ${c.accuracy}% (${c.wrong} wrong)`).join("; ")}.`);
   }
+  if (h.skippedOften?.length) {
+    L.push(`Often skipped (not wrong — skipping is fine; if it fits the conversation, kindly ask once why: the method, time, or playing safe — never pressure): ${h.skippedOften.map((c) => `${clean(c.subject)} – ${clean(c.chapter)} ${c.skipped}/${c.total} skipped`).join("; ")}.`);
+  }
   if (h.strong.length) L.push(`Strong chapters: ${h.strong.map((c) => `${clean(c.chapter)} ${c.accuracy}%`).join("; ")}.`);
   if (h.mistakes.open) {
     L.push(`Mistake Notebook: ${h.mistakes.open} open, ${h.mistakes.due} due for review, ${h.mistakes.repeat} got wrong 2+ times` +

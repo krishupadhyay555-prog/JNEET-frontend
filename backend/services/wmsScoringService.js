@@ -3,12 +3,15 @@
 //  REPLACED the old manual self-report scoring logic entirely.
 //  WMS status is now derived from REAL accuracy across a
 //  student's full Test + Revision history — no self-click input.
-//  Unattempted questions count against accuracy (same principle
-//  as a real exam: not knowing an answer and guessing wrong are
-//  both signals of weakness, skipping isn't neutral).
+//  Founder (22 Dec 2026): a skipped question is "not attempted", never
+//  wrong. Accuracy = correct / attempted (same as the AI coach). A chapter
+//  skipped a lot is flagged "skippedOften" so the coach can gently ask why.
 // ============================================================
 
 const WEAK_THRESHOLD   = 40; // < 40% accuracy
+export const SKIP_FLAG_MIN_TOTAL = 5;   // need at least 5 questions seen
+export const SKIP_FLAG_PCT = 40;        // …and 40%+ of them skipped
+const skipFlag = (total, unattempted) => total >= SKIP_FLAG_MIN_TOTAL && (unattempted / total) * 100 >= SKIP_FLAG_PCT;
 const STRONG_THRESHOLD = 70; // > 70% accuracy — between is Medium
 
 // A label built on 1-2 questions is noise, not insight: a chapter needs at
@@ -63,7 +66,8 @@ export function buildWMSSummary(rows) {
     const correct = row.correct;
     const unattempted = row.unattempted;
     const wrong = total - correct - unattempted;
-    const accuracyPct = total > 0 ? Math.round((correct / total) * 100) : 0;
+    const attempted = total - unattempted;
+    const accuracyPct = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
 
     overallTotal += total;
     overallCorrect += correct;
@@ -79,21 +83,25 @@ export function buildWMSSummary(rows) {
     byChapter.push({
       subject, chapter, total, correct, wrong, unattempted,
       accuracyPct,
-      status: classifyAccuracy(accuracyPct, total, MIN_CHAPTER_SAMPLE),
+      attempted,
+      skipPct: total > 0 ? Math.round((unattempted / total) * 100) : 0,
+      skippedOften: skipFlag(total, unattempted),
+      status: classifyAccuracy(accuracyPct, attempted, MIN_CHAPTER_SAMPLE),
     });
   }
 
   const subjectSummary = {};
   for (const [subject, s] of Object.entries(bySubject)) {
     const wrong = s.total - s.correct - s.unattempted;
-    const accuracyPct = s.total > 0 ? Math.round((s.correct / s.total) * 100) : 0;
+    const att = s.total - s.unattempted;
+    const accuracyPct = att > 0 ? Math.round((s.correct / att) * 100) : 0;
     subjectSummary[subject] = {
       total: s.total,
       correct: s.correct,
       wrong,
       unattempted: s.unattempted,
       accuracyPct,
-      status: classifyAccuracy(accuracyPct, s.total, MIN_SUBJECT_SAMPLE),
+      status: classifyAccuracy(accuracyPct, att, MIN_SUBJECT_SAMPLE),
     };
   }
 
@@ -107,8 +115,9 @@ export function buildWMSSummary(rows) {
   );
 
   const overallWrong = overallTotal - overallCorrect - overallUnattempted;
-  const overallAccuracyPct = overallTotal > 0
-    ? Math.round((overallCorrect / overallTotal) * 100)
+  const overallAttempted = overallTotal - overallUnattempted;
+  const overallAccuracyPct = overallAttempted > 0
+    ? Math.round((overallCorrect / overallAttempted) * 100)
     : 0;
 
   return {
@@ -121,5 +130,6 @@ export function buildWMSSummary(rows) {
     },
     bySubject: subjectSummary,
     byChapter,
+    skippedOften: byChapter.filter((c) => c.skippedOften).map(({ subject, chapter, skipPct, total }) => ({ subject, chapter, skipPct, total })),
   };
 }

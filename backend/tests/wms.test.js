@@ -34,6 +34,18 @@ describe("WMS scoring (unit)", () => {
     expect(s.byChapter.map((c) => c.chapter)).toEqual(["Weak", "Strong", "Tiny"]);
     expect(s.byChapter.at(-1).status).toBe("N");
   });
+  it("skipped is 'not attempted', never wrong; chapters skipped a lot are flagged", () => {
+    const rows = [
+      { _id: { subject: "Physics", chapter: "Optics" }, total: 10, correct: 5, unattempted: 5 },   // 5/5 answered right
+      { _id: { subject: "Physics", chapter: "Waves" }, total: 10, correct: 7, unattempted: 1 },
+    ];
+    const s = buildWMSSummary(rows);
+    const optics = s.byChapter.find((c) => c.chapter === "Optics");
+    expect(optics).toMatchObject({ accuracyPct: 100, wrong: 0, attempted: 5, skipPct: 50, skippedOften: true });
+    expect(s.byChapter.find((c) => c.chapter === "Waves").skippedOften).toBe(false);
+    expect(s.skippedOften).toEqual([{ subject: "Physics", chapter: "Optics", skipPct: 50, total: 10 }]);
+    expect(s.overall.accuracyPct).toBe(Math.round((12 / 14) * 100));
+  });
   it("empty input is a valid empty summary", () => {
     expect(buildWMSSummary(foldAttempts([])).overall.total).toBe(0);
   });

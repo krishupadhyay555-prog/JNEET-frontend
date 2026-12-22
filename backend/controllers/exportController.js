@@ -41,7 +41,10 @@ export const exportMyData = async (req, res, next) => {
     // Founder 19 Dec: no self-serve button. Admin exports a student's data
     // when they ask (DPDP s.11 access request via Contact / grievance email).
     let userId = req.params.userId;
-    if (!userId && req.query.email) userId = (await User.findOne({ email: String(req.query.email).trim().toLowerCase() }).select("_id").lean())?._id;
+    // Email comes in the POST body, never the URL (URLs end up in logs and history).
+    const email = typeof req.body?.email === "string" ? req.body.email.trim().toLowerCase().slice(0, 254) : "";
+    if (!userId && email) userId = (await User.findOne({ email }).select("_id").lean())?._id;
+    if (!userId && email) return res.status(404).json({ success: false, error: "No student with that email." });
     if (!/^[a-f0-9]{24}$/i.test(String(userId ?? ""))) return res.status(400).json({ success: false, error: "Invalid user id." });
     const [user, chats, notes, attempts, usage, payments, reports, support] = await Promise.all([
       User.findById(userId).lean(),
