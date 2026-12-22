@@ -288,13 +288,15 @@ describe('voice for every chat language', () => {
 
   it('API: Urdu → friendly message, no paid call, nothing logged', async () => {
     mockFetch(() => ok())
-    const { c } = await eliteClient()
+    const { c, body } = await eliteClient()
+    const me = await User.findOne({ email: body.email }).select('_id').lean()
     const r = await c.post('/api/ai/tts').send({ text: 'نیوٹن کا دوسرا قانون کہتا ہے کہ قوت کمیت اور اسراع کا حاصل ضرب ہے۔' })
     expect(r.status).toBe(422)
     expect(r.body).toEqual({ success: false, code: 'VOICE_LANG', error: "Voice isn't available for this language yet." })
     expect(calls.sarvam).toHaveLength(0)
     expect(calls.openai).toBe(0)
-    expect(await AiUsage.countDocuments()).toBe(0)
+    // Only this student's rows: a late usage write from the previous test made this flaky in CI.
+    expect(await AiUsage.countDocuments({ userId: me._id })).toBe(0)
   })
 
   it('API: changing the voice does not replay the old cached audio', async () => {
