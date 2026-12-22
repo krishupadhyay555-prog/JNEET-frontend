@@ -8,21 +8,24 @@ import { learnApi } from "../../api/testApi.js";
 const jump = (n) => document.getElementById(`q-${n}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
 
 export function AiCoach({ attemptId }) {
-  const [state, setState] = useState({ status: "loading" });
   const [tick, setTick] = useState(0);
+  // Result is tagged with the request it belongs to, so a new attempt/retry
+  // shows "loading" without a synchronous setState inside the effect.
+  const reqKey = `${attemptId}:${tick}`;
+  const [res, setState] = useState({ key: null, status: "loading" });
+  const state = res.key === reqKey ? res : { status: "loading" };
 
   useEffect(() => {
     let off = false;
-    setState({ status: "loading" });
     learnApi.coach(attemptId)
-      .then(({ data }) => { if (!off) setState({ status: "ok", c: data.coach }); })
+      .then(({ data }) => { if (!off) setState({ key: reqKey, status: "ok", c: data.coach }); })
       .catch((err) => {
         const code = err.response?.data?.code;
         const status = err.response?.status;
-        if (!off) setState({ status: code === "PLAN_REQUIRED" || status === 404 || status === 409 ? "hidden" : "error" });
+        if (!off) setState({ key: reqKey, status: code === "PLAN_REQUIRED" || status === 404 || status === 409 ? "hidden" : "error" });
       });
     return () => { off = true; };
-  }, [attemptId, tick]);
+  }, [attemptId, tick, reqKey]);
 
   if (state.status === "hidden") return null;
 

@@ -92,7 +92,7 @@ export async function collectStudyHistory(userId, examMode, { now = new Date(), 
 
   // Mistake Notebook: open entries, repeats (wrong 2+ times), due now.
   const open = await MistakeEntry.find({ userId, examMode, resolvedAt: null })
-    .select("subject chapter wrongCount nextReviewAt").lean();
+    .select("subject chapter wrongCount nextReviewAt reason updatedAt q.questionText").lean();
   const mChap = new Map();
   for (const m of open) {
     const k = `${m.subject}|${m.chapter}`;
@@ -106,6 +106,9 @@ export async function collectStudyHistory(userId, examMode, { now = new Date(), 
     due: open.filter((m) => new Date(m.nextReviewAt) <= now).length,
     repeat: open.filter((m) => (m.wrongCount ?? 0) >= 2).length,
     topChapters: [...mChap.values()].sort((a, b) => b.repeat - a.repeat || b.open - a.open).slice(0, 5),
+    // A few concrete recent items so the AI coach can refer to the student's own mistakes.
+    recent: [...open].sort((a, b) => new Date(b.updatedAt ?? 0) - new Date(a.updatedAt ?? 0)).slice(0, 4)
+      .map((m) => ({ subject: m.subject, chapter: m.chapter, reason: m.reason ?? "wrong", wrongCount: m.wrongCount ?? 0, text: m.q?.questionText ?? "" })),
   };
 
   return { examMode, mocks: mocks.slice(0, 6), chapterTests, revisionSessions, revisionLast7, chapters, weak, strong, mistakes, attemptCount: attempts.length };

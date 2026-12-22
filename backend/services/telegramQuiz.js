@@ -170,7 +170,7 @@ export function startTelegramQuizJob() {
     return null;
   }
   const run = () => tick().catch((err) => console.error("[tg-quiz] failed:", err.message));
-  selfCheck().then(run);
+  selfCheck().then(run).catch((err) => console.error("[tg-quiz] self-check failed:", err.message));
   const timer = setInterval(run, 5 * 60 * 1000);
   timer.unref();
   console.log("[tg-quiz] on");

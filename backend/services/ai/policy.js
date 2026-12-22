@@ -61,7 +61,7 @@ export function policyMessage(level, { category = "adult", minor = false } = {})
   const what = WHAT[category] ?? WHAT.adult;
   const keep = "Tests, Revision and Notes keep working.";
   if (level === "warning") {
-    return `I can't help with that. ${capFirst(what)} is strictly not allowed on JNEET+ — this space is only for NEET UG / JEE Main preparation.\n\n**Warning 1 of 2.** ${ladder(minor)}\n\nHave a doubt about a chapter or concept? Ask me now — I'm right here. 📚`;
+    return `I can't help with that. ${capFirst(what)} is strictly not allowed on JNEET+ AI — this space is only for NEET UG / JEE Main preparation.\n\n**Warning 1 of 2.** ${ladder(minor)}\n\nHave a doubt about a chapter or concept? Ask me now — I'm right here. 📚`;
   }
   if (level === "final_warning") {
     return `I can't help with that. ${capFirst(what)} is against our policy — this is your **final warning (2 of 2)**.\n\nNext time, AI chat will be **paused for 1 hour**. After that: paused for 24 hours + an Analytics remark, and then the **chat is locked**${minor ? " — and your parent/guardian will be emailed" : ""}.\n\n${keep} Let's get back to studying — send me a doubt.`;
