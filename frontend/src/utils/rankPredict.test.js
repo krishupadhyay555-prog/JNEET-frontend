@@ -1,3 +1,4 @@
+import { formatPercentile, formatRank } from "./rankPredict.js";
 import { describe, it, expect } from "vitest";
 import {
   predictJee, predictNeet, expectedJeeRankFromPercentile,
@@ -230,5 +231,21 @@ describe("known published points (marks → percentile / rank)", () => {
     expect(predictNeet({ marks: 690 }).y2026.rank.mid).toBe(138);
     expect(predictNeet({ marks: 700 }).y2026.rank.mid).toBe(19);
     expect(predictNeet({ marks: 144 }).y2025.rank.mid).toBe(1101151);
+  });
+});
+
+describe("display precision (audit 21 Dec 2026)", () => {
+  it("never shows 100 or 3 decimals for a percentile below 100", () => {
+    expect(formatPercentile(99.99971)).toBe("99.99");
+    expect(formatPercentile(97.456)).toBe("97.45");
+    expect(formatPercentile(100)).toBe("100");
+    expect(formatPercentile(-3)).toBe("0");
+    expect(formatPercentile(NaN)).toBe("0");
+  });
+  it("rounds big ranks to 3 significant figures, small ranks exact", () => {
+    expect(formatRank(12345)).toBe("12,300");
+    expect(formatRank(987)).toBe("987");
+    expect(formatRank(1234567)).toBe("12,30,000");
+    expect(formatRank(0)).toBe("1");
   });
 });

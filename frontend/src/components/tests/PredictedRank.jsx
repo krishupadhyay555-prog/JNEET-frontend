@@ -9,8 +9,9 @@
 import { Link } from "react-router-dom";
 import { TrendingUp } from "lucide-react";
 import { predictJee, predictNeet } from "../../utils/rankPredict.js";
+import { formatRank } from "../../utils/rankPredict.js";
 
-const inr = (n) => Math.round(n).toLocaleString("en-IN");
+const inr = formatRank;
 
 export function PredictedRank({ attempt }) {
   const full = attempt.mode === "test" && (attempt.maxMarks === 300 || attempt.maxMarks === 720) && attempt.totalQuestions >= 75;

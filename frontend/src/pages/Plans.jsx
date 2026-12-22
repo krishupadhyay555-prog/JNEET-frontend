@@ -283,6 +283,7 @@ export default function Plans() {
                     return (
                       <div key={p.id} className={`glass-panel rounded-2xl p-4 flex flex-col ${mine ? "ring-1 ring-teal-600/50" : "opacity-70"}`}>
                         <p className="font-semibold text-sm">{p.label}</p>
+                        {p.covers && <p className="text-[11px] text-gray-600">{p.covers}</p>}
                         <p className="text-2xl font-bold mt-1">
                           {rupees(price)}
                           {(early || creator) && <span className="ml-2 text-sm font-medium text-gray-500 line-through">{rupees(creator ? listPrice : p.amount)}</span>}

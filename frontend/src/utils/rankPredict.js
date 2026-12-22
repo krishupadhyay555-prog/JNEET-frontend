@@ -268,3 +268,20 @@ export function neetConfidence(marks, yearKey) {
   if (yearKey === "y2026" && marks >= 690) return { level: "high", reason: "NTA published the exact counts at 690+ and 700+ marks for 2026." };
   return { level: "medium", reason: "Between official points the rank is interpolated from published analyses." };
 }
+
+/**
+ * Display helpers — predictions are estimates, so never show fake precision.
+ * Percentile: max 2 decimals, and never "100" unless the model really says 100.
+ */
+export function formatPercentile(p) {
+  if (!Number.isFinite(p) || p <= 0) return "0";
+  if (p >= 100) return "100";
+  return (Math.floor(p * 100) / 100).toFixed(2);
+}
+/** Rank: 3 significant figures above 1,000 (AIR 12,345 → 12,300), exact below. */
+export function formatRank(n) {
+  const r = Math.max(1, Math.round(Number(n) || 0));
+  if (r < 1000) return r.toLocaleString("en-IN");
+  const step = 10 ** (Math.floor(Math.log10(r)) - 2);
+  return (Math.round(r / step) * step).toLocaleString("en-IN");
+}

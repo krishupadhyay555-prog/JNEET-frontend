@@ -13,7 +13,7 @@ import { PublicShell, PageHero, PrimaryButton } from "../components/public/Publi
 import { BUSINESS } from "../legal/content.js";
 import SeoFaq from "../components/public/SeoFaq.jsx";
 import { seoPage } from "../seo/seoContent.js";
-import { predictJee, predictNeet, validateJeeMarks, validateNeetMarks, expectedJeeRankFromPercentile, jeeConfidence, neetConfidence } from "../utils/rankPredict.js";
+import { predictJee, predictNeet, validateJeeMarks, validateNeetMarks, expectedJeeRankFromPercentile, jeeConfidence, neetConfidence, formatPercentile, formatRank } from "../utils/rankPredict.js";
 import { JEE_SHIFTS, JEE_FACTS, NEET_YEARS, sources, asOf } from "../utils/rankData.js";
 
 const HONEST_LINE = "An estimate from official NTA result data and published shift-wise analyses — your real rank depends on your paper.";
@@ -21,11 +21,8 @@ const HONEST_LINE = "An estimate from official NTA result data and published shi
 // ---------- formatting ----------
 
 const fmtInt = (n) => Math.round(n).toLocaleString("en-IN");
-function fmtPct(p) {
-  if (p >= 100) return "100";
-  if (p <= 0) return "0";
-  return p >= 99.5 ? p.toFixed(3) : p.toFixed(2);
-}
+const fmtRank = formatRank;
+const fmtPct = formatPercentile;
 function fmtTop(pct) {
   if (pct < 0.01) return "the top 0.01%";
   if (pct < 1) return `the top ${pct.toFixed(2)}%`;
@@ -183,7 +180,7 @@ function JeePercentilePanel() {
         ) : (
           <div className="space-y-4">
             <div className="grid gap-3 sm:grid-cols-2">
-              <Stat label="Expected All India Rank (CRL)" value={fmtInt(expectedJeeRankFromPercentile(p))}
+              <Stat label="Expected All India Rank (CRL)" value={fmtRank(expectedJeeRankFromPercentile(p))}
                 sub={`Out of ${fmtInt(JEE_FACTS.uniqueCandidates)} candidates (JEE Main ${JEE_FACTS.year})`} />
               <Stat label="You are in" value={fmtTop(100 - p)} sub="Of all JEE Main candidates" />
             </div>
@@ -290,9 +287,9 @@ function JeeMarksPanel() {
               <Stat
                 label="All India Rank (CRL)"
                 value={result.rank.best === result.rank.worst
-                  ? fmtInt(result.rank.mid)
-                  : `${fmtInt(result.rank.best)} – ${fmtInt(result.rank.worst)}`}
-                sub={`Most likely about ${fmtInt(result.rank.mid)} of ${fmtInt(JEE_FACTS.uniqueCandidates)}`}
+                  ? fmtRank(result.rank.mid)
+                  : `${fmtRank(result.rank.best)} – ${fmtRank(result.rank.worst)}`}
+                sub={`Most likely about ${fmtRank(result.rank.mid)} of ${fmtInt(JEE_FACTS.uniqueCandidates)}`}
               />
             </div>
             <Confidence c={jeeConfidence(result, shift)} />
@@ -344,10 +341,10 @@ function NeetYearCard({ y, r, qualifies, marks }) {
       <p className="mt-0.5 text-[13px] text-[#6E6A76]">{y.paper}</p>
       <p className="mt-3 text-[12px] font-semibold uppercase tracking-wider text-[#6E6A76]">All India Rank</p>
       <p className="mt-1 text-[24px] font-bold tracking-tight leading-tight tabular-nums">
-        {r.rank.low === r.rank.high ? fmtInt(r.rank.mid) : `${fmtInt(r.rank.low)} – ${fmtInt(r.rank.high)}`}
+        {r.rank.low === r.rank.high ? fmtRank(r.rank.mid) : `${fmtRank(r.rank.low)} – ${fmtRank(r.rank.high)}`}
       </p>
       <p className="mt-1 text-[13.5px] text-[#5F5B67] tabular-nums">
-        Most likely about {fmtInt(r.rank.mid)} of {fmtInt(y.appeared)} — {fmtTop(r.topPercent)}
+        Most likely about {fmtRank(r.rank.mid)} of {fmtInt(y.appeared)} — {fmtTop(r.topPercent)}
       </p>
       <div className="mt-3"><Confidence c={neetConfidence(marks, y.key)} /></div>
       <div className="mt-4 pt-3 border-t border-[#EFEDE7] flex items-start gap-2 text-[13.5px]">
@@ -380,7 +377,7 @@ function NeetPercentilePanel() {
         ) : (
           <div className="space-y-4">
             <div className="grid gap-3 sm:grid-cols-2">
-              <Stat label="Expected All India Rank" value={fmtInt(rank)} sub={`Out of ${fmtInt(y25.appeared)} candidates (NEET ${y25.year})`} />
+              <Stat label="Expected All India Rank" value={fmtRank(rank)} sub={`Out of ${fmtInt(y25.appeared)} candidates (NEET ${y25.year})`} />
               <Stat label="You are in" value={fmtTop(100 - p)} sub="Of all NEET candidates" />
             </div>
             <DataNote>Rank ≈ (100 − percentile) × candidates who appeared. NTA&apos;s real rank can differ slightly because of ties and the number of candidates in your year.</DataNote>

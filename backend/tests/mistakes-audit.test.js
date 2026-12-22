@@ -176,3 +176,16 @@ describe('Mistake Notebook audit', () => {
     expect((await MistakeEntry.findById(m._id).lean()).resolvedAt).not.toBeNull()
   })
 })
+
+describe('audit 21 Dec 2026 — NEET and JEE notebooks stay separate', () => {
+  it('summary and list only show the current exam', async () => {
+    const { c, body } = await signedInClient({ examMode: 'NEET' })
+    const u = await User.findOne({ email: body.email })
+    const base = { userId: u._id, chapter: 'X', q: {}, wrongCount: 1, nextReviewAt: new Date(Date.now() - 1000) }
+    await MistakeEntry.create([{ ...base, examMode: 'NEET', key: 'bank:n1', subject: 'Biology' }, { ...base, examMode: 'JEE', key: 'bank:j1', subject: 'Mathematics' }])
+    const sum = (await c.get('/api/mistakes/summary')).body
+    expect(sum.open).toBe(1)
+    const list = (await c.get('/api/mistakes?status=due')).body
+    expect(JSON.stringify(list)).not.toContain('Mathematics')
+  })
+})

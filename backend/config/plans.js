@@ -59,13 +59,13 @@ const DAY = 86_400_000;
 export function passConfig() {
   return {
     jee_pass: {
-      exam: "JEE", label: "JEE Main 2027 Pass (Jan + April)",
+      exam: "JEE", label: "JEE Pass", covers: "JEE Main 2027 · January + April sessions",
       endsAt: env.JEE_PASS_ENDS || "2027-04-30T18:29:59.000Z",
       amount: rupees("PRICE_JEE_PASS", 699),
       early: { amount: rupees("PRICE_JEE_PASS_EARLY", 599), seats: Number.parseInt(env.JEE_PASS_EARLY_SEATS ?? "", 10) || 500 },
     },
     neet_pass: {
-      exam: "NEET", label: "NEET UG 2027 Pass",
+      exam: "NEET", label: "NEET Pass", covers: "NEET UG 2027",
       endsAt: env.NEET_PASS_ENDS || "2027-05-31T18:29:59.000Z",
       amount: rupees("PRICE_NEET_PASS", 999),
       early: null,
@@ -83,7 +83,7 @@ export function planCatalog(now = new Date()) {
   ].map((p) => ({ ...p, ...DURATIONS[p.duration], currency: "INR" }));
   const passes = Object.entries(passConfig()).map(([id, c]) => {
     const days = Math.ceil((new Date(c.endsAt).getTime() - now.getTime()) / DAY);
-    return { id, tier: "pro", duration: "pass", exam: c.exam, label: c.label, endsAt: c.endsAt,
+    return { id, tier: "pro", duration: "pass", exam: c.exam, label: c.label, covers: c.covers, endsAt: c.endsAt,
       amount: c.amount, early: c.early, days, months: Math.max(1, Math.round(days / 30)), currency: "INR", hidden: days < 7 };
   });
   return [...monthly, ...passes];
@@ -118,8 +118,8 @@ export function publicCatalog() {
     mode: paymentsMode(),
     currency: "INR",
     features: tierFeatures(),
-    plans: planCatalog().filter((p) => !p.hidden).map(({ id, tier, duration, months, days, amount, exam, label, endsAt, early }) => ({
-      id, tier, duration, months, days, amount, exam: exam ?? null, label: label ?? null, endsAt: endsAt ?? null,
+    plans: planCatalog().filter((p) => !p.hidden).map(({ id, tier, duration, months, days, amount, exam, label, covers, endsAt, early }) => ({
+      id, tier, duration, months, days, amount, exam: exam ?? null, label: label ?? null, covers: covers ?? null, endsAt: endsAt ?? null,
       early: early ? { amount: early.amount, seats: early.seats } : null,
       perMonth: Math.round(amount / months),
     })),

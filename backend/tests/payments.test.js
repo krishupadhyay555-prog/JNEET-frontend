@@ -741,7 +741,8 @@ describe("20 Dec audit: same plan locked until its last 7 days", () => {
     expect(r.body.error).toMatch(/You can extend your plan from/);
     const me = (await c.get("/api/payments/me")).body;
     expect(me).toMatchObject({ plan: "pro", planName: "Pro", canExtend: false });
-    expect(new Date(me.extendFrom).getTime()).toBe(end.getTime() - 7 * DAY);
+    const IST = 330 * 60000; // opens at 00:00 IST of that day (audit 21 Dec 2026)
+    expect(new Date(me.extendFrom).getTime()).toBe(Math.floor((end.getTime() - 7 * DAY + IST) / DAY) * DAY - IST);
     expect(await Payment.countDocuments({})).toBe(0);
     // Elite is still an upgrade
     expect((await c.post("/api/payments/order").send({ planId: "elite_1m" })).status).toBe(201);
@@ -847,3 +848,25 @@ describe("20 Dec audit: admin revenue leaves out test-mode payments", () => {
     expect(s.revenue.allTime.rupees).toBe(150);
   });
 });
+
+describe("audit 21 Dec 2026 — pass naming + extend window", () => {
+  it("passes are named 'JEE Pass' / 'NEET Pass' in the catalog and the Razorpay checkout text", async () => {
+    const plans = (await client().get("/api/payments/plans")).body.plans
+    expect(plans.find((p) => p.id === "jee_pass")).toMatchObject({ label: "JEE Pass", covers: expect.stringContaining("JEE Main 2027") })
+    expect(plans.find((p) => p.id === "neet_pass")).toMatchObject({ label: "NEET Pass", covers: "NEET UG 2027" })
+    const { c } = await signedInClient({ examMode: "NEET" })
+    const order = await c.post("/api/payments/order").send({ planId: "neet_pass" })
+    expect(order.status).toBe(201)
+    expect(order.body.description).toBe("NEET Pass (prepaid, non-refundable)")
+  })
+
+  it("'Extend your plan' opens at 00:00 IST of the day shown, 7 days before the end", async () => {
+    const { planView } = await import("../services/payments/billing.js")
+    const end = new Date("2027-01-10T18:29:59.000Z")            // 10 Jan 23:59:59 IST
+    const user = { plan: "pro", planExpiresAt: end }
+    const v = planView(user, new Date("2027-01-02T18:31:00.000Z")) // 3 Jan 00:01 IST
+    expect(v.extendFrom.toISOString()).toBe("2027-01-02T18:30:00.000Z") // 3 Jan 00:00 IST
+    expect(v.canExtend).toBe(true)
+    expect(planView(user, new Date("2027-01-02T18:29:00.000Z")).canExtend).toBe(false) // 2 Jan 23:59 IST
+  })
+})

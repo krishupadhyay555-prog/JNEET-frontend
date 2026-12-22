@@ -9,7 +9,7 @@ const STATUSES = new Set(["due", "open", "cleared"]);
 export const summary = async (req, res, next) => {
   try {
     await backfillAllIndiaMistakes(req.user.id).catch((e) => console.error("[mistakes] backfill:", e.message));
-    const s = await mistakeSummary(req.user.id);
+    const s = await mistakeSummary(req.user.id, new Date(), req.user.examMode);
     res.json({ success: true, ...s, unlocked: hasTier(req.user.plan, "pro") });
   } catch (err) { next(err); }
 };
@@ -20,7 +20,8 @@ const str = (v, n) => (typeof v === "string" ? v.slice(0, n) : "");
 // Shared by the list and the chapter counts: status + subject/chapter/source.
 function listFilter(req, { withChapter = true } = {}) {
   const status = STATUSES.has(req.query.status) ? req.query.status : "due";
-  const filter = { userId: new mongoose.Types.ObjectId(String(req.user.id)) };
+  // NEET and JEE keep separate notebooks (same as WMS / analytics / the AI profile).
+  const filter = { userId: new mongoose.Types.ObjectId(String(req.user.id)), examMode: req.user.examMode === "JEE" ? "JEE" : "NEET" };
   if (status === "cleared") filter.resolvedAt = { $ne: null };
   else filter.resolvedAt = null;
   if (status === "due") filter.nextReviewAt = { $lte: new Date() };
