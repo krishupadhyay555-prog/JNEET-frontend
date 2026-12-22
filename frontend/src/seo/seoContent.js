@@ -2,7 +2,7 @@
 // and the React page (SeoLanding.jsx), so Google's FAQ text always matches
 // what users see. Facts here must stay true — update dates when NTA does.
 
-const JEE_DATES = "JEE Main 2027 Session 1 is on 20, 21, 22, 23, 24 and 28 January 2027 (NTA information bulletin, 24 Oct 2026). Session 2 is in April 2027; NTA will announce exact dates.";
+const JEE_DATES = "JEE Main 2027 Session 1 is on 20, 21, 22, 23, 24 and 28 January 2027 (NTA information bulletin, 24 Oct 2026). Session 2 is on 2–7 April 2027.";
 const NEET_DATES = "NTA has not announced the NEET UG 2027 date yet. NEET is usually held on the first Sunday of May; we will update this page when NTA publishes the bulletin.";
 
 const NOT_NTA = ["Is JNEET+ AI linked to NTA?",

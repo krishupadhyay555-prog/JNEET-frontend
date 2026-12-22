@@ -95,7 +95,7 @@ export function AiNotice({ notice, onDismiss, onUnlocked, onLockUpdate }) {
     const when = t && !Number.isNaN(t.getTime())
       ? t.toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit" })
       : null;
-    body = `This happened because 18+ content or abusive language isn't allowed on JNEET+ and it was repeated after warnings.${when ? ` The chat opens again at ${when}.` : ""} Tests, Revision and Notes keep working.`;
+    body = `This happened because 18+ content or abusive language isn't allowed on JNEET+ AI and it was repeated after warnings.${when ? ` The chat opens again at ${when}.` : ""} Tests, Revision and Notes keep working.`;
     actions = (
       <>
         <Link to="/revision" className="underline underline-offset-2 hover:opacity-80">Revise a chapter</Link>
