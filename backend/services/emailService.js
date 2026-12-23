@@ -49,7 +49,7 @@ function firstName(name) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function sendEmail({ to, subject, html, text }) {
+async function sendEmail({ to, subject, html, text, from = null, headers = null }) {
   if (!isEmailConfigured()) {
     throw new EmailDeliveryError(
       "Email service is not configured (missing BREVO_API_KEY or EMAIL_FROM).",
@@ -72,8 +72,9 @@ async function sendEmail({ to, subject, html, text }) {
           "api-key": env.BREVO_API_KEY,
         },
         body: JSON.stringify({
-          sender: { name: env.EMAIL_FROM_NAME, email: env.EMAIL_FROM },
-          replyTo: { email: env.SUPPORT_EMAIL, name: "JNEET+ AI Support" },
+          sender: from ?? { name: env.EMAIL_FROM_NAME, email: env.EMAIL_FROM },
+          ...(headers ? { headers } : {}),
+          replyTo: from ? { email: from.email, name: from.name } : { email: env.SUPPORT_EMAIL, name: "JNEET+ AI Support" },
           to: [{ email: to }],
           subject,
           htmlContent: html,
@@ -301,4 +302,34 @@ export async function sendSupportAck(toEmail, { name, ref, topic, grievance = fa
   });
   return sendEmail({ to: toEmail, subject: `We got your message — ${ref}`, html,
     text: `Hi ${firstName(name)}, thanks for writing to JNEET+ AI. Your reference number is ${ref} (${topic}). We reply within 2 working days.` });
+}
+
+/** Auto-reply to a student who emailed support@ / privacy@ directly (via ImprovMX webhook). */
+export async function sendInboundAutoReply(toEmail, { name, alias, subject, messageId }) {
+  const privacy = alias === "privacy";
+  const address = `${privacy ? "privacy" : "support"}@jneetai.com`;
+  const html = layout({
+    preheader: "We've received your message.",
+    heading: "We've received your message",
+    bodyHtml: `<p>Hi ${escapeHtml(name ? firstName(name) : "there")},</p>
+      <p>Thanks for writing to JNEET+ AI. ${privacy
+        ? "Your privacy request has reached our Grievance Officer. We acknowledge complaints promptly and aim to resolve them within one month."
+        : "Our team will reply within 2 working days (Mon–Sat). Payment issues are handled first."}</p>
+      <p>Meanwhile: take a <a href="${env.APP_URL}/?utm_source=email&utm_campaign=support_ack" style="color:#0F766E;">free full mock</a> or join our <a href="https://t.me/jneetai" style="color:#0F766E;">daily quiz channel</a>.</p>
+      <p style="font-size:13px;color:#7a7590;">We will never ask for your password or one-time codes.</p>`,
+    footerHtml: `You are receiving this because you emailed ${address}. This is an automatic reply — just reply to this email to add anything.`,
+  });
+  const re = subject ? (/^re:/i.test(subject) ? subject : `Re: ${subject}`) : "We've received your message";
+  return sendEmail({
+    to: toEmail,
+    from: { name: privacy ? "JNEET+ AI Privacy" : "JNEET+ AI Support", email: address },
+    subject: re.slice(0, 160),
+    html,
+    text: `Hi ${name ? firstName(name) : "there"}, thanks for writing to JNEET+ AI. ${privacy ? "Your privacy request has reached our Grievance Officer." : "We reply within 2 working days (Mon–Sat)."} We will never ask for your password or one-time codes.`,
+    headers: {
+      "Auto-Submitted": "auto-replied",
+      "X-Auto-Response-Suppress": "All",
+      ...(messageId ? { "In-Reply-To": messageId, References: messageId } : {}),
+    },
+  });
 }
