@@ -123,6 +123,7 @@ function Footer() {
         </div>
         <div className={col}>
           <p className="text-[12px] font-semibold uppercase tracking-wider text-[#17161C]">Help</p>
+          <Link to="/help" className={a}>Help & FAQ</Link>
           <Link to="/contact" className={a}>Contact us</Link>
           <Link to="/contact?topic=grievance" className={a}>Grievance Officer</Link>
           <Link to="/contact?topic=privacy" className={a}>Privacy request</Link>

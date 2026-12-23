@@ -68,6 +68,7 @@ const FreeMock        = lazyPage(() => import("./pages/FreeMock.jsx"));
 const RefLanding      = lazyPage(() => import("./pages/RefLanding.jsx"));
 const SeoLanding      = lazyPage(() => import("./pages/SeoLanding.jsx"));
 const Contact         = lazyPage(() => import("./pages/Contact.jsx"));
+const Help            = lazyPage(() => import("./pages/Help.jsx"));
 const ParentConsent   = lazyPage(() => import("./pages/ParentConsent.jsx"));
 const ParentUnlock    = lazyPage(() => import("./pages/ParentUnlock.jsx"));
 const Landing         = lazyPage(() => import("./pages/Landing.jsx"));
@@ -227,6 +228,7 @@ export default function App() {
               <Route path="/jee-main-pyq" element={<SeoLanding path="jee-main-pyq" />} />
               <Route path="/neet-pyq" element={<SeoLanding path="neet-pyq" />} />
               <Route path="/contact"         element={<Contact />} />
+              <Route path="/help"            element={<Help />} />
               <Route path="/parent-consent/revoke/:token" element={<ParentConsent revoke />} />
               <Route path="/parent-consent/:token"        element={<ParentConsent />} />
               <Route path="/parent-unlock/:token"         element={<ParentUnlock />} />
