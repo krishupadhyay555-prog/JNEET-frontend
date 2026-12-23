@@ -76,7 +76,7 @@ export default function Contact() {
   return (
     <PublicShell>
       <PageHero eyebrow="Contact us" title="Talk to a real person.">
-        Questions about your account, a payment, a question you think is wrong, or your data — write to us and we reply within 2 working days.
+        Questions about your account, a payment, a question you think is wrong, or your data — write to us and we reply within 2 working days. Quick answers to common questions are in our <Link to="/help" className="text-[#0F766E] font-semibold hover:underline">Help & FAQ</Link>.
       </PageHero>
       <div className="max-w-6xl mx-auto px-5 pb-16 grid lg:grid-cols-[1fr_1.2fr] gap-10">
         <div className="space-y-6">

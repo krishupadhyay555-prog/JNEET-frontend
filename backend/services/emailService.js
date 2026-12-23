@@ -296,6 +296,7 @@ export async function sendSupportAck(toEmail, { name, ref, topic, grievance = fa
     heading: "We got your message",
     bodyHtml: `<p>Hi ${escapeHtml(firstName(name))},</p>
       <p>Thanks for writing to JNEET+ AI. Your reference number is <b>${escapeHtml(ref)}</b> (topic: ${escapeHtml(topic)}).</p>
+      <p>Quick answers to common questions: <a href="${env.APP_URL}/help" style="color:#0F766E;font-weight:600;">Help &amp; FAQ</a>.</p>
       <p>${grievance ? "Your complaint has been sent to our Grievance Officer. We acknowledge complaints promptly and aim to resolve them within one month." : "We reply within 2 working days, from our support address."}</p>
       <p style="font-size:13px;color:#7a7590;">Please keep the reference number in your reply. Never share your password or one-time codes with anyone — we will never ask for them.</p>`,
     footerHtml: "You are receiving this because this address was entered on our Contact page.",
@@ -315,6 +316,7 @@ export async function sendInboundAutoReply(toEmail, { name, alias, subject, mess
       <p>Thanks for writing to JNEET+ AI. ${privacy
         ? "Your privacy request has reached our Grievance Officer. We acknowledge complaints promptly and aim to resolve them within one month."
         : "Our team will reply within 2 working days (Mon–Sat). Payment issues are handled first."}</p>
+      <p>Most questions (payments, OTP, refunds, account) are answered in our <a href="${env.APP_URL}/help" style="color:#0F766E;font-weight:600;">Help &amp; FAQ</a> — it may solve yours right away.</p>
       <p>Meanwhile: take a <a href="${env.APP_URL}/?utm_source=email&utm_campaign=support_ack" style="color:#0F766E;">free full mock</a> or join our <a href="https://t.me/jneetai" style="color:#0F766E;">daily quiz channel</a>.</p>
       <p style="font-size:13px;color:#7a7590;">We will never ask for your password or one-time codes.</p>`,
     footerHtml: `You are receiving this because you emailed ${address}. This is an automatic reply — just reply to this email to add anything.`,
@@ -325,7 +327,7 @@ export async function sendInboundAutoReply(toEmail, { name, alias, subject, mess
     from: { name: privacy ? "JNEET+ AI Privacy" : "JNEET+ AI Support", email: address },
     subject: re.slice(0, 160),
     html,
-    text: `Hi ${name ? firstName(name) : "there"}, thanks for writing to JNEET+ AI. ${privacy ? "Your privacy request has reached our Grievance Officer." : "We reply within 2 working days (Mon–Sat)."} We will never ask for your password or one-time codes.`,
+    text: `Hi ${name ? firstName(name) : "there"}, thanks for writing to JNEET+ AI. ${privacy ? "Your privacy request has reached our Grievance Officer." : "We reply within 2 working days (Mon–Sat)."} Help & FAQ: ${env.APP_URL}/help . We will never ask for your password or one-time codes.`,
     headers: {
       "Auto-Submitted": "auto-replied",
       "X-Auto-Response-Suppress": "All",
