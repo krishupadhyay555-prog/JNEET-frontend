@@ -39,6 +39,7 @@ import consentRoutes from "./routes/consentRoutes.js";
 import referralRoutes from "./routes/referralRoutes.js";
 import paymentRoutes from "./routes/paymentRoutes.js";
 import adminRoutes   from "./routes/adminRoutes.js";
+import inboundRoutes from "./routes/inboundRoutes.js";
 import supportRoutes from "./routes/supportRoutes.js";
 import freeMockRoutes from "./routes/freeMockRoutes.js";
 import mistakeRoutes from "./routes/mistakeRoutes.js";
@@ -85,7 +86,8 @@ app.use(
 // The Razorpay webhook needs the exact raw bytes to check its signature,
 // so the JSON parser skips that one path (paymentRoutes reads it raw).
 const jsonParser = express.json({ limit: "256kb" });
-app.use((req, res, next) => (req.path === "/api/payments/webhook" ? next() : jsonParser(req, res, next)));
+// The ImprovMX inbound webhook parses its own (bigger) JSON body.
+app.use((req, res, next) => (req.path === "/api/payments/webhook" || req.path.startsWith("/api/inbound/") ? next() : jsonParser(req, res, next)));
 app.use(cookieParser(env.COOKIE_SECRET));
 app.use(sanitizeMiddleware);
 
@@ -121,6 +123,7 @@ app.use("/api/admin",   protect, userLimiter, requireAdmin, adminRoutes); // fou
 app.use("/api/referral", referralRoutes);  // invite friends (own limiters inside)
 app.use("/api/payments", paymentRoutes);  // web-only checkout; own auth/limiters inside
 app.use("/api/free-mock", freeMockRoutes);  // public Free Quick Mock (guest cookie, captcha, own limiters)
+app.use("/api/inbound", inboundRoutes);     // ImprovMX → auto-reply (secret token in path)
 app.use("/api/support", supportRoutes);     // public Contact form (captcha + own limiter)
 app.get("/api/public/stats", getPublicStats); // public numbers for the home / About pages
 
