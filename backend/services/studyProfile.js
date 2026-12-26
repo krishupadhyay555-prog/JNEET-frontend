@@ -60,7 +60,9 @@ export function examLine(user, now = new Date()) {
   const next = own ?? opts.filter((o) => new Date(o.date) > now).sort((a, b) => new Date(a.date) - new Date(b.date))[0];
   const name = mode === "JEE" ? "JEE Main" : "NEET UG";
   if (!next) return `Exam: ${name}.`;
-  const days = Math.max(0, Math.ceil((new Date(next.date) - now) / DAY));
+  // IST calendar days: "1 day left" all through the day before the exam.
+  const istDay = (d) => Math.floor((new Date(d).getTime() + 330 * 60_000) / DAY);
+  const days = Math.max(0, istDay(next.date) - istDay(now));
   return `Exam: ${name} — target ${next.label}${next.tentative ? " (date tentative)" : ""}, ${days} day${days === 1 ? "" : "s"} left.`;
 }
 

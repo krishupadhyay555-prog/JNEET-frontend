@@ -91,6 +91,13 @@ export async function reserveDoubt(userId, plan, now = new Date(), { createdAt =
   };
 }
 
+// Distress messages are free and never blocked, but after this many in a day the
+// caring reply is the fixed one (helplines): the phrase must not unlock unlimited AI.
+export const DISTRESS_AI_PER_DAY = 20;
+export async function takeDistressReply(userId, now = new Date()) {
+  return (await takeUnit(userId, "distress", istDayKey(now), DISTRESS_AI_PER_DAY)).ok;
+}
+
 export async function reserveDeepSolve(userId, plan, now = new Date()) {
   const key = istMonthKey(now);
   const limit = plan === "elite" ? env.AI_DEEP_MONTHLY_ELITE : 0;

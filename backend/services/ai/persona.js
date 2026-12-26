@@ -29,9 +29,13 @@ const DISTRESS_PATTERNS = [
   /(आत्महत्या|खुदकुशी|मरना\s+चाह|जीना\s+नहीं\s+चाह|जान\s+दे\s+दू)/,
 ];
 
+// Syllabus terms, not distress: "suicidal bags" (lysosomes), suicide genes / inhibitors.
+const SYLLABUS_TERMS = /\bsuicid(?:e|al)[-\s]+(?:bags?|sacs?|genes?|gene\s+therapy|inhibit\w*|inactivat\w*|substrates?|enzymes?|vesicles?|organelles?)\b|\b(?:cell|cellular)\s+suicide\b/gi;
+
 export function detectDistress(text) {
   if (typeof text !== "string" || !text) return false;
-  return DISTRESS_PATTERNS.some((re) => re.test(text));
+  const t = text.replace(SYLLABUS_TERMS, " ");
+  return DISTRESS_PATTERNS.some((re) => re.test(t));
 }
 
 const CORE = (examMode) => {

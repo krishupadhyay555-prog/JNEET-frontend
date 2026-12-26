@@ -61,8 +61,15 @@ export async function recordMistakes(attempt, now = new Date()) {
     if (!wrong && !(skipped && attempt.mode === "test")) continue;
     ops.push(mistakeOp(attempt, q, wrong, now));
   }
-  if (ops.length) await MistakeEntry.bulkWrite(ops, { ordered: false });
-  await TestAttempt.updateOne({ _id: attempt._id }, { $set: { mistakesLogged: true } });
+  // Claim first: two pages opening the same result together must not count a mistake twice.
+  const claim = await TestAttempt.updateOne({ _id: attempt._id, mistakesLogged: { $ne: true } }, { $set: { mistakesLogged: true } });
+  if (!claim.modifiedCount) return 0;
+  try {
+    if (ops.length) await MistakeEntry.bulkWrite(ops, { ordered: false });
+  } catch (err) {
+    await TestAttempt.updateOne({ _id: attempt._id }, { $set: { mistakesLogged: false } }).catch(() => {});
+    throw err;
+  }
   return ops.length;
 }
 

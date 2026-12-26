@@ -26523,8 +26523,8 @@
       "H2O",
       "CH4"
     ],
-    "correctIndex": 0,
-    "explanation": "The bond angles are approximately 107° in NH3, 102.5° in NF3, 104.5° in H2O and 109.5° in CH4. Therefore, strictly among these molecules CH4 has the largest angle, so the correct option is CH4.",
+    "correctIndex": 3,
+    "explanation": "CH4 has no lone pair, so its angle is the full tetrahedral 109.5°. Lone pairs reduce it in NH3 (107°), H2O (104.5°) and NF3 (102.5°).",
     "imageUrl": null
   },
   {
@@ -29227,7 +29227,7 @@
       "C4H12O",
       "C4H12O2"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "For 100 g, moles are C = 52.17/12 ≈ 4.3475, H = 13.04, O = 34.79/16 ≈ 2.174; dividing by 2.174 gives C2H6O as empirical formula with mass 46. The molecular mass is twice this, so the molecular formula is C4H12O2.",
     "imageUrl": null
   },

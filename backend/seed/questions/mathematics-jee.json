@@ -6603,7 +6603,7 @@
       "3",
       "4"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "The first condition gives Re(z)=0, so let z=iy. Then |iy−1−i|²=1+(y−1)²=5, giving y=1±2, i.e. y=3 or −1. Thus |z| values are 3 and 1, whose sum is 4.",
     "imageUrl": null
   },
@@ -12219,7 +12219,7 @@
       "0",
       "2"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "y'=2x cos(x^2), so y''=2cos(x^2)−4x^2sin(x^2). At x=0, y''=2.",
     "imageUrl": null
   },
@@ -12427,7 +12427,7 @@
       "(4,2)",
       "(0,4)"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "At the vertices, the objective values are 0, 18, 16 and 8 respectively. Thus the maximum is 18 at (6,0).",
     "imageUrl": null
   },
@@ -23756,7 +23756,7 @@
       "4"
     ],
     "correctIndex": 2,
-    "explanation": "The first condition gives Re(z)=0, so z=iy. The second gives y²−4y+4=0, hence y=2, apparently one solution; therefore the correct count is 1.",
+    "explanation": "The first condition gives Re(z)=0, so z=iy. The second gives |y−2|=√5, so y=2±√5: two values of z.",
     "imageUrl": null
   },
   {

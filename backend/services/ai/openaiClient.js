@@ -125,6 +125,9 @@ async function post(body, signal, timeoutMs) {
     }
 
     if (!response.ok) throw await parseError(response);
+    // A stream has started: this timer was only for connecting. Leaving it on cut every
+    // answer longer than 20 s in half (stalls are caught by the idle timer below).
+    if (body.stream) clearTimeout(timer);
     return { response, controller, cleanup: () => { clearTimeout(timer); signal?.removeEventListener("abort", onAbort); } };
   } catch (err) {
     clearTimeout(timer);

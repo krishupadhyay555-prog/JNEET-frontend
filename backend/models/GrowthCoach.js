@@ -10,7 +10,7 @@ import mongoose from "mongoose";
 const growthCoachSchema = new mongoose.Schema(
   {
     userId:  { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
-    day:     { type: String, required: true },                 // IST "2026-12-12"
+    day:     { type: String, required: true },                 // IST day | exam | tests done: "2026-12-12|JEE|7"
     lang:    { type: String, enum: ["english", "hinglish"], required: true },
     coach:   { type: mongoose.Schema.Types.Mixed, required: true },
     model:   { type: String, default: null },

@@ -6955,7 +6955,7 @@
       "400 microjoule",
       "800 microjoule"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Initially U = (1/2)CV^2 = 0.5 x 4 x 10^2 = 200 microjoule. Since the capacitor is isolated, charge remains constant and inserting dielectric K = 2 doubles capacitance, so energy becomes U/K = 100 microjoule.",
     "imageUrl": null
   },
@@ -14219,8 +14219,8 @@
       "12kq/d",
       "16kq/d"
     ],
-    "correctIndex": 2,
-    "explanation": "The zero-field point is d/4 from +q and 3d/4 from +9q. Thus V = kq/(d/4) + 9kq/(3d/4) = 4kq/d + 12kq/d = 16kq/d, so the correct option is 16kq/d.",
+    "correctIndex": 3,
+    "explanation": "The zero-field point is d/4 from +q and 3d/4 from +9q. Thus V = kq/(d/4) + 9kq/(3d/4) = 4kq/d + 12kq/d = 16kq/d.",
     "imageUrl": null
   },
   {
@@ -18907,7 +18907,7 @@
       "3R",
       "8R"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Weight varies as 1/r². Hence 100/900 = R²/r², so r/R = 3. Since r = R + h, h = 2R.",
     "imageUrl": null
   },
@@ -22699,7 +22699,7 @@
       "4:1",
       "1:4"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Orbital speed varies as 1/√r, so at 4R the speed is v/2. Since kinetic energy is proportional to v², K2 = K1/4, giving K1:K2 = 4:1.",
     "imageUrl": null
   },
