@@ -42,7 +42,6 @@ export function tierFeatures() {
       `${env.AI_DAILY.elite} AI doubts every day`,
       "Deep test analysis (weak chapters, time, negative marks)",
       "Listen to AI answers (voice)",
-      `${env.AI_DEEP_MONTHLY_ELITE} "deep solve" answers every month (toughest numericals)`,
       "Everything in Pro",
     ],
   };

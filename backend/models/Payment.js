@@ -67,6 +67,7 @@ const paymentSchema = new mongoose.Schema(
     },
 
     claimedAt: { type: Date, default: null },
+    reconciledAt: { type: Date, default: null },     // last time the 5-minute sweep asked Razorpay about it
     appliedAt: { type: Date, default: null },
     paidAt:    { type: Date, default: null },
     planBefore:   { type: String, default: null },

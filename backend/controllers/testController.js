@@ -23,6 +23,7 @@ import Question    from "../models/Question.js";
 import TestAttempt from "../models/TestAttempt.js";
 import { recordMistakes, recordRevisionMistake } from "../services/mistakes.js";
 import { analyseAttempt } from "../services/testAnalysis.js";
+import { openAllIndiaQuestions } from "../middleware/allIndiaLock.js";
 import AllIndiaMock from "../models/AllIndiaMock.js";
 import { isBlankCorrect } from "../services/blankAnswer.js";
 import { samplePyq, samplePyqChapter, pyqChapterCounts, pyqSnapshot, sameNumber } from "../services/pyqPool.js";
@@ -99,7 +100,7 @@ const normText = (t) => String(t ?? "").toLowerCase().replace(/\s+/g, " ").trim(
 // questions with identical text under different ids — both are filtered
 // out here. Recently-seen questions (`excludeIds`) are avoided first and
 // only used as a fallback when the pool is too small.
-async function sampleUnique(filter, count, excludeIds = []) {
+async function sampleUnique(filter, count, excludeIds = [], hideIds = []) {
   if (count <= 0) return [];
   const picked = [];
   const ids = new Set();
@@ -120,7 +121,7 @@ async function sampleUnique(filter, count, excludeIds = []) {
   for (const avoid of [excludeIds, []]) {
     for (let round = 0; round < 3 && picked.length < count; round++) {
       const more = await Question.aggregate([
-        { $match: { ...SERVABLE, ...filter, _id: { $nin: [...avoid, ...picked.map((q) => q._id)] } } },
+        { $match: { ...SERVABLE, ...filter, _id: { $nin: [...hideIds, ...avoid, ...picked.map((q) => q._id)] } } },
         { $sample: { size: count - picked.length } },
       ]);
       if (more.length === 0) break;
@@ -131,12 +132,12 @@ async function sampleUnique(filter, count, excludeIds = []) {
   return picked;
 }
 
-function pickForDifficulty(baseFilter, difficulty, count, excludeIds) {
-  return sampleUnique({ ...baseFilter, difficulty }, count, excludeIds);
+function pickForDifficulty(baseFilter, difficulty, count, excludeIds, hideIds) {
+  return sampleUnique({ ...baseFilter, difficulty }, count, excludeIds, hideIds);
 }
 
-function pickRandomForSubject(examMode, subject, count, excludeIds) {
-  return sampleUnique({ examMode, subject }, count, excludeIds);
+function pickRandomForSubject(examMode, subject, count, excludeIds, hideIds) {
+  return sampleUnique({ examMode, subject }, count, excludeIds, hideIds);
 }
 
 // Drops repeats (same id or same text) across several picks.
@@ -238,14 +239,15 @@ export const startTest = async (req, res, next) => {
       : [];
     const avoidPyq = new Set((lastAttempt?.questions ?? []).map((q) => q.pyqRef).filter(Boolean));
 
+    const hide = await openAllIndiaQuestions(examMode);
     const [easyQ, moderateQ, toughQ, blankQ] = await Promise.all([
-      pickForDifficulty(baseFilter, "easy",     easy,     excludeIds),
-      pickForDifficulty(baseFilter, "moderate", moderate, excludeIds),
-      pickForDifficulty(baseFilter, "tough",    tough,    excludeIds),
-      sampleUnique({ ...baseFilter, type: "fill_blank" }, blanks, excludeIds),
+      pickForDifficulty(baseFilter, "easy",     easy,     excludeIds, hide.ids),
+      pickForDifficulty(baseFilter, "moderate", moderate, excludeIds, hide.ids),
+      pickForDifficulty(baseFilter, "tough",    tough,    excludeIds, hide.ids),
+      sampleUnique({ ...baseFilter, type: "fill_blank" }, blanks, excludeIds, hide.ids),
     ]);
 
-    const pyqQ = samplePyqChapter(examMode, subject, chapter, pyq, avoidPyq).map(pyqSnapshot);
+    const pyqQ = samplePyqChapter(examMode, subject, chapter, pyq, avoidPyq, hide.refs).map(pyqSnapshot);
     const combined = shuffleArray([...dedupe([...easyQ, ...moderateQ, ...toughQ, ...blankQ]), ...pyqQ]);
 
     if (combined.length === 0) {
@@ -288,12 +290,12 @@ export { sampleUnique };
 
 // bankStrict: only questions matching bankFilter (All-India: tough only) —
 // no fallback to easier ones; a short pool is reported as a shortfall.
-export async function buildFullPaper(examMode, { mix = PYQ_MIX[examMode] ?? {}, avoid = new Set(), bankFilter = null, bankStrict = false } = {}) {
+export async function buildFullPaper(examMode, { mix = PYQ_MIX[examMode] ?? {}, avoid = new Set(), bankFilter = null, bankStrict = false, hide = null } = {}) {
   const config = FULL_TEST_CONFIG[examMode] ?? FULL_TEST_CONFIG.NEET;
   const plan = config.subjects.map((s) => {
     const m = mix[s.subject] ?? {};
-    const numeric = samplePyq(examMode, s.subject, "numeric", Math.min(m.numeric ?? 0, s.count), avoid);
-    const mcq = samplePyq(examMode, s.subject, "mcq", Math.min(m.mcq ?? 0, s.count - numeric.length), avoid);
+    const numeric = samplePyq(examMode, s.subject, "numeric", Math.min(m.numeric ?? 0, s.count), avoid, hide?.refs);
+    const mcq = samplePyq(examMode, s.subject, "mcq", Math.min(m.mcq ?? 0, s.count - numeric.length), avoid, hide?.refs);
     return { ...s, pyqMcq: mcq, pyqNumeric: numeric, bankCount: s.count - mcq.length - numeric.length };
   });
 
@@ -312,7 +314,7 @@ export async function buildFullPaper(examMode, { mix = PYQ_MIX[examMode] ?? {}, 
     let bankQs = [];
     if (bankFilter) bankQs = await sampleUnique({ examMode, subject: s.subject, ...bankFilter }, s.bankCount);
     if (bankQs.length < s.bankCount && !bankStrict) {
-      const more = await pickRandomForSubject(examMode, s.subject, s.bankCount - bankQs.length, bankQs.map((q) => q._id));
+      const more = await pickRandomForSubject(examMode, s.subject, s.bankCount - bankQs.length, bankQs.map((q) => q._id), hide?.ids);
       bankQs = [...bankQs, ...more];
     }
     const mcqs = shuffleArray([...bankQs.map(toSnap), ...s.pyqMcq.map(pyqSnapshot)]);
@@ -337,7 +339,7 @@ export const startFullTest = async (req, res, next) => {
       .sort({ startedAt: -1 }).limit(10).select("questions.pyqRef").lean();
     const avoid = new Set(recent.flatMap((t) => t.questions.map((q) => q.pyqRef).filter(Boolean)));
 
-    const paper = await buildFullPaper(examMode, { avoid });
+    const paper = await buildFullPaper(examMode, { avoid, hide: await openAllIndiaQuestions(examMode) });
     if (paper.shortfall) {
       return res.status(404).json({
         success: false,
@@ -377,6 +379,16 @@ export const startFullTest = async (req, res, next) => {
 
 // ── NEW: POST /test/:attemptId/answer — instant per-question
 // feedback (revision mode only) ────────────────────────────────
+function storedFeedback(q) {
+  const chosen = q.selectedIndex ?? null;
+  const typed = q.type === "fill_blank" || q.type === "numeric";
+  return {
+    type: q.type ?? "mcq", isCorrect: chosen !== null && chosen === q.correctIndex, selectedIndex: chosen, textAnswer: q.textAnswer ?? null,
+    correctIndex: q.correctIndex, explanation: q.explanation || "", skipped: chosen === null,
+    ...(typed ? { correctAnswer: q.answers?.[0] ?? "", acceptedAnswers: q.answers ?? [] } : {}),
+  };
+}
+
 export const answerQuestion = async (req, res, next) => {
   try {
     const { attemptId } = req.params;
@@ -407,7 +419,8 @@ export const answerQuestion = async (req, res, next) => {
     // One answer per question: once the key has been shown (answered OR
     // skipped with "show answer"), it can't be answered again.
     if ((question.selectedIndex !== null && question.selectedIndex !== undefined) || question.revealedAt) {
-      return res.status(409).json({ success: false, code: "ALREADY_ANSWERED", error: "You've already answered this question." });
+      // Reload or lost reply: send back the feedback already shown (the stored answer can't change).
+      return res.status(409).json({ success: false, code: "ALREADY_ANSWERED", error: "You've already answered this question.", feedback: storedFeedback(question) });
     }
 
     let typed = null;
@@ -497,6 +510,7 @@ export const saveProgress = async (req, res, next) => {
 };
 
 export const submitTest = async (req, res, next) => {
+  let claimedId = null;
   try {
     const { attemptId } = req.params;
     const { answers } = req.body;
@@ -512,9 +526,13 @@ export const submitTest = async (req, res, next) => {
     if (!attempt) {
       const exists = await TestAttempt.exists({ _id: attemptId, userId: req.user.id });
       if (!exists) return res.status(404).json({ success: false, error: "Test attempt not found." });
-      return res.status(409).json({ success: false, error: "This test was already submitted." });
+      const done = await TestAttempt.exists({ _id: attemptId, userId: req.user.id, status: "submitted" });
+      return done
+        ? res.status(409).json({ success: false, code: "ALREADY_SUBMITTED", error: "This test was already submitted." })
+        : res.status(409).json({ success: false, code: "SUBMITTING", error: "Your test is being submitted. Please wait a moment and try again." });
     }
 
+    claimedId = attempt._id;
     // Server-side deadline. All-India after it: only what was autosaved in
     // time counts. Practice mock after it: kept, marked late.
     const deadline = deadlineOf(attempt);
@@ -585,6 +603,8 @@ export const submitTest = async (req, res, next) => {
     return res.json({ success: true, attempt });
 
   } catch (err) {
+    // Scoring failed: free the claim so the next tap can submit at once.
+    if (claimedId) await TestAttempt.updateOne({ _id: claimedId, status: { $ne: "submitted" } }, { $set: { submittingAt: null } }).catch(() => {});
     next(err);
   }
 };
@@ -603,12 +623,16 @@ export const getAttempt = async (req, res, next) => {
     if (attempt.status !== "submitted") {
       return res.json({
         success: true,
+        serverNow: new Date(),   // the timer runs on the server's clock, not the phone's
         attempt: {
           ...attempt,
           questions: attempt.questions.map((q) => ({
             ...publicQuestion(q),
             selectedIndex: q.selectedIndex,
             textAnswer:    q.textAnswer ?? null,
+            ...(q.revealedAt ? { revealed: true } : {}),
+            ...(q.savedIndex !== undefined && q.savedIndex !== null ? { savedIndex: q.savedIndex } : {}),
+            ...(q.savedText ? { savedText: q.savedText } : {}),
           })),
         },
       });
