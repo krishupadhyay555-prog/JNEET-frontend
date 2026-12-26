@@ -11,7 +11,6 @@ import { protect } from "../middleware/authMiddleware.js";
 import { validate } from "../middleware/validate.js";
 import { authLimiter } from "../limiters/authLimiter.js";
 import { otpIpLimiter } from "../limiters/otpLimiter.js";
-import { heavyLimiter } from "../limiters/generalLimiter.js";
 import {
   updateProfileSchema,
   changePasswordSchema,

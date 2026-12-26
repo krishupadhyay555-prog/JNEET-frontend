@@ -761,7 +761,7 @@ describe("20 Dec audit: same plan locked until its last 7 days", () => {
   });
 
   it("NEET Pass active: no Pro (named 'NEET Pass'), Elite upgrade OK; parent link follows the same rule", async () => {
-    const { c, body } = await signedInClient();
+    const { c } = await signedInClient();
     const o = await c.post("/api/payments/order").send({ planId: "neet_pass" });
     const v = await c.post("/api/payments/verify").send(payOrder(o.body.orderId));
     expect(v.body.planName).toBe("NEET Pass");

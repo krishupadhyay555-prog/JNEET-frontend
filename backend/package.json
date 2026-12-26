@@ -1,7 +1,7 @@
 {
   "name": "jneet-ai-backend",
   "version": "2.0.0",
-  "description": "JNEET+ AI \u2014 Production Backend",
+  "description": "JNEET+ AI — Production Backend",
   "main": "server.js",
   "type": "module",
   "scripts": {
@@ -11,7 +11,6 @@
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
-    "cloudinary": "^2.10.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",

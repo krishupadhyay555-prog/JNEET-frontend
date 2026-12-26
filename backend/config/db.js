@@ -29,10 +29,6 @@ async function connectDB(attempt = 1) {
     const name = mongoose.connection.name;
     console.log(`✅ MongoDB Connected: ${host}/${name}`);
 
-    // Graceful shutdown — close connection on process termination
-    process.on("SIGINT",  () => shutdown("SIGINT"));
-    process.on("SIGTERM", () => shutdown("SIGTERM"));
-
   } catch (err) {
     console.error(
       `❌ MongoDB connection attempt ${attempt}/${RETRY_LIMIT} failed: ${err.message}`
@@ -47,13 +43,6 @@ async function connectDB(attempt = 1) {
     console.error("❌ FATAL: Could not connect to MongoDB after max retries. Exiting.");
     process.exit(1);
   }
-}
-
-async function shutdown(signal) {
-  console.log(`\n[DB] ${signal} received — closing MongoDB connection gracefully...`);
-  await mongoose.connection.close();
-  console.log("[DB] Connection closed. Goodbye.");
-  process.exit(0);
 }
 
 export default connectDB;

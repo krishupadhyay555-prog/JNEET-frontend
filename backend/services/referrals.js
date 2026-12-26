@@ -34,7 +34,6 @@ export const MAX_COUNTED_PER_MONTH = MAX_COUNTED_TOTAL; // old name, kept for im
 export const offerEndsAt = () => new Date(process.env.REFERRAL_OFFER_ENDS || "2026-12-31T18:29:59.999Z");
 export const offerOpen = (now = new Date()) => now <= offerEndsAt();
 export const MIN_ANSWERED = 5;          // a "finished test" needs at least 5 answered questions (no empty submits)
-const DAY_MS = 86_400_000;
 const PUBLIC_DOMAINS = new Set(["gmail.com", "googlemail.com", "yahoo.com", "yahoo.in", "yahoo.co.in", "outlook.com", "hotmail.com",
   "live.com", "icloud.com", "me.com", "rediffmail.com", "proton.me", "protonmail.com", "zoho.com", "aol.com", "msn.com"]);
 
