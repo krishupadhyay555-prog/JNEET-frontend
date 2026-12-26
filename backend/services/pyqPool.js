@@ -73,9 +73,10 @@ export function pyqPools() {
 
 // `count` random PYQs of one exam/subject/type, avoiding `avoidRefs`
 // (questions the student met in recent mocks) while enough are left.
-export function samplePyq(examMode, subject, type, count, avoidRefs = new Set()) {
+export function samplePyq(examMode, subject, type, count, avoidRefs = new Set(), hideRefs = null) {
   if (count <= 0) return [];
-  const pool = pyqPools()[examMode]?.[subject]?.[type] ?? [];
+  let pool = pyqPools()[examMode]?.[subject]?.[type] ?? [];
+  if (hideRefs?.size) pool = pool.filter((p) => !hideRefs.has(p.ref));   // never served (open All-India paper)
   const fresh = pool.filter((p) => !avoidRefs.has(p.ref));
   const source = fresh.length >= count ? fresh : pool;
   const a = [...source];
@@ -112,8 +113,11 @@ export function pyqSnapshot(p) {
 }
 
 // NTA numeric answers: "22", "0.5", "-3" … compare as numbers.
+// The key may be an NTA range, "266.00 to 267.00": any value in it is right.
 export function sameNumber(a, b) {
   const x = Number(String(a ?? "").trim());
+  const range = /^(-?\d+(?:\.\d+)?) to (-?\d+(?:\.\d+)?)$/.exec(String(b ?? "").trim());
+  if (range) return String(a ?? "").trim() !== "" && Number.isFinite(x) && x >= Number(range[1]) - 1e-9 && x <= Number(range[2]) + 1e-9;
   const y = Number(String(b ?? "").trim());
   return String(a ?? "").trim() !== "" && Number.isFinite(x) && Number.isFinite(y) && Math.abs(x - y) < 1e-9;
 }
@@ -137,11 +141,11 @@ export function pyqChapterCounts(examMode) {
 
 // `count` random PYQs of one chapter (MCQs and numericals together),
 // avoiding `avoidRefs` while enough are left.
-export function samplePyqChapter(examMode, subject, chapter, count, avoidRefs = new Set()) {
+export function samplePyqChapter(examMode, subject, chapter, count, avoidRefs = new Set(), hideRefs = null) {
   if (count <= 0) return [];
   const p = pyqPools()[examMode]?.[subject];
   if (!p) return [];
-  const pool = [...p.mcq, ...p.numeric].filter((q) => q.chapter === chapter);
+  const pool = [...p.mcq, ...p.numeric].filter((q) => q.chapter === chapter && !hideRefs?.has(q.ref));
   const fresh = pool.filter((q) => !avoidRefs.has(q.ref));
   const source = fresh.length >= count ? fresh : pool;
   const a = [...source];

@@ -443,8 +443,13 @@ export async function applyPaid(paymentDocId, { paymentId, method, email, source
     }
     const upd = await User.updateOne(
       { _id: user._id, plan: user.plan ? user.plan : { $in: [null, "free"] }, planExpiresAt: user.planExpiresAt ?? null },
-      { $set: { plan: period.tier, planExpiresAt: period.end, planExam: claimed.exam ?? user.examMode ?? null,
-        ...(claimed.pass ? { planPassUntil: passUntil } : {}) } }
+      { $set: { plan: period.tier, planExpiresAt: period.end,
+        // A pass is for ONE exam at that exam's price: if the student switched exam between
+        // opening the order and paying, the account goes back to the exam they paid for.
+        // A monthly plan costs the same for both, so it follows the exam they are on now.
+        planExam: (claimed.pass ? claimed.exam : null) ?? user.examMode ?? claimed.exam ?? null,
+        ...(claimed.pass ? { planPassUntil: passUntil } : {}),
+        ...(claimed.pass && claimed.exam && user.examMode !== claimed.exam ? { examMode: claimed.exam, targetExam: null } : {}) } }
     );
     if (upd.modifiedCount === 1) break;
     if (attempt === 3) throw new Error("plan update kept conflicting");
@@ -586,7 +591,10 @@ async function takeBackPaid(doc) {
         const paidTier = doc.planAfter ?? doc.tier;
         if (paidTier !== current && dailyValue(current) > 0) backMs = backMs * (dailyValue(paidTier) / dailyValue(current));
       } else {
-        backMs = (doc.amount / dailyValue(current)) * DAY_MS;
+        // The days it added, by value in today's tier — not the rupees paid (prices can change later).
+        const paidTier = doc.tier;
+        const rate = paidTier !== current && dailyValue(current) > 0 ? dailyValue(paidTier) / dailyValue(current) : 1;
+        backMs = doc.days * rate * DAY_MS;
       }
       const newEnd = new Date(end - backMs);
       if (newEnd <= now) { set.plan = "free"; set.planExpiresAt = null; } else set.planExpiresAt = newEnd;
@@ -611,6 +619,12 @@ async function handleDispute(evt) {
     alertFounder("Chargeback lost — paid days removed", [`Order ${doc.orderId} · ₹${doc.amount / 100} · dispute ${d?.id ?? "?"}.`]);
     return 200;
   }
+  if (evt.event === "payment.dispute.won") {
+    await Payment.updateOne({ _id: doc._id }, { $push: { events: ev("dispute_won", "webhook", d?.id ?? "") } });
+    await Payment.updateOne({ _id: doc._id, flag: "dispute", status: { $ne: "refunded" } }, { $set: { flag: null } });
+    return 200;
+  }
+  if (doc.status === "refunded" || doc.events?.some((e) => e.type === "dispute_won" && e.note === (d?.id ?? ""))) return 200; // late event of a finished dispute
   await Payment.updateOne({ _id: doc._id }, { $set: { flag: "dispute" }, $push: { events: ev(evt.event.replace("payment.", ""), "webhook", d?.id ?? "") } });
   if (evt.event === "payment.dispute.created") {
     alertFounder("Chargeback (dispute) opened", [`Order ${doc.orderId} · ₹${doc.amount / 100} · dispute ${d?.id ?? "?"}.`, "Reply with evidence in the Razorpay dashboard before the deadline. The plan stays on unless the dispute is lost."]);
@@ -628,7 +642,8 @@ export async function reconcilePayments({ now = new Date() } = {}) {
   const docs = await Payment.find({
     appliedAt: null, status: { $in: ["created", "paid", "failed"] }, // a retry on a "failed" order can still be captured
     createdAt: { $lt: new Date(now.getTime() - RECONCILE_MIN_AGE_MS), $gt: new Date(now.getTime() - RECONCILE_MAX_AGE_MS) },
-  }).limit(50).lean();
+  }).sort({ reconciledAt: 1, createdAt: -1 }).limit(50).lean(); // never-checked first, newest first: abandoned orders can't block a paid one
+  await Payment.updateMany({ _id: { $in: docs.map((d) => d._id) } }, { $set: { reconciledAt: now } }, { timestamps: false });
 
   let applied = 0;
   for (const doc of docs) {
