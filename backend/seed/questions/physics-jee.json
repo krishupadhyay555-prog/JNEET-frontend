@@ -10679,7 +10679,7 @@
     "questionText": "In a hydrogen atom, an electron makes a transition from the n = 4 orbit to the n = 2 orbit. The wavelength of emitted radiation is λ. What wavelength is emitted for the transition from n = 3 to n = 2?",
     "options": [
       "16λ/27",
-      "27λ/16",
+      "27λ/20",
       "9λ/16",
       "16λ/9"
     ],
@@ -17339,8 +17339,8 @@
       "CV^2/2",
       "K^2CV^2/2"
     ],
-    "correctIndex": 1,
-    "explanation": "After disconnecting the battery, charge remains constant while capacitance becomes KC. Since U=Q^2/(2C), the energy becomes K times its original value, namely KCV^2/2.",
+    "correctIndex": 0,
+    "explanation": "After disconnecting the battery the charge Q=CV stays constant while the capacitance becomes KC. Since U=Q^2/(2C), the energy becomes C²V²/(2KC) = CV^2/(2K).",
     "imageUrl": null
   },
   {
@@ -18027,7 +18027,7 @@
       "3/4",
       "4/3"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Using R=u^2 sin2theta/g and H=u^2 sin^2theta/(2g), R/H=4cot(theta). Setting R/H=3 gives cot(theta)=3/4, hence tan(theta)=4/3.",
     "imageUrl": null
   },
@@ -19915,8 +19915,8 @@
       "mg tanθ/(M+m)",
       "mg cosθ/(M+m)"
     ],
-    "correctIndex": 1,
-    "explanation": "For a freely moving wedge, imposing zero external horizontal force and resolving the block's acceleration along the incline gives the wedge acceleration A = mg sinθ cosθ/(M+m cos²θ).",
+    "correctIndex": 0,
+    "explanation": "Let N be the normal force and A the wedge acceleration. Wedge: N sinθ = MA. Block, perpendicular to the incline (in the wedge frame): N + mA sinθ = mg cosθ. Eliminating N gives A = mg sinθ cosθ/(M+m sin²θ).",
     "imageUrl": null
   },
   {
@@ -20587,7 +20587,7 @@
       "2I",
       "4I"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "For equal slits, intensity is 2I(1+cosφ), where φ=2πΔ/λ. For Δ=5λ/2, φ=5π and cosφ=-1, giving zero intensity.",
     "imageUrl": null
   },
@@ -20619,7 +20619,7 @@
       "20λ/27",
       "27λ/20"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "The energy differences are proportional to 1/4-1/9=5/36 for 3→2 and 1/4-1/16=3/16 for 4→2. Since λ is inversely proportional to energy, λ_42/λ_32=(5/36)/(3/16)=20/27.",
     "imageUrl": null
   },
@@ -22875,8 +22875,8 @@
       "mg tanθ/(M+m)",
       "mg cosθ/(M+m sin²θ)"
     ],
-    "correctIndex": 0,
-    "explanation": "Applying horizontal momentum conservation and the equation of motion perpendicular to the wedge gives A=mg sinθ cosθ/(M+m cos²θ).",
+    "correctIndex": 1,
+    "explanation": "Let N be the normal force and A the wedge acceleration. Wedge: N sinθ = MA. Block, perpendicular to the incline (in the wedge frame): N + mA sinθ = mg cosθ. Eliminating N gives A = mg sinθ cosθ/(M+m sin²θ).",
     "imageUrl": null
   },
   {
@@ -23654,7 +23654,7 @@
     "difficulty": "tough",
     "questionText": "A proton and an alpha particle enter a uniform magnetic field perpendicular to it with equal kinetic energies. The ratio of their circular orbit radii r_p : r_α is",
     "options": [
-      "1 : √2",
+      "1 : 1",
       "1 : 2",
       "√2 : 1",
       "2 : 1"
@@ -24617,7 +24617,7 @@
       "5 cm",
       "5√3 cm",
       "5√2 cm",
-      "√75 cm"
+      "2.5 cm"
     ],
     "correctIndex": 1,
     "explanation": "For SHM, v²=ω²(A²−x²) and vmax=ωA. Setting v=vmax/2 gives A²−x²=A²/4, so x=(√3/2)A=5√3 cm.",
@@ -28779,8 +28779,8 @@
       "2Mω/(2M+m)",
       "(M+m)ω/M"
     ],
-    "correctIndex": 2,
-    "explanation": "Angular momentum is conserved: (MR²/2)ω = [(MR²/2)+mR²]ω'. Hence ω' = [M/(M+2m)]ω = 2Mω/(2M+m).",
+    "correctIndex": 1,
+    "explanation": "Angular momentum is conserved: (MR²/2)ω = [(MR²/2)+mR²]ω'. Hence ω' = Mω/(M+2m).",
     "imageUrl": null
   },
   {

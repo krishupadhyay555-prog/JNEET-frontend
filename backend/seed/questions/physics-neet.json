@@ -3403,7 +3403,7 @@
       "CV^2/2",
       "CV^2"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Doubling plate separation halves the capacitance to C/2. Since charge remains constant, energy U = Q^2/(2C') doubles from CV^2/2 to CV^2.",
     "imageUrl": null
   },
@@ -18104,7 +18104,7 @@
     "options": [
       "4 m/s",
       "5 m/s",
-      "√25 m/s",
+      "7 m/s",
       "√41 m/s"
     ],
     "correctIndex": 1,
@@ -28315,8 +28315,8 @@
       "d/(3)",
       "d/(2+1)"
     ],
-    "correctIndex": 3,
-    "explanation": "Let the point be x beyond +q. Cancellation requires q/x^2 = 4q/(x+d)^2, so x+d = 2x and therefore x = d.",
+    "correctIndex": 1,
+    "explanation": "Let the point be x beyond +q. Cancellation requires q/x^2 = 4q/(x+d)^2, so x+d = 2x and therefore x = d/(2-1) = d.",
     "imageUrl": null
   },
   {

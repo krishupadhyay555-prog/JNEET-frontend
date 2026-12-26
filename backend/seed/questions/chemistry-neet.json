@@ -4148,22 +4148,6 @@
     "subject": "Chemistry",
     "chapter": "d- and f-Block Elements",
     "difficulty": "tough",
-    "questionText": "Which oxidation state of chromium is especially stable in aqueous solution because it corresponds to a half-filled 3d5 configuration?",
-    "options": [
-      "+2",
-      "+3",
-      "+5",
-      "+6"
-    ],
-    "correctIndex": 1,
-    "explanation": "Cr has [Ar]3d5 4s1 configuration. Cr3+ has [Ar]3d3, not 3d5, so the stated premise does not identify +3 by half-filled d5. However, among common aqueous oxidation states, Cr3+ is the stable state; the explanation therefore does not support the wording.",
-    "imageUrl": null
-  },
-  {
-    "examMode": "NEET",
-    "subject": "Chemistry",
-    "chapter": "d- and f-Block Elements",
-    "difficulty": "tough",
     "questionText": "Which pair of ions is expected to be diamagnetic because both have completely filled 3d subshells?",
     "options": [
       "Zn2+ and Cu+",
@@ -6027,8 +6011,8 @@
       "10",
       "12"
     ],
-    "correctIndex": 2,
-    "explanation": "With five occupied levels available, the maximum number of possible transitions is n(n−1)/2 = 5×4/2 = 10 distinct lines.",
+    "correctIndex": 0,
+    "explanation": "The levels involved are 5, 4, 3 and 2, i.e. four levels. Number of lines = 4×3/2 = 6.",
     "imageUrl": null
   },
   {
@@ -7671,12 +7655,12 @@
     "questionText": "Which test is particularly useful for distinguishing primary, secondary and tertiary amines?",
     "options": [
       "Tollens' test",
-      "Carbylamine test",
+      "Hinsberg test",
       "Iodoform test",
       "Baeyer's test"
     ],
     "correctIndex": 1,
-    "explanation": "The carbylamine test is given only by primary amines, which form foul-smelling isocyanides with CHCl3 and alcoholic KOH. Secondary and tertiary amines do not give this reaction.",
+    "explanation": "With benzenesulphonyl chloride (Hinsberg reagent) a primary amine gives a product soluble in alkali, a secondary amine gives one insoluble in alkali, and a tertiary amine does not react. The carbylamine test only identifies primary amines.",
     "imageUrl": null
   },
   {
@@ -9419,8 +9403,8 @@
       "equal",
       "zero"
     ],
-    "correctIndex": 1,
-    "explanation": "The energy difference for 4 → 2 is smaller than that for 3 → 2. Since photon wavelength is inversely proportional to photon energy, the 4 → 2 transition has the longer wavelength.",
+    "correctIndex": 0,
+    "explanation": "The energy difference for 4 → 2 (3/16 of 13.6 eV) is larger than for 3 → 2 (5/36 of 13.6 eV). Wavelength is inversely proportional to energy, so the 4 → 2 photon has the shorter wavelength.",
     "imageUrl": null
   },
   {

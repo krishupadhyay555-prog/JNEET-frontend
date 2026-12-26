@@ -19819,7 +19819,7 @@
       "1,2-dibromopropane and 2-bromopropane",
       "2-bromopropane in both cases"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Without peroxide, ionic addition follows Markovnikov's rule and gives 2-bromopropane. In the presence of peroxide, radical anti-Markovnikov addition occurs, giving 1-bromopropane.",
     "imageUrl": null
   },
@@ -20443,8 +20443,8 @@
       "Both lines must have zero slope",
       "The metal oxide has the larger positive enthalpy of formation only"
     ],
-    "correctIndex": 0,
-    "explanation": "Reduction is thermodynamically feasible when oxidation of carbon has a more negative ΔG° than formation of the metal oxide being reduced. On an Ellingham diagram, this corresponds to the carbon oxidation line lying below the metal oxide line, not above.",
+    "correctIndex": 1,
+    "explanation": "Carbon reduces the oxide when the overall ΔG° is negative, i.e. when the ΔG° line for carbon oxidation lies below the line for metal-oxide formation at that temperature.",
     "imageUrl": null
   },
   {
