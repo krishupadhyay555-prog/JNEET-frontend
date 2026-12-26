@@ -59,6 +59,8 @@ async function aiAllowed(user) {
   return (await checkMonthlyCap(user)).ok;
 }
 
+const MAX_PER_DAY = 3;
+
 /** { source: "ai"|"rules"|"locked", coach, confidence, totals } for the dashboard / result page. */
 export async function getGrowthCoach(user, { now = new Date() } = {}) {
   const userId = String(user.id ?? user._id);
@@ -66,11 +68,15 @@ export async function getGrowthCoach(user, { now = new Date() } = {}) {
   const lang = langOf(user);
   const facts = await getGrowthFacts(userId, user.examMode, { now });
   const meta = { confidence: facts.confidence, totals: facts.totals, memoryOff: user.aiMemory === false };
-  const day = istDayKey(now);
+  // One coach per exam and day, made again after a new test (at most MAX_PER_DAY times).
+  const prefix = `${istDayKey(now)}|${user.examMode}|`;
+  const day = `${prefix}${facts.totals.attempts}`;
 
   if (user.aiMemory !== false) {
     const hit = await GrowthCoach.findOne({ userId, day, lang }).lean();
     if (hit) return { source: "ai", coach: hit.coach, ...meta };
+    const today = await GrowthCoach.find({ userId, lang, day: { $gte: prefix, $lt: `${prefix}~` } }).sort({ createdAt: -1 }).limit(MAX_PER_DAY).lean();
+    if (today.length >= MAX_PER_DAY) return { source: "ai", coach: today[0].coach, ...meta };
   }
   const k = `${userId}|${day}|${lang}`;
   if (inflight.has(k)) return inflight.get(k);

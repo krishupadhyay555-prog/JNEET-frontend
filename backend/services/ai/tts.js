@@ -119,7 +119,7 @@ const SYMBOLS = [
 
 /** Markdown/LaTeX → plain sentences that read well aloud. */
 export function speakable(md) {
-  let s = String(md || "")
+  let s = String(md || "").replace(/[^\S\n]{2,}/g, " ").replace(/\n{3,}/g, "\n\n")   // long blank runs made the patterns below very slow
     .replace(/```[\s\S]*?```/g, " ")
     .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")                 // images / diagrams
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")               // links → text

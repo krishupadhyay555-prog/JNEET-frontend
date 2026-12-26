@@ -10,7 +10,7 @@ import mongoose from "mongoose";
 const aiDailySchema = new mongoose.Schema(
   {
     userId: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
-    kind:   { type: String, enum: ["day", "deep_month"], required: true },
+    kind:   { type: String, enum: ["day", "deep_month", "distress"], required: true },
     key:    { type: String, required: true },
     count:  { type: Number, default: 0 },
     createdAt: { type: Date, default: Date.now },

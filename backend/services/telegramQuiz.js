@@ -73,7 +73,7 @@ async function call(method, body) {
 export async function pickQuestions(n) {
   const posted = (await TelegramPost.find({ kind: "quiz" }, { questionId: 1 }).lean()).map((p) => p.questionId);
   const pool = await Question.aggregate([
-    { $match: { type: { $ne: "fill_blank" }, imageUrl: { $in: [null, ""] }, _id: { $nin: posted } } },
+    { $match: { type: { $ne: "fill_blank" }, level: { $ne: "advanced" }, imageUrl: { $in: [null, ""] }, _id: { $nin: posted } } },
     { $sample: { size: Math.max(n * 4, 20) } },
   ]);
   const ok = pool.filter(fitsTelegram);

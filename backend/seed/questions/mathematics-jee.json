@@ -3977,10 +3977,10 @@
       "120",
       "144",
       "168",
-      "180"
+      "108"
     ],
     "correctIndex": 3,
-    "explanation": "Divisibility by 3 requires the selected five digits to have sum divisible by 3, while divisibility by 2 requires an even last digit. Checking the possible omitted digits and arranging the remaining digits with a nonzero first digit gives 180 valid numbers.",
+    "explanation": "Being divisible by 3, the omitted digit must be 0 or 3 (the digits 0–5 add up to 15). Omit 0 (digits 1,2,3,4,5): last digit 2 or 4, so 2×4! = 48. Omit 3 (digits 0,1,2,4,5): last digit 0 gives 4! = 24; last digit 2 or 4 gives 2×3×3! = 36. Total = 48+24+36 = 108.",
     "imageUrl": null
   },
   {
@@ -4984,11 +4984,11 @@
     "options": [
       "0",
       "π/6",
-      "π/2",
+      "2 sin^-1(3/5)",
       "π"
     ],
     "correctIndex": 2,
-    "explanation": "Since sin^-1(3/5)=cos^-1(4/5) for positive acute angles, their sum is twice that angle, and sin^-1(3/5)+cos^-1(3/5)=π/2. Hence the given expression equals π/2.",
+    "explanation": "For positive acute angles cos^-1(4/5) = sin^-1(3/5), so the sum is 2 sin^-1(3/5) ≈ 73.7° (not π/2).",
     "imageUrl": null
   },
   {
@@ -6603,7 +6603,7 @@
       "3",
       "4"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "The first condition gives Re(z)=0, so let z=iy. Then |iy−1−i|²=1+(y−1)²=5, giving y=1±2, i.e. y=3 or −1. Thus |z| values are 3 and 1, whose sum is 4.",
     "imageUrl": null
   },
@@ -7003,8 +7003,8 @@
       "2",
       "Infinitely many"
     ],
-    "correctIndex": 3,
-    "explanation": "Direct substitution gives f(f(x)) = x for every x in the domain x ≠ −1. Hence infinitely many real values satisfy the equation.",
+    "correctIndex": 0,
+    "explanation": "f(f(x)) = [(x−1)/(x+1) − 1]/[(x−1)/(x+1) + 1] = −2/(2x) = −1/x. Then −1/x = x gives x² = −1, which has no real solution.",
     "imageUrl": null
   },
   {
@@ -8024,7 +8024,7 @@
     "options": [
       "5/18",
       "5/36",
-      "10/36",
+      "5/9",
       "20/81"
     ],
     "correctIndex": 0,
@@ -8295,12 +8295,12 @@
     "questionText": "If z is a complex number satisfying |z−1|=|z+3| and |z−2i|=2, then the sum of all possible values of |z|^2 is",
     "options": [
       "8",
-      "10",
+      "16",
       "12",
       "14"
     ],
     "correctIndex": 1,
-    "explanation": "Writing z=x+iy, the first condition gives (x−1)^2+y^2=(x+3)^2+y^2, hence x=−1. The second gives 1+(y−2)^2=4, so y=2±√3; therefore |z|^2=1+y^2, and the sum is 2+(2+√3)^2+(2−√3)^2=10.",
+    "explanation": "Writing z=x+iy, the first condition gives x=−1. The second gives 1+(y−2)^2=4, so y=2±√3. Then |z|^2=1+y^2 and the sum is 2+(2+√3)^2+(2−√3)^2=2+14=16.",
     "imageUrl": null
   },
   {
@@ -9399,7 +9399,7 @@
     "questionText": "A box contains 4 red and 3 blue balls. Two balls are drawn successively without replacement. The probability that the second ball is red given that the first ball was blue is:",
     "options": [
       "1/2",
-      "2/3",
+      "1/3",
       "4/6",
       "4/7"
     ],
@@ -12219,7 +12219,7 @@
       "0",
       "2"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "y'=2x cos(x^2), so y''=2cos(x^2)−4x^2sin(x^2). At x=0, y''=2.",
     "imageUrl": null
   },
@@ -12427,7 +12427,7 @@
       "(4,2)",
       "(0,4)"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "At the vertices, the objective values are 0, 18, 16 and 8 respectively. Thus the maximum is 18 at (6,0).",
     "imageUrl": null
   },
@@ -12630,13 +12630,13 @@
     "difficulty": "tough",
     "questionText": "A box contains 5 red and 4 blue balls. Two balls are drawn without replacement. Given that at least one ball is red, the probability that both are red is",
     "options": [
-      "5/13",
+      "1/3",
       "5/12",
       "10/17",
       "5/18"
     ],
     "correctIndex": 0,
-    "explanation": "P(both red)=C(5,2)/C(9,2)=5/18. P(at least one red)=1−C(4,2)/C(9,2)=13/18. Therefore the conditional probability is (5/18)/(13/18)=5/13.",
+    "explanation": "P(both red)=C(5,2)/C(9,2)=10/36. P(at least one red)=1−C(4,2)/C(9,2)=30/36. Therefore the conditional probability is 10/30=1/3.",
     "imageUrl": null
   },
   {
@@ -12827,8 +12827,8 @@
       "216",
       "240"
     ],
-    "correctIndex": 1,
-    "explanation": "For divisibility by 5, the last digit is 0 or 5. If it is 0, the first four positions can be filled in 5P4−4P3 = 120−24 = 96 ways. If it is 5, the first digit has 4 choices and the remaining three have 4P3=24 choices, giving 96. Total = 192.",
+    "correctIndex": 2,
+    "explanation": "The last digit is 0 or 5. If it is 0, the other four places can be filled in 5P4 = 120 ways. If it is 5, the first place has 4 choices (not 0) and the other three 4P3 = 24, giving 96. Total = 216.",
     "imageUrl": null
   },
   {
@@ -14427,8 +14427,8 @@
       "36",
       "42"
     ],
-    "correctIndex": 2,
-    "explanation": "Choose distinct images for 1 and 2 in 3x2=6 ways. The remaining two elements must together ensure the third element of B appears; this can happen in 5 ways. Thus the total is 6x6=36.",
+    "correctIndex": 1,
+    "explanation": "There are 36 onto functions in all. If f(1)=f(2), the blocks {1,2},{3},{4} go to the 3 elements in 3! = 6 ways. So 36−6 = 30.",
     "imageUrl": null
   },
   {
@@ -17129,7 +17129,7 @@
       "ln|x|-1/2 ln(x^2+1)+C",
       "ln|x|+1/2 ln(x^2+1)+C",
       "1/2 ln[x^2/(x^2+1)]+C",
-      "Both A and C"
+      "Both ln|x|-1/2 ln(x^2+1)+C and 1/2 ln[x^2/(x^2+1)]+C"
     ],
     "correctIndex": 3,
     "explanation": "Using 1/[x(x^2+1)]=1/x-x/(x^2+1), the integral is ln|x|-1/2ln(x^2+1)+C. This equals 1/2ln[x^2/(x^2+1)]+C, so both A and C are equivalent.",
@@ -17143,12 +17143,12 @@
     "questionText": "Evaluate I=∫_0^(π/2) x/(1+sin x) dx.",
     "options": [
       "π^2/8-π/2",
-      "π^2/8",
+      "ln 2",
       "π^2/8+π/2",
       "π^2/4"
     ],
     "correctIndex": 1,
-    "explanation": "Since 1/(1+sin x)=(1-sin x)/cos^2x=sec^2x-sec x tan x, integration by parts or the substitution x→π/2-x yields I=π^2/8.",
+    "explanation": "1/(1+sin x) has antiderivative −tan(π/4−x/2). By parts, I = [−x tan(π/4−x/2)] + ∫₀^(π/2) tan(π/4−x/2) dx = 0 + 2 ln(√2) = ln 2.",
     "imageUrl": null
   },
   {
@@ -17735,12 +17735,12 @@
     "questionText": "Let A={1,2,3,4,5} and B={1,2,3,4,5,6,7}. The number of functions f:A→B for which f(1),f(2),f(3) are distinct and f(4)=f(5) is",
     "options": [
       "2520",
-      "2940",
+      "1470",
       "4200",
       "5880"
     ],
     "correctIndex": 1,
-    "explanation": "Choose distinct images for 1,2,3 in 7×6×5 ways. The common value f(4)=f(5) can be any of the 7 elements, independently. Hence the number is 7×6×5×7=2940.",
+    "explanation": "Choose distinct images for 1, 2, 3 in 7×6×5=210 ways. The common value f(4)=f(5) can be any of the 7 elements. Hence the number is 210×7=1470.",
     "imageUrl": null
   },
   {
@@ -20566,7 +20566,7 @@
     "difficulty": "tough",
     "questionText": "Find the shortest distance between the lines r = (1,0,1) + λ(1,1,0) and r = (0,2,0) + μ(1,−1,1).",
     "options": [
-      "1/√6",
+      "√6/2",
       "√6/6",
       "√6/3",
       "1/√3"
@@ -21602,22 +21602,6 @@
   {
     "examMode": "JEE",
     "subject": "Mathematics",
-    "chapter": "Definite Integrals",
-    "difficulty": "tough",
-    "questionText": "Evaluate ∫ from 0 to π/2 of x sin x/(1+cos x) dx.",
-    "options": [
-      "π/2−1",
-      "1−π/4",
-      "π/2−1/2",
-      "π/4"
-    ],
-    "correctIndex": 0,
-    "explanation": "Since sin x/(1+cos x)=tan(x/2), integration by parts with u=x and dv=tan(x/2)dx gives an equivalent logarithmic integral; simplifying through t=tan(x/2) yields π/2−1. Hence the value is π/2−1.",
-    "imageUrl": null
-  },
-  {
-    "examMode": "JEE",
-    "subject": "Mathematics",
     "chapter": "Application of Integrals",
     "difficulty": "tough",
     "questionText": "The area enclosed between y=x^2 and y=2x+3 is",
@@ -21833,10 +21817,10 @@
       "ln x-ln(x²+1)+C",
       "ln x-(1/2)ln(x²+1)+C",
       "(1/2)ln[x²/(x²+1)]+C",
-      "Both B and C"
+      "Both ln x-(1/2)ln(x²+1)+C and (1/2)ln[x²/(x²+1)]+C"
     ],
     "correctIndex": 3,
-    "explanation": "Using 1/[x(x²+1)]=1/x-x/(x²+1), integration gives ln x-(1/2)ln(x²+1)+C. This equals (1/2)ln[x²/(x²+1)]+C, so both B and C are correct.",
+    "explanation": "Using 1/[x(x²+1)]=1/x-x/(x²+1), integration gives ln x-(1/2)ln(x²+1)+C. This equals (1/2)ln[x²/(x²+1)]+C, so both forms are correct.",
     "imageUrl": null
   },
   {
@@ -21929,7 +21913,7 @@
       "2",
       "4",
       "10/3",
-      "12/3"
+      "8/3"
     ],
     "correctIndex": 1,
     "explanation": "For parallel planes, distance is |d₂-d₁|/√(a²+b²+c²)=|7-(-5)|/√(4+1+4)=12/3=4.",
@@ -22011,8 +21995,8 @@
       "7",
       "14"
     ],
-    "correctIndex": 3,
-    "explanation": "The coefficient is Σ[k=0 to 3] C(3,k)(-1)^k C(8,5-k)=56-3(70)+3(56)-28=14. Hence the coefficient is 14.",
+    "correctIndex": 0,
+    "explanation": "Rewrite as (1−x²)^3(1+x)^5. The x^5 coefficient is C(5,5) − 3C(5,3) + 3C(5,1) = 1−30+15 = −14.",
     "imageUrl": null
   },
   {
@@ -22347,8 +22331,8 @@
       "132",
       "144"
     ],
-    "correctIndex": 2,
-    "explanation": "Divisibility by 4 depends on the last two digits. The valid ordered endings from the available digits are 04,12,20,24,32,40,52, which give respectively 24,24,24,24,24,24,24 arrangements after accounting for the leading-zero restriction where needed. The resulting total is 132.",
+    "correctIndex": 3,
+    "explanation": "The last two digits must be 04, 20, 40, 12, 24, 32 or 52. For 04, 20, 40 the other four digits can be arranged in 4! = 24 ways each: 72. For 12, 24, 32, 52 the first digit cannot be 0: 3×3! = 18 ways each: 72. Total = 144.",
     "imageUrl": null
   },
   {
@@ -23435,8 +23419,8 @@
       "5",
       "10"
     ],
-    "correctIndex": 1,
-    "explanation": "Rewrite the expression as (1-x²)^5(1+x)^2. The x^4 coefficient is C(5,2)-2C(5,1)+C(5,0)=10-10+1=1.",
+    "correctIndex": 2,
+    "explanation": "Rewrite the expression as (1−x²)^5(1+x)^2. The x^4 coefficient is C(5,2)·1 − C(5,1)·1 = 10−5 = 5.",
     "imageUrl": null
   },
   {
@@ -23723,8 +23707,8 @@
       "7",
       "9"
     ],
-    "correctIndex": 2,
-    "explanation": "Since f(t)=0 gives t∈{−√3,0,√3}, we solve f(x)=t for each value. Each of t=±√3 gives two real roots while t=0 gives three, giving 2+3+2=7 solutions.",
+    "correctIndex": 3,
+    "explanation": "f(t)=0 gives t∈{−√3,0,√3}. Since |√3|<2 (the local maximum and minimum values are ±2), each of f(x)=−√3, 0, √3 has three real roots: 9 solutions.",
     "imageUrl": null
   },
   {
@@ -23756,7 +23740,7 @@
       "4"
     ],
     "correctIndex": 2,
-    "explanation": "The first condition gives Re(z)=0, so z=iy. The second gives y²−4y+4=0, hence y=2, apparently one solution; therefore the correct count is 1.",
+    "explanation": "The first condition gives Re(z)=0, so z=iy. The second gives |y−2|=√5, so y=2±√5: two values of z.",
     "imageUrl": null
   },
   {
@@ -25606,13 +25590,13 @@
     "difficulty": "tough",
     "questionText": "If a=(1,2,3) and b=(2,−1,1), then |a×b|² is",
     "options": [
-      "84",
+      "75",
       "96",
       "108",
       "120"
     ],
     "correctIndex": 0,
-    "explanation": "We have |a|²=14, |b|²=6 and a·b=3. Therefore |a×b|²=14×6−3²=84.",
+    "explanation": "We have |a|²=14, |b|²=6 and a·b=3. Therefore |a×b|²=14×6−3²=84−9=75.",
     "imageUrl": null
   },
   {
@@ -26264,7 +26248,7 @@
     "options": [
       "2√13",
       "√37",
-      "√52",
+      "√48",
       "√61"
     ],
     "correctIndex": 0,
@@ -26443,8 +26427,8 @@
       "1",
       "sqrt(3)"
     ],
-    "correctIndex": 1,
-    "explanation": "Using the skew-line formula, take a=(1,0,1), b=(0,1,2), d1=(1,1,0), d2=(1,0,1). Then |(b-a)·(d1xd2)|/|d1xd2| = 2/sqrt(3), giving the required distance.",
+    "correctIndex": 3,
+    "explanation": "d1×d2=(1,−1,−1), of magnitude √3. b−a=(−1,1,1), and (b−a)·(d1×d2)=−3. Shortest distance = 3/√3 = √3.",
     "imageUrl": null
   },
   {
@@ -28539,8 +28523,8 @@
       "7",
       "8"
     ],
-    "correctIndex": 2,
-    "explanation": "Using sin x+sin3x=2sin2x cos x=0, we get sin2x=0 or cos x=0. In [0,2π], these give 5 and 2 distinct solutions respectively, with no overlap, so the total is 7.",
+    "correctIndex": 0,
+    "explanation": "sin x+sin 3x=2 sin 2x cos x=0. sin 2x=0 gives 0, π/2, π, 3π/2, 2π; cos x=0 gives π/2 and 3π/2, already counted. Total 5.",
     "imageUrl": null
   },
   {
@@ -28571,7 +28555,7 @@
       "2",
       "Infinitely many"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Since f(x)=(x−2)²+3, the equation f(x)=y becomes (x−2)²=y−3. It has exactly two real solutions for every y>3, giving infinitely many values.",
     "imageUrl": null
   },

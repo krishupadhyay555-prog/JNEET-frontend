@@ -3131,8 +3131,8 @@
       "1.00%",
       "2.24%"
     ],
-    "correctIndex": 0,
-    "explanation": "For a weak acid, α ≈ √(Ka/C) = √(10−5/0.20) ≈ 0.00707, or 0.707%. Therefore the correct value is 0.707%, not 0.224%.",
+    "correctIndex": 1,
+    "explanation": "For a weak acid, α ≈ √(Ka/C) = √(10⁻⁵/0.20) ≈ 0.00707, i.e. 0.707%.",
     "imageUrl": null
   },
   {
@@ -10167,12 +10167,12 @@
     "questionText": "For a reaction, the rate constant becomes four times when the temperature rises from 300 K to 320 K. Assuming Arrhenius behaviour, which approximate activation energy is obtained? Use R = 8.314 J mol−1 K−1 and ln 4 = 1.386.",
     "options": [
       "26.1 kJ mol−1",
-      "52.1 kJ mol−1",
+      "55.3 kJ mol−1",
       "69.3 kJ mol−1",
       "104.2 kJ mol−1"
     ],
     "correctIndex": 1,
-    "explanation": "Using ln(k2/k1)=Ea/R(1/T1−1/T2), Ea=8.314×1.386/(1/300−1/320)≈52.1 kJ mol−1. Hence the activation energy is approximately 52.1 kJ mol−1.",
+    "explanation": "Using ln(k2/k1)=Ea/R(1/T1−1/T2), Ea=8.314×1.386/(1/300−1/320)=8.314×1.386×4800≈55.3 kJ mol−1.",
     "imageUrl": null
   },
   {
@@ -16539,8 +16539,8 @@
       "76 kJ mol−1",
       "114 kJ mol−1"
     ],
-    "correctIndex": 1,
-    "explanation": "Using ln(k2/k1) = Ea/R(1/T1−1/T2), ln4 = Ea/8.314×(30/(300×330)). This gives Ea ≈ 57.0 kJ mol−1.",
+    "correctIndex": 0,
+    "explanation": "Using ln(k2/k1) = Ea/R(1/T1−1/T2), ln4 = Ea/8.314×(30/(300×330)). This gives Ea = 8.314×1.386×3300 ≈ 38 kJ mol−1.",
     "imageUrl": null
   },
   {
@@ -16780,7 +16780,7 @@
       "The second absorption is impossible because the photon energy does not match any allowed transition from n = 1"
     ],
     "correctIndex": 3,
-    "explanation": "The emitted energy is 13.6(1/2^2 - 1/6^2) = 2.72 eV, whereas the ground-state excitation to n = 2 requires 10.2 eV. Thus the photon cannot be absorbed in a bound-bound transition from n = 1.",
+    "explanation": "The emitted energy is 13.6(1/2^2 - 1/6^2) = 3.02 eV, whereas the ground-state excitation to n = 2 requires 10.2 eV. Thus the photon cannot be absorbed in a bound-bound transition from n = 1.",
     "imageUrl": null
   },
   {
@@ -18843,8 +18843,8 @@
       "Li2+",
       "Be3+"
     ],
-    "correctIndex": 2,
-    "explanation": "For 4 -> 2, the bracket is 1/4 - 1/16 = 3/16. Thus Z^2 = [1/(121.5 x 10^-9)]/[1.097 x 10^7 x 3/16] ≈ 9, so Z = 3. Therefore the ion is Li2+.",
+    "correctIndex": 1,
+    "explanation": "For 4 → 2, the bracket is 1/4 − 1/16 = 3/16. Thus Z² = [1/(121.5 × 10⁻⁹)]/[1.097 × 10⁷ × 3/16] ≈ 4, so Z = 2: He+.",
     "imageUrl": null
   },
   {
@@ -19159,12 +19159,12 @@
     "questionText": "A first-order reaction has a half-life of 20 minutes at 300 K and 5 minutes at 330 K. Assuming the Arrhenius equation is valid, what is the approximate activation energy? Use R = 8.314 J mol−1 K−1 and ln 4 = 1.386.",
     "options": [
       "24.0 kJ mol−1",
-      "36.0 kJ mol−1",
+      "38.0 kJ mol−1",
       "48.0 kJ mol−1",
       "72.0 kJ mol−1"
     ],
     "correctIndex": 1,
-    "explanation": "For first order, k ∝ 1/t1/2, so k2/k1 = 20/5 = 4. Arrhenius gives ln4 = Ea/R(1/300−1/330), hence Ea = 1.386×8.314/(30/99000) ≈ 36.5 kJ mol−1, closest to 36.0 kJ mol−1.",
+    "explanation": "For first order, k ∝ 1/t1/2, so k2/k1 = 20/5 = 4. Arrhenius gives ln4 = Ea/R(1/300−1/330), hence Ea = 1.386×8.314/(30/99000) ≈ 38.0 kJ mol−1.",
     "imageUrl": null
   },
   {
@@ -19819,7 +19819,7 @@
       "1,2-dibromopropane and 2-bromopropane",
       "2-bromopropane in both cases"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Without peroxide, ionic addition follows Markovnikov's rule and gives 2-bromopropane. In the presence of peroxide, radical anti-Markovnikov addition occurs, giving 1-bromopropane.",
     "imageUrl": null
   },
@@ -20443,8 +20443,8 @@
       "Both lines must have zero slope",
       "The metal oxide has the larger positive enthalpy of formation only"
     ],
-    "correctIndex": 0,
-    "explanation": "Reduction is thermodynamically feasible when oxidation of carbon has a more negative ΔG° than formation of the metal oxide being reduced. On an Ellingham diagram, this corresponds to the carbon oxidation line lying below the metal oxide line, not above.",
+    "correctIndex": 1,
+    "explanation": "Carbon reduces the oxide when the overall ΔG° is negative, i.e. when the ΔG° line for carbon oxidation lies below the line for metal-oxide formation at that temperature.",
     "imageUrl": null
   },
   {
@@ -23323,8 +23323,8 @@
       "50 kJ mol−1",
       "75 kJ mol−1"
     ],
-    "correctIndex": 2,
-    "explanation": "Using ln(k2/k1)=Ea/R(1/T1−1/T2), ln4=Ea/8.314×(30/99000). Thus Ea≈8.314×1.386×33000/10≈38.1 kJ mol−1.",
+    "correctIndex": 1,
+    "explanation": "Using ln(k2/k1)=Ea/R(1/T1−1/T2), ln4=Ea/8.314×(30/99000). Thus Ea≈8.314×1.386×3300≈38 kJ mol−1.",
     "imageUrl": null
   },
   {
@@ -29415,12 +29415,12 @@
     "questionText": "A gas is described by the van der Waals equation. At a certain temperature, its critical constants are Tc = 300 K and Pc = 50 atm. Using a = 27R²Tc²/(64Pc), what is the value of the van der Waals constant a in L² atm mol−2? Take R = 0.082 L atm K−1 mol−1.",
     "options": [
       "2.90",
-      "3.72",
+      "5.11",
       "4.56",
       "5.34"
     ],
     "correctIndex": 1,
-    "explanation": "a = 27(0.082)²(300)²/[64(50)] = 3.72 L² atm mol−2 approximately.",
+    "explanation": "a = 27(0.082)²(300)²/[64(50)] ≈ 5.11 L² atm mol−2.",
     "imageUrl": null
   },
   {
@@ -31864,11 +31864,11 @@
     "options": [
       "1.68 g",
       "2.10 g",
-      "2.52 g",
+      "2.37 g",
       "3.36 g"
     ],
     "correctIndex": 2,
-    "explanation": "From 2NaHCO3 → Na2CO3 + CO2 + H2O, 168 g NaHCO3 produces 44 g CO2. Therefore mass of NaHCO3 = 0.620×168/44 = 2.52 g.",
+    "explanation": "From 2NaHCO3 → Na2CO3 + CO2 + H2O, 168 g NaHCO3 produces 44 g CO2. Therefore mass of NaHCO3 = 0.620×168/44 = 2.37 g.",
     "imageUrl": null
   },
   {

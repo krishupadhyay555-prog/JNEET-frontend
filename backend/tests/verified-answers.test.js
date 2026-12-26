@@ -51,7 +51,7 @@ describe("verified answers", () => {
     await ask(c, Q);
     const ins = calls.at(-1).instructions;
     expect(ins).toContain("VERIFIED DATA");
-    expect(ins).toContain("Official answer: option (B): 50 m");
+    expect(ins).toContain('Official answer: the option that says "50 m"');
     expect(ins.indexOf("JNEET+ AI Mentor")).toBeLessThan(ins.indexOf("VERIFIED DATA"));
   });
 

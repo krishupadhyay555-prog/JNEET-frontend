@@ -126,7 +126,8 @@ export async function findRecap(user, { now = Date.now(), mapper = aiChapters } 
   if (!chapters) {
     const candidates = await chapterList(user.examMode);
     const text = chatText(session);
-    const fromAi = await mapper(text, candidates);
+    // No chat text to the AI without the parent's approval (or while memory is off).
+    const fromAi = user.aiLocked || user.aiMemory === false ? null : await mapper(text, candidates);
     chapters = (fromAi ?? keywordChapters(text, candidates)).map((c) => ({ subject: c.subject, chapter: c.chapter }));
     // Cache the answer — except "nothing found" while the AI was unavailable,
     // so a short AI outage doesn't hide this chat's recap for good.

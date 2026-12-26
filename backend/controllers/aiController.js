@@ -41,7 +41,7 @@ import { findVerified, verifiedBlock } from "../services/verifiedAnswers.js";
 import { inOpenAllIndia } from "../middleware/allIndiaLock.js";
 
 const ALL_INDIA_PAUSE_MESSAGE = "This looks like a question from our question bank or a PYQ. While your All-India Mock is open, I can't solve those — it keeps the rank fair for everyone. Ask me again right after the mock closes, or ask about the concept in general.";
-import { reserveDoubt, getUsageSnapshot, istDayKey, isNewAccount } from "../services/ai/quota.js";
+import { reserveDoubt, takeDistressReply, getUsageSnapshot, istDayKey, isNewAccount } from "../services/ai/quota.js";
 import { isOverBudget, aiPaused } from "../services/ai/budget.js";
 import { estimateCost as estimateCostFor } from "../services/ai/prices.js";
 import { resolveRoute } from "../services/ai/index.js";
@@ -155,6 +155,8 @@ export const askAI = async (req, res, next) => {
         error: "The AI mentor is taking a short break. Mock tests, PYQs and revision are still available.",
       });
     }
+
+    if (distress && !(await takeDistressReply(user.id))) return replyOnce(res, PAUSED_DISTRESS_MESSAGE, {});
 
     if (!distress && screen.verdict === "refuse") {
       return replyOnce(res, REFUSE_MESSAGE, { refused: true });

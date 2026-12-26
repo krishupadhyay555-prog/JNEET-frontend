@@ -104,7 +104,8 @@ export function computeFacts(attempts, mistakes, { now = new Date() } = {}) {
     .map((a) => ({ date: istDay(a.submittedAt), accuracy: countRows(a.questions).accuracy })).filter((x) => x.accuracy !== null);
 
   // revision consistency: IST days with a revision / PYQ-practice session in the last 14
-  const revDays = new Set(attempts.filter((a) => a.mode === "revision" && now - new Date(a.submittedAt) <= 14 * DAY).map((a) => istDay(a.submittedAt)));
+  const last14 = new Set(Array.from({ length: 14 }, (_, i) => istDay(new Date(now.getTime() - i * DAY))));   // today + 13 days
+  const revDays = new Set(attempts.filter((a) => a.mode === "revision" && last14.has(istDay(a.submittedAt))).map((a) => istDay(a.submittedAt)));
   let streak = 0;
   for (let d = new Date(now); ; d = new Date(d.getTime() - DAY)) {
     if (revDays.has(istDay(d))) streak += 1;

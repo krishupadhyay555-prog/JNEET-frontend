@@ -21,6 +21,8 @@ export function tokens(text) {
     .match(/[a-z]{3,}|\d+(?:\.\d+)?/g) ?? [];
   return [...new Set(t.filter((w) => !STOP.has(w)))];
 }
+// "Which is correct" and "which is NOT correct" share every other word but have opposite keys.
+const isNegated = (text) => /\b(?:not|incorrect|inaccurate|false|wrong|except|never|cannot|least|n't|isn't|doesn't|aren't)\b/i.test(String(text ?? ""));
 const isNum = (w) => /^\d/.test(w);
 
 function addDoc(state, doc) {
@@ -28,7 +30,7 @@ function addDoc(state, doc) {
   const qToks = tokens(doc.text);
   if (qToks.length < 6) return;                   // too short to match safely
   const id = state.docs.length;
-  state.docs.push({ ...doc, qToks, nums: qToks.filter(isNum) });
+  state.docs.push({ ...doc, negated: isNegated(doc.text), qToks, nums: qToks.filter(isNum) });
   for (const w of new Set([...qToks, ...toks])) {
     if (!state.byToken.has(w)) state.byToken.set(w, []);
     state.byToken.get(w).push(id);
@@ -67,6 +69,7 @@ export async function findVerified(prompt, examMode) {
   const p = tokens(prompt);
   if (p.length < 6) return null;
   const pSet = new Set(p);
+  const negated = isNegated(prompt);
   const idx = await getIndex();
   const hits = new Map();
   for (const w of p) {
@@ -77,7 +80,7 @@ export async function findVerified(prompt, examMode) {
   let best = null;
   for (const [id] of hits) {
     const d = idx.docs[id];
-    if (d.exam !== examMode) continue;
+    if (d.exam !== examMode || d.negated !== negated) continue;
     if (!d.nums.every((n) => pSet.has(n))) continue;          // every value must be the same
     const covered = d.qToks.filter((w) => pSet.has(w)).length / d.qToks.length;
     if (covered < 0.8) continue;
@@ -86,13 +89,14 @@ export async function findVerified(prompt, examMode) {
   return best ? best.d : null;
 }
 
-const letter = (d, i) => (d.source === "pyq" ? `(${i + 1})` : `(${"ABCD"[i] ?? i + 1})`);
 
 /** Instruction block for the AI (appended last), or "". */
 export function verifiedBlock(d) {
   if (!d) return "";
   const answer = d.type === "mcq"
-    ? `option ${letter(d, d.correctIndex)}${d.options?.[d.correctIndex] ? `: ${d.options[d.correctIndex]}` : ""}`
+    // Bank options are shuffled for every student: a letter from here would point at another option.
+    ? (d.source === "pyq" ? `option (${d.correctIndex + 1})${d.options?.[d.correctIndex] ? `: ${d.options[d.correctIndex]}` : ""}`
+      : `the option that says "${d.options?.[d.correctIndex]}" (find its letter in the student's own message; never guess a letter)`)
     : `${(d.answers ?? []).join(" or ")}`;
   const src = d.source === "pyq" ? `an official NTA previous-year question (${d.label}), answer from NTA's final key` : "our checked question bank";
   return `\n\nVERIFIED DATA (from the app, not from the student): this question matches ${src} — ${d.subject}, ${d.chapter}.\n` +
