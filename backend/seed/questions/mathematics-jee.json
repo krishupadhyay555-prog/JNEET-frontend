@@ -4984,11 +4984,11 @@
     "options": [
       "0",
       "π/6",
-      "π/2",
+      "2 sin^-1(3/5)",
       "π"
     ],
     "correctIndex": 2,
-    "explanation": "Since sin^-1(3/5)=cos^-1(4/5) for positive acute angles, their sum is twice that angle, and sin^-1(3/5)+cos^-1(3/5)=π/2. Hence the given expression equals π/2.",
+    "explanation": "For positive acute angles cos^-1(4/5) = sin^-1(3/5), so the sum is 2 sin^-1(3/5) ≈ 73.7° (not π/2).",
     "imageUrl": null
   },
   {
@@ -8295,12 +8295,12 @@
     "questionText": "If z is a complex number satisfying |z−1|=|z+3| and |z−2i|=2, then the sum of all possible values of |z|^2 is",
     "options": [
       "8",
-      "10",
+      "16",
       "12",
       "14"
     ],
     "correctIndex": 1,
-    "explanation": "Writing z=x+iy, the first condition gives (x−1)^2+y^2=(x+3)^2+y^2, hence x=−1. The second gives 1+(y−2)^2=4, so y=2±√3; therefore |z|^2=1+y^2, and the sum is 2+(2+√3)^2+(2−√3)^2=10.",
+    "explanation": "Writing z=x+iy, the first condition gives x=−1. The second gives 1+(y−2)^2=4, so y=2±√3. Then |z|^2=1+y^2 and the sum is 2+(2+√3)^2+(2−√3)^2=2+14=16.",
     "imageUrl": null
   },
   {
@@ -12827,8 +12827,8 @@
       "216",
       "240"
     ],
-    "correctIndex": 1,
-    "explanation": "For divisibility by 5, the last digit is 0 or 5. If it is 0, the first four positions can be filled in 5P4−4P3 = 120−24 = 96 ways. If it is 5, the first digit has 4 choices and the remaining three have 4P3=24 choices, giving 96. Total = 192.",
+    "correctIndex": 2,
+    "explanation": "The last digit is 0 or 5. If it is 0, the other four places can be filled in 5P4 = 120 ways. If it is 5, the first place has 4 choices (not 0) and the other three 4P3 = 24, giving 96. Total = 216.",
     "imageUrl": null
   },
   {
@@ -17735,12 +17735,12 @@
     "questionText": "Let A={1,2,3,4,5} and B={1,2,3,4,5,6,7}. The number of functions f:A→B for which f(1),f(2),f(3) are distinct and f(4)=f(5) is",
     "options": [
       "2520",
-      "2940",
+      "1470",
       "4200",
       "5880"
     ],
     "correctIndex": 1,
-    "explanation": "Choose distinct images for 1,2,3 in 7×6×5 ways. The common value f(4)=f(5) can be any of the 7 elements, independently. Hence the number is 7×6×5×7=2940.",
+    "explanation": "Choose distinct images for 1, 2, 3 in 7×6×5=210 ways. The common value f(4)=f(5) can be any of the 7 elements. Hence the number is 210×7=1470.",
     "imageUrl": null
   },
   {
@@ -25606,13 +25606,13 @@
     "difficulty": "tough",
     "questionText": "If a=(1,2,3) and b=(2,−1,1), then |a×b|² is",
     "options": [
-      "84",
+      "75",
       "96",
       "108",
       "120"
     ],
     "correctIndex": 0,
-    "explanation": "We have |a|²=14, |b|²=6 and a·b=3. Therefore |a×b|²=14×6−3²=84.",
+    "explanation": "We have |a|²=14, |b|²=6 and a·b=3. Therefore |a×b|²=14×6−3²=84−9=75.",
     "imageUrl": null
   },
   {
@@ -26443,8 +26443,8 @@
       "1",
       "sqrt(3)"
     ],
-    "correctIndex": 1,
-    "explanation": "Using the skew-line formula, take a=(1,0,1), b=(0,1,2), d1=(1,1,0), d2=(1,0,1). Then |(b-a)·(d1xd2)|/|d1xd2| = 2/sqrt(3), giving the required distance.",
+    "correctIndex": 3,
+    "explanation": "d1×d2=(1,−1,−1), of magnitude √3. b−a=(−1,1,1), and (b−a)·(d1×d2)=−3. Shortest distance = 3/√3 = √3.",
     "imageUrl": null
   },
   {
@@ -28539,8 +28539,8 @@
       "7",
       "8"
     ],
-    "correctIndex": 2,
-    "explanation": "Using sin x+sin3x=2sin2x cos x=0, we get sin2x=0 or cos x=0. In [0,2π], these give 5 and 2 distinct solutions respectively, with no overlap, so the total is 7.",
+    "correctIndex": 0,
+    "explanation": "sin x+sin 3x=2 sin 2x cos x=0. sin 2x=0 gives 0, π/2, π, 3π/2, 2π; cos x=0 gives π/2 and 3π/2, already counted. Total 5.",
     "imageUrl": null
   },
   {

@@ -6347,8 +6347,8 @@
       "13%",
       "15%"
     ],
-    "correctIndex": 2,
-    "explanation": "For maximum uncertainty, percentage uncertainties are multiplied by the powers and then added: 2(2%) + 3(3%) + 2(1%) = 13%.",
+    "correctIndex": 3,
+    "explanation": "For maximum uncertainty, percentage uncertainties are multiplied by the powers and then added: 2(2%) + 3(3%) + 2(1%) = 15%.",
     "imageUrl": null
   },
   {
@@ -6507,8 +6507,8 @@
       "5 mm",
       "6 mm"
     ],
-    "correctIndex": 0,
-    "explanation": "Thermal expansion is ΔL = αLΔT = 1.5 × 10^-5 × 2 × 200 = 6 × 10^-3 m = 3 mm.",
+    "correctIndex": 3,
+    "explanation": "Thermal expansion is ΔL = αLΔT = 1.5 × 10^-5 × 2 × 200 = 6 × 10^-3 m = 6 mm.",
     "imageUrl": null
   },
   {
@@ -14565,13 +14565,13 @@
     "difficulty": "tough",
     "questionText": "A liquid flows steadily through a horizontal pipe. At one section its speed is 2 m/s and pressure is 2.0 × 10^5 Pa. At another section its speed is 6 m/s. Taking the liquid density as 1000 kg/m³, what is the pressure at the second section?",
     "options": [
-      "1.6 × 10^5 Pa",
+      "1.84 × 10^5 Pa",
       "2.0 × 10^5 Pa",
       "3.6 × 10^5 Pa",
       "5.2 × 10^5 Pa"
     ],
     "correctIndex": 0,
-    "explanation": "For a horizontal pipe, P₁ + ½ρv₁² = P₂ + ½ρv₂². Hence P₂ = 2.0×10^5 + 500(4−36) = 1.6×10^5 Pa.",
+    "explanation": "For a horizontal pipe, P₁ + ½ρv₁² = P₂ + ½ρv₂². Hence P₂ = 2.0×10^5 + 500(4−36) = 2.0×10^5 − 0.16×10^5 = 1.84×10^5 Pa.",
     "imageUrl": null,
     "subject": "Physics"
   },
@@ -15291,8 +15291,8 @@
       "13%",
       "14%"
     ],
-    "correctIndex": 2,
-    "explanation": "For X = P^2Q^3/R, maximum percentage uncertainty = 2(2%) + 3(3%) + 1(1%) = 13%.",
+    "correctIndex": 3,
+    "explanation": "Percentage uncertainties are multiplied by the powers and added: 2(2%) + 3(3%) + 1(1%) = 14%.",
     "imageUrl": null
   },
   {
@@ -16683,8 +16683,8 @@
       "10.5%",
       "11.5%"
     ],
-    "correctIndex": 2,
-    "explanation": "The maximum percentage uncertainty is 2(1%) + 2% + 3(1.5%) + 3% = 10.5%.",
+    "correctIndex": 3,
+    "explanation": "Percentage uncertainties are multiplied by the powers and added: 2(1%) + 2% + 3(1.5%) + 3% = 11.5%.",
     "imageUrl": null
   },
   {
@@ -20040,11 +20040,11 @@
     "options": [
       "6%",
       "8%",
-      "10%",
+      "11%",
       "12%"
     ],
     "correctIndex": 2,
-    "explanation": "The percentage uncertainty is 2(1%) + 2% + 3(1%) + 1/2(8%) = 10%. Hence the maximum percentage uncertainty is 10%.",
+    "explanation": "Percentage uncertainties are multiplied by the powers and added: 2(1%) + 2% + 3(1%) + (1/2)(8%) = 11%.",
     "imageUrl": null
   },
   {
@@ -22904,11 +22904,11 @@
     "options": [
       "4%",
       "7%",
-      "9%",
+      "8%",
       "12%"
     ],
     "correctIndex": 2,
-    "explanation": "For V=lbh, maximum fractional uncertainty is 0.1/10 + 0.1/5 + 0.1/2 = 0.09. Hence percentage uncertainty is 9%.",
+    "explanation": "The fractional uncertainties add: 0.1/10 + 0.1/5 + 0.1/2 = 0.01 + 0.02 + 0.05 = 0.08, i.e. 8%.",
     "imageUrl": null
   },
   {
@@ -23323,8 +23323,8 @@
       "9 m",
       "10 m"
     ],
-    "correctIndex": 2,
-    "explanation": "Velocity changes sign at t = 2 s. Distance from 0 to 2 s is 8 m, while from 2 to 3 s it travels 1 m backward, so total distance is 9 m.",
+    "correctIndex": 1,
+    "explanation": "x = 3t² − t³. Velocity changes sign at t = 2 s. From 0 to 2 s it moves 4 m forward and from 2 to 3 s it moves 4 m back, so the total distance is 8 m.",
     "imageUrl": null
   },
   {
@@ -23831,12 +23831,12 @@
     "questionText": "A 200-turn coil of area 0.02 m² is placed perpendicular to a magnetic field. The field decreases uniformly from 0.5 T to 0.1 T in 0.2 s. What is the magnitude of the average induced emf?",
     "options": [
       "20 V",
-      "40 V",
+      "8 V",
       "60 V",
       "80 V"
     ],
     "correctIndex": 1,
-    "explanation": "The average emf is E = N A |ΔB|/Δt = 200(0.02)(0.4/0.2) = 40 V.",
+    "explanation": "Average emf = NAΔB/Δt = 200 × 0.02 × (0.4/0.2) = 8 V.",
     "imageUrl": null
   },
   {
@@ -23995,8 +23995,8 @@
       "10%",
       "11%"
     ],
-    "correctIndex": 2,
-    "explanation": "The maximum fractional uncertainty is 2(1%) + 2% + 3% + (1/2)(4%) = 10%.",
+    "correctIndex": 1,
+    "explanation": "The maximum fractional uncertainty is 2(1%) + 2% + 3% + (1/2)(4%) = 9%.",
     "imageUrl": null
   },
   {
@@ -26776,11 +26776,11 @@
     "options": [
       "20 V",
       "30 V",
-      "40 V",
+      "4 V",
       "60 V"
     ],
     "correctIndex": 2,
-    "explanation": "Faraday's law gives E = NA|ΔB|/Δt = 150(0.02)(0.4/0.3) = 40 V.",
+    "explanation": "Average emf = NAΔB/Δt = 150 × 0.02 × (0.4/0.3) = 4 V.",
     "imageUrl": null
   },
   {
@@ -28043,8 +28043,8 @@
       "14%",
       "15%"
     ],
-    "correctIndex": 2,
-    "explanation": "For maximum uncertainty, ΔZ/Z = 3(2%) + 2(1%) + 3% + (1/2)(4%) = 14%.",
+    "correctIndex": 1,
+    "explanation": "Percentage uncertainties are multiplied by the powers and added: 3(2%) + 2(1%) + 3% + (1/2)(4%) = 13%.",
     "imageUrl": null
   },
   {

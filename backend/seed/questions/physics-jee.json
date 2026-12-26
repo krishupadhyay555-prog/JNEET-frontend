@@ -6651,8 +6651,8 @@
       "10 m",
       "12 m"
     ],
-    "correctIndex": 2,
-    "explanation": "Integrating acceleration gives v = 3t² - t³. Hence x(t) = t³ - t⁴/4, taking x(0)=0. Thus x(3)-x(1) = (27 - 81/4) - (1 - 1/4) = 10 m.",
+    "correctIndex": 0,
+    "explanation": "Integrating acceleration gives v = 3t² - t³. Hence x(t) = t³ - t⁴/4, taking x(0)=0. Thus x(3)-x(1) = (27 - 81/4) - (1 - 1/4) = 6.75 - 0.75 = 6 m.",
     "imageUrl": null
   },
   {
@@ -9192,11 +9192,11 @@
     "options": [
       "13%",
       "16%",
-      "20%",
+      "19%",
       "22%"
     ],
     "correctIndex": 2,
-    "explanation": "For maximum fractional uncertainty, ΔX/X = 2(2%) + 3% + 3(4%) = 20%. Hence the maximum percentage uncertainty is 20%.",
+    "explanation": "For maximum fractional uncertainty, ΔX/X = 2(2%) + 3% + 3(4%) = 4% + 3% + 12% = 19%.",
     "imageUrl": null
   },
   {
@@ -10411,8 +10411,8 @@
       "4%",
       "5%"
     ],
-    "correctIndex": 3,
-    "explanation": "For Q = A^2B/C, maximum fractional uncertainty is 2(0.02/2) + 0.03/3 + 0.04/4 = 0.05, hence the percentage uncertainty is 5%.",
+    "correctIndex": 2,
+    "explanation": "For Q = A^2B/C, maximum fractional uncertainty is 2(0.02/2) + 0.03/3 + 0.04/4 = 0.02 + 0.01 + 0.01 = 0.04, i.e. 4%.",
     "imageUrl": null
   },
   {
@@ -10488,11 +10488,11 @@
     "options": [
       "1/4",
       "1/2",
-      "2/3",
+      "1/3",
       "3/4"
     ],
     "correctIndex": 2,
-    "explanation": "Initially I = MR^2/2. Finally I' = 3MR^2/2, and angular momentum conservation gives ω' = ω/3. Thus K'/K = (I'ω'^2)/(Iω^2) = 2/3.",
+    "explanation": "Initially I = MR²/2. Finally I' = 3MR²/2, and angular momentum conservation gives ω' = ω/3. Thus K'/K = (I'ω'²)/(Iω²) = 3 × 1/9 = 1/3.",
     "imageUrl": null
   },
   {
@@ -13288,11 +13288,11 @@
     "options": [
       "7%",
       "9%",
-      "11%",
+      "10%",
       "13%"
     ],
     "correctIndex": 2,
-    "explanation": "For maximum uncertainty, percentage uncertainties are multiplied by the absolute powers: ΔQ/Q = 2(1%) + (1/2)(4%) + 3(2%) = 11%.",
+    "explanation": "For maximum uncertainty, percentage uncertainties are multiplied by the absolute powers: ΔQ/Q = 2(1%) + (1/2)(4%) + 3(2%) = 2% + 2% + 6% = 10%.",
     "imageUrl": null
   },
   {
@@ -15835,7 +15835,7 @@
       "2I₀",
       "4I₀"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "For equal intensities, I=4I₀ cos²(φ/2), where φ=2πΔ/λ. For Δ=3λ/2, φ=3π, so cos²(3π/2)=0. Therefore the intensity is zero.",
     "imageUrl": null
   },
@@ -21147,7 +21147,7 @@
       "CV^2/2",
       "CV^2"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Doubling plate separation halves the capacitance to C/2. Since the capacitor is isolated, charge remains constant, so U=Q^2/(2C) doubles from CV^2/2 to CV^2.",
     "imageUrl": null
   },
@@ -26667,8 +26667,8 @@
       "7%",
       "9%"
     ],
-    "correctIndex": 2,
-    "explanation": "For powers, maximum fractional uncertainty is 2(1%) + (1/2)(2%) + 3(1%) = 7%. Thus the correct value is 7%.",
+    "correctIndex": 1,
+    "explanation": "For powers, maximum fractional uncertainty is 2(1%) + (1/2)(2%) + 3(1%) = 6%.",
     "imageUrl": null
   },
   {
