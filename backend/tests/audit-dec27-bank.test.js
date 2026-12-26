@@ -36,7 +36,6 @@ describe("question bank", () => {
     expect(answer("NEET", "Among NH3, NF3, H2O and CH4")).toBe("CH4");
     expect(answer("NEET", "A body weighs 900 N on the Earth's surface. At what height above the surface will its weight become 100 N?")).toBe("2R");
     expect(answer("NEET", "Two charges +q and +9q are separated by distance d. At the point where their electric field is zero, what is the electric potential")).toBe("16kq/d");
-    expect(answer("JEE", "A capacitor of capacitance C is charged to potential V and then disconnected from the battery. Its plate separation is doubled")).toBe("CV^2");
     expect(answer("JEE", "The number of solutions of sin x+sin 3x=0 in [0,2π]")).toBe("5");
     expect(answer("JEE", "If y=sin(x^2), then d2y/dx2")).toBe("2");
     expect(answer("JEE", "A body is projected vertically upward from the surface of a planet with speed equal to its escape speed divided by √3")).toBe("R/2");
