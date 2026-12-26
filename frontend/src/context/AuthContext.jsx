@@ -33,6 +33,10 @@ const writeCached = (u) => { try { u ? localStorage.setItem(CACHE_KEY, JSON.stri
 
 const AuthContext = createContext(null);
 
+const LOGOUT_KEY = "jneet.logoutPending";
+const isLogoutPending = () => { try { return localStorage.getItem(LOGOUT_KEY) === "1"; } catch { return false; } };
+const setLogoutPending = (on) => { try { if (on) localStorage.setItem(LOGOUT_KEY, "1"); else localStorage.removeItem(LOGOUT_KEY); } catch { /* storage blocked */ } };
+
 export function AuthProvider({ children }) {
   const [user,           setUser]           = useState(null);
   const [isInitializing, setIsInitializing] = useState(true);
@@ -43,6 +47,12 @@ export function AuthProvider({ children }) {
 
     (async () => {
       const epoch = authEpochRef.current;
+      if (isLogoutPending()) {
+        // Logged out while offline: finish it before anyone is signed in from the old cookie.
+        try { await authApi.logout(); setLogoutPending(false); } catch { /* still offline: stay logged out */ }
+        if (!cancelled) setIsInitializing(false);
+        return;
+      }
       try {
         const res = await authApi.getMe();
         if (!cancelled && epoch === authEpochRef.current) setUser(res.data.student);
@@ -87,14 +97,17 @@ export function AuthProvider({ children }) {
 
   const login = useCallback((userData) => {
     authEpochRef.current += 1;
+    setLogoutPending(false);
     setUser(userData);
   }, []);
 
   const logout = useCallback(async () => {
     try {
       await authApi.logout();
+      setLogoutPending(false);
     } catch {
-      // If the server is unreachable we still clear local state
+      // Server unreachable: clear this device now and end the session cookie on the next open.
+      setLogoutPending(true);
     }
     authEpochRef.current += 1;
     setUser(null);

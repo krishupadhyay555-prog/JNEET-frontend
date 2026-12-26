@@ -12,6 +12,7 @@
 //  save/delete flow — UNCHANGED from v3.
 // ============================================================
 
+import { relativeDay } from "../utils/istDay.js";
 import { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { BookmarksPanel } from "../components/notes/BookmarksPanel.jsx";
@@ -23,20 +24,6 @@ import {
   ArrowLeft, Search, Plus, X, Trash2, Edit3, Loader2, StickyNote,
 } from "lucide-react";
 
-function formatRelative(dateStr) {
-  const date = new Date(dateStr);
-  const now = new Date();
-  const diffDays = Math.floor((now - date) / (1000 * 60 * 60 * 24));
-
-  if (diffDays <= 0) return "Today";
-  if (diffDays === 1) return "Yesterday";
-  if (diffDays < 7) return `${diffDays} days ago`;
-  if (diffDays < 30) {
-    const weeks = Math.floor(diffDays / 7);
-    return weeks === 1 ? "1 week ago" : `${weeks} weeks ago`;
-  }
-  return date.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
-}
 
 const LONG_PRESS_MS = 500;
 const MOVE_CANCEL_PX = 10;
@@ -121,7 +108,7 @@ function NoteCard({ note, index, onOpen, onRequestMenu }) {
             {note.tag}
           </span>
         )}
-        <span className="text-[11px] text-gray-600">{formatRelative(note.updatedAt)}</span>
+        <span className="text-[11px] text-gray-600">{relativeDay(note.updatedAt)}</span>
       </div>
     </div>
   );
@@ -217,7 +204,14 @@ export default function Notes() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchQuery]);
 
+  // Only the note opened last may fill the editor (a slow reply for A must not land in B).
+  const openReq = useRef(0);
+  const viewRef = useRef(view);
+  useEffect(() => { viewRef.current = view; }, [view]);
+
   const openNew = () => {
+    openReq.current += 1;
+    setEditLoading(false);
     setActiveNoteId(null);
     setEditContent("");
     setEditTag("");
@@ -225,22 +219,27 @@ export default function Notes() {
   };
 
   const openNote = async (id) => {
+    const req = ++openReq.current;
     setActiveNoteId(id);
     setView("editor");
     setEditLoading(true);
     try {
       const res = await notesApi.get(id);
+      if (req !== openReq.current) return;
       setEditContent(res.data.note.content);
       setEditTag(res.data.note.tag || "");
     } catch (err) {
+      if (req !== openReq.current) return;
       toast.error(err?.isNetworkError ? "This note isn't saved on this device yet. Open it once while online." : "Couldn't open this note.");
       setView("list");
     } finally {
-      setEditLoading(false);
+      if (req === openReq.current) setEditLoading(false);
     }
   };
 
   const closeEditor = () => {
+    openReq.current += 1;
+    viewRef.current = "list";
     setView("list");
     setActiveNoteId(null);
   };
@@ -264,7 +263,11 @@ export default function Notes() {
       loadNotes(searchQuery);
     } catch (err) {
       setNotes(before);
-      toast.error(err?.response?.data?.error || "Couldn't save this note. Try again.");
+      // Never lose what was typed: put it back in the editor (or offer it, if another note is open now).
+      const reopen = () => { openReq.current += 1; setEditLoading(false); setActiveNoteId(id); setEditContent(draft.content); setEditTag(draft.tag); setView("editor"); };
+      const msg = err?.response?.data?.error || "Couldn't save this note. Try again.";
+      if (viewRef.current === "list") { reopen(); toast.error(msg); }
+      else toast.error((t) => <span>{msg} <button type="button" className="font-semibold underline min-h-[40px]" onClick={() => { toast.dismiss(t.id); reopen(); }}>Open it again</button></span>, { duration: 20000 });
     } finally {
       setSaving(false);
     }

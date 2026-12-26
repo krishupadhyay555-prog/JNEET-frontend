@@ -108,6 +108,11 @@ export default {
           "100%": { backgroundPosition: "-200% 0" },
         },
       },
+      // Muted text. index.css defines these greys per theme (lifted in dark, darker in
+      // light) but nothing read them, so dark mode showed near-invisible stock greys.
+      textColor: {
+        gray: Object.fromEntries([50, 100, 200, 300, 400, 500, 600, 700, 800, 900].map((n) => [n, `rgb(var(--gray-${n}) / <alpha-value>)`])),
+      },
       boxShadow: {
         // 🔄 Now reads the accent glow variable too, instead of a
         // hardcoded terracotta rgba — glows correctly tint green/

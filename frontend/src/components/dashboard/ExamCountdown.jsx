@@ -104,7 +104,7 @@ export function ExamCountdown({ targetExam, examMode = "NEET", onChangeTarget })
 
   const hasPassed = examInfo.target.getTime() <= Date.now();
 
-  const dateStr = examInfo.target.toLocaleDateString("en-IN", {
+  const dateStr = examInfo.target.toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata",
     year: "numeric",
     month: "long",
     day: "numeric",

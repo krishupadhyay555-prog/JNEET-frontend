@@ -17,3 +17,9 @@ export function questionState(qid, { answered, visited, marked }) {
   if (a) return "answered";
   return visited.has(qid) ? "notAnswered" : "notVisited";
 }
+
+/** A typed answer the server can read. A lone "-" or "1-2" is not an answer (and must not cost −1). */
+export const isTypedNumber = (v) => /^-?(\d+\.?\d*|\.\d+)$/.test(String(v ?? "").trim());
+
+/** ms to add to this device's clock to get the server's (phones can be minutes off). */
+export const clockOffset = (serverNow) => { const t = new Date(serverNow ?? NaN).getTime(); return Number.isFinite(t) ? t - Date.now() : 0; };

@@ -8,13 +8,14 @@
 //  only, single clear purpose.
 // ============================================================
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useGoBack } from "../hooks/useGoBack.js";
 import { ArrowLeft, GraduationCap, Trophy, ChevronRight } from "lucide-react";
 import { useAuth } from "../context/AuthContext.jsx";
 import { testApi } from "../api/testApi.js";
 import toast from "react-hot-toast";
+import { findOpenMock } from "../utils/openMock.js";
 
 const FULL_TEST_LABEL = {
   NEET: "180 questions · 720 marks · +4/−1 marking · 60 real NEET PYQs inside",
@@ -27,6 +28,12 @@ export default function Tests() {
   const goBack = useGoBack();
 
   const [startingFull, setStartingFull] = useState(false);
+  const [open, setOpen] = useState(null);      // unfinished full mock on this device
+  useEffect(() => {
+    let off = false;
+    findOpenMock(examMode).then((m) => { if (!off) setOpen(m); });
+    return () => { off = true; };
+  }, [examMode]);
 
   const handleStartFull = async () => {
     setStartingFull(true);
@@ -65,6 +72,19 @@ export default function Tests() {
           </div>
           <ChevronRight size={16} className="text-gray-600 shrink-0" />
         </button>
+
+        {open && (
+          <button onClick={() => navigate(`/test/attempt/${open.id}`)}
+            className="w-full rounded-2xl p-5 flex items-center gap-3 text-left border border-emerald-600/40 bg-emerald-600/10 hover:border-emerald-600/70 transition">
+            <div className="min-w-0 flex-1">
+              <p className="text-sm font-semibold text-fg-primary">Resume your mock</p>
+              <p className="text-[11px] text-gray-600 mt-0.5">
+                {open.minutesLeft > 0 ? `${open.minutesLeft} min left — the timer is still running. Your answers are saved.` : "Time is over — open it to submit your saved answers."}
+              </p>
+            </div>
+            <ChevronRight size={16} className="text-gray-600 shrink-0" />
+          </button>
+        )}
 
         <div className="glass-panel rounded-2xl p-5">
           <div className="flex items-start gap-3 mb-3">

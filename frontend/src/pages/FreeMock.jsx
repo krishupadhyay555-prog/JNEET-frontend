@@ -19,6 +19,8 @@ import { EXAMS, friendly, fmtTime } from "../components/freemock/shared.js";
 import { PageLoader } from "../components/ui/PageLoader.jsx";
 import { ShareScoreButton } from "../components/share/ShareScoreButton.jsx";
 
+import { clockOffset } from "../components/tests/cbtState.js";
+
 // The CBT screen (with the maths renderer) is a separate chunk, fetched
 // while the student is still choosing the exam — fast on Slow 3G.
 const loadRunner = () => import("../components/freemock/FreeMockRunner.jsx");
@@ -36,8 +38,13 @@ export default function FreeMock() {
     if (!active) return;
     freeMockApi.get(active).then(({ data }) => {
       if (data.submitted) { setResult({ exam: data.exam, attemptId: data.attemptId, ...data.result }); setPhase("result"); store.del(FM_ACTIVE); }
-      else { setPaper(data); setPhase("test"); }
-    }).catch(() => { store.del(FM_ACTIVE); setPhase("intro"); });
+      else { setPaper({ ...data, offsetMs: clockOffset(data.serverNow) }); setPhase("test"); }
+    }).catch((err) => {
+      // Forget the sitting only when it is really gone, not on a weak network.
+      if ([404, 410].includes(err?.response?.status)) store.del(FM_ACTIVE);
+      else toast.error("Couldn't reopen your test. Check your internet and reload this page — your answers are saved.", { duration: 8000 });
+      setPhase("intro");
+    });
   }, []);
 
   useEffect(() => { document.title = "Free JEE Main & NEET Quick Mock — JNEET+ AI"; }, []);
@@ -50,7 +57,7 @@ export default function FreeMock() {
     <PublicShell>
       {phase === "result"
         ? <Result r={result} onRetake={() => { setResult(null); setPhase("intro"); }} />
-        : <Intro source={source} onStart={(p) => { setPaper(p); store.set(FM_ACTIVE, p.attemptId); setPhase("test"); }} />}
+        : <Intro source={source} onStart={(p) => { setPaper({ ...p, offsetMs: clockOffset(p.serverNow) }); store.set(FM_ACTIVE, p.attemptId); setPhase("test"); }} />}
     </PublicShell>
   );
 }

@@ -45,7 +45,7 @@ const FAQ = [
 function HeroCard() {
   return (
     <div className="relative" aria-hidden="true">
-      <div className="absolute -inset-6 bg-gradient-to-br from-[#0D9488]/15 via-transparent to-[#4F46E5]/10 blur-2xl rounded-[40px]" />
+      <div className="absolute -inset-x-5 -inset-y-6 bg-gradient-to-br from-[#0D9488]/15 via-transparent to-[#4F46E5]/10 blur-2xl rounded-[40px]" />
       <div className="relative bg-white rounded-3xl border border-[#E7E4DD] shadow-[0_30px_60px_-30px_rgba(23,22,28,0.35)] p-5 sm:p-6">
         <div className="flex items-center justify-between text-[12px]">
           <span className="font-semibold text-[#0D9488] uppercase tracking-wider">Physics · Rotational Motion</span>

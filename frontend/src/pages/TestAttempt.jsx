@@ -20,7 +20,7 @@ import { testApi } from "../api/testApi.js";
 import { MCQCard } from "../components/tests/MCQCard.jsx";
 import { CbtQuestion } from "../components/tests/CbtQuestion.jsx";
 import { CbtPalette, CbtLegend } from "../components/tests/CbtPalette.jsx";
-import { questionState } from "../components/tests/cbtState.js";
+import { questionState, isTypedNumber, clockOffset } from "../components/tests/cbtState.js";
 import { TestTimer } from "../components/tests/TestTimer.jsx";
 import { Spinner } from "../components/ui/Spinner.jsx";
 import { ConfirmDialog } from "../components/ui/ConfirmDialog.jsx";
@@ -47,6 +47,8 @@ export default function TestAttempt() {
   const timesRef = useRef({});
   const onQRef = useRef({ qid: null, since: 0 });
   const submittedRef = useRef(false);
+  const timeUpRef = useRef(false);                      // time ran out but the submit has not gone through yet
+  const [offsetMs, setOffsetMs] = useState(0);          // server clock − this device's clock
 
   // Progress lives on this device too: a refresh, a crash or the phone killing
   // the tab in the middle of a 3-hour paper must not lose the answers.
@@ -67,6 +69,7 @@ export default function TestAttempt() {
           return;
         }
 
+        setOffsetMs(clockOffset(res.data.serverNow));
         setAttempt(a);
 
         const initialAnswers = {};
@@ -127,7 +130,7 @@ export default function TestAttempt() {
     if (!attempt || submittedRef.current) return;
     try {
       flushTime();
-      localStorage.setItem(storeKey, JSON.stringify({ answers, index: currentIndex, marked: [...marked], visited: [...visited], times: timesRef.current }));
+      localStorage.setItem(storeKey, JSON.stringify({ answers, index: currentIndex, marked: [...marked], visited: [...visited], times: timesRef.current, at: Date.now() }));
     } catch { /* ignore */ }
   }, [answers, currentIndex, marked, visited, attempt, storeKey, flushTime]);
 
@@ -140,18 +143,23 @@ export default function TestAttempt() {
   }, [attempt]);
 
   const answerPayload = useCallback(() => attempt.questions.map((q) => (q.type === "numeric"
-    ? { questionId: q.questionId, selectedIndex: null, textAnswer: hasValue(answers[q.questionId]) ? String(answers[q.questionId]) : null }
+    ? { questionId: q.questionId, selectedIndex: null, textAnswer: isTypedNumber(answers[q.questionId]) ? String(answers[q.questionId]).trim() : null }
     : { questionId: q.questionId, selectedIndex: answers[q.questionId] ?? null })), [attempt, answers]);
 
   // All-India: the server keeps a copy (every few seconds + when the tab is
   // hidden). After the deadline only this copy counts, so a late submit
   // still scores what you answered in time.
   const saveTimerRef = useRef(null);
+  const saveNowRef = useRef(null);
   const saveNow = useCallback(() => {
     clearTimeout(saveTimerRef.current);
     if (!attempt?.allIndiaMockId || submittedRef.current) return;
-    testApi.save(attemptId, { answers: answerPayload() }).catch(() => { /* retried on the next change */ });
+    testApi.save(attemptId, { answers: answerPayload() }).catch((err) => {
+      // Weak network: keep trying, only what reaches the server in time counts.
+      if (err?.isNetworkError || err?.response?.status >= 500) saveTimerRef.current = setTimeout(() => saveNowRef.current?.(), 10_000);
+    });
   }, [attempt, attemptId, answerPayload]);
+  useEffect(() => { saveNowRef.current = saveNow; }, [saveNow]);
   useEffect(() => {
     if (!attempt?.allIndiaMockId) return undefined;
     clearTimeout(saveTimerRef.current);
@@ -169,6 +177,7 @@ export default function TestAttempt() {
   const handleSubmit = useCallback(async ({ timeUp = false } = {}) => {
     if (!attempt || inFlightRef.current || submittedRef.current) return;
     inFlightRef.current = true;
+    if (timeUp) timeUpRef.current = true;
     setSubmitting(true);
     try {
       flushTime();
@@ -182,13 +191,15 @@ export default function TestAttempt() {
       if (timeUp) toast("Time is up — your test was submitted.", { icon: "⏰", duration: 5000 });
       navigate(`/test/result/${attemptId}`, { replace: true });
     } catch (err) {
-      if (err.response?.status === 409) {           // already submitted (other tab / auto-submit)
+      if (err.response?.status === 409 && err.response.data?.code !== "SUBMITTING") {           // already submitted (other tab / auto-submit)
         submittedRef.current = true;
         try { localStorage.removeItem(storeKey); } catch { /* ignore */ }
         navigate(`/test/result/${attemptId}`, { replace: true });
       } else {
         toast.error(err.isNetworkError
-          ? "No connection — your answers are saved on this device. Reconnect and tap Submit again."
+          ? (attempt.allIndiaMockId
+            ? "No connection — reconnect as soon as you can. Only answers that reach us before the time is over count."
+            : "No connection — your answers are saved on this device. We'll submit when you're back online.")
           : (err.response?.data?.error || "Could not submit test"));
       }
     } finally {
@@ -196,6 +207,13 @@ export default function TestAttempt() {
       setSubmitting(false);
     }
   }, [attempt, attemptId, navigate, storeKey, flushTime, answerPayload]);
+
+  // Back online: send what is waiting (the autosave, or the submit that failed at time-up).
+  useEffect(() => {
+    const onOnline = () => { if (timeUpRef.current) handleSubmit({ timeUp: true }); else saveNow(); };
+    window.addEventListener("online", onOnline);
+    return () => window.removeEventListener("online", onOnline);
+  }, [handleSubmit, saveNow]);
 
   // sections in paper order: [{ subject, start, items: [{ q, index }] }]
   const sections = useMemo(() => {
@@ -221,14 +239,15 @@ export default function TestAttempt() {
   const questions = attempt.questions;
   const currentQuestion = questions[currentIndex];
   const isLast = currentIndex === questions.length - 1;
-  const answered = (qid) => hasValue(answers[qid]);
+  const typedIds = new Set(questions.filter((q) => q.type === "numeric").map((q) => q.questionId));
+  const answered = (qid) => (typedIds.has(qid) ? isTypedNumber(answers[qid]) : hasValue(answers[qid]));
   const stateOf = (qid) => questionState(qid, { answered, visited, marked });
   const counts = questions.reduce((c, q) => { const s = stateOf(q.questionId); c[s] = (c[s] ?? 0) + 1; return c; }, {});
   const answeredCount = questions.filter((q) => answered(q.questionId)).length;
   const section = sections.find((s) => currentIndex >= s.start && currentIndex < s.start + s.items.length) ?? sections[0];
 
   const setAnswer = (qid, value) => setAnswers((prev) => ({ ...prev, [qid]: value }));
-  const clearAnswer = (qid) => setAnswers((prev) => { const n = { ...prev }; delete n[qid]; return n; });
+  const clearAnswer = (qid) => setAnswers((prev) => ({ ...prev, [qid]: null }));   // null, not deleted: a reload must not bring back the server's older copy
   const go = (i) => setCurrentIndex(Math.max(0, Math.min(questions.length - 1, i)));
   const next = () => { if (!isLast) go(currentIndex + 1); };
   const toggleMark = (qid, on) => setMarked((m) => { const n = new Set(m); on ? n.add(qid) : n.delete(qid); return n; });
@@ -272,7 +291,7 @@ export default function TestAttempt() {
           </div>
         </div>
         <div className="flex items-center gap-2">
-          <TestTimer startedAt={attempt.startedAt} durationMinutes={attempt.durationMinutes} onExpire={() => handleSubmit({ timeUp: true })} />
+          <TestTimer startedAt={attempt.startedAt} durationMinutes={attempt.durationMinutes} offsetMs={offsetMs} onExpire={() => handleSubmit({ timeUp: true })} />
           <button
             onClick={() => setConfirm("submit")}
             disabled={submitting}

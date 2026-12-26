@@ -315,7 +315,7 @@ export default function Register() {
         <fieldset>
           <legend className="text-xs text-[#6B6572] block mb-1.5 font-medium">Which exam are you preparing for?</legend>
           <div className="grid grid-cols-2 gap-3">
-            {[{ value: "NEET", label: "🩺 NEET UG" }, { value: "JEE", label: "⚙️ JEE Mains" }].map(({ value, label }) => (
+            {[{ value: "NEET", label: "🩺 NEET UG" }, { value: "JEE", label: "⚙️ JEE Main" }].map(({ value, label }) => (
               <button key={value} type="button" aria-pressed={form.examMode === value}
                 onClick={() => setForm((p) => ({ ...p, examMode: value }))}
                 className={[

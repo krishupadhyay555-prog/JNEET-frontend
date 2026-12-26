@@ -486,3 +486,11 @@ html.light {
   [aria-label="Open sidebar"], [aria-label="Send message"], [title^="Switch to"], [aria-label^="Revise "])::after {
   content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%);
 }
+/* Phones and tablets: every button gets a touch area at least 40 px high.
+   Invisible, so nothing moves. Absolutely placed buttons keep their place. */
+@media (max-width: 1023px) {
+  button:not([class*="absolute"]):not([class*="fixed"]):not([class*="sticky"]) { position: relative; }
+  button:not([class*="absolute"]):not([class*="fixed"]):not([class*="sticky"])::after {
+    content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 40px); height: max(100%, 40px); transform: translate(-50%, -50%);
+  }
+}

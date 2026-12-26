@@ -19,11 +19,11 @@ function fmt(totalSeconds) {
   return h > 0 ? `${h}:${pad(m)}:${pad(s)}` : `${pad(m)}:${pad(s)}`;
 }
 
-export function TestTimer({ startedAt, durationMinutes = null, onExpire }) {
+export function TestTimer({ startedAt, durationMinutes = null, offsetMs = 0, onExpire }) {
   const start = new Date(startedAt).getTime();
   const total = durationMinutes ? durationMinutes * 60 : null;
   const compute = () => {
-    const elapsed = Math.max(0, Math.floor((Date.now() - start) / 1000));
+    const elapsed = Math.max(0, Math.floor((Date.now() + offsetMs - start) / 1000));
     return total ? total - elapsed : elapsed;
   };
   const [value, setValue] = useState(compute);
@@ -34,7 +34,7 @@ export function TestTimer({ startedAt, durationMinutes = null, onExpire }) {
   useEffect(() => {
     const tick = () => {
       const v = (() => {
-        const elapsed = Math.max(0, Math.floor((Date.now() - start) / 1000));
+        const elapsed = Math.max(0, Math.floor((Date.now() + offsetMs - start) / 1000));
         return total ? total - elapsed : elapsed;
       })();
       setValue(v);
@@ -46,7 +46,7 @@ export function TestTimer({ startedAt, durationMinutes = null, onExpire }) {
     tick();
     const id = setInterval(tick, 1000);
     return () => clearInterval(id);
-  }, [start, total]);
+  }, [start, total, offsetMs]);
 
   const shown = total ? Math.max(0, value) : value;
   const low = total && shown <= 600;      // last 10 minutes
