@@ -51,7 +51,7 @@ describe("Revision answer lock", () => {
 
 describe("Download my data", () => {
   it("has no answer key for a test still being taken", async () => {
-    const { c, id } = await revision();
+    const { id } = await revision();
     const uid = (await TestAttempt.findById(id).lean()).userId;
     const boss = await signedInClient({ email: "boss@example.com" });
     const r = await boss.c.get(`/api/admin/users/${uid}/export`);

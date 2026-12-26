@@ -114,15 +114,7 @@ export function pickSpread(items, n, seen, key) {
 
 // PYQ options keep NTA's order: the saved solutions (Explain with AI) say
 // "option (3)" against the original paper, so shuffling would contradict them.
-function shuffledPyq(p) {
-  const snap = pyqSnapshot(p);
-  if (snap) return snap;
-  const canShuffle = snap.type === "mcq" && !snap.optionsInImage && !(snap.optionImages ?? []).some(Boolean)
-    && Array.isArray(snap.options) && snap.options.length === 4 && snap.options.every((o) => String(o ?? "").trim());
-  if (!canShuffle) return snap;
-  const order = shuffle([0, 1, 2, 3]);
-  return { ...snap, options: order.map((i) => snap.options[i]), correctIndex: order.indexOf(snap.correctIndex) };
-}
+const shuffledPyq = pyqSnapshot;
 
 function bankSnap(q) {
   const order = shuffle(q.options.map((_, i) => i));
@@ -186,7 +178,7 @@ export function scoreQuick(questions, answers, { exam, startedAt, submittedAt, d
 
   const scored = questions.map((q, i) => {
     const a = byI.get(i) ?? {};
-    let state; let selectedIndex = null; let textAnswer = null;
+    let state; let selectedIndex; let textAnswer = null;
     if (q.type === "numeric") {
       textAnswer = typeof a.textAnswer === "string" ? a.textAnswer.trim().slice(0, 20) : "";
       state = !textAnswer ? "skipped" : (q.answers ?? []).some((v) => sameNumber(textAnswer, v)) ? "correct" : "wrong";

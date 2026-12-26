@@ -77,10 +77,6 @@ function payOrder(orderId, { amount, email = "payer@example.com" } = {}) {
   return { orderId, paymentId: id, signature: hmac("fake_key_secret_for_tests", `${orderId}|${id}`) };
 }
 
-function webhookBody(event, paymentId) {
-  const p = rz.payments.get(paymentId);
-  return JSON.stringify({ event, payload: { payment: { entity: p } } });
-}
 const sendWebhook = (c, raw, secret = "fake_webhook_secret_for_tests") =>
   c.post("/api/payments/webhook").set("Content-Type", "application/json")
     .set("X-Razorpay-Signature", hmac(secret, raw)).send(raw);

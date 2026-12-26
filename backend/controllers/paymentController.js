@@ -16,7 +16,6 @@
 // ============================================================
 
 import User from "../models/User.js";
-import { publicCatalog } from "../config/plans.js";
 import { canPayDirectly } from "../utils/plan.js";
 import {
   catalogWithSeats,

@@ -135,6 +135,8 @@ testAttemptSchema.index({ userId: 1, status: 1, "questions.subject": 1 });
 // "recent mocks" (PYQ avoid list): { userId, examMode, mode } sorted by startedAt.
 testAttemptSchema.index({ userId: 1, examMode: 1, status: 1, submittedAt: -1 });
 testAttemptSchema.index({ userId: 1, examMode: 1, mode: 1, startedAt: -1 });
+// "Did anything change since the last chat?" on every AI message (services/studyProfile.js).
+testAttemptSchema.index({ userId: 1, examMode: 1, updatedAt: -1 });
 
 // All-India Mock: one sitting per student per mock; the rank list reads all sittings of a mock.
 testAttemptSchema.index({ allIndiaMockId: 1, userId: 1 }, { unique: true, partialFilterExpression: { allIndiaMockId: { $exists: true } } });

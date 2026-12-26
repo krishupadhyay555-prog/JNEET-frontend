@@ -21,7 +21,7 @@ import User from "../models/User.js";
 import { env } from "../config/env.js";
 import Question from "../models/Question.js";
 import { buildFullPaper, bankSnapshot, sampleUnique } from "../controllers/testController.js";
-import { samplePyq, pyqSnapshot } from "./pyqPool.js";
+import { pyqPools, samplePyq, pyqSnapshot } from "./pyqPool.js";
 import { verifyPaper } from "./allIndiaVerify.js";
 
 const IST_MS = 330 * 60 * 1000;            // India has no daylight saving
@@ -94,8 +94,25 @@ export function statusOf(mock, now = new Date()) {
 
 // PYQ refs already used by earlier All-India papers of this exam.
 export async function usedPyqRefs(examMode, exceptWeekKey = null) {
-  const earlier = await AllIndiaMock.find({ examMode, ...(exceptWeekKey ? { weekKey: { $ne: exceptWeekKey } } : {}) }).select("pyqRefs").lean();
-  return new Set(earlier.flatMap((m) => m.pyqRefs ?? []));
+  const earlier = await AllIndiaMock.find({ examMode, ...(exceptWeekKey ? { weekKey: { $ne: exceptWeekKey } } : {}) })
+    .select("pyqRefs").sort({ weekKey: -1 }).lean();
+  return keepUsable(examMode, earlier.map((m) => m.pyqRefs ?? []));
+}
+
+// The NEET pool holds only about 7 papers of fresh PYQs. Newest papers are blocked
+// first; a paper old enough that blocking it would leave too few PYQs for the next
+// one may be reused, so there is always a mock on Sunday.
+const SPARE = 1.4;   // 40% more than needed, for swaps during the checks
+export function keepUsable(examMode, papersNewestFirst, pools = pyqPools()[examMode] ?? {}) {
+  const used = new Set();
+  for (const refs of papersNewestFirst) {
+    const next = new Set([...used, ...refs]);
+    const enough = Object.entries(ALL_INDIA_MIX[examMode]).every(([subject, need]) => ["mcq", "numeric"].every((t) =>
+      (pools[subject]?.[t] ?? []).filter((p) => !next.has(p.ref)).length >= Math.min((need[t] ?? 0) * SPARE, pools[subject]?.[t]?.length ?? 0)));
+    if (!enough) break;
+    for (const r of refs) used.add(r);
+  }
+  return used;
 }
 
 // One replacement for a failed question: same source, subject and type.
@@ -159,10 +176,58 @@ export function mockDoc(examMode, weekKey, paper, { practiceOnly = false } = {})
 // the unique (examMode, weekKey) index keeps one, the loser re-reads it.
 // (The founder normally pre-builds it with scripts/buildAllIndiaPaper.js,
 // which also re-computes bank numericals in code.)
+const making = new Map();      // examMode|week → promise: one build at a time
+const failedAt = new Map();    // examMode|week → when a build failed (not retried on every page view)
+const RETRY_MS = 10 * 60_000;
 export async function getOrCreateMock(examMode, weekKey) {
   const found = await AllIndiaMock.findOne({ examMode, weekKey });
   if (found) return found;
+  const k = `${examMode}|${weekKey}`;
+  if (process.env.NODE_ENV !== "test" && Date.now() - (failedAt.get(k) ?? 0) < RETRY_MS) return null;
+  if (!making.has(k)) {
+    making.set(k, createMock(examMode, weekKey)
+      .then((m) => { if (m) failedAt.delete(k); else failedAt.set(k, Date.now()); return m; })
+      .finally(() => making.delete(k)));
+  }
+  return making.get(k);
+}
 
+/** Everything the All-India page shows about mocks, without loading 75–180 questions of each. */
+const LIGHT_MS = process.env.NODE_ENV === "test" ? 0 : 60_000;
+const lightCache = new Map();   // key → { at, rows }; the papers never change, only new ones appear
+export async function lightMocks(match, { sort = { weekKey: -1 }, limit = 20, key = null } = {}) {
+  const hit = key && lightCache.get(key);
+  if (hit && Date.now() - hit.at < LIGHT_MS) return hit.rows;
+  const rows = await AllIndiaMock.aggregate([
+    { $match: match }, { $sort: sort }, { $limit: limit },
+    { $project: { examMode: 1, weekKey: 1, title: 1, opensAt: 1, lastStartAt: 1, closesAt: 1, durationMinutes: 1, maxMarks: 1, practiceOnly: 1,
+      totalQuestions: { $size: "$questions" }, pyqCount: { $size: { $filter: { input: "$questions", as: "q", cond: { $eq: ["$$q.source", "pyq"] } } } } } },
+  ]);
+  if (key && LIGHT_MS && rows.length) {
+    if (lightCache.size > 50) lightCache.clear();
+    lightCache.set(key, { at: Date.now(), rows });
+  }
+  return rows;
+}
+
+const countCache = new Map();   // mockId → { at, n }
+const COUNT_MS = process.env.NODE_ENV === "test" ? 0 : 30_000;
+/** This student's sittings + how many finished, for many mocks with at most 2 queries. */
+export async function sittingsFor(mocks, userId) {
+  const ids = mocks.filter(Boolean).map((m) => m._id);
+  const stale = ids.filter((id) => !(Date.now() - (countCache.get(String(id))?.at ?? 0) < COUNT_MS));
+  const [mine, counts] = await Promise.all([
+    TestAttempt.find({ allIndiaMockId: { $in: ids }, userId }).select("allIndiaMockId status marksObtained").lean(),
+    stale.length ? TestAttempt.aggregate([{ $match: { allIndiaMockId: { $in: stale }, status: "submitted" } }, { $group: { _id: "$allIndiaMockId", n: { $sum: 1 } } }]) : [],
+  ]);
+  const n = new Map(counts.map((c) => [String(c._id), c.n]));
+  if (countCache.size > 200) countCache.clear();
+  const fresh = new Map(ids.map((id) => [String(id), n.get(String(id)) ?? countCache.get(String(id))?.n ?? 0]));
+  for (const id of stale) countCache.set(String(id), { at: Date.now(), n: n.get(String(id)) ?? 0 });
+  return { mine: new Map(mine.map((a) => [String(a.allIndiaMockId), a])), participants: fresh };
+}
+
+async function createMock(examMode, weekKey) {
   const paper = await buildVerifiedPaper(examMode, { usedRefs: await usedPyqRefs(examMode) });
   if (paper.error) {
     console.error(`[all-india] ${examMode} ${weekKey}: ${paper.error}`);
@@ -252,11 +317,11 @@ export async function leaderboard(mock, userId, now = new Date()) {
   };
 }
 
-export async function summary(mock, userId, now = new Date()) {
+export async function summary(mock, userId, now = new Date(), sittings = null) {
   if (!mock) return null;
-  const mine = await TestAttempt.findOne({ allIndiaMockId: mock._id, userId })
-    .select("status marksObtained").lean();
-  const participants = await TestAttempt.countDocuments({ allIndiaMockId: mock._id, status: "submitted" });
+  const s = sittings ?? await sittingsFor([mock], userId);
+  const mine = s.mine.get(String(mock._id));
+  const participants = s.participants.get(String(mock._id)) ?? 0;
   return {
     id: mock._id,
     title: mock.title,
@@ -267,8 +332,8 @@ export async function summary(mock, userId, now = new Date()) {
     closesAt: mock.closesAt,
     durationMinutes: mock.durationMinutes,
     maxMarks: mock.maxMarks,
-    totalQuestions: mock.questions.length,
-    pyqCount: mock.questions.filter((q) => q.source === "pyq").length,
+    totalQuestions: mock.totalQuestions ?? mock.questions.length,
+    pyqCount: mock.pyqCount ?? mock.questions.filter((q) => q.source === "pyq").length,
     status: mock.practiceOnly ? "practice" : statusOf(mock, now),
     practiceOnly: Boolean(mock.practiceOnly),
     participants,

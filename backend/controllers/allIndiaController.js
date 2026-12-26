@@ -10,21 +10,28 @@ import mongoose from "mongoose";
 import AllIndiaMock from "../models/AllIndiaMock.js";
 import TestAttempt from "../models/TestAttempt.js";
 import { publicQuestion } from "./testController.js";
-import { currentWeekKey, previousWeekKey, getOrCreateMock, statusOf, summary, leaderboard, isPracticePaper, practiceFilter } from "../services/allIndiaMock.js";
+import { currentWeekKey, previousWeekKey, getOrCreateMock, lightMocks, sittingsFor, statusOf, summary, leaderboard, isPracticePaper, practiceFilter } from "../services/allIndiaMock.js";
 
 export const getAllIndia = async (req, res, next) => {
   try {
     const examMode = req.user.examMode;
     const weekKey = currentWeekKey();
-    const current = await getOrCreateMock(examMode, weekKey);
-    const last = await AllIndiaMock.findOne({ examMode, weekKey: previousWeekKey(weekKey) });
+    let [current] = await lightMocks({ examMode, weekKey }, { limit: 1, key: `${examMode}|${weekKey}` });
+    if (!current) current = await getOrCreateMock(examMode, weekKey);
+    const lastKey = previousWeekKey(weekKey);
+    const [[last = null], past] = await Promise.all([
+      lightMocks({ examMode, weekKey: lastKey }, { limit: 1, key: `${examMode}|${lastKey}` }),
+      // practice past papers: --practice papers + every closed mock (one per week, no duplicates)
+      lightMocks(practiceFilter(examMode), { key: `${examMode}|practice` }),
+    ]);
+    const now = new Date();
+    const sittings = await sittingsFor([current, last, ...past], req.user.id);
+    const view = (m) => summary(m, req.user.id, now, sittings);
     return res.json({
       success: true,
-      current: await summary(current, req.user.id),
-      last: await summary(last, req.user.id),
-      // practice past papers: --practice papers + every closed mock (one per week, no duplicates)
-      practice: await Promise.all((await AllIndiaMock.find(practiceFilter(examMode)).sort({ weekKey: -1 }).limit(20))
-        .map(async (m) => ({ ...(await summary(m, req.user.id)), status: "practice" }))),
+      current: await view(current),
+      last: await view(last),
+      practice: await Promise.all(past.map(async (m) => ({ ...(await view(m)), status: "practice" }))),
       ...(current ? {} : { error: "Not enough questions yet to make this week's All-India Mock." }),
     });
   } catch (err) { return next(err); }
