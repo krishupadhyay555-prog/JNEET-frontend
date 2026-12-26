@@ -118,6 +118,29 @@ Code only goes live after its PR is **merged into `main`**. Until then the found
 | #97 | **Rank predictor** — data re-verified vs NTA figures, confidence per result, known-point tests | ⏳ Open (12 Dec) |
 | next | **Voice → Sarvam Bulbul V4 Flash** (FEAT-DEC 1): Listen uses Sarvam; OpenAI only as fallback until 6 Jan 2027 | ⏳ Open — founder adds `SARVAM_API_KEY` on Render, then merge |
 
+### 📌 FOUNDER PENDING LIST — remind the founder every session (updated 26 Dec 2026)
+Tick with the date when done. Claude: start every reply's status line by naming the next unticked item.
+
+**Before ads (must)**
+- [ ] Build All-India paper for **Sun 27 Dec** on the laptop, NEET + JEE (dry run first, then `--yes`): `node scripts/buildAllIndiaPaper.js --week 2026-12-27 --exam NEET` / `--exam JEE`. Then build every following Sunday by Wednesday.
+- [ ] Brevo **Starter** ($9) — free is 300 emails/day incl. OTPs.
+- [ ] MongoDB Atlas **Flex** (free M0: 512 MB, 100 ops/s, no backups).
+- [ ] **UptimeRobot** (free): `https://api.jneetai.com/health` + `https://jneetai.com`.
+- [ ] Deactivate creator code **TEST50**; put each creator's **email** in their contact box (blocks self-use).
+- [ ] ImprovMX: support/privacy forward **only** to the Gmail (remove webhook URL + stray comma); delete the `*` catch-all. Server auto-reply skipped (webhooks are Premium) — Contact-form ack + /help cover it.
+- [ ] Check the Telegram channel has the first 50 quizzes.
+- [ ] Ads: CoinDCX → Gram → Telegram Ads (~₹3.5k) + direct channel posts (~₹1.5k); UTM per channel; numbers after 2 days.
+
+**Dates**
+- [ ] **31 Dec 2026 23:59 IST** — December referral offer ends (code shuts it automatically; check the card is gone on 1 Jan).
+- [ ] **~15 Jan 2027** — cancel Vercel **Token Pass** (Holiday Bundle; keep Pro).
+- [ ] **~20 Jan 2027** — library majors (zod 4, react-router 7, katex) in a separate PR.
+- [ ] **20 Dec 2027** — renew the Brevo SMTP key used by Gmail "Send mail as" (also dies after 90 days unused).
+
+**Later / when needed**
+- Render 1c-2g ($25) when memory > 70% or ~300+ students at once. Atlas M10 at ~2–5k daily actives. ImprovMX Premium only if direct-email auto-reply is wanted. Helpdesk (Freshdesk/Zoho free) at 50+ support mails/day.
+- Lawyer/CA: DPDP, GST invoice text, TDS 194H for creators. Join the Razorpay trusted-badge waitlist. Search Console "Validate fix".
+
 ### Live check 14 Nov 2026 (Claude, built-in browser in the founder's Claude desktop app, logged in by the founder as a student)
 - Backend `api.jneetai.com/health` → ok; `/api/oneshot` → 401 without login (new code is deployed on Render). Vercel production = `9303da6`.
 - Dashboard: "Aaj ka plan" shows the OneShot suggestion + Revision; OneShot tile shows "11 chapters" in NEET mode (Maths pages correctly hidden in NEET mode).
