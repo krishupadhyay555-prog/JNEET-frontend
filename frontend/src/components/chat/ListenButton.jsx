@@ -12,7 +12,8 @@ export function ListenButton({ text, className = "" }) {
   const { user } = useAuth();
   const [state, setState] = useState("idle");   // idle | loading | playing
   const audio = useRef(null);
-  useEffect(() => () => audio.current?.pause(), []);
+  const gone = useRef(false);
+  useEffect(() => { gone.current = false; return () => { gone.current = true; audio.current?.pause(); }; }, []);
 
   const stop = () => { audio.current?.pause(); setState("idle"); };
   const play = async () => {
@@ -26,6 +27,7 @@ export function ListenButton({ text, className = "" }) {
         url = URL.createObjectURL(res.data);
         urls.set(text, url);
       }
+      if (gone.current) return;                 // left the chat while the audio was loading
       const a = new Audio(url);
       audio.current = a;
       a.onended = () => setState("idle");

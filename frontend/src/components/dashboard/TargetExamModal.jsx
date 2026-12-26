@@ -132,7 +132,7 @@ export function TargetExamModal({ user, open, onClose, onSave, allowLater = true
                 </div>
                 <span className="block text-[10px] opacity-80 mt-1">
                   {exam.tentative ? "~" : ""}
-                  {new Date(exam.date).toLocaleDateString("en-IN", {
+                  {new Date(exam.date).toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata",
                     day: "numeric",
                     month: "short",
                     year: "numeric",

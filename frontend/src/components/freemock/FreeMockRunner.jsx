@@ -8,7 +8,7 @@ import toast from "react-hot-toast";
 import { ChevronLeft, ChevronRight, Bookmark, Eraser, LayoutGrid, Send, X } from "lucide-react";
 import { CbtQuestion } from "../tests/CbtQuestion.jsx";
 import { CbtPalette, CbtLegend } from "../tests/CbtPalette.jsx";
-import { questionState } from "../tests/cbtState.js";
+import { questionState, isTypedNumber } from "../tests/cbtState.js";
 import { TestTimer } from "../tests/TestTimer.jsx";
 import { ConfirmDialog } from "../ui/ConfirmDialog.jsx";
 import { Spinner } from "../ui/Spinner.jsx";
@@ -33,7 +33,8 @@ export default function Runner({ paper, onDone }) {
 
   const subjects = useMemo(() => [...new Set(qs.map((q) => q.subject))], [qs]);
   const q = qs[cur];
-  const isAnswered = useCallback((id) => answers[id] !== undefined && answers[id] !== null && answers[id] !== "", [answers]);
+  const typedIds = useMemo(() => new Set(qs.filter((x) => x.type === "numeric").map((x) => x.questionId)), [qs]);
+  const isAnswered = useCallback((id) => (typedIds.has(id) ? isTypedNumber(answers[id]) : answers[id] !== undefined && answers[id] !== null && answers[id] !== ""), [answers, typedIds]);
   const stateOf = useCallback((id) => questionState(id, { answered: isAnswered, visited, marked }), [isAnswered, visited, marked]);
 
   const tick = () => {
@@ -60,7 +61,7 @@ export default function Runner({ paper, onDone }) {
     const payload = qs.map((x) => {
       const v = answers[x.questionId];
       const t = Math.round(times.current[x.questionId] ?? 0);
-      if (x.type === "numeric") return { i: x.i, textAnswer: typeof v === "string" && v.trim() ? v.trim() : null, timeSec: t };
+      if (x.type === "numeric") return { i: x.i, textAnswer: isTypedNumber(v) ? String(v).trim() : null, timeSec: t };
       return { i: x.i, selectedIndex: Number.isInteger(v) ? v : null, timeSec: t };
     });
     for (let attempt = 0; attempt < 3; attempt += 1) {
@@ -93,7 +94,7 @@ export default function Runner({ paper, onDone }) {
         <div className="max-w-6xl mx-auto px-3 sm:px-5 h-14 flex items-center gap-3">
           <span className="font-semibold text-fg-primary text-sm truncate">{EXAMS[paper.exam].title} Quick Mock</span>
           <span className="text-xs text-gray-500 hidden sm:inline">{counts.answered + counts.answeredMarked}/{qs.length} answered · +4 / −1</span>
-          <div className="ml-auto"><TestTimer startedAt={paper.startedAt} durationMinutes={paper.durationMinutes} onExpire={submit} /></div>
+          <div className="ml-auto"><TestTimer startedAt={paper.startedAt} durationMinutes={paper.durationMinutes} offsetMs={paper.offsetMs ?? 0} onExpire={submit} /></div>
           <button type="button" onClick={() => setConfirm(true)} disabled={submitting}
             className="min-h-[40px] px-3 rounded-lg bg-[#0D9488] text-white text-sm font-semibold inline-flex items-center gap-1.5 disabled:opacity-60">
             {submitting ? <Spinner size={12} /> : <Send size={14} />} Submit

@@ -108,6 +108,7 @@ export function ChatProvider({ children }) {
   const streamFrameRef = useRef(0);
   useEffect(() => { messagesRef.current = messages; }, [messages]);
   const latestLoadRef = useRef(0);
+  const firstSaveRef = useRef(null);         // saving the first turn of a new chat
   const activeSessionRef = useRef(null);
   // Which session the CURRENTLY in-flight stream belongs to — used
   // to detect "user navigated away mid-stream" in the callbacks below.
@@ -179,7 +180,7 @@ export function ChatProvider({ children }) {
       }
     } catch (err) {
       const msg = err.isNetworkError
-        ? "Cannot reach the server. Is the backend running?"
+        ? "Can't reach JNEET+ AI right now. Check your internet and try again."
         : err.response?.data?.error ?? "Failed to load chat history.";
       setBackendError(msg);
       setIsSessionsLoaded(true);
@@ -268,6 +269,8 @@ export function ChatProvider({ children }) {
         pinnedAt:     null,
         createdAt:    new Date().toISOString(),
       };
+      latestLoadRef.current += 1;              // a chat still loading must not fill (or block) the new one
+      setIsMsgLoading(false);
       setSessions((prev) => sortSessions([sess, ...prev]));
       setActiveSession(sessionId);
       setMessages([]);
@@ -357,6 +360,9 @@ export function ChatProvider({ children }) {
   const sendMessage = useCallback(async (prompt, opts = {}) => {
     const text = prompt?.trim();
     if (!text || isStreaming) return;
+    // A brand-new chat gets its id from the first save: wait for it, or this
+    // question would open a second chat and its answer would never be shown.
+    if (firstSaveRef.current) await firstSaveRef.current;
     const truncateFromId = isServerId(opts.truncateFromId) ? opts.truncateFromId : null;
 
     const backup = messagesRef.current;
@@ -401,6 +407,8 @@ export function ChatProvider({ children }) {
         setMessages((prev) => [...prev, { _id: tempAiId, key: `a-${tempKey}`, role: "ai", content: fullText, saved: false, feedback: null, guarded: !!policy }]);
       }
 
+      let saved = () => {};
+      if (!sessionIdToUse && stillActive) firstSaveRef.current = new Promise((r) => { saved = r; });
       try {
         if (truncateFromId && sessionIdToUse) {
           await chatApi.truncate(sessionIdToUse, truncateFromId);
@@ -455,6 +463,8 @@ export function ChatProvider({ children }) {
           );
         }
       } finally {
+        firstSaveRef.current = null;
+        saved();
         if (streamSessionRef.current === streamOwnerSessionId) {
           streamSessionRef.current = null;
         }

@@ -9,23 +9,11 @@
 import { useMemo, useState } from "react";
 import { useAuth }   from "../../context/AuthContext.jsx";
 import { userApi }   from "../../api/userApi.js";
+import { ageFromDob } from "../../utils/ageFromDob.js";
 import { FormField } from "./FormField.jsx";
 import { SubmitButton, Notice } from "./AuthShell.jsx";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-function ageOf(dob) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(dob)) return null;
-  const [y, m, d] = dob.split("-").map(Number);
-  const born = new Date(Date.UTC(y, m - 1, d));
-  if (born.getUTCFullYear() !== y || born.getUTCMonth() !== m - 1 || born.getUTCDate() !== d) return null;
-  const now = new Date();
-  if (born > now) return null;
-  let age = now.getUTCFullYear() - y;
-  const md = now.getUTCMonth() - (m - 1);
-  if (md < 0 || (md === 0 && now.getUTCDate() < d)) age -= 1;
-  return age;
-}
 
 export function DobGate() {
   const { user, setStudent, logout } = useAuth();
@@ -35,7 +23,7 @@ export function DobGate() {
   const [formErr, setFormErr] = useState("");
   const [loading, setLoading] = useState(false);
 
-  const age = useMemo(() => ageOf(dob), [dob]);
+  const age = useMemo(() => ageFromDob(dob), [dob]);
   const isMinor = age !== null && age >= 13 && age < 18;
 
   if (!user || user.hasDateOfBirth) return null;

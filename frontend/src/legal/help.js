@@ -10,7 +10,7 @@ export const HELP_SECTIONS = [
     ["I was charged twice or charged the wrong amount.", `Email ${S} with both payment IDs. Double or wrong charges are our error, and we refund the extra amount in full.`],
     ["Can I get a refund?", "Paid plans are prepaid and non-refundable once bought, so please try the free plan first. The only exceptions are our own errors (double charge, wrong amount, or a plan that never activated). See the Refund Policy for details."],
     ["Will my plan renew automatically?", "No. Every plan is a prepaid pass. No card or UPI mandate is saved and nothing renews on its own."],
-    ["What's the difference between Pro, Elite and an Exam Pass?", "Pro gives more AI doubts, the Mistake Notebook with spaced revision and step-by-step AI answers. Elite adds deep test analysis, AI voice answers and \"deep solve\" for the toughest numericals. An Exam Pass is everything in Pro plus deep test analysis, valid till your exam — pay once, no monthly renewal. Current prices are on the Plans page."],
+    ["What's the difference between Pro, Elite and an Exam Pass?", "Pro gives more AI doubts, the Mistake Notebook with spaced revision and step-by-step AI answers. Elite adds deep test analysis and AI voice answers. An Exam Pass is everything in Pro plus deep test analysis, valid till your exam — pay once, no monthly renewal. Current prices are on the Plans page."],
     ["Can I extend my plan?", "Yes. \"Extend your plan\" appears in the last 7 days before your plan ends. Before that, your plan is already active, so there is nothing to buy."],
     ["What is a creator code?", "A code from a teacher or creator you follow. It gives ₹50 off an Exam Pass. Invite codes from friends are different — they give free Pro days after sign-up."],
   ]],

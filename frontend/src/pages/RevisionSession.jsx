@@ -16,7 +16,7 @@
 // ============================================================
 
 import { ExplainWithAi } from "../components/tests/ExplainWithAi.jsx";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ReportQuestion } from "../components/tests/ReportQuestion.jsx";
 import { BookmarkQuestion } from "../components/tests/BookmarkQuestion.jsx";
@@ -95,6 +95,8 @@ export default function RevisionSession() {
           if (q.selectedIndex !== null && q.selectedIndex !== undefined) {
             restored[q.questionId] = q.selectedIndex;
             if (isTypedQ(q) && q.textAnswer) restoredText[q.questionId] = q.textAnswer;
+          } else if (q.revealed) {
+            restored[q.questionId] = null;          // skipped: the answer was already shown
           } else if (firstOpen === -1) firstOpen = i;
         });
         setLocalAnswers(restored);
@@ -112,8 +114,19 @@ export default function RevisionSession() {
     return () => { cancelled = true; };
   }, [attemptId, navigate]);
 
-  // A restored answer has no explanation on screen yet — re-submitting the SAME
-  // choice is idempotent on the server and returns the feedback for it.
+  // Already answered (reload, or the reply was lost on a weak network): show the
+  // stored feedback, so Next is never stuck.
+  const showStored = useCallback((qid, err) => {
+    if (err?.response?.data?.code !== "ALREADY_ANSWERED") return false;
+    const f = err.response.data.feedback;
+    setLocalAnswers((prev) => ({ ...prev, [qid]: f ? f.selectedIndex : prev[qid] ?? null }));
+    if (f?.textAnswer) setTyped((prev) => ({ ...prev, [qid]: f.textAnswer }));
+    setFeedback((prev) => ({ ...prev, [qid]: f ?? { isCorrect: false, skipped: true, explanation: "" } }));
+    return true;
+  }, []);
+
+  // A restored answer has no explanation on screen yet: asking again returns
+  // 409 ALREADY_ANSWERED with the feedback stored on the server.
   const currentQid = attempt?.questions?.[currentIndex]?.questionId;
   const currentIsBlank = isTypedQ(attempt?.questions?.[currentIndex]);
   const restoredChoice = currentQid !== undefined ? localAnswers[currentQid] : undefined;
@@ -134,9 +147,9 @@ export default function RevisionSession() {
           skipped: currentIsBlank ? !restoredText : restoredChoice === null,
         } }));
       })
-      .catch(() => { /* feedback is a nicety; the answer itself is already saved */ });
+      .catch((err) => { if (!cancelled) showStored(currentQid, err); });
     return () => { cancelled = true; };
-  }, [needsFeedback, attemptId, currentQid, restoredChoice, restoredText, currentIsBlank]);
+  }, [needsFeedback, attemptId, currentQid, restoredChoice, restoredText, currentIsBlank, showStored]);
 
   if (loading) {
     return (
@@ -175,7 +188,7 @@ export default function RevisionSession() {
         },
       }));
     } catch (err) {
-      toast.error(err.response?.data?.error || "Could not check this answer.");
+      if (!showStored(currentQuestion.questionId, err)) toast.error(err.response?.data?.error || "Could not check this answer.");
     } finally {
       setAnswering(false);
     }
@@ -202,7 +215,7 @@ export default function RevisionSession() {
         },
       }));
     } catch (err) {
-      toast.error(err.response?.data?.error || "Could not check this answer.");
+      if (!showStored(currentQuestion.questionId, err)) toast.error(err.response?.data?.error || "Could not check this answer.");
     } finally {
       setAnswering(false);
     }

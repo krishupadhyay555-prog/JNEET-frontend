@@ -43,15 +43,19 @@ export default function Revision() {
   const [loading, setLoading] = useState(true);
   const [starting, setStarting] = useState(false);
 
+  const reqRef = useRef(0);
   const loadChapters = useCallback(async (subject) => {
+    const req = ++reqRef.current;       // only the last tapped subject may fill the list
     setLoading(true);
     try {
       const res = await testApi.getChapters(subject);
+      if (req !== reqRef.current) return;
       setChapters(res.data.chapters ?? []);
     } catch {
+      if (req !== reqRef.current) return;
       toast.error("Could not load available revision topics");
     } finally {
-      setLoading(false);
+      if (req === reqRef.current) setLoading(false);
     }
   }, []);
 

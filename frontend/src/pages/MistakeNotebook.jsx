@@ -135,9 +135,11 @@ export default function MistakeNotebook() {
   }, [tab, filters, subject, source, reloadKey]);
 
   const startReview = async () => {
-    const { data } = await mistakesApi.list({ status: "due", ...filters, limit: 10 });
-    if (data.items.length) setReviewing(data.items);
-    else toast("Nothing due for this filter.");
+    try {
+      const { data } = await mistakesApi.list({ status: "due", ...filters, limit: 10 });
+      if (data.items.length) setReviewing(data.items);
+      else toast("Nothing due for this filter.");
+    } catch { toast.error("Couldn't load your revision. Check your internet and try again."); }
   };
   // Optimistic: the row goes at once; "Undo" puts it back exactly as it was.
   const setFixed = async (m, fixed) => {

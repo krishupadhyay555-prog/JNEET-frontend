@@ -4,6 +4,7 @@
 //      and a OneShot feature tile.
 // ============================================================
 
+import { relativeDay } from "../utils/istDay.js";
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
@@ -27,21 +28,6 @@ import {
   RefreshCw, ClipboardList, BarChart3, TrendingUp, StickyNote,
   ChevronRight, MessageCircle, BookOpen, FileText, Trophy, BookX, Gauge } from "lucide-react";
 
-function formatRelative(dateStr) {
-  if (!dateStr) return null;
-  const date = new Date(dateStr);
-  const now = new Date();
-  const diffDays = Math.floor((now - date) / (1000 * 60 * 60 * 24));
-
-  if (diffDays <= 0) return "Today";
-  if (diffDays === 1) return "Yesterday";
-  if (diffDays < 7) return `${diffDays} days ago`;
-  if (diffDays < 30) {
-    const weeks = Math.floor(diffDays / 7);
-    return weeks === 1 ? "1 week ago" : `${weeks} weeks ago`;
-  }
-  return date.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
-}
 
 function FeatureCard({ icon, iconBg, title, desc, available, onClick }) {
   return (
@@ -164,13 +150,13 @@ export default function Dashboard() {
   const revisionDesc = lastRevisionAt === undefined
     ? "Chapter-wise practice with instant feedback"
     : lastRevisionAt
-      ? `Last done: ${formatRelative(lastRevisionAt)}`
+      ? `Last done: ${relativeDay(lastRevisionAt)}`
       : "Not started yet";
 
   const testDesc = lastTestAt === undefined
     ? "Full exam-pattern test, instant scoring"
     : lastTestAt
-      ? `Last given: ${formatRelative(lastTestAt)}`
+      ? `Last given: ${relativeDay(lastTestAt)}`
       : "Not attempted yet";
 
   const notesDesc = notesCount === undefined
@@ -377,7 +363,7 @@ export default function Dashboard() {
           oneshots={oneshots}
           onOpenOneShot={(slug) => navigate(`/oneshot/${slug}`)}
           revisionSub={lastRevisionAt
-            ? `Last revision: ${formatRelative(lastRevisionAt)} · do one more chapter`
+            ? `Last revision: ${relativeDay(lastRevisionAt)} · do one more chapter`
             : "Pick a chapter — MCQs + fill in the blanks"}
           onOpenRevision={() => navigate("/revision")}
         />

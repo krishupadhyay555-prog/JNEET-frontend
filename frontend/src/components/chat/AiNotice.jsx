@@ -17,7 +17,7 @@ import { Clock, ShieldCheck, CloudOff, PauseCircle, Lock, X } from "lucide-react
 const fmtWhen = (iso) => {
   const t = iso ? new Date(iso) : null;
   if (!t || Number.isNaN(t.getTime())) return null;
-  return t.toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+  return t.toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" });
 };
 
 export function AiNotice({ notice, onDismiss, onUnlocked, onLockUpdate }) {
@@ -93,7 +93,7 @@ export function AiNotice({ notice, onDismiss, onUnlocked, onLockUpdate }) {
     title = "AI chat is paused for a short break";
     const t = notice.resumesAt ? new Date(notice.resumesAt) : null;
     const when = t && !Number.isNaN(t.getTime())
-      ? t.toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit" })
+      ? t.toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" })
       : null;
     body = `This happened because 18+ content or abusive language isn't allowed on JNEET+ AI and it was repeated after warnings.${when ? ` The chat opens again at ${when}.` : ""} Tests, Revision and Notes keep working.`;
     actions = (

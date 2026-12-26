@@ -264,7 +264,7 @@ export default function AllIndiaMock() {
               <p className="text-sm font-semibold mb-2">Rules</p>
               <ul className="text-xs text-gray-600 space-y-1.5 list-disc pl-4">
                 <li>Every Sunday, 8:00 AM – 11:59 PM IST. Start any time, as long as the full time fits before it closes.</li>
-                <li>One attempt per student. The timer keeps running if you close the app — your answers are saved on this device.</li>
+                <li>One attempt per student. The timer keeps running if you close the app — your answers are saved to your account every few seconds while you are online.</li>
                 <li>NTA marking: +4 correct, −1 wrong, 0 unanswered. Rank by marks, then by time taken.</li>
                 <li>Answers and the question-by-question review open for everyone when the mock closes, so no one can pass them on.</li>
                 <li>Names are never shown on the rank list — each student is a code only you can see is yours.</li>

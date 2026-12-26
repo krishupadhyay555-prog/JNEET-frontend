@@ -258,7 +258,7 @@ export default function Plans() {
                             : `Get ${meta.name} · ${rupees(plan.amount)}`}
                         </button>
                       ) : (
-                        <p className="mt-4 text-[11px] text-center text-gray-600">Parent se pay karwao ↓</p>
+                        <p className="mt-4 text-[11px] text-center text-gray-600">Ask a parent to pay ↓</p>
                       )
                     )}
                   </div>
